@@ -27,10 +27,10 @@ class OneCardProtocolTests(unittest.TestCase):
     def test_monopoly_certificate_uses_only_public_and_private_cards(self):
         public=((1, ((1,5),(3,8)),1),)
         # Two local copies plus one publicly discarded copy certify value 5.
-        p=Protocol(6, "time", 3, "soft_dump")
-        self.assertEqual(p((4,5,5),4,public,0,Random(1)),5)
-        self.assertEqual(p((4,5,5),4,public,0,Random(999)),5)
-        self.assertNotEqual(p((4,5),4,public,0,Random(1)),5)
+        p=Protocol(6, "time", 3, "standard")
+        self.assertEqual(p((4,5,5,6),4,public,0,Random(1)),5)
+        self.assertEqual(p((4,5,5,6),4,public,0,Random(999)),5)
+        self.assertEqual(p((4,5,6),4,public,0,Random(1)),6)
 
     def test_paired_interval_exact_identity(self):
         a=bytearray([1,0,1,0,1,0])
