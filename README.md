@@ -28,6 +28,24 @@ All cards are dealt privately. After dealing, no game-play, strategy, or tactics
 
 Policies receive only their own hand, the current target, the publicly attributable record of **prior** rounds, their player identity, and a local random generator. They never see opponents' remaining cards.
 
+## PRIMARY RESEARCH: standard four-, five-, and six-player games (one card each)
+
+The user prioritizes these three standard variants. The following are **legal distributed strategies**, not theoretical optima. All comparisons are paired, preserving identical private deals for champion and incumbent; sample uncertainty excludes rule uncertainty and possible selection effects.
+
+| Players | New best independently validated | Previous champion on identical deals | Paired gain and approximate 95% interval | Practicality |
+|---|---:|---:|---|---|
+| **4** | **12,765/20,000 = 63.825%** | 12,630/20,000 = 63.150% | **+0.675 points (0.498 to 0.852)** | Public absence rerouting, more cognitively demanding |
+| **5** | **6,218/20,000 = 31.090%** | 5,906/20,000 = 29.530% | **+1.560 points (1.337 to 1.783)** | Simple owner-target-first rule |
+| **6** | **3,556/30,000 = 11.853%** | Historical lowest-card baseline 0.97% | No new improvement on untouched cohorts | Rotating ownership plus 3-number certificates |
+
+For **4 players**, use `FreeAbsence(4, 1, "all")` in [free_absence.py](free_absence.py): a publicly observable obsolete-card play proves the player lacks any assigned future values, so future numerical ownership skips that player when the clock revisits them. Compared with the simple time-rotation + target certificate incumbent, independent 10,000-deal cohorts (seeds 45000000..45009999 and 46000000..46009999) gained **+0.530 +/- 0.250** and **+0.820 +/- 0.250** percentage points, with 231 rescued losses and 96 regressions in all. The research champion is not necessarily the best *human-playable* convention, because of its bookkeeping burden.
+
+For **5 players**, use `PublicInference(5, "cycle", "owner_certificate", 3)` in [public_inference.py](public_inference.py): designate the current target's owner as `(target - 1 + round) % 5`. **If that player holds the current target, play it before any certified future number**; otherwise use the old three-value certificate horizon and rotating ownership order. On independent 10,000-deal cohorts (seeds 42000000..42009999 and 43000000..43009999), the rule gained **+1.600 +/- 0.314** and **+1.520 +/- 0.316** percentage points, with 417 rescued losses and 105 regressions. The inference-skipping ablation had identical outcomes: **target-first priority, not signaling, produced this improvement**.
+
+For **6 players**, retain the prior `coordinated(horizon=3, certificate_first=True)` policy from [multiplayer_results.py](multiplayer_results.py). Across earlier independent seed cohorts 32000000, 34000000, and 35000000 (each 10,000 deals), it won **3,556/30,000 = 11.853%**. Owner-target-first achieved a tiny, statistically inconclusive **+0.075 +/- 0.102 points** on 20,000 additional paired deals. Full transparent-rank signaling lost badly. A proved **information-latency barrier** explains why negative inferences from obsolete cards cannot change the existing rotating-role strategy before five- or six-player games run out of rounds; see [RESEARCH_LOG.md](RESEARCH_LOG.md).
+
+Both [public-inference research](https://github.com/udeudeude/solving-count-to-10/actions/runs/46984637568) and [free-absence research](https://github.com/udeudeude/solving-count-to-10/actions/runs/46985305484) passed targeted unit tests, public-history soundness audits, training, two untouched paired cohorts, and skeptical replay. No method establishes a bound on optimal success in the full 30-card game.
+
 ## New three-player champion: private numerical monopoly certificates (81.1%)
 
 **Best independently validated policy:** `two_certified_four` in [certified_policy.py](certified_policy.py). On two independent untouched 20,000-deal cohorts, it won **16,126/20,000 (80.630%)** and **16,221/20,000 (81.105%)**, versus **12,472 (62.360%)** and **12,559 (62.795%)** for the previous champion on *the same deals*. Paired gains were **+18.270 +/- 0.633** and **+18.310 +/- 0.629 percentage points** (approximate 95% intervals). On the second cohort the new champion's Wilson 95% win-rate interval is **80.557%–81.642%**. This is empirical, not a proof of optimality.
@@ -118,6 +136,9 @@ python game.py
 python search_certificates.py
 python certified_results.py
 python certified_diagnostics.py
+python public_inference.py
+python free_absence.py
+python -m unittest -v test_public_inference test_free_absence
 ```
 
 `game.py` retains the previous one-card mode by default; pass `cards_per_turn=2` for the official three-player variant. `RECURRING_RESEARCH.md` defines the experimental seven-day hourly-work protocol; `RESEARCH_LOG.md` records findings, skeptical tests, unorthodox hypotheses, and unresolved assumptions.
