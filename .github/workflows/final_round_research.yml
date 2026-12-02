@@ -1,0 +1,24 @@
+name: Terminal reservation research
+on:
+  push:
+    paths:
+      - 'final_round_reservation.py'
+      - 'test_final_round_reservation.py'
+      - '.github/workflows/final_round_research.yml'
+  workflow_dispatch:
+
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run targeted independent tests
+        run: python -m unittest -v test_final_round_reservation
+      - name: Run all repository tests
+        run: python -m unittest discover -v
+      - name: Run reproducible paired cohorts and exact endgame oracle
+        run: python -u final_round_reservation.py
