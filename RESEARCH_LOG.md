@@ -256,7 +256,7 @@ The old champion is also a candidate in each count and matched **exactly** (10,0
 
 - **Reverse time at the end:** Stop optimizing which card to play now; instead agree which card to preserve for the forced last round. **Supported:** +1.2375 percentage points on 40,000 independent paired standard six-player deals. Human-playable with a small additional lookup; not dominant on every deal.
 - **All remaining values must be public doubletons before the final reveal:** **Proved if-and-only-if** for the final six-player round; a public state certificate of inevitable victory or defeat.
-- **The omniscient rescue room is almost triple the incumbent's success:** **Demonstrated conditional benchmark** 38.8% vs 11.63% on separate 3,000 deals. It is emphatically not an achievable hidden-information win rate.
+- **Omniscient two-round rescue exceeds three times the incumbent's success:** **Demonstrated conditional benchmark** 38.8% vs 11.63% on separate 3,000 deals. It is emphatically not an achievable hidden-information win rate.
 - **A universal terminal reservation rule:** **Rejected for four players** on a separate 5,000-deal sample, **inconclusive for five**. The six-player structural deadline matters.
 - **Any perturbation might help:** The reversed-control policy also beats incumbent but is weaker than saving on the chosen samples, so simple disruption cannot be dismissed entirely. Further ablations should examine penultimate-round count advancement and final-round duplicate collisions directly.
 
