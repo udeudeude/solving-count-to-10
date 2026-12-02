@@ -1,0 +1,21 @@
+name: Public inference research (4-6 players)
+on:
+  push:
+    paths:
+      - 'public_inference.py'
+      - 'test_public_inference.py'
+      - '.github/workflows/public-inference.yml'
+
+jobs:
+  public-inference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify exact public deductions and replay
+        run: python -m unittest -v test_public_inference
+      - name: Frozen training, validation, and skeptical replication
+        run: python -u public_inference.py
