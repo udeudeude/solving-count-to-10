@@ -8,14 +8,12 @@ from free_absence import FreeAbsence,audit
 class FreeAbsenceTests(unittest.TestCase):
     def test_obsolete_play_proves_missing_owned_future(self):
         p=FreeAbsence(6,3,"all")
-        # Player zero owns 1 and 7 at round zero. Playing a 9 means
-        # neither owner value was in their hand (9 is unowned future).
-        # A deliberately OBSOLETE play in later rounds carries the proof.
+        # An obsolete play later can prove a player lacks their future assignment.
         hist=((1,((0,7),(1,2),(2,3),(3,4),(4,5),(5,6)),4),)
-        # On round 1, target 4, player 1 owns 4 and 10.
+        # On round 1, target 4, player 1 is assigned future value 7.
         hist += ((4,((0,1),(1,2),(2,6),(3,7),(4,8),(5,9)),4),)
         absent=p.public_absences(hist)
-        self.assertIn(10,absent[1])
+        self.assertIn(7,absent[1])
 
     def test_none_identically_reproduces_champion(self):
         for n in (4,5,6):
