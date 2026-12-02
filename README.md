@@ -13,9 +13,23 @@ All cards are dealt privately. After dealing, no game-play, strategy, or tactics
 
 Policies receive only their own hand, the current target, the publicly attributable record of **prior** rounds, their player identity, and a local random generator. They never see opponents' remaining cards.
 
-## Current three-player champion: rotating numerical ownership
+## New three-player champion: private numerical monopoly certificates (81.1%)
 
-**Best measured policy:** `two_time_division_singleton`, 62.41% wins in 20,000 untouched paired deals, with a Wilson 95% interval of **61.74%–63.08%**. This is a tested heuristic, **not** a proof of optimality.
+**Best independently validated policy:** `two_certified_four` in [certified_policy.py](certified_policy.py). On two independent untouched 20,000-deal cohorts, it won **16,126/20,000 (80.630%)** and **16,221/20,000 (81.105%)**, versus **12,472 (62.360%)** and **12,559 (62.795%)** for the previous champion on *the same deals*. Paired gains were **+18.270 +/- 0.633** and **+18.310 +/- 0.629 percentage points** (approximate 95% intervals). On the second cohort the new champion's Wilson 95% win-rate interval is **80.557%–81.642%**. This is empirical, not a proof of optimality.
+
+**The idea: a private safety certificate.** There are exactly three copies of each number. For any value `v`, if `copies of v in my hand + copies of v already publicly revealed = 3`, **all surviving copies of v are in my own hand**. Therefore no opponent can play `v` in the current round: playing one copy is guaranteed to avoid a collision. This follows mathematically without seeing anybody else's hand. Unlike the previous public-singleton rule, a player may certify **two or three** privately held copies as well as one. A certified value can nevertheless be wasted if played before the count reaches it.
+
+**Playable convention:** Keep numbered players A=0, B=1, C=2 and count rounds from 0. First, if you are the rotating designated owner of the current target `t`, play `t` if you have it. Next, prioritize in ascending order any certified numbers among `t, t+1, t+2, t+3`. Finally, fill the two distinct card slots using the previous champion's time-rotating priority order (assigned uncounted, assigned obsolete, unassigned obsolete, unassigned uncounted). Deduplicate these priorities before choosing. The designated owner of each value remains `(v - 1 + round) % 3`. Forced-one fallback for a duplicate-only hand is unchanged and remains a modeling assumption.
+
+**Evidence and skepticism:** A 108-candidate exploratory grid searched horizon, order, and certificate placement (350 training deals each, then 3,000 additional training deals for 12 finalists); the selected horizon-four convention was frozen before the holdouts. In the first validation cohort it rescued 4,247 former losses but lost 593 former wins; in the second it rescued 4,226 and lost 564. An independent public-history replay checked all three strategies across the 40,000 validation deals. A target-owner-only control reproduced the previous champion *exactly*, isolating the gain to certified future plays rather than a simple target-promotion change. The new policy is **not pointwise superior** (for example seed 23100000 loses under it but wins under its predecessor).
+
+The separate 10,000-deal mechanism audit recorded **33,700 certified plays**, of which **25,843** counted in the round played and **7,857** were discarded without counting. Under the new policy, only 1,062/10,000 deals encountered the forced-one duplicate-only fallback, but success on those was just 203/1,062. The ambiguous endgame convention remains material.
+
+[Search reproduction](search_certificates.py) · [Two independent validation cohorts](certified_results.py) · [Additional diagnostics](certified_diagnostics.py) · [Seven targeted tests](test_certified.py)
+
+## Previous three-player champion: rotating numerical ownership
+
+**Previous best measured policy:** `two_time_division_singleton`, 62.41% wins in 20,000 untouched paired deals, with a Wilson 95% interval of **61.74%–63.08%**. This is a tested heuristic, **not** a proof of optimality.
 
 Players agree before dealing to use fixed labels **A=0, B=1, C=2**. Number the rounds **r=0, 1, 2, ...**. In round `r`, the designated owner of card value `v` is the player with number `(v - 1 + r) % 3`. The ownership passes to the next player every round, **even if counting advanced**.
 
@@ -69,10 +83,13 @@ python experiments.py
 python compare_challengers.py
 python search_policies.py
 python game.py
+python search_certificates.py
+python certified_results.py
+python certified_diagnostics.py
 ```
 
 `game.py` retains the previous one-card mode by default; pass `cards_per_turn=2` for the official three-player variant. `RECURRING_RESEARCH.md` defines the experimental seven-day hourly-work protocol; `RESEARCH_LOG.md` records findings, skeptical tests, unorthodox hypotheses, and unresolved assumptions.
 
 ## Open questions
 
-No optimality bound for the full three-player game has yet been proven. Exact reduced-game solutions, stronger coordination protocols, signaling via attributable public plays, adversarial deals, and the effect of the duplicate-only fallback remain priorities. The hourly research protocol itself also requires evidence-based evaluation; producing a promising result in its first session does not prove it caused that result.
+No optimality bound for the full three-player game has yet been proven. The private-certificate result establishes collision safety, not optimal sequencing or guaranteed success. Exact reduced-game solutions, stronger coordination protocols, signaling via attributable public plays, adversarial deals, and the effect of the duplicate-only fallback remain priorities. The hourly research protocol itself also requires evidence-based evaluation; producing a promising result in its first session does not prove it caused that result.
