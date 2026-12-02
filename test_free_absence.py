@@ -9,7 +9,7 @@ class FreeAbsenceTests(unittest.TestCase):
     def test_obsolete_play_proves_missing_owned_future(self):
         p=FreeAbsence(6,3,"all")
         # An obsolete play later can prove a player lacks their future assignment.
-        hist=((1,((0,7),(1,2),(2,3),(3,4),(4,5),(5,6)),4),)
+        hist=((1,((0,1),(1,2),(2,3),(3,8),(4,9),(5,10)),4),)
         # On round 1, target 4, player 1 is assigned future value 7.
         hist += ((4,((0,1),(1,2),(2,6),(3,7),(4,8),(5,9)),4),)
         absent=p.public_absences(hist)
