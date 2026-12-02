@@ -27,6 +27,23 @@ The separate 10,000-deal mechanism audit recorded **33,700 certified plays**, of
 
 [Search reproduction](search_certificates.py) · [Two independent validation cohorts](certified_results.py) · [Additional diagnostics](certified_diagnostics.py) · [Seven targeted tests](test_certified.py)
 
+## Exact reduced-game results: information is the obstacle (session 3)
+
+A new **exhaustive**, not sampled, calculation distinguishes two things often conflated in cooperative games: (a) whether a deal can be won if everybody sees all hands, and (b) whether a prearranged policy can win without seeing other hands.
+
+| Reduced game | Fully informed centralized optimum | Best proved decentralized policy |
+|---|---:|---:|
+| Three values (1–3), three copies each, 3 cards/player | **1,680/1,680 = 100%** | **1,032/1,680 = 61.4286%** |
+| Four values (1–4), three copies each, 4 cards/player | **34,506/34,650 = 99.5844%** | Not solved |
+
+For three values there are 55 possible balanced multisets, weighted to account for all **1,680 equally likely assignments of nine physical cards**. Every possible fully-informed deal is winnable. But a player has an actual choice only when initially holding precisely 1, 2, and 3, in which case they must select two. The remaining moves are forced. Thus **all 27 deterministic decentralized conventions** consist of preassigning one of three possible pairs to each of three players. Exhaustive evaluation proves the best achieve **1,032 wins**. Optimal conventions make the three player roles choose three *different* pairs, e.g. A chooses (1,2), B chooses (1,3), C chooses (2,3) when holding all three. Randomized conventions cannot improve expected success beyond the best deterministic one, because they are mixtures of deterministic choices. The adapted existing champion achieves only 816/1,680 in this toy game.
+
+For four values, **24 of 415 balanced allocation tables** are impossible even with centralized perfect information (144 of 34,650 equally weighted deals). Example hands: (3,4,4,4), (2,2,2,3), (1,1,1,3). All three players must reveal 3 in the opening round, permanently destroying the only copies. This is a constructive obstruction caused by compulsory simultaneous two-distinct-card plays.
+
+**Scope:** These are exact **reduced-deck** theorems obtained by finite enumeration, *not* bounds for the full ten-value game. Both depend on the still-provisional duplicate-only fallback (play one card when there is only one distinct value). See [reduced_exact.py](reduced_exact.py), [reduced_private_exact.py](reduced_private_exact.py) and [independent verification tests](test_reduced_exact.py). Run `python reduced_exact.py 3`, `python reduced_exact.py 4`, `python reduced_private_exact.py` and `python -m unittest -v test_reduced_exact`.
+
+**Negative full-game experiment:** Protecting the *last surviving certified copy* from premature play seemed prudent, but failed. On 20,000 previously untouched paired official-variant deals (seeds 23500000..23519999), the 81% champion won **16,114 (80.570%)**. A strict rule withholding every certified future singleton won **15,202 (76.010%)**, a **-4.560 +/- 0.404 percentage-point** paired difference (approximate 95% interval). A less restrictive rule that permits the next value but guards more distant certified singletons achieved **15,967 (79.835%)**, **-0.735 +/- 0.277 points**. Negative results are retained with [training search](search_protected.py) and [independent paired validation](protected_validation.py). No new full-game champion was established.
+
 ## Previous three-player champion: rotating numerical ownership
 
 **Previous best measured policy:** `two_time_division_singleton`, 62.41% wins in 20,000 untouched paired deals, with a Wilson 95% interval of **61.74%–63.08%**. This is a tested heuristic, **not** a proof of optimality.
