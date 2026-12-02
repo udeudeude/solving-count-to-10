@@ -7,15 +7,15 @@ A reproducible investigation into how to solve the cooperative 30-card game (thr
 
 **These one-card-per-active-player variants are now the primary goal.** The special three-player two-card game below is useful as a source of strategy ideas, but is secondary.
 
-| Players | Best known protocol | Wins across three disjoint 10,000-deal cohorts | Empirical win rate (approximate 95% interval) |
+| Players | Best independently validated protocol | Wins in the relevant held-out cohorts | Empirical win rate (approximate 95% interval) |
 |---|---|---|---|
-| 4 | Every-round rotating ownership; prioritize privately certified *current target* | 18,828 / 30,000 | **62.76%** (62.21%-63.31%) |
-| 5 | Every-round rotating ownership; prioritize certified target and next two values | 8,841 / 30,000 | **29.47%** (28.95%-29.99%) |
-| 6 | Same as five players | 3,556 / 30,000 | **11.85%** (11.49%-12.22%) |
+| **4** | Publicly inferred absence rerouting | 12,765 / 20,000 | **63.825%** (approximately 63.16%-64.49%) |
+| **5** | Target-owner-first rotation with private certificates | 6,218 / 20,000 | **31.090%** (approximately 30.45%-31.74%) |
+| **6** | **Final-round card reservation** over rotating ownership and private certificates | 5,202 / 40,000 | **13.005%** (12.679%-13.338%) |
 
-For these protocols each player knows only their own hand, the previous publicly attributable reveals, the target, their fixed player number, and the round. A value is *privately certified collision-safe* exactly when one's remaining copies plus publicly discarded copies equal all three copies. Otherwise, each round `r`, the designated owner of `v` is player `(v-1+r) % players`; prefer owned uncounted numbers, then owned obsolete numbers, then others' obsolete numbers, then others' uncounted numbers. Results use one-card mode.
+Each policy sees only its player's hand, previous attributable public reveals, the target, player label, and round. A card value is *privately certified collision-safe* when copies held plus publicly discarded copies equal three. Core ownership rotates as `(v-1+r) % players`, with the three familiar owned-unplayed, owned-obsolete, and unowned fallbacks. Four players additionally reroute publicly disproven owners; five players prioritize the designated holder of the current target; six players reserve the fifth-round assigned card when choosing between their last two cards. All results use one-card mode.
 
-The original reference holdout uses seeds **32000000..32009999**; additional completely separate paired cohorts use **34000000..34009999** and **35000000..35009999**. [Reproduce the original benchmarks](multiplayer_results.py) and [new schedule/ordering search plus two skeptical cohorts](search_multiplayer_protocols.py). The latter tested **69 alternative prearranged protocols per player count** on training deals and found **no validated improvement** over the incumbents. A 31-test suite and [GitHub Actions experiment run](https://github.com/udeudeude/solving-count-to-10/actions/runs/46974029399) independently checked legal selections, public history, and exact reference-cohort replication. These are candidate strategies, **not** mathematical optima.
+Historical core-policy cohorts used seeds **32000000..32009999**, **34000000..34009999**, and **35000000..35009999**. The newer champions above were validated on separate cohorts, detailed below. [Reproduce the original benchmarks](multiplayer_results.py) and [new schedule/ordering search plus two skeptical cohorts](search_multiplayer_protocols.py). The latter tested **69 alternative prearranged protocols per player count** on training deals and found **no validated improvement** over the incumbents. A 31-test suite and [GitHub Actions experiment run](https://github.com/udeudeude/solving-count-to-10/actions/runs/46974029399) independently checked legal selections, public history, and exact reference-cohort replication. These are candidate strategies, **not** mathematical optima.
 
 ## Rules and variants
 
@@ -36,13 +36,17 @@ The user prioritizes these three standard variants. The following are **legal di
 |---|---:|---:|---|---|
 | **4** | **12,765/20,000 = 63.825%** | 12,630/20,000 = 63.150% | **+0.675 points (0.498 to 0.852)** | Public absence rerouting, more cognitively demanding |
 | **5** | **6,218/20,000 = 31.090%** | 5,906/20,000 = 29.530% | **+1.560 points (1.337 to 1.783)** | Simple owner-target-first rule |
-| **6** | **3,556/30,000 = 11.853%** | Historical lowest-card baseline 0.97% | No new improvement on untouched cohorts | Rotating ownership plus 3-number certificates |
+| **6** | **5,202/40,000 = 13.005%** | 4,707/40,000 = 11.7675% | **+1.2375 points (1.0075 to 1.4675)** | Save fifth-round assigned card when two cards remain |
 
 For **4 players**, use `FreeAbsence(4, 1, "all")` in [free_absence.py](free_absence.py): a publicly observable obsolete-card play proves the player lacks any assigned future values, so future numerical ownership skips that player when the clock revisits them. Compared with the simple time-rotation + target certificate incumbent, independent 10,000-deal cohorts (seeds 45000000..45009999 and 46000000..46009999) gained **+0.530 +/- 0.250** and **+0.820 +/- 0.250** percentage points, with 231 rescued losses and 96 regressions in all. The research champion is not necessarily the best *human-playable* convention, because of its bookkeeping burden.
 
 For **5 players**, use `PublicInference(5, "cycle", "owner_certificate", 3)` in [public_inference.py](public_inference.py): designate the current target's owner as `(target - 1 + round) % 5`. **If that player holds the current target, play it before any certified future number**; otherwise use the old three-value certificate horizon and rotating ownership order. On independent 10,000-deal cohorts (seeds 42000000..42009999 and 43000000..43009999), the rule gained **+1.600 +/- 0.314** and **+1.520 +/- 0.316** percentage points, with 417 rescued losses and 105 regressions. The inference-skipping ablation had identical outcomes: **target-first priority, not signaling, produced this improvement**.
 
-For **6 players**, retain the prior `coordinated(horizon=3, certificate_first=True)` policy from [multiplayer_results.py](multiplayer_results.py). Across earlier independent seed cohorts 32000000, 34000000, and 35000000 (each 10,000 deals), it won **3,556/30,000 = 11.853%**. Owner-target-first achieved a tiny, statistically inconclusive **+0.075 +/- 0.102 points** on 20,000 additional paired deals. Full transparent-rank signaling lost badly. A proved **information-latency barrier** explains why negative inferences from obsolete cards cannot change the existing rotating-role strategy before five- or six-player games run out of rounds; see [RESEARCH_LOG.md](RESEARCH_LOG.md).
+For **6 players**, use `ReserveFinalOwner(6, coordinated(horizon=3, certificate_first=True))` in [final_round_reservation.py](final_round_reservation.py). During rounds 1–3 retain the previous rotating-owner and private certificate strategy. On round 4, when each player has **two cards remaining**, save the card (if exactly one) assigned to that player by the prearranged ownership clock for **round 5**; play the other. If both or neither are assigned, use the original selection. Round 5 is forced. On independent 20,000-deal paired cohorts (seeds **61000000..61019999** and **62000000..62019999**), the new policy won **2,601** and **2,601**, compared with **2,322** and **2,385** old-policy wins. Combined **13.005%** versus **11.7675%**, a paired gain **+1.2375 points (approximate 95% interval +1.0075 to +1.4675)**. It rescued 1,352 previous losses and lost 857 earlier wins; counterexample seed **61000052**. The [GitHub validation workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/46994839987) passed all **43 tests**, checked legal public-only decisions and independent replay, and ran both frozen cohorts. The identical convention **hurt four-player performance** (-0.940 +/- 0.361 points on 5,000 separate deals) and was inconclusive for five players (+0.220 +/- 0.580), so their champions remain unchanged.
+
+**Exact final-round theorem for six players:** since everyone must play their fifth and last card, winning on round five requires and is guaranteed by *exactly one still-unplayed copy* of **each** needed number at the start of that round, equivalently exactly two already revealed copies for each needed number. If the current target is 4 or lower, the six remaining cards cannot cover all needed numbers in one round. A separate exhaustive **omniscient two-round diagnostic** on 3,000 deals, seeds 64000000..64002999, found that a team seeing all hands could save **1,164/3,000 (38.80%)** after the champion's **same first three rounds**, versus **349/3,000 (11.63%)** by the playable champion. This is a *conditional non-playable information benchmark*, not a claim that a decentralized strategy can attain 38.8% or a theoretical full-game upper bound.
+
+Earlier public inference under the unmodified six-player clock was too slow to affect play; transparent-rank signaling also lost badly. A different *final-round scheduling* convention, rather than more elaborate early signals, produced the first validated six-player improvement.
 
 Both [public-inference research](https://github.com/udeudeude/solving-count-to-10/actions/runs/46984637568) and [free-absence research](https://github.com/udeudeude/solving-count-to-10/actions/runs/46985305484) passed targeted unit tests, public-history soundness audits, training, two untouched paired cohorts, and skeptical replay. No method establishes a bound on optimal success in the full 30-card game.
 
@@ -138,7 +142,8 @@ python certified_results.py
 python certified_diagnostics.py
 python public_inference.py
 python free_absence.py
-python -m unittest -v test_public_inference test_free_absence
+python final_round_reservation.py
+python -m unittest -v test_public_inference test_free_absence test_final_round_reservation
 ```
 
 `game.py` retains the previous one-card mode by default; pass `cards_per_turn=2` for the official three-player variant. `RECURRING_RESEARCH.md` defines the experimental seven-day hourly-work protocol; `RESEARCH_LOG.md` records findings, skeptical tests, unorthodox hypotheses, and unresolved assumptions.
