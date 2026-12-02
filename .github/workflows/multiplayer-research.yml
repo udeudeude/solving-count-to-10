@@ -1,0 +1,21 @@
+name: Four-to-six-player strategy research
+on:
+  push:
+    paths:
+      - 'search_multiplayer_protocols.py'
+      - 'test_multiplayer_protocols.py'
+      - '.github/workflows/multiplayer-research.yml'
+
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify multiplayer strategies
+        run: python -m unittest -v test_multiplayer_protocols
+      - name: Search and validate on disjoint paired deals
+        run: python -u search_multiplayer_protocols.py
