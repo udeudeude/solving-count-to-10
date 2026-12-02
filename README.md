@@ -2,6 +2,21 @@
 
 A reproducible investigation into how to solve the cooperative 30-card game (three copies of each number 1 through 10). The objective is a strong human-playable strategy, the optimal achievable win probability, and eventually a proof of what can or cannot be guaranteed.
 
+
+## Current research priority: 4-, 5-, and 6-player standard games
+
+**These one-card-per-active-player variants are now the primary goal.** The special three-player two-card game below is useful as a source of strategy ideas, but is secondary.
+
+| Players | Best known protocol | Wins across three disjoint 10,000-deal cohorts | Empirical win rate (approximate 95% interval) |
+|---|---|---|---|
+| 4 | Every-round rotating ownership; prioritize privately certified *current target* | 18,828 / 30,000 | **62.76%** (62.21%-63.31%) |
+| 5 | Every-round rotating ownership; prioritize certified target and next two values | 8,841 / 30,000 | **29.47%** (28.95%-29.99%) |
+| 6 | Same as five players | 3,556 / 30,000 | **11.85%** (11.49%-12.22%) |
+
+For these protocols each player knows only their own hand, the previous publicly attributable reveals, the target, their fixed player number, and the round. A value is *privately certified collision-safe* exactly when one's remaining copies plus publicly discarded copies equal all three copies. Otherwise, each round `r`, the designated owner of `v` is player `(v-1+r) % players`; prefer owned uncounted numbers, then owned obsolete numbers, then others' obsolete numbers, then others' uncounted numbers. Results use one-card mode.
+
+The original reference holdout uses seeds **32000000..32009999**; additional completely separate paired cohorts use **34000000..34009999** and **35000000..35009999**. [Reproduce the original benchmarks](multiplayer_results.py) and [new schedule/ordering search plus two skeptical cohorts](search_multiplayer_protocols.py). The latter tested **69 alternative prearranged protocols per player count** on training deals and found **no validated improvement** over the incumbents. A 31-test suite and [GitHub Actions experiment run](https://github.com/udeudeude/solving-count-to-10/actions/runs/46974029399) independently checked legal selections, public history, and exact reference-cohort replication. These are candidate strategies, **not** mathematical optima.
+
 ## Rules and variants
 
 All cards are dealt privately. After dealing, no game-play, strategy, or tactics discussion and no revealing hands. Discussion *between* hands is encouraged. Cards chosen in a round are revealed simultaneously and publicly attributable to their players. Duplicate values in the same reveal **all clash** and count for nothing. Unique revealed values count only in an unbroken consecutive run starting at the next required number. Every revealed card is removed. Progress persists; win upon counting 10. A hand may be shorter than the others; players with cards continue. There is no reason to continue after success is impossible.
