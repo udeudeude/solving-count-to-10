@@ -4,10 +4,16 @@ from collections import Counter
 from random import Random
 
 from game import deal, play
-from omniscient_oracle import (independent_replay, omniscient_plan,
-                              shuffled_hands)
+try:
+    from omniscient_oracle import (independent_replay, omniscient_plan,
+                                  shuffled_hands)
+except ModuleNotFoundError as exc:
+    if exc.name not in ('numpy', 'scipy'):
+        raise
+    omniscient_plan = None  # optional solver is tested in its dedicated workflow
 
 
+@unittest.skipIf(omniscient_plan is None, 'optional numerical solver not installed')
 class OmniscientOracleTests(unittest.TestCase):
     def test_legal_witness_for_all_standard_player_counts(self):
         for count in (4, 5, 6):
