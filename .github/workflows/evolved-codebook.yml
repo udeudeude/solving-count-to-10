@@ -33,6 +33,7 @@ jobs:
           python-version: '3.11'
       - name: First frozen independent ten-thousand-deal cohort
         run: |
+          import sys; sys.path.insert(0, '.')
           from evolved_codebook import *
           start = 81500000
           r = cohort(start, 10000, audit=60)
@@ -52,6 +53,7 @@ jobs:
           python-version: '3.11'
       - name: Second frozen independent ten-thousand-deal cohort
         run: |
+          import sys; sys.path.insert(0, '.')
           from evolved_codebook import *
           start = 81600000
           r = cohort(start, 10000, audit=60)
@@ -71,6 +73,7 @@ jobs:
           python-version: '3.11'
       - name: Paired exploratory comparison with existing six-player exact posterior champion
         run: |
+          import sys; sys.path.insert(0, '.')
           from evolved_codebook import cohort, paired
           start, count = 81700000, 100
           o = cohort(start, count, audit=20, include_exact=True)
