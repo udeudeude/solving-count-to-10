@@ -92,6 +92,46 @@ class JointSixTests(unittest.TestCase):
             self.assertEqual(joint(*observation,Random(0)),
                              joint(*observation,Random(99)))
 
+    def test_joint_normalization_matches_independent_marginal_posteriors(self):
+        from math import comb
+        from exact_belief import candidate_pairs, ExactPublicPosterior
+        base = BookSix()
+        checked = 0
+        for seed in range(85999500,85999575):
+            hands=deal(6,Random(seed))
+            _,hist=play(hands,base,trace=True)
+            if len(hist)<4:
+                continue
+            prefix=hist[:3]
+            seats,plan,stats=public_team_plan(prefix)
+            norm=stats[3]
+            if not plan:
+                continue
+            played=Counter(v for _,moves,_ in prefix for _,v in moves)
+            residual=Counter({v:3-played[v] for v in range(1,11)})
+            pool=[v for v in range(1,11) for _ in range(residual[v])]
+            first=seats[0]
+            independently_weighted=0
+            for a,b in candidate_pairs(pool):
+                if not prior_play_compatible(base,(a,b),prefix,first):
+                    continue
+                ways=(comb(residual[a],2) if a==b else
+                      residual[a]*residual[b])
+                try:
+                    posterior=ExactPublicPosterior(base,(a,b),prefix,first)
+                except AssertionError as exc:
+                    # A locally compatible candidate may not extend to
+                    # any full six-seat physical-card allocation.
+                    if "invalid exact posterior support" not in str(exc):
+                        raise
+                    continue
+                independently_weighted+=ways*posterior.total
+            self.assertEqual(norm,independently_weighted)
+            checked+=1
+            if checked==5:
+                break
+        self.assertEqual(checked,5)
+
     def test_expected_utility_can_regress_on_an_actual_deal(self):
         from exact_expectation import ExactExpectationDecision
         from multi_exact_six import IndependentSpecialistsSix
