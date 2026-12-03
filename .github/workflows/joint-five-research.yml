@@ -1,0 +1,22 @@
+name: Five-player joint posterior research
+on:
+  push:
+    paths:
+      - 'joint_five.py'
+      - 'test_joint_five.py'
+      - '.github/workflows/joint-five-research.yml'
+  workflow_dispatch:
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent joint policy and public posterior tests
+        run: python -m unittest -v test_joint_five
+      - name: Training and disjoint paired cohorts
+        run: python -u joint_five.py
