@@ -78,3 +78,20 @@ No conclusions about five- or four-player empirical improvement follow
 from this six-player proof. Five-player FourthFive already has a different
 fourth-seat exact best response; four-player discretionary seats are
 structurally limited by unequal hand sizes.
+
+## Development update (2026-12-03)
+
+Two disjoint paired *development*, not confirmation, cohorts completed under
+[workflow 47194835699](https://github.com/udeudeude/solving-count-to-10/actions/runs/47194835699).
+Cohort A, seed 97200000: meta team 36/180 and fourth responder 39/180,
+4 rescues and 1 regression. Cohort B, seed 97300000: meta 40/180 and
+fourth responder 43/180, again 4 rescues and 1 regression. Pooled
+**82 versus 76 wins / 360**, paired gain **+1.6667 +/- 1.7154**
+percentage points (approximate 95% half-width). The interval includes zero.
+The five skeptical checks and all three focused development jobs passed.
+
+This changes neither the theorem nor the claim of pending empirical promotion.
+True independent confirmation was predeclared in
+[the frozen 12,000-deal workflow](.github/workflows/fourth-meta-confirm.yml),
+seeds 97400000 and 97500000 (6,000 per cohort). These must not be
+retrofitted or retuned to improve the observed holdout result.
