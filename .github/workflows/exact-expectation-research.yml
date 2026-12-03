@@ -1,0 +1,22 @@
+name: Exact two-round posterior expectation research
+on:
+  push:
+    paths:
+      - 'exact_expectation.py'
+      - 'test_exact_expectation.py'
+      - '.github/workflows/exact-expectation-research.yml'
+  workflow_dispatch:
+
+jobs:
+  exact-research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent exhaustive and legal-play tests
+        run: python -m unittest -v test_exact_expectation
+      - name: Training and independent paired validation
+        run: python -u exact_expectation.py
