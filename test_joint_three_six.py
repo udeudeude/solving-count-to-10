@@ -99,5 +99,22 @@ class JointThreeTests(unittest.TestCase):
         self.assertEqual(verified,2)
 
 
+    def test_exact_improvement_witness_and_pointwise_regression(self):
+        """Positive conditional team payoff need not win every actual deal."""
+        seed=89800010
+        hands=deal(6,Random(seed))
+        _,trace=play(hands,BookSix(),trace=True,cards_per_turn=1)
+        _,_,diag=public_three_plan(trace[:3])
+        self.assertEqual((diag[2]-diag[1],diag[3]),(408,9147))
+        self.assertGreater(diag[2],diag[1])
+
+        for seed,expected in ((89800029,(False,True)),
+                              (89800106,(True,False))):
+            hands=deal(6,Random(seed))
+            actual=(play(hands,ThirdSix(),cards_per_turn=1),
+                    play(hands,JointThreeSix(),cards_per_turn=1))
+            self.assertEqual(actual,expected)
+
+
 if __name__=="__main__":
     unittest.main()
