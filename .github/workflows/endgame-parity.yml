@@ -1,0 +1,22 @@
+name: Six-player endgame survival research
+
+on:
+  push:
+    paths:
+      - 'endgame_parity.py'
+      - 'test_endgame_parity.py'
+      - '.github/workflows/endgame-parity.yml'
+
+jobs:
+  investigate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Full game and research regression suite
+        run: python -m unittest -v
+      - name: Paired six-player search and independent validation
+        run: python -u endgame_parity.py
