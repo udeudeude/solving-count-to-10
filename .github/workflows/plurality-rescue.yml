@@ -1,0 +1,55 @@
+name: Plurality rescue independent confirmation
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - plurality_rescue.py
+      - plurality_rescue_screen.cpp
+      - plurality_deals.py
+      - test_plurality_rescue.py
+      - .github/workflows/plurality-rescue.yml
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run legal-policy audits and standard-independent replay
+        run: python -m unittest -v test_plurality_rescue
+      - name: Compile independent one-card verification engine
+        run: g++ -O3 -std=c++17 plurality_rescue_screen.cpp -o /tmp/plurality_screen
+      - name: Independently confirm archived control and four frozen holdouts
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          from plurality_deals import generate
+          expected = {
+              70300000: (13494, 13513, 162, 143),
+              70400000: (13292, 13338, 183, 137),
+              70500000: (13406, 13447, 176, 135),
+              70600000: (13240, 13232, 139, 147),
+          }
+          for start, count in ((53000000, 10000), *[(s, 20000) for s in expected]):
+              path = '/tmp/plurality_decks.bin'
+              generate(start, count, path)
+              output = subprocess.check_output(['/tmp/plurality_screen', path], text=True)
+              lines = output.splitlines()
+              pieces = lines[0].split()
+              assert pieces[:2] == ['N', str(count)]
+              old = int(pieces[3])
+              if start == 53000000:
+                  assert old == 6675, (start, old)
+                  print('ARCHIVED_CONTROL_PARITY', start, old)
+                  continue
+              winner = next(row.split() for row in lines if row.startswith('p2_c0_r4_q0 '))
+              actual = (old, int(winner[1]), int(winner[2]), int(winner[3]))
+              assert actual == expected[start], (start, actual, expected[start])
+              print('FROZEN_HOLDOUT', start, actual, flush=True)
+          print('SUCCESS: 80,000 independent paired holdout deals and historical control')
+          PY
