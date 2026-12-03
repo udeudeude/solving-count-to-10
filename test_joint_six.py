@@ -92,6 +92,20 @@ class JointSixTests(unittest.TestCase):
             self.assertEqual(joint(*observation,Random(0)),
                              joint(*observation,Random(99)))
 
+    def test_new_champion_has_real_regressions_against_previous_champion(self):
+        from multi_exact_six import IndependentSpecialistsSix
+        former = IndependentSpecialistsSix(BookSix(),2,1)
+        joint = JointSix(BookSix())
+        for seed, expected in (
+            (86000082, (False,True)),
+            (86000289, (True,False)),
+            (86000308, (True,False)),
+        ):
+            hands=deal(6,Random(seed))
+            actual=(play(hands,former,cards_per_turn=1),
+                    play(hands,joint,cards_per_turn=1))
+            self.assertEqual(actual,expected)
+
     def test_joint_normalization_matches_independent_marginal_posteriors(self):
         from math import comb
         from exact_belief import candidate_pairs, ExactPublicPosterior
