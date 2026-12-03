@@ -55,14 +55,15 @@ def paired(candidate, baseline):
     return rescued, regressed, 100 * delta, 100 * half
 
 
-def report(n, start, results, incumbent):
+def report(n, start, results, incumbent, combined=False):
     old = results[incumbent]
     print("COHORT", n, start, "N", len(old), "INCUMBENT", incumbent,
           sum(old), flush=True)
     for name, data in results.items():
         rescued, lost, d, half = paired(data, old)
-        regression = next((start + i for i, (x, y) in
-                           enumerate(zip(data, old)) if y and not x), None)
+        regression = (None if combined else next(
+            (start + i for i, (x, y) in enumerate(zip(data, old))
+             if y and not x), None))
         print(name, "wins", sum(data), "out_of", len(data),
               "paired_diff_pp", round(d, 4),
               "paired_95_half_pp", round(half, 4),
@@ -87,9 +88,16 @@ def run(smoke=False):
         report(4, start, result, "established_pair_four")
         data.append(result)
     combined = {name: data[0][name] + data[1][name] for name in four}
-    report(4, 53000000, combined, "established_pair_four")
-    print("NOTE combined regression_seed offsets span disjoint cohorts, "
-          "so only individual-cohort regression seeds are valid.", flush=True)
+    report(4, 53000000, combined, "established_pair_four", combined=True)
+    for name in ("reverse_clock", "reverse_target_reroute",
+                 "reverse_public_reroute"):
+        rescued, lost, delta, half = paired(combined[name],
+                                            combined["reverse_clock"])
+        print("REVERSE_BASE_ABLATION", name, "wins", sum(combined[name]),
+              "reverse_without_reroute", sum(combined["reverse_clock"]),
+              "difference_pp", round(delta, 4),
+              "paired_95_half_pp", round(half, 4),
+              "rescued", rescued, "regressed", lost, flush=True)
 
     # Test transfer separately, against the prior simple *core* baseline,
     # not the stronger five- and six-player Bayesian champions.
