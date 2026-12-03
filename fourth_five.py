@@ -11,6 +11,10 @@ after dealing. Each active seat reveals one card, including at the end.
 This sequential additional best response has a conditional-expectation
 noninferiority theorem versus ThirdFive, but not pointwise deal dominance
 or globally optimal joint planning.
+
+Development smoke: 87900000 (150 paired deals); reserved independent
+confirmation before evaluating either: 88000000 and 88100000
+(10,000 paired deals each). Never tune against these held-out cohorts.
 """
 from collections import Counter
 from dataclasses import dataclass
