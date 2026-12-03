@@ -1,0 +1,46 @@
+name: Six-player book versus exact champion
+on:
+  push:
+    paths:
+      - 'compare_codebook_exact.py'
+      - 'test_compare_codebook_exact.py'
+      - '.github/workflows/book-vs-exact.yml'
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Legal-information parity and smoke comparison
+        run: |
+          python -m unittest -v test_compare_codebook_exact
+          python -u compare_codebook_exact.py --smoke
+
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen independent 10000-deal cohort A
+        run: python -u compare_codebook_exact.py --cohort 81800000
+
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen independent 10000-deal cohort B
+        run: python -u compare_codebook_exact.py --cohort 81900000
