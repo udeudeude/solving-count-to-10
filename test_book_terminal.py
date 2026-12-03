@@ -44,6 +44,28 @@ class TestBookTerminal(unittest.TestCase):
                     self.assertTrue(prior_play_compatible(
                         candidate,live[p],hist[:3],p))
 
+    def test_exact_specialist_posterior_contains_real_holdout_hand(self):
+        # The testing auditor sees true residual hands; playable strategies do not.
+        from exact_belief import ExactPublicPosterior
+        candidate = BookTerminalSix(0,8,0,0,0,0)
+        checked=0
+        for seed in range(83500000,83500100):
+            hands=deal(6,Random(seed))
+            _,history=play(hands,candidate,trace=True,cards_per_turn=1)
+            if len(history)<4:
+                continue
+            leftover=[list(h) for h in hands]
+            for _,moves,_ in history[:3]:
+                for p,v in moves:
+                    leftover[p].remove(v)
+            p=(history[2][2]-1)%6
+            post=ExactPublicPosterior(candidate,tuple(leftover[p]),
+                                      history[:3],p)
+            for i,seat in enumerate(post.others):
+                self.assertIn(tuple(sorted(leftover[seat])),post.options[i])
+            checked+=1
+        self.assertGreater(checked,50)
+
     def test_early_certificate_not_overridden(self):
         for policy in (BookTerminalSix(24,8,8,8,8,2),
                        BookTerminalSix(0,-8,-8,16,8,1)):
