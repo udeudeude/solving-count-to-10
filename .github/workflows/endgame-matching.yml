@@ -1,0 +1,21 @@
+name: Six-player mathematical matching diagnostics
+on:
+  push:
+    paths:
+      - 'endgame_matching.py'
+      - 'test_endgame_matching.py'
+      - '.github/workflows/endgame-matching.yml'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify exact matching certificate
+        run: python -m unittest -v test_endgame_matching
+      - name: Characterize oracle-salvageable positions
+        run: python -u endgame_matching.py
