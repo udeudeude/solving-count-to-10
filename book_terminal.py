@@ -27,7 +27,7 @@ TRAIN_1 = (83000000, 1500)
 TRAIN_2 = (83100000, 4000)
 HOLDOUTS = (83200000, 83300000)
 HOLDOUT_N = 10000
-FROZEN = None  # after training, place a 6-integer configuration here
+FROZEN = (0, 8, 0, 0, 0, 0)  # terminal_017, frozen after 83100000 training
 
 @dataclass(frozen=True)
 class BookTerminalSix:
