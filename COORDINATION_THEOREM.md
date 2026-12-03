@@ -19,8 +19,10 @@ assigns probability to complete remaining-hand allocations consistent with:
    plays (including unequal hand sizes, when present).
 
 The posterior is **over hypothetical worlds**. Nobody learns which world is
-real. In the standard four-, five-, and six-player game, all hands contain
-two cards at their penultimate round, although their earlier hand sizes differ.
+real. Five-player hands have two cards each after four rounds, and six-player
+hands have two each after three. Four players instead begin with unequal hand
+sizes (8, 8, 7, 7); after six rounds their final-two-round holdings are
+(2, 2, 1, 1). A correct four-player posterior must retain that asymmetry.
 
 For each private type `t_i`, `A_i(t_i)` is the set of legal currently
 playable card values. A publicly specified *contingency table* `f_i(t_i,h)`
