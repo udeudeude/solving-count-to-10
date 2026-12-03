@@ -1,0 +1,47 @@
+name: Six-player simultaneous Bayesian seats
+on:
+  push:
+    paths:
+      - 'multi_exact_six.py'
+      - 'test_multi_exact_six.py'
+      - '.github/workflows/multi-exact-six.yml'
+      - 'RESEARCH_LOG.md'
+  workflow_dispatch:
+
+jobs:
+  tests_and_smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Legal information, one-card replay, and local posterior checks
+        run: |
+          python -m unittest -v test_multi_exact_six
+          python -u multi_exact_six.py 84900000 120
+
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen independent ten-thousand-deal cohort A
+        run: python -u multi_exact_six.py 85000000 10000
+
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen independent ten-thousand-deal cohort B
+        run: python -u multi_exact_six.py 85100000 10000
