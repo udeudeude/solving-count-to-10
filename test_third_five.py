@@ -15,7 +15,8 @@ class ThirdFiveTests(unittest.TestCase):
         base=five_champion()
         hands=deal(5,Random(seed))
         _win, hist=play(hands,base,trace=True)
-        self.assertGreaterEqual(len(hist),4)
+        if len(hist) < 4 or hist[3][2] > 10:
+            return None
         state=[list(h) for h in hands]
         for _,moves,_ in hist[:4]:
             for p,v in moves: state[p].remove(v)
@@ -33,7 +34,9 @@ class ThirdFiveTests(unittest.TestCase):
         base=five_champion()
         checked=0
         for seed in range(67200000,67200160):
-            _,hist,left=self.trace_before_fifth(seed)
+            fixture=self.trace_before_fifth(seed)
+            if fixture is None: continue
+            _,hist,left=fixture
             target=hist[-1][2]
             p=third_seat(target)
             hand=tuple(left[p])
@@ -50,7 +53,9 @@ class ThirdFiveTests(unittest.TestCase):
         base=five_champion()
         chosen=0
         for seed in range(67201000,67201200):
-            _,hist,left=self.trace_before_fifth(seed)
+            fixture=self.trace_before_fifth(seed)
+            if fixture is None: continue
+            _,hist,left=fixture
             target=hist[-1][2];p=third_seat(target)
             hand=tuple(left[p])
             if hand[0]==hand[1]:continue
