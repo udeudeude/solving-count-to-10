@@ -38,8 +38,8 @@ class PrivatePlurality:
     def __call__(self, hand, target, history, player, rng):
         if self.eligibility not in ("all", "nonowner", "owner"):
             raise ValueError(self.eligibility)
-        owner = (target - 1 + len(history)) % (
-            5 if hasattr(self.base, "players") else NUMBER_OF_PLAYERS[0])
+        owner = (target - 1 + len(history)) % getattr(
+            self.base, "players", NUMBER_OF_PLAYERS[0])
         allowed = (self.eligibility == "all" or
                    (self.eligibility == "owner" and player == owner) or
                    (self.eligibility == "nonowner" and player != owner))
