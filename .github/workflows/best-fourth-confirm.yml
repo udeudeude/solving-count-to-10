@@ -1,0 +1,31 @@
+name: Six-player public-value fourth responder frozen confirmation
+on:
+  push:
+    paths:
+      - '.github/workflows/best-fourth-confirm.yml'
+  workflow_dispatch:
+jobs:
+  confirm_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cc6f85808cd8a966b0e102c5c5e0b40d1b6e3f55
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: FROZEN identical dealt hands A, 6000 independent six-player deals
+        run: python -u best_fourth_six.py 98100000 6000
+  confirm_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cc6f85808cd8a966b0e102c5c5e0b40d1b6e3f55
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: FROZEN identical dealt hands B, 6000 independent six-player deals
+        run: python -u best_fourth_six.py 98200000 6000
