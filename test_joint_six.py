@@ -11,6 +11,11 @@ from joint_six import JointSix, nominated_seats, public_team_plan, cohort
 
 
 class JointSixTests(unittest.TestCase):
+    def test_wrong_opening_cannot_reuse_book_posterior(self):
+        from evolved_codebook import BookSix
+        with self.assertRaises(ValueError):
+            JointSix(BookSix(horizon=1))
+
     def test_nominated_seats_are_distinct_and_public(self):
         for target in range(1,11):
             a,b=nominated_seats(target)
