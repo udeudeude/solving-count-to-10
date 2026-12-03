@@ -19,7 +19,7 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from seat_control_oracle import (
     OPENING_ROUNDS, evaluate_deal, opening_policy, remaining_after_opening,
-    two_round_win,
+    two_round_win, nomination,
 )
 
 SEEDS = {4:(91700000,91800000),
@@ -38,7 +38,9 @@ def minimum_edits(hands, policy, prefix, players):
     options=[(b,)+tuple(v for v in sorted(set(h)) if v!=b)
              for h,b in zip(left,base)]
     maxchanges=sum(len(x)>1 for x in options)
-    best=maxchanges+1
+    # The impossible sentinel must exceed the FULL public-seat capacity,
+    # even when duplicate-only hands leave fewer discretionary choices.
+    best=len(nomination(players,target))+1
     for chosen in product(*options):
         changes=sum(v!=b for v,b in zip(chosen,base))
         if changes>=best:
