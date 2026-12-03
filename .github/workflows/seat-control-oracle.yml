@@ -1,0 +1,41 @@
+name: Exact standard 4-5-6 seat-control ceilings
+on:
+  push:
+    paths:
+      - 'seat_control_oracle.py'
+      - 'test_seat_control_oracle.py'
+      - '.github/workflows/seat-control-oracle.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent full oracle, public-role and one-card audits
+        run: |
+          python -m py_compile seat_control_oracle.py
+          python -m unittest -v test_seat_control_oracle
+  exact_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 91000000}
+          - {players: 4, start: 91100000}
+          - {players: 5, start: 91200000}
+          - {players: 5, start: 91300000}
+          - {players: 6, start: 91400000}
+          - {players: 6, start: 91500000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact nested oracles on 10000 predeclared physical deals
+        run: python -u seat_control_oracle.py ${{ matrix.players }} ${{ matrix.start }} 10000
