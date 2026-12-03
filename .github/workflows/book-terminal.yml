@@ -1,0 +1,46 @@
+name: Six-player learned-book terminal search
+on:
+  push:
+    paths:
+      - 'book_terminal.py'
+      - 'test_book_terminal.py'
+      - '.github/workflows/book-terminal.yml'
+  workflow_dispatch:
+
+jobs:
+  selection:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Full focused tests and predeclared two-stage search
+        run: |
+          python -m unittest -v test_book_terminal
+          python -u book_terminal.py --train
+
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen 10000-paired six-player exact holdout A
+        run: python -u book_terminal.py --cohort 83200000
+
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen 10000-paired six-player exact holdout B
+        run: python -u book_terminal.py --cohort 83300000
