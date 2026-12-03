@@ -109,7 +109,8 @@ class MultiExactSixTests(unittest.TestCase):
         self.assertEqual(set(result),
                          {"single","two_adjacent","none","three_naive"})
         self.assertEqual(paired([1,0,1],[1,0,1]),(0,0,0.0,0.0))
-        self.assertEqual(paired([1,1,0],[0,1,0])[:3],(1,0,100/3))
+        self.assertEqual(paired([1,1,0],[0,1,0])[:2],(1,0))
+        self.assertAlmostEqual(paired([1,1,0],[0,1,0])[2],100/3)
 
 
 if __name__ == "__main__":
