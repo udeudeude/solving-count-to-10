@@ -1,0 +1,25 @@
+name: Six-player public information mechanism
+on:
+  push:
+    paths:
+      - 'public_information_six.py'
+      - 'test_public_information_six.py'
+      - '.github/workflows/public-information-six.yml'
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify posterior support and information legality
+        run: python -m unittest -v test_public_information_six
+      - name: Independent replication of three frozen exploratory cohorts
+        run: |
+          python -u public_information_six.py 85200000 400
+          python -u public_information_six.py 85300000 800
+          python -u public_information_six.py 85400000 800
