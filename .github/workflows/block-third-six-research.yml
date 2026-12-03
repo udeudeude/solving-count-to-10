@@ -4,6 +4,7 @@ on:
     paths:
       - 'block_third_six.py'
       - 'third_six.py'
+      - 'test_block_third_six.py'
       - '.github/workflows/block-third-six-research.yml'
   workflow_dispatch:
 jobs:
@@ -18,6 +19,7 @@ jobs:
       - name: Compare third-seat Bayesian plans on 150 paired development hands
         run: |
           python -m py_compile block_third_six.py third_six.py
+          python -m unittest -v test_block_third_six
           python -u block_third_six.py 89500000 150
   holdout_a:
     if: contains(github.event.head_commit.message, '[research-full]')
