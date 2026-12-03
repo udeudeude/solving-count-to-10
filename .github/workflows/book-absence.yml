@@ -19,7 +19,7 @@ jobs:
       - name: Unit tests and predeclared training
         run: |
           python -m unittest -v test_book_absence
-          python -u book_absence.py --train
+          python -u book_absence.py --diagnose
 
   holdout_a:
     if: contains(github.event.head_commit.message, '[research-full]')
