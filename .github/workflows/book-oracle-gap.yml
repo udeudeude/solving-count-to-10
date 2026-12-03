@@ -1,0 +1,40 @@
+name: Six-player learned opening omniscient gap
+on:
+  push:
+    paths:
+      - 'book_oracle_gap.py'
+      - 'test_book_oracle_gap.py'
+      - '.github/workflows/book-oracle-gap.yml'
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent oracle upper-bound tests
+        run: python -m unittest -v test_book_oracle_gap
+  cohort_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Cohort A frozen comparison
+        run: python -u book_oracle_gap.py --cohort 83600000
+  cohort_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Cohort B independent comparison
+        run: python -u book_oracle_gap.py --cohort 83700000
