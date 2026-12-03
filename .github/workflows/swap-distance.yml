@@ -1,0 +1,23 @@
+name: Exact two-swap matching obstruction
+
+on:
+  push:
+    paths:
+      - 'swap_distance.py'
+      - 'test_swap_distance.py'
+      - '.github/workflows/swap-distance.yml'
+  workflow_dispatch:
+
+jobs:
+  exact-swap-distance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent exhaustive one-swap proof and game replay
+        run: python -m unittest -v test_swap_distance
+      - name: Publish concrete minimal two-swap certificates
+        run: python -u swap_distance.py
