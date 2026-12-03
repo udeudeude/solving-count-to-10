@@ -1,0 +1,48 @@
+# Freeze before inspecting independent cohorts.
+# SIX: test "productive" (first-three-round singleton advances) and "reverse"
+# against target-clock three-seat nomination, NOT posthoc-best of 12.
+# FIVE: test "future_saved" against four-seat fixed nomination.
+# All are UNPLAYABLE omniscient-action ceilings despite public nominations.
+name: Frozen public role holdouts
+on:
+  push:
+    paths:
+      - '.github/workflows/public-role-confirm.yml'
+  workflow_dispatch:
+jobs:
+  six_holdout_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 6 93600000 10000
+  six_holdout_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 6 93700000 10000
+  five_holdout_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 5 93800000 10000
+  five_holdout_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 5 93900000 10000
