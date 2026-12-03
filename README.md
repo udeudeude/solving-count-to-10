@@ -3,6 +3,26 @@
 A reproducible investigation into how to solve the cooperative 30-card game (three copies of each number 1 through 10). The objective is a strong human-playable strategy, the optimal achievable win probability, and eventually a proof of what can or cannot be guaranteed.
 
 
+## Session 14: Exact completion time, a pure-Python matching oracle, and a five-player Hall theorem
+
+**An important reversal of the previous five-round intuition:** with complete information, most ordinary six-player deals can be won in **only two rounds**, even though a player has five cards and the actual lawful six-player research champion wins only about 14.4%. Short-game scarcity alone is not the main explanation for typical failures; decentralized coordination/information are central. This is an **offline omniscient diagnostic**, not an after-deal playable strategy.
+
+On **fresh, frozen seed cohorts 99160000 onward**, the minimum number of rounds was proven independently by (i) the mixed-integer full-game scheduler with a new deadline constraint and (ii) a completely different, pure-standard-library **counting-event plus bipartite matching** exact oracle. Both methods returned identical results for all **2,600** balanced 4-, 5-, and 6-player deals; all witnesses were count-forward audited, with no unknown or relaxation gaps:
+
+| Standard players | Deals | Minimum completion-depth distribution under perfect information | Deliberately sorted block deal |
+|---|---:|---|---:|
+| 4 | 600 | 597 require 3 rounds; 3 require 4 | **7** rounds minimum (8 available) |
+| 5 | 1,000 | 919 require 2; 81 require 3 | **6** rounds minimum (6 available) |
+| 6 | 1,000 | 999 require 2; 1 requires 3 | **5** rounds minimum (5 available) |
+
+**New exact mathematical characterization:** A complete winning schedule is equivalent to designating one counting copy of each number in nondecreasing counting rounds, then independently matching each player's other cards to their free compulsory play slots while excluding every number's designated counting round. The [pure Python exact solver](combinatorial_oracle.py) exhaustively searches those arrangements (or reports UNKNOWN if an explicit search budget is exhausted). The [counting-only dynamic program](counting_relaxation.py) ignores those compulsory filler cards and therefore provides a rigorous lower bound. The two bounds matched in all 2,600 trials, but universal equality and universal omniscient winnability remain **unproved**.
+
+**Five-player two-round theorem (Hall's marriage theorem):** A five-player deal is winnable in two rounds with perfect information **if and only if** values 1–5 can be assigned injectively to the five holders for round one **and** values 6–10 can independently be assigned injectively to the five holders for round two. There can be no wasted reveal in the ten available slots. [Constructive matching verifier](hall_five.py). It agrees with the independent counting-bound and exact mixed-integer tests; 919/1,000 of the first frozen cohort, and 915/1,000 of a distinct 1,000-deal test cohort, satisfy the criterion.
+
+The sorted adversarial allocations are **certified worst-case examples for those individual deals**, not proven global maxima: they require 7, 6, and 5 rounds for 4, 5, and 6 players respectively. These contrast sharply with random deals. The original legal champions and their held-out win rates remain **unchanged**.
+
+[Reproduce deadline cohorts](completion_depth.py) · [Independent combinatorial cohorts](combinatorial_benchmark.py) · [19-test focused suite and successful full research run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47050351647) · [Full research log](RESEARCH_LOG.md).
+
 ## Session 13: Full-game perfect-information feasibility and its price
 
 A new [exact integer-program oracle](omniscient_oracle.py) determines whether **all 30 dealt cards can be scheduled to count 1 through 10** with complete knowledge of every hand. This is not a playable strategy. The formulation is necessary and sufficient for omniscient success, and its winning schedules are independently replayed. It requires optional NumPy/SciPy, isolated from the standard-library-only core tests.
