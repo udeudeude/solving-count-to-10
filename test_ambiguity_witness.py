@@ -45,13 +45,10 @@ class AmbiguityWitnessTests(unittest.TestCase):
 
     def test_both_worlds_are_valid_exact_public_posterior_support(self):
         base=champion()
-        prior = [[v for _,moves,_ in PUBLIC for p,v in moves if p==seat]
-                 for seat in range(6)]
         post=ExactPublicPosterior(base,(7,10),PUBLIC,0)
         self.assertEqual(post.total, 1152)
         for hands in (ONLY_TEN,ONLY_SEVEN):
             for i,p in enumerate(post.others):
-                rest=tuple(sorted([v for v in hands[p] if v not in ()][3:]))
                 # Hand order was constructed with the 3 public plays first.
                 rest=tuple(sorted(hands[p][3:]))
                 self.assertIn(rest,post.options[i])
