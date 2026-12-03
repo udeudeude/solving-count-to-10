@@ -3,6 +3,22 @@
 A reproducible investigation into how to solve the cooperative 30-card game (three copies of each number 1 through 10). The objective is a strong human-playable strategy, the optimal achievable win probability, and eventually a proof of what can or cannot be guaranteed.
 
 
+## Session 13: Full-game perfect-information feasibility and its price
+
+A new [exact integer-program oracle](omniscient_oracle.py) determines whether **all 30 dealt cards can be scheduled to count 1 through 10** with complete knowledge of every hand. This is not a playable strategy. The formulation is necessary and sufficient for omniscient success, and its winning schedules are independently replayed. It requires optional NumPy/SciPy, isolated from the standard-library-only core tests.
+
+**In 1,560 GitHub-verified generated deals, every single full game was omnisciently winnable:** 520 instances each for 4, 5, and 6 players, including 100 uniform shuffles, 60 artificially concentrated hands, 60 artificially dispersed hands, and 300 fresh paired comparisons per count. **This does not prove that every possible deal is solvable.** [Verified complete experimental run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47043330022) · [Adversarial generator](adversarial_oracle.py) · [Research log](RESEARCH_LOG.md).
+
+The **300 same-deal champion-versus-omniscient comparisons per count** expose how much of the observed failure is avoidable with perfect information, without establishing whether a *legal* decentralized protocol could recover it:
+
+| Players | Current lawful research champion, this 300-deal cohort | Full-information oracle, SAME deals |
+|---|---:|---:|
+| 4 | 198/300 = 66.00% | **300/300 = 100%** |
+| 5 | 112/300 = 37.33% | **300/300 = 100%** |
+| 6 | 44/300 = 14.67% | **300/300 = 100%** |
+
+These relatively small paired measurements are not replacements for the much larger established champion win-rate estimates below. The next mathematical priority is to **prove or refute universal omniscient full-game solvability**; the next practical priority is to learn whether public-information protocols can approximate the remarkable schedules the oracle finds. [Paired diagnostic](omniscient_gap.py). All existing lawful champions are unchanged.
+
 ## Current research priority: 4-, 5-, and 6-player standard games
 
 **These one-card-per-active-player variants are now the primary goal.** The special three-player two-card game below is useful as a source of strategy ideas, but is secondary.
