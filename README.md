@@ -5,6 +5,14 @@ A reproducible investigation into how to solve the cooperative 30-card game (thr
 
 
 
+## Session 20: Evolved asymmetric codebook raises six-player simple win rate to 13.435%
+
+**New six-player STANDARD protocol family, but NOT yet overall six-player champion.** Instead of assigning ownership through a uniform modular clock, a 5-round by 10-number preagreed public lookup table designates the owner of each number in each round. It emerged from 2,000 evolutionary search mutations on separate 12,000 training and 10,000 development deals. The certified three-copy private target rule still has priority; all decisions use only one's own hand and prior public attributable plays. [Reproducible evolved policy](evolved_codebook.py) · [C++ evolutionary search](codebook_search.cpp) · [deterministic deal generator](codebook_deals.py).
+
+On **two frozen untouched independent 10,000-deal cohorts** (81500000 and 81600000), the simple forward-ownership control won **2,334/20,000 (11.670%)** and the evolved codebook won **2,687/20,000 (13.435%)**, **+1.765 percentage points** with paired approximate 95% interval **+1.151 to +2.379** (2,141 rescued losses, 1,788 regressions). The original six-player computational exact-posterior champion scored **14.395% on *different* cohorts**; this is not a direct comparison, so **no new six-player research champion** is claimed. Seeds 81500001 and 81600010 are codebook losses against the simple clock, while 81500023 and 81600011 are rescued losses. [Independently passing frozen-cohort and legal-information tests](https://github.com/udeudeude/solving-count-to-10/actions/runs/47097889484).
+
+The codebook is computationally cheap but involves memorizing fifty assignments. A further correctly conditioned exact-posterior wrap of this new opening scored 22/100 vs 11/100 for the old exact champion on a tiny exploratory paired cohort, too small for a meaningful championship claim. **Fresh 10,000-deal paired cohorts 81800000 and 81900000 have been predeclared for the direct comparison**, via [the dedicated workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47098007321) and [reproducer](compare_codebook_exact.py). Keep this distinction between discovery, simple-control validation, and exact-computational champion evaluation. Full experiment and pilot judgment in [RESEARCH_LOG.md](RESEARCH_LOG.md).
+
 ## Session 19: Private-majority transfer is only a minor six-player improvement, not a new champion
 
 Tested a non-certified, two-copy target override **from the second round onward** against human-executable STANDARD five- and six-player baselines. The target may still collide with an opponent's remaining third copy. All plays are simultaneous and publicly attributable; policies use only their own hand and prior public record.
