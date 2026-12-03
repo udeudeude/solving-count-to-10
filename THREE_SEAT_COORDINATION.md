@@ -114,26 +114,64 @@ best-response increments only for flexible types; the subsequent
 verified the identity. The correction changed no strategy or score
 calculation.
 
-**Predeclared independent paired holdouts:** seeds `89900000..89909999`
-and `90000000..90009999`, 10,000 per separately executed cohort. No
-candidate change is permitted after inspecting these results. An
-estimated expected gain of 0.146 percentage points on the small
-development sample does **not** guarantee a statistically decisive
-20,000-deal binary comparison. Keep the **18.450% ThirdSix** as the
-published incumbent unless genuinely independent evidence justifies
-promotion.
+**Independent expected-value confirmation:** Two frozen and disjoint
+2,000-public-history cohorts, seeds 90100000 and 90200000,
+reproduced +0.240313 +/-0.049955 and +0.213922 +/-0.050909 percentage
+points respectively. Combined **4,000 histories** give **+0.227118
++/-0.035660 percentage points**, approximate 95% interval **+0.19146
+to +0.26278**. Exactly **624/4000** histories had positive third-seat
+coordination gain; the largest conditional gain observed was 34.586466
+percentage points. These estimates assume the correct physical-card
+posterior, checked against independent normalization, JointSix and
+third-seat scoring implementations.
+[Independent exact-value workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47151437395).
+
+**Independent actual-game paired holdouts:** The policy was frozen before
+two separate 10,000-deal runs, seeds 89900000 and 90000000. Cohort A won
+**1886 versus 1891** for ThirdSix (63 rescues, 68 regressions);
+cohort B won **1869 versus 1839** (79 rescues, 49 regressions).
+Combined: **3755 versus 3730** wins across 20,000 matched games,
+**+0.125 +/-0.158 percentage points** (approximate 95% confidence
+interval **-0.0327 to +0.2827**). The empirical sign differs by cohort,
+and this interval includes zero. No empirical champion promotion is
+justified by the paired binary outcomes alone.
+[Completed independent game workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47150848177).
+
+**Scientific distinction:** The positive theoretical superiority and
+independent conditional expected-value evidence are more precise than
+this relatively underpowered binary-win comparison. Nonetheless the
+historical **18.450% ThirdSix** remains the published *empirically
+confirmed* six-player research champion; its historical percentage
+must not be subtracted from the new 20,000-deal estimates because those
+come from different shuffled deals. JointThreeSix is a model-proven
+expectation improvement, not a human-memorizable convention or proof
+of global optimality.
 
 ## Unorthodox hypothesis U27-2
 
 *Coordination improvements may be reliably measurable in expected team
 payoff even when realized head-to-head game outcomes look tied or worse.*
-The complete public state can be used as a Rao–Blackwell control variate:
-under a correct model, for every observed \(H\), the conditional expected
-performance increment is exact. Unlike more simulation brute force,
-this reduces outcome variance without observing opposing private cards.
-Test whether the exact posterior mean predicts an independently held-out
-binary outcome when both are measured on the same frozen cohort.
-This is a diagnostic of the model and of premature champion claims.
+Let \(Z\) be the difference in two policies' zero-one victory indicators
+on the same hidden deal, and let \(H\) be their shared public opening
+history. Exact conditional enumeration supplies
+\(g(H)=\mathbb{E}[Z\mid H]\). Then the tower property gives
+\(\mathbb{E}[g(H)]=\mathbb{E}[Z]\), and the law of total variance gives
+
+\[
+\operatorname{Var}(Z)=
+\mathbb{E}[\operatorname{Var}(Z\mid H)]
++\operatorname{Var}(g(H))
+\ \geq\ \operatorname{Var}(g(H)).
+\]
+
+This calculation is a **research estimator**, not unauthorized
+information available to an individual player. It removes hidden-deal
+noise analytically rather than by brute-force additional shuffles.
+The new independent 4,000-history exact-value study recovered a
+consistently positive increment, while 20,000 separate canonical paired
+game outcomes were still statistically inconclusive and included one
+negative cohort. Both observations are compatible with the exact-model
+prediction; they should not be conflated.
 
 See [RESEARCH_LOG.md](RESEARCH_LOG.md) for full historical controls,
 hypotheses, negative results, and holdout handoff.
