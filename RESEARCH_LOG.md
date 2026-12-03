@@ -926,3 +926,20 @@ Information score: `log2(113400 / compatible_worlds)` bits, the posterior suppor
 These three seed cohorts were examined locally before GitHub reproduction, so they are **exploratory/frozen replication**, NOT an untouched confirmatory discovery. Three early-victory cases were excluded because the fourth-round information decision never arose. The paired approximate normal 95% interval is roughly **+0.0107 to +0.1770 bits per seat**; it is small and depends on this precise support-based statistic. A larger truly unused information cohort would be needed for strong independent confirmation. Even if genuine, a mean improvement of about one-tenth of one bit cannot by itself explain the many percentage points of achievable/actual victory difference. Information may be present but arrive too late or be unusable.
 
 **Cross-disciplinary verdict:** The stronger book might very slightly increase *posterior distinguishability* while primarily improving coordination through its asymmetric prearranged mapping. Distinguish information quantity, timing, who observes it, decision relevance, and team incentive alignment. Do NOT infer causality from the small correlated shift in posterior information scores.
+
+
+### Session 24C. When every independent Bayesian player becomes a liability
+
+**Falsifiable counterintuitive hypothesis:** More privately optimizing seats may degrade collective success even if every individual is a locally exact best response under the same baseline-opponent model. This is an instance of simultaneous-decision externalities in a fully cooperative team game, not a dispute or sabotage by players. All six share the same goal; each separately *misforecasts* all other specialists who are also deviating.
+
+Added [six_crowding.py](six_crowding.py) with one, two adjacent, or **all six** simultaneous exact BookSix-opponent specialists. The independent GitHub reproduction succeeded in [run 47117195088](https://github.com/udeudeude/solving-count-to-10/actions/runs/47117195088), exactly matching a separately written local simulator on all the frozen 1,400 exploratory deals 86400000..86401399. The opening first three rounds is unchanged. Each fourth round was audited only *after simulation*.
+
+| Six-player STANDARD protocol | Wins / 1,400 | Fourth-round target collision / 1,382 | Fourth-round stalls / 1,382 | Mean fourth-round target advance |
+|---|---:|---:|---:|---:|
+| One exact specialist | **227 = 16.214%** | 146 | 792 | 0.906 |
+| Two adjacent independent exact specialists | **248 = 17.714%** | 144 | 783 | 0.918 |
+| All six independently optimize | **153 = 10.929%** | 158 | 850 | 0.685 |
+
+Eighteen games ended before round four for these common openings and are excluded from fourth-round diagnostics but retained in win rates. Making all six specialists lowers win frequency versus just one by **5.286 percentage points** on these same 1,400 hands. It increases fourth-round stalling from **57.3% to 61.5%**, and reduces target advance by **0.221 values per fourth round**. Target collisions increase only 146->158; thus it would be wrong to explain the entire failure as 'more direct collisions'. Failed targeting and premature sequencing also contribute, and a causal decomposition would need explicit interventions. These cohorts were explored locally before independent GitHub reproduction, so they support a **replicated exploratory finding, not an untouched championship comparison**.
+
+**Unorthodox-hypothesis verdict:** Individually exact posterior choices under a mutually incorrect behavioral model can cause collective regression when too many seats adopt them. The successful two-seat result and the disastrous all-six result together strengthen the case for an exact COMMON-PUBLIC Bayesian team plan and for mechanism-aware, not merely agent-count, optimization. An independently implemented full common-public two-seat posterior and coordinate-ascent planner now exists in [joint_six.py](joint_six.py), with monotone conditional expected-utility unit tests. Keep its large confirmation jobs separate from exploratory and do not promote it until actual outcomes are checked.
