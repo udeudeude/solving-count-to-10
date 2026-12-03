@@ -1,0 +1,39 @@
+name: Six-player public fourth-responder research
+on:
+  push:
+    paths:
+      - 'fourth_meta_six.py'
+      - 'test_fourth_meta_six.py'
+      - '.github/workflows/fourth-meta-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical_checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact posterior parity, one-card legality and monotonicity
+        run: python -m unittest -v test_fourth_meta_six
+  development_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired seed exploratory cohort A
+        run: python -u fourth_meta_six.py 97200000 180
+  development_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired seed exploratory cohort B
+        run: python -u fourth_meta_six.py 97300000 180
