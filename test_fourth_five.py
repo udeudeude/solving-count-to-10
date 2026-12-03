@@ -132,5 +132,22 @@ class FourthFiveTests(unittest.TestCase):
                                  Counter({v:3 for v in range(1,11)}))
 
 
+    def test_frozen_independent_holdout_regressions_and_rescues(self):
+        # These cases were extracted only after BOTH reserved independent
+        # 10,000-deal verification cohorts had already completed. No tuning.
+        baseline=ThirdFive(five_champion())
+        candidate=FourthFive()
+        for seed, expected in (
+            (88000184, (False, True)),
+            (88000360, (True, False)),
+            (88100007, (False, True)),
+            (88100164, (True, False)),
+        ):
+            hands=deal(5,Random(seed))
+            result=(play(hands,baseline,cards_per_turn=1),
+                    play(hands,candidate,cards_per_turn=1))
+            self.assertEqual(result,expected)
+
+
 if __name__=="__main__":
     unittest.main()
