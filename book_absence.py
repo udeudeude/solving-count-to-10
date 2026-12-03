@@ -192,8 +192,41 @@ def holdout(seed):
               paired(results[name], results[against]), flush=True)
 
 
+
+def diagnose(n=TRAIN_N):
+    """Independent same-prefix action audit on the already-used training deals.
+
+    Quantify whether sound public absence information is ever actionable.
+    Inspects real hands ONLY as an external auditor comparing the policies;
+    those hands never enter the actors' functions.
+    """
+    totals = Counter()
+    for seed in range(TRAIN_START, TRAIN_START+n):
+        hands = deal(6, Random(seed))
+        _, history = play(hands, BookSix(), trace=True)
+        live = [list(hand) for hand in hands]
+        for r, (target, moves, after) in enumerate(history):
+            past = history[:r]
+            for name, policy in VARIANTS.items():
+                absent = policy.public_absences(past)
+                totals[name + "_inferred_value_absences"] += sum(
+                    len(x) for x in absent)
+                totals[name + "_rerouted_claims"] += sum(
+                    policy.owner(v, target, r, absent) != BOOK[r][v-1]
+                    for v in range(target, 11))
+                for p in range(6):
+                    ref = BookSix()(tuple(live[p]),target,past,p,Random(0))
+                    new = policy(tuple(live[p]),target,past,p,Random(0))
+                    totals[name + "_different_local_actions"] += new != ref
+            for p, v in moves:
+                live[p].remove(v)
+    print("BOOK_ABSENCE_DIAGNOSTIC", "seeds", TRAIN_START,
+          "n", n, dict(sorted(totals.items())), flush=True)
+
 if __name__ == "__main__":
-    if "--train" in sys.argv:
+    if "--diagnose" in sys.argv:
+        diagnose()
+    elif "--train" in sys.argv:
         train()
     elif "--cohort" in sys.argv:
         seed = int(sys.argv[sys.argv.index("--cohort")+1])
