@@ -5,6 +5,16 @@ A reproducible investigation into how to solve the cooperative 30-card game (thr
 
 
 
+## Session 24: Two independent Bayesian specialists raise six-player STANDARD success to 16.585%
+
+**New six-player computational research champion:** `IndependentSpecialistsSix(BookSix(), seats=2, offset=1)`. In the fourth round, TWO publicly designated seats (the target's modulo-six seat and its successor) each use an exact private/public posterior to choose their better of two remaining cards; the other four seats follow the same evolved ownership book. Neither specialist sees opponents' actual hands, and nobody communicates after dealing. Both use the correct BookSix-conditioned first-three-round public history.
+
+**Counterintuitive feature:** Each specialist *assumes the other follows the old book* when calculating expected success. Thus the team policy is not a jointly optimized Bayesian equilibrium and has **no formal conditional-dominance guarantee**. Nevertheless, two independent untouched 10,000-deal paired confirmation cohorts found the new two-seat policy winning **3,317/20,000 = 16.585%**, versus **3,108/20,000 = 15.540%** for the single-seat exact BookSix champion on the same deals. The paired improvement is **+1.045 percentage points (95% interval +0.708 to +1.382)**, with 698 rescued losses and 489 regressions. Both cohorts favored the challenger; regression examples include seeds 85000061 and 85100010. The older published 15.755% single-seat estimate was from different deals and should not be directly subtracted.
+
+[Reproducible strategy and independent holdouts](multi_exact_six.py) · [holdout jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/47115370354) · [full test verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47115580590) · [focused legality and posterior checks](test_multi_exact_six.py) · [full skeptical evidence](RESEARCH_LOG.md).
+
+The five-player **35.835%** research champion and four-player late-plurality champion remain unchanged. This is computer-assisted strategy research, not an immediately human-executable convention. **Next major target:** coordinated two-seat *shared public contingent planning* that correctly models both specialists' actions, alongside a fourth Bayesian five-player teammate.
+
 ## Session 23: A 25-point six-player conditional coordination gap, not a new champion
 
 Three new independently verified experiments focused on STANDARD six-player play. Public absence deductions are **sound but almost non-actionable** under the evolved ownership book: 2,211 hypothetical claims rerouted yet only 3 actual local choices changed over 4,000 exploratory deals. A 96-way final-round preservation search failed to beat the existing book: its frozen finalist scored **15.230% versus the current exact six-player champion's 15.375%** on identical 20,000 held-out deals (paired -0.145 +/-0.176 points).
