@@ -32,7 +32,7 @@ def third_seat(target):
     return (second + 1) % 6
 
 
-def third_scores(hand, target, history, player, coordinated=True):
+def third_scores(hand, target, history, player, coordinated=True, plan_builder=public_team_plan):
     """Exact (wins for hand[0], wins for hand[1], posterior mass).
 
     Prior first-three-round decisions are conditioned on BookSix. The fourth
@@ -55,7 +55,7 @@ def third_scores(hand, target, history, player, coordinated=True):
 
     team = {}
     if coordinated:
-        nominated, team, diagnostics = public_team_plan(history)
+        nominated, team, diagnostics = plan_builder(history)
         assert set(nominated) == set(team)
         assert player not in team
         assert diagnostics[3] > 0
