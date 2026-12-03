@@ -24,6 +24,7 @@ jobs:
         run: |
           python -u joint_three_six.py 89800000 150
           python -u joint_three_diagnostics.py 89800000 150
+  # Algorithms were frozen before 89900000 and 90000000 were examined.
   holdout_a:
     if: contains(github.event.head_commit.message, '[research-full]')
     runs-on: ubuntu-latest
