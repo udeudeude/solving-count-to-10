@@ -1,0 +1,44 @@
+name: Five/six private plurality transfer
+on:
+  push:
+    paths:
+      - 'plurality_transfer.py'
+      - 'test_plurality_transfer.py'
+      - '.github/workflows/plurality-transfer.yml'
+  workflow_dispatch:
+
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check one-card legality and frozen smoke seeds
+        run: python -m unittest -v test_plurality_transfer
+      - name: Early screening against six-player simple core
+        run: python -u plurality_transfer.py
+  frozen_five:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check two disjoint 10000-deal five-player holdouts
+        run: python -u -c 'from plurality_transfer import cohort,paired,FROZEN; starts=(80700000,80800000); all_o=bytearray();all_n=bytearray();[(lambda r,s:(print("FIVE",s,{k:sum(v) for k,v in r.items()},paired(r["plurality"],r["simple"]),flush=True), (_ for _ in ()).throw(AssertionError()) if (sum(r["simple"]),sum(r["plurality"]),*paired(r["plurality"],r["simple"])[:2])!=FROZEN[5,s] else None,all_o.extend(r["simple"]),all_n.extend(r["plurality"])))(cohort(5,s,10000,audit=40),s) for s in starts];print("FIVE_COMBINED",sum(all_o),sum(all_n),paired(all_n,all_o))'
+  frozen_six:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently check six-player frozen paired cohorts
+        run: python -u -c 'from plurality_transfer import cohort,paired,FROZEN; starts=(80900000,81000000);all_o=bytearray();all_n=bytearray();[(lambda r,s:(print("SIX",s,{k:sum(v) for k,v in r.items()},paired(r["plurality"],r["simple"]),flush=True), (_ for _ in ()).throw(AssertionError()) if (sum(r["simple"]),sum(r["plurality"]),*paired(r["plurality"],r["simple"])[:2])!=FROZEN[6,s] else None,all_o.extend(r["simple"]),all_n.extend(r["plurality"])))(cohort(6,s,10000,audit=40),s) for s in starts];print("SIX_COMBINED",sum(all_o),sum(all_n),paired(all_n,all_o))'
