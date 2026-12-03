@@ -1,0 +1,55 @@
+name: Public-role nomination diagnostic
+on:
+  push:
+    paths:
+      - 'public_role_oracle.py'
+      - 'test_public_role_oracle.py'
+      - '.github/workflows/public-role-oracle.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent physical-world mask and public-only checks
+        run: python -m unittest -v test_public_role_oracle
+  explore_six_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 6 93000000 4000
+  explore_six_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 6 93100000 4000
+  exploratory_five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 5 93050000 2000
+  four_control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_role_oracle.py 4 93040000 1000
