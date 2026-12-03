@@ -1,0 +1,43 @@
+name: Six-player block plus third-seat response
+on:
+  push:
+    paths:
+      - 'block_third_six.py'
+      - 'third_six.py'
+      - '.github/workflows/block-third-six-research.yml'
+  workflow_dispatch:
+jobs:
+  exploratory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compare third-seat Bayesian plans on 150 paired development hands
+        run: |
+          python -m py_compile block_third_six.py third_six.py
+          python -u block_third_six.py 89500000 150
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen untouched third-seat block cohort A
+        run: python -u block_third_six.py 89600000 10000
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen untouched third-seat block cohort B
+        run: python -u block_third_six.py 89700000 10000
