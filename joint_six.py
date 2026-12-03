@@ -176,6 +176,10 @@ def public_team_plan(history):
 class JointSix:
     base: object = BookSix()
 
+    def __post_init__(self):
+        if self.base != BookSix():
+            raise ValueError("shared six-player posterior is conditioned on exactly BookSix()")
+
     def __call__(self,hand,target,history,player,rng):
         old = self.base(hand,target,history,player,rng)
         if len(history) != 3 or len(hand) != 2 or hand[0] == hand[1]:
