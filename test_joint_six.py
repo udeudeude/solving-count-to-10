@@ -1,0 +1,97 @@
+"""Independent legal-information and exact-utility audits of six-player team plan."""
+from collections import Counter
+from random import Random
+import unittest
+
+from game import deal,play
+from evolved_codebook import BookSix
+from final_round_reservation import independent_replay
+from exact_belief import prior_play_compatible
+from joint_six import JointSix, nominated_seats, public_team_plan, cohort
+
+
+class JointSixTests(unittest.TestCase):
+    def test_nominated_seats_are_distinct_and_public(self):
+        for target in range(1,11):
+            a,b=nominated_seats(target)
+            self.assertEqual((a+1)%6,b)
+            self.assertNotEqual(a,b)
+
+    def test_all_earlier_actions_identical_to_book(self):
+        base=BookSix()
+        joint=JointSix(base)
+        for seed in range(85999000,85999040):
+            hands=deal(6,Random(seed))
+            won,hist=play(hands,base,trace=True)
+            state=[list(h) for h in hands]
+            for r,(target,moves,after) in enumerate(hist[:3]):
+                for p in range(6):
+                    h=tuple(state[p])
+                    self.assertEqual(joint(h,target,hist[:r],p,Random(3)),
+                                     base(h,target,hist[:r],p,Random(8)))
+                for p,v in moves:
+                    state[p].remove(v)
+
+    def test_exact_joint_score_is_monotone_from_single(self):
+        tested=0
+        for seed in range(85999100,85999220):
+            hands=deal(6,Random(seed))
+            _,hist=play(hands,BookSix(),trace=True)
+            if len(hist)<4:
+                continue
+            seats,plans,stats=public_team_plan(hist[:3])
+            old,single,final,norm,worldtypes=stats
+            self.assertGreaterEqual(single,old)
+            self.assertGreaterEqual(final,single)
+            if plans:
+                self.assertEqual(set(plans),set(seats))
+                self.assertGreater(norm,0)
+                self.assertGreater(worldtypes,0)
+                left=[list(h) for h in hands]
+                for _,moves,_ in hist[:3]:
+                    for p,v in moves:
+                        left[p].remove(v)
+                for p in seats:
+                    pair=tuple(sorted(left[p]))
+                    self.assertTrue(prior_play_compatible(
+                        BookSix(),pair,hist[:3],p))
+                    self.assertIn(pair,plans[p])
+                    self.assertIn(plans[p][pair],pair)
+                tested+=1
+        self.assertGreater(tested,15)
+
+    def test_canonical_engine_and_external_replay(self):
+        base=BookSix()
+        for seed in range(85999300,85999360):
+            hands=deal(6,Random(seed))
+            win,trace=play(hands,JointSix(base),trace=True,
+                           cards_per_turn=1)
+            self.assertEqual(independent_replay(hands,trace)>10,win)
+            self.assertEqual(Counter(v for h in hands for v in h),
+                             Counter({v:3 for v in range(1,11)}))
+
+    def test_same_public_private_observation_stable(self):
+        for seed in range(85999400,85999412):
+            hands=deal(6,Random(seed))
+            _,hist=play(hands,BookSix(),trace=True)
+            if len(hist)<4:
+                continue
+            p=nominated_seats(hist[2][2])[0]
+            hand=list(hands[p])
+            for _,moves,_ in hist[:3]:
+                for player,v in moves:
+                    if player==p:
+                        hand.remove(v)
+            observation=(tuple(hand),hist[2][2],hist[:3],p)
+            joint=JointSix(BookSix())
+            self.assertEqual(joint(*observation,Random(0)),
+                             joint(*observation,Random(99)))
+
+    def test_small_comparison(self):
+        out=cohort(85900000,20,audit=20)
+        self.assertEqual(set(out),{"single","independent_two","joint_two"})
+        self.assertTrue(all(len(x)==20 for x in out.values()))
+
+
+if __name__=="__main__":
+    unittest.main()
