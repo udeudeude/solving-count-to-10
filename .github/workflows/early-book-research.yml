@@ -1,0 +1,36 @@
+name: Early six-player BookSix opening search (development only)
+
+on:
+  push:
+    paths:
+      - opening_rebalance.cpp
+      - opening_rebalance_parity.py
+      - .github/workflows/early-book-research.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  development_search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Established tests and public/one-card legality
+        run: python -m unittest -q test_game test_evolved_codebook test_best_fourth_six
+      - name: Generate disjoint training and development cohorts
+        run: |
+          python codebook_deals.py 6 98300000 12000 early-train.bin
+          python codebook_deals.py 6 98400000 12000 early-dev.bin
+      - name: Rebalance only first three ownership rows
+        run: |
+          c++ -O3 -std=c++17 opening_rebalance.cpp -o early_book_search
+          ./early_book_search early-train.bin early-dev.bin 1500 919 > best-book.txt
+          echo "SELECTION_BIASED_BEST_BOOK"
+          cat best-book.txt
+      - name: Skeptical canonical Python replay on SAME development cohorts
+        run: python -u opening_rebalance_parity.py best-book.txt
