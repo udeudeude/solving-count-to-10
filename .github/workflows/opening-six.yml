@@ -1,0 +1,48 @@
+name: Six-player four-exception opening compression
+on:
+  push:
+    paths:
+      - 'opening_six.py'
+      - 'test_opening_six.py'
+      - '.github/workflows/opening-six.yml'
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: One-card independent replay and first-round equivalence
+        run: python -m unittest -v test_opening_six
+      - name: Seeded exploratory smoke
+        run: python -u opening_six.py
+
+  confirm_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired untouched 10000 deals, cohort A
+        run: |
+          python -u -c 'from opening_six import cohort,report; start=82400000;report(start,cohort(start,10000,audit=50),full=True)'
+
+  confirm_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired untouched 10000 deals, cohort B
+        run: |
+          python -u -c 'from opening_six import cohort,report; start=82500000;report(start,cohort(start,10000,audit=50),full=True)'
