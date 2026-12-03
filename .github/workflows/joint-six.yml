@@ -1,0 +1,46 @@
+name: Six-player exact public joint Bayesian team
+on:
+  push:
+    paths:
+      - 'joint_six.py'
+      - 'test_joint_six.py'
+      - '.github/workflows/joint-six.yml'
+  workflow_dispatch:
+
+jobs:
+  tests_and_smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact public-posterior monotonicity and game legality
+        run: |
+          python -m unittest -v test_joint_six
+          python -u joint_six.py 85900000 100
+
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen fresh 10000-deal cohort A
+        run: python -u joint_six.py 86000000 10000
+
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen fresh 10000-deal cohort B
+        run: python -u joint_six.py 86100000 10000
