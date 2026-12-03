@@ -104,6 +104,35 @@ class ExpectationTests(unittest.TestCase):
                 break
         self.assertGreaterEqual(checked, 2, "must find nontrivial audited states")
 
+    def test_exact_zero_margin_conditional_dominance(self):
+        """Sampled states cannot reverse exact posterior expectation ordering."""
+        base = champion()
+        pure = ExactExpectationDecision(base, "target", 0.0)
+        guard = ExactExpectationDecision(base, "target", 0.05)
+        checked = 0
+        for seed in range(80700000, 80700035):
+            state = fourth_state(seed)
+            if state is None:
+                continue
+            _, hist, remaining = state
+            t = hist[-1][2]
+            player = (t-1)%6
+            hand = remaining[player]
+            if hand[0] == hand[1]:
+                continue
+            wins_a, wins_b, total = exact_action_scores(
+                base, hand, t, hist, player)
+            scores = {hand[0]:wins_a, hand[1]:wins_b}
+            regular = base(hand,t,hist,player,Random(1))
+            safe = guard(hand,t,hist,player,Random(1))
+            optimum = pure(hand,t,hist,player,Random(1))
+            self.assertGreaterEqual(scores[optimum],scores[safe])
+            self.assertGreaterEqual(scores[safe],scores[regular])
+            checked += 1
+            if checked == 12:
+                break
+        self.assertEqual(checked,12)
+
     def test_policy_legal_and_publicly_replayable(self):
         policy = ExactExpectationDecision(champion(), "target")
         for seed in range(80600000,80600006):
