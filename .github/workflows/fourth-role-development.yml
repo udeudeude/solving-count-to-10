@@ -1,0 +1,40 @@
+name: Six-player public fourth-role development
+on:
+  push:
+    paths:
+      - 'fourth_role_six.py'
+      - 'test_fourth_role_six.py'
+      - 'fourth_meta_six.py'
+      - '.github/workflows/fourth-role-development.yml'
+  workflow_dispatch:
+jobs:
+  skeptical_tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent fourth-role and incumbent checks
+        run: python -m unittest -q test_fourth_role_six test_fourth_meta_six
+  exploratory_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: DEVELOPMENT ONLY cohort A (not holdout)
+        run: python -u fourth_role_six.py 97600000 500
+  exploratory_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: DEVELOPMENT ONLY cohort B (not holdout)
+        run: python -u fourth_role_six.py 97700000 500

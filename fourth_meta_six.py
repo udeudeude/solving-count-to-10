@@ -44,15 +44,19 @@ def fourth_public_seat(history):
     return candidate
 
 
-def fourth_meta_scores(hand, target, history, player, coordinated=True):
-    """Return exact conditional weighted wins for own pair[0], pair[1], mass.
+def fourth_meta_scores(hand, target, history, player, coordinated=True,
+                       nominated_seat=None):
+    """Exact conditional wins for each own choice; optional PUBLIC nomination.
 
-    Set coordinated=False to produce an independently testable all-BookSix
-    control. This exact sum never sees the actual remaining hands of others.
+    nominated_seat=None preserves the previously frozen FourthMetaSix policy.
+    Explicit nominations must be publicly chosen and outside the selected trio.
+    The hypothetical solver never receives the actual opponent hands.
     """
     hand = tuple(sorted(hand))
+    expected = (fourth_public_seat(history) if nominated_seat is None
+                and len(history) == 3 else nominated_seat)
     if (len(history) != 3 or len(hand) != 2 or hand[0] == hand[1]
-            or player != fourth_public_seat(history)):
+            or player != expected):
         raise ValueError("expected nominated fourth seat with two distinct cards")
     base = BookSix()
     post = ExactPublicPosterior(base, hand, history, player)
@@ -166,8 +170,9 @@ def cohort(start, n, audit=12):
                            cards_per_turn=1)
             outcome[name][i] = won
         for name in ("public_meta", "fourth_meta"):
-            if outcome[name][i] != outcome["third"][i]:
-                first.setdefault((name, bool(outcome[name][i])), seed)
+            for baseline in ("third", "public_meta"):
+                if outcome[name][i] != outcome[baseline][i]:
+                    first.setdefault((name, baseline, bool(outcome[name][i])), seed)
     for name in ("public_meta", "fourth_meta"):
         for baseline in ("third", "public_meta"):
             r, loss, delta, half = paired(outcome[name], outcome[baseline])
@@ -178,8 +183,8 @@ def cohort(start, n, audit=12):
                   "rescues", r, "regressions", loss,
                   "difference_pp", round(delta, 6),
                   "95half_pp", round(half, 6),
-                  "rescue_seed", first.get((name, True)),
-                  "regression_seed", first.get((name, False)),
+                  "rescue_seed", first.get((name, baseline, True)),
+                  "regression_seed", first.get((name, baseline, False)),
                   flush=True)
     return outcome
 
