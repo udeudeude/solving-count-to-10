@@ -27,7 +27,7 @@ from final_round_reservation import independent_replay
 
 
 @lru_cache(maxsize=128)
-def public_three_plan(history):
+def public_three_plan(history, nomination_mode="fixed"):
     """Return (three seats, public contingency maps, exact payoff diagnostics).
 
     Diagnostics = (JointSix score, third-seat best-response score,
@@ -39,8 +39,13 @@ def public_three_plan(history):
     if len(history) != 3:
         raise ValueError("requires three rounds of public history")
     target = history[-1][2]
-    first_two, joint, diag = public_team_plan(history)
-    seats = (*first_two, third_seat(target))
+    first_two, joint, diag = public_team_plan(history, nomination_mode)
+    if nomination_mode == "fixed":
+        third = third_seat(target)
+    else:
+        from public_role_oracle import public_nominations
+        third = public_nominations(6, history, nomination_mode)[2]
+    seats = (*first_two, third)
     if not joint:
         return seats, {}, (0, 0, 0, 0, 0, 0)
 

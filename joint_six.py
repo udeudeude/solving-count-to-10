@@ -42,7 +42,7 @@ def nominated_seats(target):
 
 
 @lru_cache(maxsize=256)
-def public_team_plan(history):
+def public_team_plan(history, nomination_mode="fixed"):
     """Return (two seats, private-pair contingency tables, exact diagnostics).
 
     Diagnostics: (all-BookSix score, best single specialist score,
@@ -52,7 +52,11 @@ def public_team_plan(history):
     if len(history) != 3:
         raise ValueError("six-player public team plan requires three rounds")
     target = history[-1][2]
-    seats = nominated_seats(target)
+    if nomination_mode == "fixed":
+        seats = nominated_seats(target)
+    else:
+        from public_role_oracle import public_nominations
+        seats = public_nominations(6, history, nomination_mode)[:2]
     played = Counter(v for _, moves, _ in history for _, v in moves)
     residual = tuple(3 - played[v] for v in range(1, 11))
     if min(residual) < 0 or sum(residual) != 12:
