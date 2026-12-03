@@ -94,7 +94,7 @@ class ExpectationTests(unittest.TestCase):
             if hand[0] == hand[1]:
                 continue
             post = ExactPublicPosterior(champion(), hand, hist, player)
-            if post.total > 600:
+            if post.total > 4000:
                 continue
             exact = exact_action_scores(champion(), hand, hist[-1][2], hist, player)
             brute = brute_force(champion(), hand, hist[-1][2], hist, player)
