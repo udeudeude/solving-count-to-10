@@ -1,0 +1,27 @@
+name: Six-player frozen exact conditional-value replication
+on:
+  push:
+    paths:
+      - '.github/workflows/joint-three-value.yml'
+  workflow_dispatch:
+jobs:
+  value_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen disjoint public-history expected-gain cohort A
+        run: python -u joint_three_diagnostics.py 90100000 2000
+  value_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen disjoint public-history expected-gain cohort B
+        run: python -u joint_three_diagnostics.py 90200000 2000
