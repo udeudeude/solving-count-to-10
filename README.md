@@ -5,6 +5,17 @@ A reproducible investigation into how to solve the cooperative 30-card game (thr
 
 
 
+## Session 23: A 25-point six-player conditional coordination gap, not a new champion
+
+Three new independently verified experiments focused on STANDARD six-player play. Public absence deductions are **sound but almost non-actionable** under the evolved ownership book: 2,211 hypothetical claims rerouted yet only 3 actual local choices changed over 4,000 exploratory deals. A 96-way final-round preservation search failed to beat the existing book: its frozen finalist scored **15.230% versus the current exact six-player champion's 15.375%** on identical 20,000 held-out deals (paired -0.145 +/-0.176 points).
+
+The important new finding is an **exact conditional oracle gap**. On 6,000 new independent paired six-player deals, the learned-book exact policy won **950/6,000 = 15.833%**, whereas a fully informed team changing *only* the last two rounds could win **2,454/6,000 = 40.900%** with the same first three rounds. The **25.067-point difference** is mathematical opportunity under perfect information, not a legal attainable estimate. The learned book's *actual* simple win probability beat the forward clock on matched deals by +1.783 points, while their perfect-information feasibility difference was inconclusive (+0.617 +/-1.587 points). This suggests the learned book improves actual coordination more than intrinsic deal solvability.
+
+[Exact conditional oracle and verified independent cohorts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47105566811) · [Failed terminal challengers on independent holdouts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47105395151) · [Actionable information diagnostic](https://github.com/udeudeude/solving-count-to-10/actions/runs/47105223109) · [complete research evidence](RESEARCH_LOG.md).
+
+**Next attack:** coordinated *multi-seat* six-player public-belief endgames, then a fourth Bayesian five-player teammate, rather than more tiny ownership-table changes. The existing four-, five- and six-player champions remain unchanged.
+
+
 ## Session 21: New six-player computational champion at 15.755%
 
 The six-player STANDARD research champion is now **`ExactExpectationDecision(BookSix(), "target")`**: use the evolved asymmetric six-player ownership codebook throughout the game, and let one publicly designated fourth-round seat evaluate both of its possible plays by **exact posterior inference** over hidden-card distributions compatible with the new codebook's earlier publicly attributable actions. Actual opponents' hands are never consulted. This correctly changes the exact Bayesian model with the opening policy, unlike applying an old posterior unaltered.
