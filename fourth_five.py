@@ -59,7 +59,8 @@ def public_third_table(history):
         except AssertionError as exc:
             # A locally compatible pair need not extend to a full physical
             # deal. Never use the exceptional pair in a real posterior.
-            if "posterior normalization" not in str(exc):
+            if (not any(mark in str(exc) for mark in
+                    ("posterior normalization", "no compatible posterior hands"))):
                 raise
             continue
         if action not in pair:
@@ -84,7 +85,7 @@ def fourth_scores(hand,target,history,player,coordinated=True):
     pool=tuple(residual[v-1]-own[v] for v in range(1,11))
     if min(pool)<0 or sum(pool)!=8:
         raise ValueError("inconsistent personal and public cards")
-    if any(residual[v-1]==0 for v in range(target,11)):
+    if coordinated and any(residual[v-1]==0 for v in range(target,11)):
         return 0,0,1
 
     maps={}
