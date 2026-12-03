@@ -1,0 +1,22 @@
+name: Six-player belief-state research
+on:
+  push:
+    paths:
+      - 'bayesian_endgame.py'
+      - 'test_bayesian_endgame.py'
+      - '.github/workflows/belief-research.yml'
+  workflow_dispatch:
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify all tests
+        run: python -m unittest discover -v
+      - name: Evaluate independent paired six-player cohorts
+        run: python -u bayesian_endgame.py
