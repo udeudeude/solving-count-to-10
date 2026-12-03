@@ -8,6 +8,10 @@ The user prioritizes the **one-card-per-active-player variants with 4, 5, and 6 
 
 The first independently sampled reference performances (10,000 deals per count, seeds 32000000-32009999) are 62.27% for 4, 29.68% for 5, and 11.80% for 6. Future challengers must beat these on **untouched** deal cohorts, not by tuning to this public benchmark. Respect the predeclared distinction between exploratory training, selection, independent validation, and skeptical replication.
 
+## Session 16 handoff: new four-player baseline (2026-12-03)
+
+The empirically strongest four-player STANDARD protocol is now `reverse_four("all")` from `reverse_clock.py` (13,388/20,000 = 66.940% on new frozen paired cohorts), with `reverse_four("none")` the much simpler practical variant (13,326/20,000 = 66.630%). Both independently beat the former complex `PairFour` champion on identical new hands. Treat reverse ownership as a discovery, NOT a universal principle: five/six-player transfer controls were negative or inconclusive, and their current computational champions remain unchanged. Future four-player comparisons must include the reverse baselines, rather than only `FreeAbsence` or `PairFour`. The highest-value next extension is applying lawful common-public posterior endgame methods to the **new reverse opening**, verifying all prior-action likelihoods against that opening; do not silently reuse the old forward-history posterior. Reserve major effort for still-unsolved five- and six-player strategy discovery. Keep selection/training, holdout validation, and skeptical controls independent; do not replace these with raw point-estimate comparisons between different seed groups.
+
 ## Start of every session
 1. Read README.md, this protocol, the latest research log, and relevant code/tests. Recover the exact rule variant under investigation.
 2. Identify one consequential uncertainty or opportunity. Prefer work that changes what we know over cosmetic cleanup.
