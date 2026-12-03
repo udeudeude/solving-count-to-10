@@ -4,6 +4,15 @@ A reproducible investigation into how to solve the cooperative 30-card game (thr
 
 
 
+
+## Session 18: A *noncertified* late-target plurality improves STANDARD four-player win rate marginally
+
+**New (small) paired improvement over the four-player reverse/public-reroute champion:** when two copies of the *current target* are held privately at the start of zero-indexed round 4 or later, play the target even if another player nominally owns it. Every other decision is unchanged. Unlike the three-copy numerical monopoly certificate, this two-copy plurality **can collide** with an opponent's third card. It is a pre-agreed, legal private-information convention, with no after-deal discussion.
+
+On **80,000 frozen paired deals, four distinct 20,000-deal cohorts**, `reverse_four("all")` won **53,432 (66.7900%)** and `PluralityRescue()` won **53,530 (66.9125%)**. There were 660 rescued losses and 562 regressed previous wins: **+0.1225 percentage points**, approximate paired 95% interval **+0.0369 to +0.2081**. The fourth cohort alone favored the old champion, so the improvement is genuine but fragile in magnitude. These cohort rates do not replace the historical 66.940% estimate obtained on different shuffles. The five- and six-player champions remain **35.835%** and **14.395%**.
+
+The experiment screened 47 protocols on 4,000 training deals, developed the finalist on a separate 12,000, then checked four untouched holdouts. Its independent optimized engine reproduced the former champion's **6,675/10,000** published seed cohort exactly; 1,400 Python game traces were independently replayed and checked for public-absence soundness. [Legal reproducer](plurality_rescue.py) · [independent accelerated protocol screen](plurality_rescue_screen.cpp) · [frozen deck generator](plurality_deals.py) · [unit tests](test_plurality_rescue.py) · [complete evidence and adverse cases](RESEARCH_LOG.md). The relatively small four-player gain argues for major new effort on the much-less-solved five- and six-player coordination problems rather than indefinite tuning of four-player clock heuristics.
+
 ## Session 17: A third Bayesian teammate raises STANDARD five-player win rate to 35.835%
 
 **New independently verified FIVE-player one-card research champion:** Extend the previous two-seat common-public Bayesian round-five plan by allowing a THIRD publicly nominated seat, the successor of the successor, to select its card by exact conditional posterior team win probability. The pair's contingent maps and the first four rounds are unchanged. The third seat sees only its own two remaining cards and the attributable public transcript; imagined opponent hands are weighted hypothetical possibilities, never actual observed hidden cards. The intervention weakly improves the conditional *expected* win probability over the old pair plan for every modeled private/public state, because retaining the old move is always an option.
