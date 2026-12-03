@@ -1,0 +1,22 @@
+name: Five-player exact posterior research
+on:
+  push:
+    paths:
+      - 'five_exact.py'
+      - 'test_five_exact.py'
+      - '.github/workflows/five-exact-research.yml'
+  workflow_dispatch:
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent posterior enumeration and legal game checks
+        run: python -m unittest -v test_five_exact
+      - name: Two untouched 10000-deal paired five-player cohorts
+        run: python -u five_exact.py
