@@ -1,0 +1,41 @@
+name: Standard 4-5-6 sparse-rescue oracle
+on:
+  push:
+    paths:
+      - 'sparse_rescue_oracle.py'
+      - 'test_sparse_rescue_oracle.py'
+      - '.github/workflows/sparse-rescue.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Confirm exact parity with distinct oracle implementation
+        run: |
+          python -m py_compile sparse_rescue_oracle.py
+          python -m unittest -v test_sparse_rescue_oracle
+  exact_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 91700000}
+          - {players: 4, start: 91800000}
+          - {players: 5, start: 91900000}
+          - {players: 5, start: 92000000}
+          - {players: 6, start: 92100000}
+          - {players: 6, start: 92200000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Omniscient minimum changed seats on 10000 distinct deals
+        run: python -u sparse_rescue_oracle.py ${{ matrix.players }} ${{ matrix.start }} 10000
