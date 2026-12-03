@@ -1,0 +1,47 @@
+name: Six-player third-seat Bayesian best response
+on:
+  push:
+    paths:
+      - 'third_six.py'
+      - 'test_third_six.py'
+      - 'RESEARCH_LOG.md'
+      - '.github/workflows/third-six-research.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical_tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent posterior parity, public information, and legal game replay
+        run: |
+          python -m unittest -v test_third_six
+          python -u third_six.py 87000000 150
+
+  heldout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen untouched paired cohort A (10000 deals)
+        run: python -u third_six.py 87100000 10000
+
+  heldout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen untouched paired cohort B (10000 deals)
+        run: python -u third_six.py 87200000 10000
