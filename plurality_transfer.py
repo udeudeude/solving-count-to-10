@@ -32,11 +32,20 @@ class PrivatePlurality:
     base: object
     earliest_round: int = 1
     min_target: int = 1
+    min_copies: int = 2
+    eligibility: str = "all"  # all, nonowner, owner
 
     def __call__(self, hand, target, history, player, rng):
-        if (len(history) >= self.earliest_round and
-                target >= self.min_target and
-                hand.count(target) >= 2):
+        if self.eligibility not in ("all", "nonowner", "owner"):
+            raise ValueError(self.eligibility)
+        owner = (target - 1 + len(history)) % (
+            5 if hasattr(self.base, "players") else NUMBER_OF_PLAYERS[0])
+        allowed = (self.eligibility == "all" or
+                   (self.eligibility == "owner" and player == owner) or
+                   (self.eligibility == "nonowner" and player != owner))
+        if (allowed and len(history) >= self.earliest_round
+                and target >= self.min_target
+                and hand.count(target) >= self.min_copies):
             # A third surviving copy may be held by another player.
             return target
         return self.base(hand, target, history, player, rng)
@@ -98,21 +107,31 @@ FROZEN = {
 
 
 def screen(players, start, size):
-    """Reproduce an exploratory multiplicity/grid screen; NOT a holdout."""
+    """Reproduce the complete 72-variant exploratory screen; NOT a holdout.
+
+    The normal simple control is also included. Equivalent candidates are
+    intentionally retained to expose how much purported 'search breadth'
+    is superficial repetition.
+    """
     base = simple_base(players)
     policies = {"simple": base}
     for r in range(1, 5):
-        for min_target in (1, 6, 8):
-            policies[f"r{r}_target{min_target}"] = PrivatePlurality(
-                base, earliest_round=r, min_target=min_target)
+        for copies in (2, 3):
+            for eligibility in ("all", "nonowner", "owner"):
+                for min_target in (1, 6, 8):
+                    key = f"r{r}_copies{copies}_{eligibility}_target{min_target}"
+                    policies[key] = PrivatePlurality(
+                        base, earliest_round=r, min_target=min_target,
+                        min_copies=copies, eligibility=eligibility)
+    assert len(policies) == 73
     results = {name: bytearray(size) for name in policies}
     for i in range(size):
         hands = deal(players, Random(start + i))
         for name, policy in policies.items():
             results[name][i] = play(hands, policy, cards_per_turn=1)
-    print("SCREEN", players, start, size,
+    print("SCREEN", players, start, size, "candidates", len(policies) - 1,
           "simple", sum(results["simple"]), flush=True)
-    for name in sorted(policies, key=lambda k: -sum(results[k]))[:6]:
+    for name in sorted(policies, key=lambda k: -sum(results[k]))[:10]:
         print(" ", name, sum(results[name]),
               paired(results[name], results["simple"]), flush=True)
 
