@@ -1,0 +1,25 @@
+name: Adversarial matching mixing research
+
+on:
+  push:
+    paths:
+      - 'adversarial_mixing.py'
+      - 'test_adversarial_mixing.py'
+      - '.github/workflows/mixing-research.yml'
+  workflow_dispatch:
+
+jobs:
+  mixing-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check experiment invariants
+        run: python -m unittest -v test_adversarial_mixing test_hall_six test_hall_five
+      - name: Frozen paired swap paths, cohort A
+        run: python -u adversarial_mixing.py --start 99750000 --trials 1000
+      - name: Independent paired swap paths, cohort B
+        run: python -u adversarial_mixing.py --start 99850000 --trials 1000
