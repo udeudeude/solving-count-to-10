@@ -93,7 +93,7 @@ def cohort(start, count, audit=0, include_exact=False):
         for key, policy in choices.items():
             if i < audit:
                 win, hist = play(hands, policy, trace=True, cards_per_turn=1)
-                assert independent_replay(hands, hist) > 10 == win
+                assert (independent_replay(hands, hist) > 10) == win
             else:
                 win = play(hands, policy, cards_per_turn=1)
             result[key][i] = win
