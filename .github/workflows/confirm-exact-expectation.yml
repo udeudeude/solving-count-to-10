@@ -1,0 +1,21 @@
+name: Frozen exact-endgame confirmation
+on:
+  push:
+    paths:
+      - 'confirm_exact_expectation.py'
+      - '.github/workflows/confirm-exact-expectation.yml'
+  workflow_dispatch:
+
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run independent model checks
+        run: python -m unittest -v test_exact_expectation
+      - name: Run two frozen 10000-deal paired confirmations
+        run: python -u confirm_exact_expectation.py
