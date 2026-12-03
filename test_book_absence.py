@@ -30,14 +30,17 @@ class TestBookAbsence(unittest.TestCase):
         # At round 0 a player assigned value 1 might not hold it, but
         # target is one so nothing can be obsolete. A fabricated *prior*
         # obsolete choice at round 1 is enough to exercise the induction.
-        prev = ((1, tuple((p, p+1) for p in range(6)), 2),
-                (2, ((0,1),(1,2),(2,3),(3,4),(4,5),(5,6)), 2))
+        # A legal arithmetic transcript: round one counts 1 and 2,
+        # then two copies of 3 collide. Next round seat 1 plays
+        # obsolete 1, so it cannot hold its then-owned future value 7.
+        prev = ((1, ((0,1),(1,2),(2,3),(3,3),(4,5),(5,6)), 3),
+                (3, ((0,2),(1,1),(2,4),(3,4),(4,5),(5,6)), 3))
         for policy in (AdaptiveBookSix("all",1),
                        AdaptiveBookSix("all",-1),
                        AdaptiveBookSix("target",1)):
             absent = policy.public_absences(prev)
-            self.assertTrue(absent[0])
-            self.assertIn(BOOK[1][1], range(6))
+            self.assertIn(7, absent[1])
+            self.assertEqual(BOOK[1][6], 1)
             self.assertEqual(len(absent), 6)
 
     def test_certificate_outranks_reassignment(self):
