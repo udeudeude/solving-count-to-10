@@ -186,7 +186,7 @@ class BlockSix:
 def cohort(start, n, audit=10):
     strategies = {"joint":JointSix(),"block":BlockSix()}
     out={key:bytearray(n) for key in strategies}
-    positive_states=set()
+    positive_states=Counter()
     diagnostic=None
     for k in range(n):
         hands=deal(6,Random(start+k))
@@ -201,15 +201,20 @@ def cohort(start, n, audit=10):
             if name=="joint" and len(trace)>=3:
                 hist=tuple(trace[:3])
                 if hist[-1][2]<=10:
-                    positive_states.add(hist)
+                    positive_states[hist]+=1
     opportunities = 0
     gains = []
-    for history in positive_states:
+    rb_gain = 0.0
+    for history, multiplicity in positive_states.items():
         _,_,data=public_block_plan(history)
         if data[1]>data[0]:
             opportunities+=1
             gains.append(data[1]-data[0])
-    return out, (len(positive_states),opportunities,max(gains,default=0))
+            # Rao-Blackwellization: exact conditional win gain rather than
+            # noisy realization for each actual dealt hand.
+            rb_gain += multiplicity * (data[1]-data[0]) / data[3]
+    return out, (len(positive_states),opportunities,max(gains,default=0),
+                 100*rb_gain/n)
 
 
 def report(start,out,diag):
@@ -225,7 +230,8 @@ def report(start,out,diag):
           "paired_gain_pp",round(100*difference,4),
           "95_half_pp",round(100*half,4),
           "public_histories",diag[0],"improvable_states",diag[1],
-          "largest_exact_payoff_gain",diag[2],flush=True)
+          "largest_exact_payoff_gain",diag[2],
+          "exact_posterior_expected_gain_pp",round(diag[3],6),flush=True)
 
 
 if __name__ == "__main__":
