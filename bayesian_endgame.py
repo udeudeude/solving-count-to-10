@@ -178,7 +178,7 @@ def cohort(start, n, policies, audit=0):
         for name, policy in policies.items():
             if i < audit:
                 won, trace = play(hands, policy, Random(seed + 10000000), trace=True)
-                assert independent_replay(hands, trace) > 10 == won
+                assert (independent_replay(hands, trace) > 10) == won
             else:
                 won = play(hands, policy, Random(seed + 10000000))
             outputs[name][i] = int(won)
