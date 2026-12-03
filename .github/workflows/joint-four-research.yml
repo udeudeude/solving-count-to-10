@@ -1,0 +1,21 @@
+name: Four-player public Bayesian team research
+on:
+  push:
+    paths:
+      - joint_bayes_four.py
+      - test_joint_bayes_four.py
+      - .github/workflows/joint-four-research.yml
+  workflow_dispatch:
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent exact and replay tests
+        run: python -m unittest -v test_joint_bayes_four
+      - name: Two preregistered ten-thousand-deal paired cohorts
+        run: python -u joint_bayes_four.py
