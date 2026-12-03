@@ -25,8 +25,8 @@ def run():
         data=cohort(start,n,policies,audit=100)
         report(label,start,data)
         all_observations.append(data)
-    collected = {name:sum((data[name] for data in all_observations),
-                          bytearray()) for name in policies}
+    collected = {name: all_observations[0][name] + all_observations[1][name]
+                 for name in policies}
     print("COMBINED_CONFIRMED",flush=True)
     report("frozen pooled confirmations",76300000,collected)
     print("RESULT",{
