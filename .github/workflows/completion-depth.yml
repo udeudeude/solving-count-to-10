@@ -7,6 +7,10 @@ on:
       - 'counting_relaxation.py'
       - 'completion_depth.py'
       - 'test_completion_depth.py'
+      - 'counting_relaxation.py'
+      - 'combinatorial_oracle.py'
+      - 'combinatorial_benchmark.py'
+      - 'test_combinatorial_oracle.py'
       - '.github/workflows/completion-depth.yml'
   workflow_dispatch:
 
@@ -22,6 +26,8 @@ jobs:
       - name: Install optional exact-oracle dependencies
         run: python -m pip install numpy scipy
       - name: Independent brute-force checks and deadline-oracle tests
-        run: python -m unittest -v test_completion_depth test_omniscient_oracle
+        run: python -m unittest -v test_completion_depth test_combinatorial_oracle test_omniscient_oracle
       - name: Frozen independent seed cohorts, one-card 4/5/6
         run: python -u completion_depth.py --sample4 600 --sample5 1000 --sample6 1000 --start 99160000 --time-limit 2.0
+      - name: Independent pure-Python combinatorial decomposition on same frozen cohorts
+        run: python -u combinatorial_benchmark.py --sample4 600 --sample5 1000 --sample6 1000 --start 99160000
