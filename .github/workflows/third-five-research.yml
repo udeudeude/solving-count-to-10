@@ -1,0 +1,42 @@
+name: Third-seat five-player Bayesian research
+on:
+  push:
+    paths:
+      - 'third_five.py'
+      - 'test_third_five.py'
+      - '.github/workflows/third-five-research.yml'
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Cross-check exact posterior and legal-game replay
+        run: python -m unittest -v test_third_five
+      - name: Exploratory paired smoke cohorts
+        run: python -u third_five.py --smoke
+  holdout_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen untouched 10000 paired five-player deals A
+        run: python -u -c 'from third_five import *; report(68000000, cohort(68000000, 10000, audit=40))'
+  holdout_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent untouched 10000 paired five-player deals B
+        run: python -u -c 'from third_five import *; report(69000000, cohort(69000000, 10000, audit=40))'
