@@ -1,0 +1,22 @@
+name: Exact posterior endgame research
+on:
+  push:
+    paths:
+      - 'exact_belief.py'
+      - 'test_exact_belief.py'
+      - '.github/workflows/exact-belief-research.yml'
+  workflow_dispatch:
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify exact posterior tests
+        run: python -m unittest -v test_exact_belief
+      - name: Measure exact information and paired endgames
+        run: python -u exact_belief.py
