@@ -7,15 +7,37 @@ on:
       - 'test_block_six.py'
   workflow_dispatch:
 jobs:
-  block_search:
+  development:
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Syntax and deterministic exact posterior research
+      - name: Independent exact posterior parity and 2000 exploratory paired deals
         run: |
           python -m py_compile block_six.py
-          python -u block_six.py 89100000 16
+          python -u block_six.py 89100000 2000
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen independent 10000 deal cohort A
+        run: python -u block_six.py 89300000 10000
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen independent 10000 deal cohort B
+        run: python -u block_six.py 89400000 10000
