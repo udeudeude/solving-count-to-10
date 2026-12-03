@@ -1,0 +1,21 @@
+name: Six-player Bayes regret mechanism audit
+on:
+  push:
+    paths:
+      - 'audit_exact_regret.py'
+      - '.github/workflows/exact-regret-audit.yml'
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent posterior arithmetic checks
+        run: python -m unittest -v test_exact_expectation
+      - name: Analyze Bayes-regret of finite posterior sampling
+        run: python -u audit_exact_regret.py
