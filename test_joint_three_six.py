@@ -67,5 +67,33 @@ class JointThreeTests(unittest.TestCase):
                         BookSix()(tuple(left),h1[3][0],h1[:3],p,Random(0))))
 
 
+    def test_after_third_exactly_matches_independent_private_posteriors(self):
+        """The three-seat tensor reproduces ThirdSix, not an approximate proxy."""
+        from collections import Counter
+        from math import comb
+        from third_six import third_scores
+        verified=0
+        for _,_,history in self.histories():
+            seats,plan,diagnostics=public_three_plan(history)
+            if not plan:
+                continue
+            target=history[-1][2]
+            played=Counter(v for _,moves,_ in history for _,v in moves)
+            left=Counter({v:3-played[v] for v in range(1,11)})
+            total=score=0
+            for pair in plan[seats[2]]:
+                x,y=pair
+                ways=(comb(left[x],2) if x==y else left[x]*left[y])
+                w0,w1,mass=third_scores(pair,target,history,seats[2])
+                total+=ways*mass
+                score+=ways*max(w0,w1)
+            self.assertEqual(total,diagnostics[3])
+            self.assertEqual(score,diagnostics[1])
+            verified+=1
+            if verified==2:
+                break
+        self.assertEqual(verified,2)
+
+
 if __name__=="__main__":
     unittest.main()
