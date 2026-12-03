@@ -74,6 +74,36 @@ alone loses, but simultaneously changing both increases payoff from 1
 to 2. The matrix is only an illustration of the failure mode, **not**
 a measured Count to 10 payoff.
 
+## Last-choice information horizon
+
+A simple but consequential structural fact constrains any legal signaling
+protocol. Once every active player holds at most one card, the next round
+contains **no choices**: each must reveal that remaining card. Therefore
+nothing learned from the previous round can change future actions, though
+the previous plays can of course have changed the count.
+
+For the standard thirty-card distribution, the **last round containing
+private card-selection agency** is:
+
+| Player count | Initial hand sizes | Last round with any choice | Later forced round |
+|---|---|---|---|
+| 4 | 8, 8, 7, 7 | 7 (only two seats have a choice) | 8 |
+| 5 | 6 each | 5 | 6 |
+| 6 | 5 each | 4 | 5 |
+
+This holds when those rounds actually occur and no earlier victory ends the
+game. It follows just by compulsory one-card depletion, so it is a theorem
+of the modeled rules, not a simulated heuristic.
+
+**Implication:** In the six-player game, revealing a symbolic obsolete
+card in round four is too late to inform anyone's round-five card choice,
+because no such choice exists. Fourth-round information can affect
+observers' *knowledge*, but not their remaining actions. Any useful
+public signaling must be designed into **rounds one through three**.
+This distinguishes early information-codebook research from computational
+fourth-round joint team planning. The corresponding cutoff is before
+round five for five players and before round seven for four players.
+
 ## Reproducible experiments
 
 - [block_six.py](block_six.py) independently enumerates the complete
