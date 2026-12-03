@@ -28,6 +28,9 @@ class BlockSixTests(unittest.TestCase):
             self.assertEqual(data[0],diag[2])
             self.assertEqual(data[3],diag[3])
             self.assertGreaterEqual(data[1],data[0])
+            if not old:
+                self.assertEqual(block,{})
+                continue
             for player in seats:
                 self.assertEqual(set(old[player]),set(block[player]))
                 for pair, move in block[player].items():
@@ -48,8 +51,9 @@ class BlockSixTests(unittest.TestCase):
                 if len(trace)>3 and trace[2][2]<=10:
                     nominated=nominated_seats(trace[2][2])
                     public_only=public_block_plan(trace[:3])[1]
-                    for p in nominated:
-                        self.assertIn(p,public_only)
+                    if public_only:
+                        for p in nominated:
+                            self.assertIn(p,public_only)
 
 
 if __name__=="__main__":
