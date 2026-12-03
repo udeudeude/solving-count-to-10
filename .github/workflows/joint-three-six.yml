@@ -1,0 +1,45 @@
+name: Six-player exact three-seat common-public research
+on:
+  push:
+    paths:
+      - 'joint_three_six.py'
+      - 'test_joint_three_six.py'
+      - '.github/workflows/joint-three-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile and run independent exact-posterior and legality tests
+        run: |
+          python -m py_compile joint_three_six.py
+          python -m unittest -v test_joint_three_six
+      - name: Frozen small exploratory paired cohort
+        run: python -u joint_three_six.py 89800000 150
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen never-trained 10000-deal cohort A
+        run: python -u joint_three_six.py 89900000 10000
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen never-trained 10000-deal cohort B
+        run: python -u joint_three_six.py 90000000 10000
