@@ -13,7 +13,7 @@ from collections import Counter
 from random import Random
 from evolved_codebook import BookSix
 from exact_expectation import ExactExpectationDecision
-from multi_exact_six import IndependentSpecialistsSix
+from multi_exact_six import IndependentSpecialistsSix, paired
 from game import deal, play
 
 
@@ -25,12 +25,14 @@ def cohort(start=86400000,n=1400):
         "all_six":IndependentSpecialistsSix(base,6),
     }
     stats={name:Counter() for name in policies}
-    for seed in range(start,start+n):
+    outcomes={name:bytearray(n) for name in policies}
+    for index,seed in enumerate(range(start,start+n)):
         hands=deal(6,Random(seed))
         for name,policy in policies.items():
             won,hist=play(hands,policy,Random(seed+10000000),
                           trace=True,cards_per_turn=1)
             s=stats[name]
+            outcomes[name][index]=won
             s["deals"]+=1
             s["wins"]+=won
             if len(hist)>=4:
@@ -48,6 +50,16 @@ def cohort(start=86400000,n=1400):
               "stalls",s["stalls"],
               "advance_sum",s["advance_sum"],
               "mean_advance",round(s["advance_sum"]/m,6),flush=True)
+    for candidate,control in (("two","one"),("all_six","one"),
+                              ("all_six","two")):
+        resc,lost,diff,half=paired(outcomes[candidate],outcomes[control])
+        regression=next((start+i for i,(a,b) in enumerate(
+            zip(outcomes[candidate],outcomes[control])) if not a and b),None)
+        print("SIX_CROWDING_PAIRED",start,n,
+              "candidate",candidate,"control",control,
+              "rescued",resc,"regressed",lost,
+              "delta_pp",round(diff,4),"paired_95_half_pp",round(half,4),
+              "first_regression",regression,flush=True)
     return stats
 
 
