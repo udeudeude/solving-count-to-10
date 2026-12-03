@@ -5,6 +5,26 @@ A reproducible investigation into how to solve the cooperative 30-card game (thr
 
 
 
+## Session 24: Exact public joint coordination raises six-player success to 17.525%
+
+**New six-player STANDARD computational research champion: `JointSix(BookSix())`.** After three rounds of the evolved, asymmetric public ownership book, TWO publicly designated fourth-round seats independently construct the **same exact team plan for every possible combination of their hypothetical remaining cards**. Each privately follows the instruction for its own hand. The plan is derived from previously played attributable cards and the pre-agreed deterministic opening; **no opposing actual hands, discussion, or post-deal hand reveal** are used. The fourth and fifth rounds remain one-card-per-active-player.
+
+**Two frozen, untouched 10,000-deal paired confirmation cohorts**, seeds 86000000 and 86100000, succeeded independently in [verification workflow 47116467046](https://github.com/udeudeude/solving-count-to-10/actions/runs/47116467046):
+
+| Six-player computer-assisted strategy | Same 20,000 dealt hands | Win rate |
+|---|---:|---:|
+| Former one-seat exact-posterior policy | 3,171 | 15.855% |
+| Two independently optimizing Bayesian seats | 3,357 | 16.785% |
+| **New exact two-seat common-public team plan** | **3,505** | **17.525%** |
+
+Against the immediately previous **two-independent-seat champion on identical deals**, joint coordination gains **+0.740 percentage points** (paired approximate 95% confidence interval **+0.512 to +0.968 points**), rescuing 346 of its losses but regressing on 198 wins. Both independent 10,000-deal cohorts favored joint planning, +0.850 and +0.630 points. Against the older one-seat exact policy on the same 20,000 hands, joint planning gains **+1.670 points** (95% **+1.358 to +1.982**). Past estimated win rates used different seeds and must not be directly subtracted.
+
+**Mathematical guarantee, with important limits:** Starting from the BookSix contingent maps, exact posterior best response by the first nominated seat followed by alternating best responses yields nondecreasing *conditional expected* team success for every public history consistent with the model. The new plan therefore cannot reduce conditional expected success relative to the one-seat policy under the fixed opening. It **does not** guarantee victory on every deal, pointwise improvement, or a globally optimal decentralized strategy. Both independently implemented exact posterior normalization and full game-replay checks passed. A counterexample to pointwise dominance is seed 85900029, where joint planning loses despite the one-seat policy winning.
+
+[Reproducible joint planner](joint_six.py) · [seven-plus focused skeptical tests](test_joint_six.py) · [two complete independent 10,000-deal holdouts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47116467046) · [full research evidence](RESEARCH_LOG.md).
+
+The separate four-player late-plurality champion and five-player three-seat Bayesian champion remain unchanged. This is a computational protocol, not a simple human-table convention. The next attack should combine optimized *opening* public information with shared planning and investigate three or more mutually coordinated seats, rather than letting every seat independently chase its own forecast.
+
 ## Session 24: Two independent Bayesian specialists raise six-player STANDARD success to 16.585%
 
 **New six-player computational research champion:** `IndependentSpecialistsSix(BookSix(), seats=2, offset=1)`. In the fourth round, TWO publicly designated seats (the target's modulo-six seat and its successor) each use an exact private/public posterior to choose their better of two remaining cards; the other four seats follow the same evolved ownership book. Neither specialist sees opponents' actual hands, and nobody communicates after dealing. Both use the correct BookSix-conditioned first-three-round public history.
