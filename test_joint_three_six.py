@@ -80,15 +80,19 @@ class JointThreeTests(unittest.TestCase):
             target=history[-1][2]
             played=Counter(v for _,moves,_ in history for _,v in moves)
             left=Counter({v:3-played[v] for v in range(1,11)})
-            total=score=0
+            improvement=0
             for pair in plan[seats[2]]:
+                if pair[0]==pair[1]:
+                    # There is no alternate play for a duplicate-only pair.
+                    continue
                 x,y=pair
-                ways=(comb(left[x],2) if x==y else left[x]*left[y])
+                ways=left[x]*left[y]
                 w0,w1,mass=third_scores(pair,target,history,seats[2])
-                total+=ways*mass
-                score+=ways*max(w0,w1)
-            self.assertEqual(total,diagnostics[3])
-            self.assertEqual(score,diagnostics[1])
+                self.assertGreater(mass,0)
+                base=BookSix()(pair,target,history,seats[2],Random(0))
+                old_score=w0 if base==pair[0] else w1
+                improvement+=ways*(max(w0,w1)-old_score)
+            self.assertEqual(improvement,diagnostics[1]-diagnostics[0])
             verified+=1
             if verified==2:
                 break
