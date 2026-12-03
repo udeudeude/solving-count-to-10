@@ -1,0 +1,21 @@
+name: Five-player joint independent confirmation
+on:
+  push:
+    paths:
+      - 'confirm_joint_five.py'
+      - '.github/workflows/confirm-joint-five.yml'
+  workflow_dispatch:
+
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Confirm public posterior and privacy tests
+        run: python -m unittest -v test_joint_five
+      - name: Two untouched 10000-deal paired confirmations
+        run: python -u confirm_joint_five.py
