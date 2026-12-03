@@ -1,0 +1,34 @@
+name: Six-player opening ablation development
+
+on:
+  push:
+    paths:
+      - opening_rebalance_ablation.py
+      - .github/workflows/opening-rebalance-ablation.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ablation_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Audit first-, two-, and three-round opening ablations on separate development deals
+        run: python -u opening_rebalance_ablation.py 98700000 10000
+
+  ablation_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently replicate opening ablations
+        run: python -u opening_rebalance_ablation.py 98800000 10000
