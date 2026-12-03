@@ -1,0 +1,82 @@
+name: Evolved six-player ownership codebook
+on:
+  push:
+    paths:
+      - 'evolved_codebook.py'
+      - 'test_evolved_codebook.py'
+      - 'codebook_search.cpp'
+      - '.github/workflows/evolved-codebook.yml'
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent one-card history replay and smoke seeds
+        run: python -m unittest -v test_evolved_codebook
+      - name: Short paired codebook run
+        run: python -u evolved_codebook.py
+
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: First frozen independent ten-thousand-deal cohort
+        run: |
+          from evolved_codebook import *
+          start = 81500000
+          r = cohort(start, 10000, audit=60)
+          a, b = r["forward"], r["codebook"]
+          assert (sum(a), sum(b), *paired(b,a)[:2]) == FROZEN[start]
+          print("CODEBOOK_HOLDOUT_A", start, sum(a), sum(b), paired(b,a), flush=True)
+        shell: python {0}
+
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Second frozen independent ten-thousand-deal cohort
+        run: |
+          from evolved_codebook import *
+          start = 81600000
+          r = cohort(start, 10000, audit=60)
+          a, b = r["forward"], r["codebook"]
+          assert (sum(a), sum(b), *paired(b,a)[:2]) == FROZEN[start]
+          print("CODEBOOK_HOLDOUT_B", start, sum(a), sum(b), paired(b,a), flush=True)
+        shell: python {0}
+
+  posterior_exploration:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired exploratory comparison with existing six-player exact posterior champion
+        run: |
+          from evolved_codebook import cohort, paired
+          start, count = 81700000, 100
+          o = cohort(start, count, audit=20, include_exact=True)
+          print("EXACT_EXPLORATION", start, count,
+                {key:sum(values) for key,values in o.items()}, flush=True)
+          for k in ("codebook", "exact_codebook", "forward"):
+              print("PAIRED_VS_EXACT_INCUMBENT", k,
+                    paired(o[k],o["exact_incumbent"]),flush=True)
+        shell: python {0}
