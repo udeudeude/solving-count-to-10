@@ -99,6 +99,33 @@ separate analysis. All numerical championship claims require independent
 paired-seed confirmation, explicit uncertainty, counterexamples, and legal
 information audits.
 
+## Connection to established decentralized-team theory
+
+The *general* common-information theorem above is not an original
+discovery of this project. The conceptual formulation is the
+**common-information coordinator** of Nayyar, Mahajan, and Teneketzis,
+[Decentralized Stochastic Control with Partial History Sharing: A Common
+Information Approach (2013)](https://doi.org/10.1109/TAC.2013.2239000):
+the coordinator uses universally known history to issue *prescriptions*
+mapping each player's still-private information to action. Count to 10
+requires no physical coordinator, because the same deterministic algorithm
+can be executed independently by each player before choosing a card.
+
+The alternating improvement method is closely related to
+**joint-equilibrium search for policies (JESP)** and
+*person-by-person optimality*, described by Oliehoek and Amato in
+[A Concise Introduction to Decentralized POMDPs (2016)](https://www.ccs.neu.edu/home/camato/publications/OliehoekAmato16book.pdf).
+That literature warns that an alternating-best-response fixed point can be
+an arbitrarily poor joint solution and motivates **random restarts**,
+not just further single-seat adjustments.
+
+The project-specific contribution is the exact, physically weighted
+posterior under publicly attributable one-card compulsory plays, its
+legal private-hand execution, and independently confirmed numerical
+gains in the 4/5/6-player game variants. The next question is whether
+**searching over whole public prescriptions jointly** recovers victories
+that sequential best responses cannot, especially for six players.
+
 ## Research directions
 
 1. Solve the common-public three- or four-player contingency problem using
