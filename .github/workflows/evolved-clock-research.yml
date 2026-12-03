@@ -1,0 +1,19 @@
+name: Evolved opening-clock reproducibility
+on:
+  push:
+    paths:
+      - 'evolve_clocks.py'
+      - '.github/workflows/evolved-clock-research.yml'
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Smoke test of all four-to-six-player strategy mutations
+        run: python -u evolve_clocks.py --smoke
+      - name: Reproduce fixed-seed evolutionary search and exploratory screening
+        run: python -u evolve_clocks.py
