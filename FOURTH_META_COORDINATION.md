@@ -95,3 +95,15 @@ True independent confirmation was predeclared in
 [the frozen 12,000-deal workflow](.github/workflows/fourth-meta-confirm.yml),
 seeds 97400000 and 97500000 (6,000 per cohort). These must not be
 retrofitted or retuned to improve the observed holdout result.
+
+## Frozen independent actual-game confirmation (2026-12-03)
+
+All jobs succeeded in [run 47195170913](https://github.com/udeudeude/solving-count-to-10/actions/runs/47195170913). Two previously untouched 6,000-deal same-hands cohorts:
+
+| Cohort | Previous public meta | Fourth responder | Rescues | Regressions |
+|---|---:|---:|---:|---:|
+| 97400000 | 1169 | 1192 | 51 | 28 |
+| 97500000 | 1223 | 1249 | 55 | 29 |
+| **Total** | **2392/12000** | **2441/12000** | **106** | **57** |
+
+This confirms **+0.40833 percentage points**, approximate paired 95% confidence interval **+0.19992 to +0.61674** points. Each cohort independently favors the challenger. This is evidence for a *legal computational* six-player champion, not an omniscient policy or a human-friendly protocol. Previous 20.250% and current 20.3417% were obtained on different cohorts and must not be directly subtracted. The 57 regressions are consistent with the conditional expectation theorem; they disprove any mistaken claim of dealwise dominance.
