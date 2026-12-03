@@ -5,6 +5,16 @@ A reproducible investigation into how to solve the cooperative 30-card game (thr
 
 
 
+## Session 19: Private-majority transfer is only a minor six-player improvement, not a new champion
+
+Tested a non-certified, two-copy target override **from the second round onward** against human-executable STANDARD five- and six-player baselines. The target may still collide with an opponent's remaining third copy. All plays are simultaneous and publicly attributable; policies use only their own hand and prior public record.
+
+**Independent frozen paired confirmation, 20,000 deals per count:** FIVE simple baseline 6,122/20,000 (30.610%), override 6,133/20,000 (30.665%): **+0.055 +/-0.410 percentage points**, inconclusive. SIX simple baseline 2,409/20,000 (12.045%), override with current target >= 6 2,441/20,000 (12.205%): **+0.160 +/-0.124 points** (approximate paired 95% interval +0.036 to +0.284), 96 losses rescued versus 64 wins lost. Separate 10,000-deal cohorts for each count independently matched the frozen numbers. This advantage is modest and is **only against the simple six-player rule**, not the 14.395% computational champion. None of the 4/5/6 championship rankings has changed.
+
+A predeclared 72-variant per-count exploratory transfer screen showed that moving the four-player private-plurality idea earlier does not generalize strongly to larger groups. A concrete six-player win rescued is seed 80900015; regressions include seeds 80900845 and 81000328. The independent local simulator reproduced archived control seeds, and the canonical engine independently verified all four holdout cohorts. Five focused tests and the full test workflow passed.
+
+[Legal reproducible six/five experiment](plurality_transfer.py) · [tests](test_plurality_transfer.py) · [successful four-cohort GitHub verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47096950932) · [research handoff, full uncertainty and negative controls](RESEARCH_LOG.md). Next priority: coordinated six-player public-belief endgames and four-seat five-player optimization. **Do not** apply opening-rule changes to an exact posterior strategy without adjusting its earlier-choice likelihood model.
+
 ## Session 18: A *noncertified* late-target plurality improves STANDARD four-player win rate marginally
 
 **New (small) paired improvement over the four-player reverse/public-reroute champion:** when two copies of the *current target* are held privately at the start of zero-indexed round 4 or later, play the target even if another player nominally owns it. Every other decision is unchanged. Unlike the three-copy numerical monopoly certificate, this two-copy plurality **can collide** with an opponent's third card. It is a pre-agreed, legal private-information convention, with no after-deal discussion.
