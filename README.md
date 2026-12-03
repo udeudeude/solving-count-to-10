@@ -3,6 +3,28 @@
 A reproducible investigation into how to solve the cooperative 30-card game (three copies of each number 1 through 10). The objective is a strong human-playable strategy, the optimal achievable win probability, and eventually a proof of what can or cannot be guaranteed.
 
 
+## Session 15: Exact six-player two-round theorem and adversarial matching transition
+
+**New OFFLINE omniscient theorem, not a playable strategy.** A six-player standard deal wins in two rounds exactly when one of three holder-to-number matching patterns is feasible, INCLUDING the compulsory filler cards. If the first round counts **k = 4**, it reveals 1..4 plus two cards >=6 or a colliding pair of 5s, and the second reveals 5..10. If **k = 5**, the first round reveals 1..5 plus one card >=7, then 6..10 plus an obsolete card <=5. If **k = 6**, the first round reveals 1..6, then 7..10 plus two obsolete cards <=6. Assigned physical copies cannot be reused. [Exact constructive oracle](hall_six.py), independently checked against the full-game combinatorial oracle, independent integer-program oracle and engine replay. [Successful specialized verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47058962769).
+
+**Two fresh, frozen 10,000-deal six-player cohorts:** seeds 99500000..99509999: **9,989/10,000** two-round omniscient victories; independent seeds 99600000..99609999: **9,988/10,000**. Combined **19,977/20,000 = 99.885%**. All 23 two-round-impossible deals had an independent counting-only lower bound of **three rounds**, so there was no observed relaxation gap, although equality remains an unproved universal conjecture. This is NOT a lawful decentralized win rate.
+
+**Exact adversarial result:** For the previously studied sorted-block deal, the minimum number of *cross-player card exchanges* needed to make two-round omniscient victory possible is **exactly two** for both five and six players. All **40** distinct nontrivial one-swap five-player allocations and **77** six-player allocations were exhaustively rejected; explicit two-swap winning plans were separately replayed. [Proof and witnesses](swap_distance.py) · [verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47059393100).
+
+**Unorthodox experiment: matchability under random mixing.** Two disjoint cohorts of 1,000 paired card-exchange trajectories per count started from the same hostile sorted deal. The same trajectory was evaluated after each specified number of random cross-hand swaps:
+
+| Swaps | 5-player two-round feasibility | 6-player two-round feasibility |
+|---:|---:|---:|
+| 0 | 0/2,000 | 0/2,000 |
+| 2 | 83/2,000 = 4.15% | 293/2,000 = 14.65% |
+| 4 | 358/2,000 = 17.90% | 1,055/2,000 = 52.75% |
+| 8 | 1,046/2,000 = 52.30% | 1,775/2,000 = 88.75% |
+| 12 | 1,435/2,000 = 71.75% | 1,965/2,000 = 98.25% |
+| 32 | 1,795/2,000 = 89.75% | 1,996/2,000 = 99.80% |
+
+This is **empirical recovery of matchability under mixing**, not a proved sharp phase transition or a playable tactic. [Reproduce](adversarial_mixing.py) · [independently replicated workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47059185134). All **124 discovered tests passed** on the implementation commit (11 optional skips). **No legal 4-, 5-, or 6-player champion changed.** [Skeptical analysis and next experiments](RESEARCH_LOG.md).
+
+
 ## Session 14: Exact completion time, a pure-Python matching oracle, and a five-player Hall theorem
 
 **An important reversal of the previous five-round intuition:** with complete information, most ordinary six-player deals can be won in **only two rounds**, even though a player has five cards and the actual lawful six-player research champion wins only about 14.4%. Short-game scarcity alone is not the main explanation for typical failures; decentralized coordination/information are central. This is an **offline omniscient diagnostic**, not an after-deal playable strategy.
