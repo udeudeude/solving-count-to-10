@@ -1,5 +1,22 @@
 # Solving Hunter's Count to 10
 
+## Session 25: A third correctly conditioned six-player teammate raises success to 18.450%
+
+**New six-player STANDARD computational research champion: `ThirdSix()`.** Keep the previously established two-seat exact shared-public `JointSix` plan. A third publicly designated seat, the second successor of the current target owner, independently computes the exact conditional expected chance of team victory for each of its two private remaining cards **while correctly forecasting the other two seats' contingent shared plan**. All earlier three rounds stay on `BookSix`, every active player plays one card, and nobody learns opponents' actual cards or communicates after the deal.
+
+Two untouched 10,000-deal paired cohorts, seeds 87100000 and 87200000, independently confirmed this gain in [successful verification workflow 47126440623](https://github.com/udeudeude/solving-count-to-10/actions/runs/47126440623):
+
+| Six-player policy | Cohort A | Cohort B | Combined wins / 20,000 |
+|---|---:|---:|---:|
+| Previous two-seat common-public plan | 1,765 | 1,716 | **3,481 = 17.405%** |
+| **New two-seat plan + third exact responder** | **1,859** | **1,831** | **3,690 = 18.450%** |
+
+**Paired improvement: +1.045 percentage points, approximate 95% interval +0.808 to +1.282 points** (398 former losses rescued, 189 former victories regressed). Both independent cohorts were positive (+0.940 and +1.150 points). Actual losing regressions include seeds 87100070 and 87200074; rescues include 87100007 and 87200048. These rates are on fresh deals; the old 17.525% from the earlier 860/861 cohorts must not be subtracted from 18.450%.
+
+**Mathematical guarantee:** The third player's private-action best response cannot reduce *conditional expected* team win probability when the original two coordinated players' exact actions are held fixed. This is not pointwise dominance, nor a jointly optimized three-seat plan. Independently implemented exact-posterior parity, separate exhaustive whole-world and two-round replay tests, first-round identity, one-card legality, and 20,000 held-out legal game runs passed. [Implementation](third_six.py) · [focused tests](test_third_six.py) · [independent brute-force audit](test_third_six_brute.py) · [general theorem and limits](COORDINATION_THEOREM.md) · [complete research evidence](RESEARCH_LOG.md).
+
+The five-player champion remains 35.835% pending separate fourth-seat validation; the four-player plurality champion remains unchanged.
+
 A reproducible investigation into how to solve the cooperative 30-card game (three copies of each number 1 through 10). The objective is a strong human-playable strategy, the optimal achievable win probability, and eventually a proof of what can or cannot be guaranteed.
 
 
