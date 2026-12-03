@@ -1,0 +1,22 @@
+name: Four-player exact late-game inference
+on:
+  push:
+    paths:
+      - 'four_exact.py'
+      - 'test_four_exact.py'
+      - '.github/workflows/four-exact-research.yml'
+  workflow_dispatch:
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Audit four-player exact posterior against brute force
+        run: python -m unittest -v test_four_exact
+      - name: Test one-seat conditional best responses on two frozen cohorts
+        run: python -u four_exact.py
