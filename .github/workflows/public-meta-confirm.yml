@@ -1,0 +1,28 @@
+name: Six-player frozen posterior-selector holdouts
+on:
+  push:
+    paths:
+      - 'confirm_public_meta_six.py'
+      - '.github/workflows/public-meta-confirm.yml'
+  workflow_dispatch:
+jobs:
+  cohort_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Untouched six-player 6000-deal paired cohort A
+        run: python -u confirm_public_meta_six.py 96000000 6000
+  cohort_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Untouched six-player 6000-deal paired cohort B
+        run: python -u confirm_public_meta_six.py 96100000 6000
