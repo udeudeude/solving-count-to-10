@@ -1,5 +1,20 @@
 # Solving Hunter's Count to 10
 
+## Session 25: Fourth correctly modeled five-player teammate raises success to 36.680%
+
+**New five-player STANDARD computational research champion: `FourthFive()`.** Preserve the previous two-seat common-public endgame plan and third seat's correctly conditioned private best response, then let a fourth publicly nominated seat select its fifth-round card by exact conditional expected team victory. It forecasts all three specialist teammates' *actual* contingent actions, using only its own remaining pair and the public four-round history. The opening four rounds are unchanged. No opponent's real hidden cards are consulted or announced; play remains one card per active player.
+
+[Two independent previously untouched 10,000-deal holdouts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47127190426), seeds 88000000 and 88100000, independently completed successfully:
+
+| Five-player policy | Cohort A | Cohort B | Combined wins / 20,000 |
+|---|---:|---:|---:|
+| Previous three-seat Bayesian champion | 3,565 | 3,593 | **7,158 = 35.790%** |
+| **New fourth-seat exact response** | **3,647** | **3,689** | **7,336 = 36.680%** |
+
+**Paired gain +0.890 percentage points, approximate 95% confidence interval +0.695 to +1.085 points** (288 former losses rescued, 110 previous successes regressed). Separately, cohort A gained +0.820 +/-0.278 points; B gained +0.960 +/-0.274 points. Explicit rescued examples are seeds 88000184 and 88100007; regression examples are 88000360 and 88100164. Do not subtract the former 35.835% estimate obtained on different deals from the new estimate.
+
+**Proof scope:** A locally exact best response cannot reduce *conditional expected success* with the other three specialist maps fixed, but does not guarantee improvement for each deal, or global optimality. Skeptical tests uncovered and corrected an initially overlooked complication: locally compatible imagined private hands may admit no complete physical-world assignment, so such impossible types cannot be treated as real posterior support. Independent exact-score parity, separately constructed exhaustive weighted two-round replay, and canonical full-game one-card checks passed. [Code](fourth_five.py) · [focused verification](test_fourth_five.py) · [brute-force parity audit](test_fourth_five_brute.py) · [proof and limitations](COORDINATION_THEOREM.md) · [full research log](RESEARCH_LOG.md).
+
 ## Session 25: A third correctly conditioned six-player teammate raises success to 18.450%
 
 **New six-player STANDARD computational research champion: `ThirdSix()`.** Keep the previously established two-seat exact shared-public `JointSix` plan. A third publicly designated seat, the second successor of the current target owner, independently computes the exact conditional expected chance of team victory for each of its two private remaining cards **while correctly forecasting the other two seats' contingent shared plan**. All earlier three rounds stay on `BookSix`, every active player plays one card, and nobody learns opponents' actual cards or communicates after the deal.
@@ -15,7 +30,7 @@ Two untouched 10,000-deal paired cohorts, seeds 87100000 and 87200000, independe
 
 **Mathematical guarantee:** The third player's private-action best response cannot reduce *conditional expected* team win probability when the original two coordinated players' exact actions are held fixed. This is not pointwise dominance, nor a jointly optimized three-seat plan. Independently implemented exact-posterior parity, separate exhaustive whole-world and two-round replay tests, first-round identity, one-card legality, and 20,000 held-out legal game runs passed. [Implementation](third_six.py) · [focused tests](test_third_six.py) · [independent brute-force audit](test_third_six_brute.py) · [general theorem and limits](COORDINATION_THEOREM.md) · [complete research evidence](RESEARCH_LOG.md).
 
-The five-player champion remains 35.835% pending separate fourth-seat validation; the four-player plurality champion remains unchanged.
+The five-player fourth-seat champion is 36.680% on its independent paired holdouts; the four-player late-plurality champion remains unchanged.
 
 A reproducible investigation into how to solve the cooperative 30-card game (three copies of each number 1 through 10). The objective is a strong human-playable strategy, the optimal achievable win probability, and eventually a proof of what can or cannot be guaranteed.
 
