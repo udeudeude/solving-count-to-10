@@ -147,6 +147,13 @@ def cohort(players,start,n,audit=24):
         full=bool(masks)
         results["full"][i]=full
         masks_count[len(masks)]+=1
+        # A victory before the usual penultimate round needs no nominees.
+        # The truncated public history cannot yet support role selection.
+        if len(history)<=OPENING_ROUNDS[players]:
+            assert full and masks==(0,)
+            for mode in MODES:
+                results[mode][i]=1
+            continue
         for mode in MODES:
             nominees=public_nominations(players,history[:OPENING_ROUNDS[players]],mode)
             assert len(nominees)==players if players!=4 else len(nominees)==2
@@ -155,7 +162,7 @@ def cohort(players,start,n,audit=24):
             results[mode][i]=outcome
         if i<audit and len(history)>OPENING_ROUNDS[players]:
             exact=(minimum_control(hands,base,history[:OPENING_ROUNDS[players]],
-                                   players)<=players)
+                                   players)<=(2 if players==4 else players))
             assert exact==full
             fixed=(minimum_control(hands,base,history[:OPENING_ROUNDS[players]],
                                    players)<=k)
