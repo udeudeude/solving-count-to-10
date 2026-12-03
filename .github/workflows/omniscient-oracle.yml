@@ -5,6 +5,7 @@ on:
       - 'omniscient_oracle.py'
       - 'test_omniscient_oracle.py'
       - 'adversarial_oracle.py'
+      - 'omniscient_gap.py'
       - 'test_adversarial_oracle.py'
       - '.github/workflows/omniscient-oracle.yml'
   workflow_dispatch:
@@ -26,3 +27,5 @@ jobs:
         run: python -u omniscient_oracle.py --sample 100 --start 99000000 --time-limit 1
       - name: Extremal adversarial concentrated and dispersed hands
         run: python -u adversarial_oracle.py --sample 60
+      - name: Paired opportunity gap versus current legal champions
+        run: python -u omniscient_gap.py --sample 300 --start 99050000
