@@ -35,3 +35,14 @@ Compare substantive results to the prior week's best. Identify repeated failures
 - Evaluate whether the hourly protocol improves *research outcomes* (verified breakthroughs, falsifications, rigor, and wasted work), not simply whether runs and commits occurred.
 
 This protocol governs research methodology, not the game's rules. README.md remains the current rules summary; unresolved rules must be labeled unresolved.
+
+
+## Pilot revision after exact-inference sessions (2026-12-02)
+
+These revisions are hypotheses about better research process, not claims of causal superiority.
+
+- **Mathematical dominance before training wins.** If a candidate is proved at least as good in expected objective under the tested model, do not reject it merely because a tiny exploratory sample favored a theoretically dominated threshold. Keep such a sample as a skeptical observation. The six-player 350-deal threshold search briefly selected a 5-point margin even though zero threshold was conditionally Bayes-optimal; two fresh 10,000-deal cohorts vindicated zero threshold. Explain precisely which model assumptions support the theorem.
+- **Distinct mechanisms across player counts.** Reuse a mathematical idea, not necessarily its tactical policy: the exact endgame posterior is based on 12 possible allocations for 4 players, 2,520 for 5, and 113,400 for 6, with unequal hand sizes handled explicitly. Avoid treating a nominal parameter sweep as conceptual diversification.
+- **Report computational and human costs.** Separate mathematical research champion from human-executable convention. A CPU-only improvement is an advance toward optimization, not automatically a recommended table procedure.
+- **Test a limiting factor, not only a winner.** The six-player 5,000-deal Bayes-regret audit showed that in 2,434 of 4,181 flexible information states, neither candidate action could win against the other five fixed teammates. This motivates joint-policy design rather than indefinite single-seat refinement.
+- **Pilot scorecard.** At the seven-day review compare new verified policy families and mathematical facts, reproducibility, falsified conjectures, and estimated computation/CI cost. Do not use number of commits, passing tests, or scheduled runs as sufficient success metrics. Treat repeated GitHub Actions work caused by minor test edits as overhead, not progress.
