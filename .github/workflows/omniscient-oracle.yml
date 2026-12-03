@@ -4,6 +4,8 @@ on:
     paths:
       - 'omniscient_oracle.py'
       - 'test_omniscient_oracle.py'
+      - 'adversarial_oracle.py'
+      - 'test_adversarial_oracle.py'
       - '.github/workflows/omniscient-oracle.yml'
   workflow_dispatch:
 
@@ -19,6 +21,8 @@ jobs:
       - name: Install optional research solver
         run: python -m pip install "numpy>=1.24,<3" "scipy>=1.11,<2"
       - name: Independent game-engine replay and complete-oracle tests
-        run: python -m unittest -v test_omniscient_oracle
+        run: python -m unittest -v test_omniscient_oracle test_adversarial_oracle
       - name: Exact full-game standard-variant diagnostic
         run: python -u omniscient_oracle.py --sample 100 --start 99000000 --time-limit 1
+      - name: Extremal adversarial concentrated and dispersed hands
+        run: python -u adversarial_oracle.py --sample 60
