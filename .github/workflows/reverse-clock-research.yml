@@ -1,0 +1,24 @@
+name: Reverse ownership clock research
+on:
+  push:
+    paths:
+      - 'reverse_clock.py'
+      - 'reverse_clock_results.py'
+      - 'test_reverse_clock.py'
+      - '.github/workflows/reverse-clock-research.yml'
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent legality and public-inference checks
+        run: python -m unittest -v test_reverse_clock
+      - name: Fast research smoke test
+        run: python -u reverse_clock_results.py --smoke
+      - name: Frozen paired holdouts and transfer controls
+        run: python -u reverse_clock_results.py
