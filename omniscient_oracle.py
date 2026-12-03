@@ -47,11 +47,13 @@ def independent_replay(hands, schedule):
     return target
 
 
-def omniscient_plan(hands, time_limit=1.0):
+def omniscient_plan(hands, time_limit=1.0, count_by_round=None):
     """Return (feasible, schedule). feasible: True / False / None (unknown).
 
     False is a PROVED impossible full-information deal from the integer
     program's infeasibility certificate. True has a checked winning witness.
+    count_by_round optionally demands victory within the first k rounds,
+    while still scheduling and consuming all thirty cards for auditing.
     This is NOT a decentralized policy.
     """
     players = len(hands)
@@ -62,6 +64,9 @@ def omniscient_plan(hands, time_limit=1.0):
     if max(map(len, hands)) - min(map(len, hands)) > 1:
         raise ValueError("expected balanced initial deal")
     rounds = max(map(len, hands))
+    deadline = rounds if count_by_round is None else count_by_round
+    if not isinstance(deadline, int) or not 1 <= deadline <= rounds:
+        raise ValueError('count_by_round must be between 1 and final round')
     copies = [Counter(hand) for hand in hands]
     x, counted = {}, {}
     n = 0
@@ -71,7 +76,7 @@ def omniscient_plan(hands, time_limit=1.0):
                 x[p, v, r] = n
                 n += 1
     for v in range(1, 11):
-        for r in range(rounds):
+        for r in range(deadline):
             counted[v, r] = n
             n += 1
 
@@ -96,11 +101,11 @@ def omniscient_plan(hands, time_limit=1.0):
 
     # A unique, designated counting round for every required number.
     for v in range(1, 11):
-        constraint(((counted[v, r], 1) for r in range(rounds)), 1, 1)
+        constraint(((counted[v, r], 1) for r in range(deadline)), 1, 1)
     # Prefix inequalities encode nondecreasing counting times. They permit
     # several consecutive numbers to count in the SAME simultaneous reveal.
     for v in range(1, 10):
-        for r in range(rounds):
+        for r in range(deadline):
             terms = [(counted[v, t], 1) for t in range(r + 1)]
             terms += [(counted[v + 1, t], -1) for t in range(r + 1)]
             constraint(terms, 0, np.inf)
@@ -108,7 +113,7 @@ def omniscient_plan(hands, time_limit=1.0):
     # If this value counts this round, exactly ONE player reveals it.
     # If it does not count, zero to all players may reveal it.
     for v in range(1, 11):
-        for r in range(rounds):
+        for r in range(deadline):
             plays = [(x[p, v, r], 1) for p in range(players) if (p, v, r) in x]
             constraint(plays + [(counted[v, r], -1)], 0, np.inf)
             constraint(plays + [(counted[v, r], players - 1)], -np.inf, players)
@@ -134,7 +139,15 @@ def omniscient_plan(hands, time_limit=1.0):
                 round_plays.append(selected[0])
         plan.append(tuple(round_plays))
     if independent_replay(hands, plan) != 11:
-        raise AssertionError("oracle constructed a nonwinning schedule")
+        raise AssertionError('oracle constructed a nonwinning schedule')
+    # Independent check that the prefix truly wins by the requested deadline.
+    target = 1
+    for reveal in plan[:deadline]:
+        freq = Counter(reveal)
+        while target <= 10 and freq[target] == 1:
+            target += 1
+    if target != 11:
+        raise AssertionError('oracle deadline witness finishes too late')
     return True, tuple(plan)
 
 
