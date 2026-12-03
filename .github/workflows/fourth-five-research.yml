@@ -1,0 +1,43 @@
+name: Five-player exact fourth coordinated teammate
+on:
+  push:
+    paths:
+      - 'fourth_five.py'
+      - 'test_fourth_five.py'
+      - '.github/workflows/fourth-five-research.yml'
+  workflow_dispatch:
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact posterior parity and legal five-player independent replay
+        run: |
+          python -m unittest -v test_fourth_five
+          python -u fourth_five.py 87900000 150
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-five-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Previously untouched five-player paired cohort A
+        run: python -u fourth_five.py 88000000 10000
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-five-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Previously untouched five-player paired cohort B
+        run: python -u fourth_five.py 88100000 10000
