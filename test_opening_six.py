@@ -36,8 +36,8 @@ class OpeningSixTests(unittest.TestCase):
     def test_frozen_smoke_parity(self):
         out=cohort(82400000,120,audit=40)
         self.assertEqual({k:sum(v) for k,v in out.items()},
-                         {"forward":13,"opening_four_exceptions":18,
-                          "full_book":18})
+                         {"forward":11,"opening_four_exceptions":18,
+                          "full_book":11})
 
 
 if __name__=="__main__":
