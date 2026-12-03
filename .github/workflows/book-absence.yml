@@ -1,0 +1,46 @@
+name: Six-player public-absence codebook research
+on:
+  push:
+    paths:
+      - 'book_absence.py'
+      - 'test_book_absence.py'
+      - '.github/workflows/book-absence.yml'
+  workflow_dispatch:
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Unit tests and predeclared training
+        run: |
+          python -m unittest -v test_book_absence
+          python -u book_absence.py --train
+
+  holdout_a:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent exact-posterior six-player holdout A
+        run: python -u book_absence.py --cohort 82800000
+
+  holdout_b:
+    if: contains(github.event.head_commit.message, '[research-full]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent exact-posterior six-player holdout B
+        run: python -u book_absence.py --cohort 82900000
