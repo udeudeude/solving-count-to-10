@@ -133,5 +133,23 @@ class ThirdSixTests(unittest.TestCase):
         self.assertEqual(checked,6)
 
 
+    def test_frozen_holdout_rescues_and_regressions(self):
+        # These seeds were identified only AFTER both disjoint frozen 10k
+        # cohorts completed; never use them as strategy tuning seeds.
+        joint, third = JointSix(), ThirdSix()
+        for seed, expectation in (
+            (87100007, (False, True)),
+            (87100070, (True, False)),
+            (87200048, (False, True)),
+            (87200074, (True, False)),
+        ):
+            hands = deal(6, Random(seed))
+            actual = (
+                play(hands, joint, cards_per_turn=1),
+                play(hands, third, cards_per_turn=1),
+            )
+            self.assertEqual(actual, expectation)
+
+
 if __name__=="__main__":
     unittest.main()
