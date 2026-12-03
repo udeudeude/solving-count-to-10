@@ -92,6 +92,24 @@ class JointSixTests(unittest.TestCase):
             self.assertEqual(joint(*observation,Random(0)),
                              joint(*observation,Random(99)))
 
+    def test_expected_utility_can_regress_on_an_actual_deal(self):
+        from exact_expectation import ExactExpectationDecision
+        from multi_exact_six import IndependentSpecialistsSix
+        base = BookSix()
+        controls = (
+            ExactExpectationDecision(base,"target"),
+            IndependentSpecialistsSix(base,2,1),
+            JointSix(base),
+        )
+        witness_results = {
+            85900029: (True, False, False),
+            85900014: (True, False, True),
+        }
+        for seed, expected in witness_results.items():
+            hands=deal(6,Random(seed))
+            actual=tuple(play(hands,p,cards_per_turn=1) for p in controls)
+            self.assertEqual(actual,expected)
+
     def test_small_comparison(self):
         out=cohort(85900000,20,audit=20)
         self.assertEqual(set(out),{"single","independent_two","joint_two"})
