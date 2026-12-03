@@ -1,0 +1,39 @@
+name: Public-value fourth seat six-player development
+on:
+  push:
+    paths:
+      - 'best_fourth_six.py'
+      - 'test_best_fourth_six.py'
+      - '.github/workflows/best-fourth-development.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent posterior, private-action and replay checks
+        run: python -m unittest -v test_best_fourth_six
+  development_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exploratory paired cohort A, not holdout
+        run: python -u best_fourth_six.py 97900000 80
+  development_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exploratory paired cohort B, not holdout
+        run: python -u best_fourth_six.py 98000000 80
