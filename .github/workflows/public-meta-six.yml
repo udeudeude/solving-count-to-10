@@ -1,0 +1,36 @@
+name: Six-player public posterior meta-nomination
+on:
+  push:
+    paths:
+      - 'public_meta_team_six.py'
+      - 'test_public_meta_team_six.py'
+      - '.github/workflows/public-meta-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_public_meta_team_six
+  development_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_meta_team_six.py 95000000 1200
+  development_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_meta_team_six.py 95100000 1200
