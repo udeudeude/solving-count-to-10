@@ -7,7 +7,7 @@ from game import deal, play
 from four_exact import FourExact
 from free_absence import FreeAbsence
 from final_round_reservation import independent_replay
-from joint_bayes_four import (JointFour, OneSeatControl, plan_worlds,
+from joint_bayes_four import (JointFour, OneSeatControl, compatible, plan_worlds,
                               public_plan)
 
 
@@ -34,9 +34,13 @@ class JointFourTests(unittest.TestCase):
             _, history, left = s
             actual = tuple(tuple(sorted(h)) for h in left)
             worlds = plan_worlds(history)
-            self.assertIn(actual, [w for w, weight, pay in worlds])
-            self.assertGreater(sum(weight for w, weight, pay in worlds), 0)
-            self.assertLessEqual(sum(weight for w, weight, pay in worlds), 180)
+            self.assertTrue(any(h0 == actual[0] and h1 == actual[1]
+                                for h0, h1, weight, payoff in worlds))
+            base = FreeAbsence(4, 1, "all")
+            self.assertTrue(all(compatible(base, actual[p], history, p)
+                                for p in range(4)))
+            self.assertGreater(sum(weight for h0, h1, weight, pay in worlds), 0)
+            self.assertLessEqual(sum(weight for h0, h1, weight, pay in worlds), 180)
             checked += 1
         self.assertGreater(checked, 30)
 
@@ -52,18 +56,18 @@ class JointFourTests(unittest.TestCase):
             self.assertGreaterEqual(final, initial)
             worlds = plan_worlds(history)
             joint_score = sum(
-                weight * payoff[2 * w[0].index(maps[0][w[0]])
-                                + w[1].index(maps[1][w[1]])]
-                for w, weight, payoff in worlds
+                weight * payoff[2 * h0.index(maps[0][h0])
+                                + h1.index(maps[1][h1])]
+                for h0, h1, weight, payoff in worlds
             )
             self.assertEqual(joint_score, final)
             base = FreeAbsence(4, 1, "all")
             seat0_score = sum(
                 weight * payoff[
-                    2 * w[0].index(first_only[w[0]]) +
-                    w[1].index(base(w[1], history[-1][2], history, 1, Random(0)))
+                    2 * h0.index(first_only[h0]) +
+                    h1.index(base(h1, history[-1][2], history, 1, Random(0)))
                 ]
-                for w, weight, payoff in worlds
+                for h0, h1, weight, payoff in worlds
             )
             self.assertGreaterEqual(final, seat0_score)
             self.assertGreaterEqual(seat0_score, initial)
