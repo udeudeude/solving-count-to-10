@@ -1,0 +1,27 @@
+name: Six-player fourth public responder frozen confirmation
+on:
+  push:
+    paths:
+      - '.github/workflows/fourth-meta-confirm.yml'
+  workflow_dispatch:
+jobs:
+  frozen_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Untouched 6000-deal six-player paired confirmation A
+        run: python -u fourth_meta_six.py 97400000 6000
+  frozen_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Untouched 6000-deal six-player paired confirmation B
+        run: python -u fourth_meta_six.py 97500000 6000
