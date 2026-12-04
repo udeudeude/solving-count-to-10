@@ -1,5 +1,14 @@
 # Solving Hunter's Count to 10
 
+## Session 37: first exact Bayesian endgame for the revised six-player opening (2026-12-03)
+
+A previously identified mathematical error would result from attaching a BookSix-conditioned posterior to the newly learned RebalancedSix opening. This session [correctly generalized the six-player public two-seat planner](opening_aware_joint_six.py) to condition on the **actual** first-three-round opening, proved within-opening conditional expected noninferiority to the exact single-seat specialist, and added [independent physical-posterior parity](test_opening_aware_independent.py). The [248-test full suite passes (11 skipped)](https://github.com/udeudeude/solving-count-to-10/actions/runs/47244546731), following a skeptical test correction for duplicate-only forced hands.
+
+Two independently checked 180-deal development cohorts found 64/360 wins for RebalancedSix plus opening-aware two-seat coordination, versus 56/360 for original BookSix plus two-seat coordination: small and **inconclusive** across openings. Within the revised opening, exact public-state expected improvement over its own single specialist was +2.0318 and +1.6121 percentage points on separate cohorts, guaranteed nonnegative by a conditional theorem. Separately, two [completed 2,000-deal exact cross-opening expectation experiments](https://github.com/udeudeude/solving-count-to-10/actions/runs/47244442431) disagree in sign, pooling to **+0.104 +/-1.017 percentage points**, inconclusive. A surprising counterpoint: on 802 paired live public states, RebalancedSix has **0.244 +/-0.170 fewer bits of conditional physical-allocation exclusion** than BookSix; this selected-state support measure is neither unconditional mutual information nor a causal explanation. [Full proof](OPENING_AWARE_POSTERIOR.md) and [log](RESEARCH_LOG.md).
+
+Two untouched 6,000-deal *actual game* holdouts were precommitted in [the frozen confirmation workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47244072207); they were running at this writing. **No new empirical champion**: four-player PluralityRescue, five-player FourthFive, and six-player BestValueFourthSix (20.783% in its independently paired confirmation) remain established.
+
+
 
 ## Session 36: six-player opening synergy and a public-gating hypothesis falsified (2026-12-03)
 
