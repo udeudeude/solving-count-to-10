@@ -80,6 +80,7 @@ def exhaustive_two_round(hands):
 
 def cohort(players,start,count):
     yes=rows=candidates=0
+    failed_no_eligible=failed_second_match=0
     examples={}
     for seed in range(start,start+count):
         ok,witness,number,candidate=exhaustive_two_round(
@@ -88,10 +89,19 @@ def cohort(players,start,count):
         rows+=number
         candidates+=candidate
         examples.setdefault(ok,seed)
+        if not ok:
+            if candidate == 0:
+                failed_no_eligible += 1
+                examples.setdefault("no_first", seed)
+            else:
+                failed_second_match += 1
+                examples.setdefault("no_second", seed)
     print("TWO_ROUND_ORACLE",players,"start",start,"deals",count,
           "possible",yes,"impossible",count-yes,"first",examples,
           "first_rounds_explored",rows,
-          "candidate_first_rounds",candidates,flush=True)
+          "candidate_first_rounds",candidates,
+          "fail_no_qualifying_first",failed_no_eligible,
+          "fail_after_qualifying_first",failed_second_match,flush=True)
     return yes
 
 
