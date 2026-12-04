@@ -1,0 +1,48 @@
+name: SIX near-zero-error two-symbol opening beacon
+on:
+  push:
+    paths:
+      - '.github/workflows/alphabet-beacon-six.yml'
+      - 'alphabet_beacon_six.py'
+      - 'test_alphabet_beacon_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_alphabet_beacon_six test_game test_beacon_yield_six
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u alphabet_beacon_six.py 217600000 4000 40
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u alphabet_beacon_six.py 223600000 50000 40
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u alphabet_beacon_six.py 224600000 50000 40
