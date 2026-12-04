@@ -66,6 +66,7 @@ def public_fourth_table(history):
             # An actual pair necessarily has positive global posterior mass.
             if not any(marker in str(exc) for marker in
                        ("posterior normaliz", "no compatible posterior hands",
+                        "no hypothetical hands for",
                         "fourth-seat posterior normaliz")):
                 raise
             continue
