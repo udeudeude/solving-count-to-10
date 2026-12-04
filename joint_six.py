@@ -42,7 +42,7 @@ def nominated_seats(target):
 
 
 @lru_cache(maxsize=256)
-def public_team_plan(history, nomination_mode="fixed"):
+def public_team_plan(history, nomination_mode="fixed", base=None):
     """Return (two seats, private-pair contingency tables, exact diagnostics).
 
     Diagnostics: (all-BookSix score, best single specialist score,
@@ -64,7 +64,7 @@ def public_team_plan(history, nomination_mode="fixed"):
     if any(residual[v - 1] == 0 for v in range(target, 11)):
         return seats, {}, (0, 0, 0, 0, 0)
 
-    base = BookSix()
+    base = BookSix() if base is None else base
     pool = [v for v in range(1, 11) for _ in range(residual[v-1])]
     pairs = candidate_pairs(pool)
     options = []

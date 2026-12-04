@@ -1,0 +1,32 @@
+name: Six-player opening-aware Bayesian team
+on:
+  push:
+    paths:
+      - 'joint_six.py'
+      - 'opening_aware_joint_six.py'
+      - 'test_opening_aware_joint_six.py'
+      - '.github/workflows/opening-aware-team.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate physical posterior and legal replay
+        run: python -m unittest -v test_opening_aware_joint_six test_joint_six test_game
+  development:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [101100000, 101200000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Separate paired six-player development cohorts
+        run: python -u opening_aware_joint_six.py ${{ matrix.start }} 180
