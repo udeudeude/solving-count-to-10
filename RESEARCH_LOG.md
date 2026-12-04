@@ -1815,3 +1815,23 @@ Pooled FIVE: **12,274/40,000 vs 12,186/40,000**, 1,096 rescues/1,008 regressions
 **H44 unorthodox hypothesis ledger:** A target's *adjacent future-number* may be worth playing even by a player whose protocol would otherwise reveal the target. Exact one-round switch lemma proves this helps current-round progression precisely if one *other* player chooses the target; it hurts if none does and cannot help if two or more do. The sampled late-two policy does not have a reliably positive whole-game gain. Rather than more blind target-ranking sweeps, estimate the hidden other-target count from the public/private Bayesian posterior and optimize a complete multi-round expected objective.
 
 **Seven-day pilot assessment:** Outcome, not compliance: proved a sharp decision lemma, preserved another falsifiable counterexample to local-progress maximization, implemented a legal candidate and independent replication; no new champion. Continue only if successor tests distinguish materially different hypotheses and justify computational expense. The protocol has not been causally validated as a better research method by a controlled comparison.
+
+
+**Independent repository-engine confirmation, completed:** [GitHub Actions
+run 47297669138](https://github.com/udeudeude/solving-count-to-10/actions/runs/47297669138)
+passed all four 20,000-deal matrix jobs. All **five focused skeptical
+tests passed in every job**. The four base/challenger counts and paired
+rescue/regression totals exactly reproduced the independent local
+simulator, including opposite-signed SIX cohorts. The initially committed
+test erroneously required all 30 cards to be played even if victory
+ended a game early (observed 28 cards), a test-assumption failure,
+*not* a strategy defect. [Follow-up commit
+b5eb4a1](https://github.com/udeudeude/solving-count-to-10/commit/b5eb4a1290a8353d6ab77c029b1c77f795f1924f)
+corrected the assertion to account for actual active-round card counts;
+the first failed Action attempt remains archived as a skeptical
+correction, rather than being hidden. Also, 333,000 possible
+one-round other-player action configurations were independently
+enumerated across FOUR/FIVE/SIX to falsify the exact switch lemma;
+all passed. The base one-card engine's unequal hands are still
+independently audited in the focused test. The complete repository
+suite on the corrected code is still being monitored separately.

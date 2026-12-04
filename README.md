@@ -1,3 +1,12 @@
+**Verification update:** [Four-job GitHub Actions replay]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47297669138)
+passed: all four 20,000-deal results match the separate local
+simulator exactly; five skeptical tests passed per job. An early
+skeptical test assumption about always using all 30 cards was
+corrected after exposing early victories. The exact switch lemma was
+also independently exhaustively checked for 333,000 local action
+configurations across 4-, 5-, and 6-player STANDARD.
+
 ## Session 44: narrow target-to-frontier handoff (2026-12-04)
 
 A new [one-round exact switch lemma](FRONTIER_HANDOFF_LEMMA.md) isolates

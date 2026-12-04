@@ -63,3 +63,31 @@ possible (the lemma) but a gain in population success is **not
 confirmed** here. Next test a calibrated target-other-count
 posterior and full-round opportunity cost, not an indiscriminate
 sacrifice of target cards.
+
+## Exact conditional expected-progress decision rule
+
+Condition on a player's legal information `I` (private hand and public
+attributable history) and on a specified deterministic policy for the
+other players. Let `L_old` be the number of consecutive values newly
+counted when this player reveals `t`, and `L_new` the same when they
+reveal `u>t`, both evaluated against **identical** other-player actions.
+Then the pointwise lemma implies the identity
+
+```
+E[L_new - L_old | I]
+  = P(c=1 | I) * E[L_new | I, c=1]
+    - P(c=0 | I) * E[L_old | I, c=0].
+```
+
+The `c>=2` worlds contribute exactly zero. Thus the immediate-progress
+Bayesian gate is positive only if the first weighted term exceeds the
+second. This does **not** establish the best *whole-game* action: actual
+victory probability must additionally account for all later compulsory
+plays, collisions, and the opportunity cost of consuming `u` now.
+
+As a separate skeptical arithmetic check, exhaustive enumeration of
+all other-player one-card announcements from values 1..10, for
+targets 1, 5, and 9 in each of 4-, 5-, and 6-player STANDARD, verified
+the lemma in **333,000 action configurations** (3,000 FOUR, 30,000 FIVE,
+300,000 SIX). This is an exhaustive local-action check, not an
+exhaustive enumeration of legal full-deal histories.
