@@ -1633,3 +1633,24 @@ These are FAMILY-SELECTED exploratory effects, with wider true uncertainty than 
 
 **Unorthodox hypothesis ledger H42:** Private plurality is a common *potential* bit of coordination information, but unilaterally overriding the public owner may be too costly. Test a genuinely different 'publicly vacant claimant' gate that only permits the double holder to rescue after reliable public evidence the appointed owner cannot play the target. Keep exact posterior matching if later layered with a five- or six-player Bayesian policy. Seven-day pilot assessment remains based on real discoveries/falsifications, not count of hourly jobs.
 
+
+### Session 42b continuation: public authorization and the zero-value vacancy theorem
+
+**Hypothesis:** Following the failure of unconditional private plurality, publicly identifiable ownership vacancies might license backup plays without hand reveals. Implemented [AuthorizedRescue](authorized_rescue_standard.py) for FIVE's cyclic certificate opening and SIX's asymmetric BookSix. It computes historical target-owner absence only from publicly attributable actions: in FIVE any non-target revelation by its designated target-owner proves absence (target has absolute priority); in SIX an **obsolete** revelation by a designated owner proves absence despite future monopoly certificates outranking target. The [independent skeletal auditor](test_authorized_rescue_standard.py) checked all proposed absences against actual unrevealed hands during test replay, not during play. All four tests passed, including correct one-card rounds and physical-copy replay. [Frozen workflow 47281674586](https://github.com/udeudeude/solving-count-to-10/actions/runs/47281674586) completed successfully.
+
+Fresh 2,400-deal paired development seeds: FIVE 116500000..116502399 (unchanged simple 733 wins), SIX 116600000..116602399 (unchanged BookSix 322 wins). Six new protocols per count had a single publicly nominated *backup* override: public trigger current nominee previously proven absent, any previously proven target-owner absent, or last round target stalled; privately require one or two copies of target. The base owner and all other players were unchanged. Results:
+
+| Trigger and copies | FIVE wins / 2400 | SIX wins / 2400 |
+|---|---:|---:|
+| current nominee absent, 1 or 2 | 733 (0 changed outcomes) | 322 (0 changed outcomes) |
+| any previous owner absent, 1 | **648**, 45 rescues / 130 regressions, **-3.542 +/-1.071 pp** | **312**, 4/14, **-0.417 +/-0.346 pp** |
+| any previous owner absent, 2 | 721, 9/21, -0.500 +/-0.447 pp | 323, 1/0, +0.042 +/-0.082 pp |
+| public target stall, 1 | 648, 45/130, -3.542 +/-1.071 pp | 314, 12/20, -0.333 +/-0.462 pp |
+| public target stall, 2 | 721, 9/21, -0.500 +/-0.447 pp | 324, 2/0, +0.083 +/-0.116 pp |
+
+These are selected from several **development-only** rules, not independent confirmation; tiny SIX positives of 1-2 wins out of 2400 do not warrant holdouts. Concrete regression witnesses: FIVE any-owner-absent single-card seed 116500001 (rescue 116500003); SIX 116600111 (rescue 116600087). No empirical champion change.
+
+**New exact impossibility/vacuity theorem:** The [proof](VACANCY_SIGNAL_LIMIT.md) establishes that under FIVE's cyclic target owner `(target-1+round) mod 5`, a player designated as target owner can only be the *same target's previously demonstrated absentee* five rounds later. Since only six rounds exist, that requires absence at round 0, return at round 5 and target still **1**. A last round with five cards cannot provide 1..10. Therefore waiting for the *current* nominated owner to be publicly proven absent yields zero possible improvement in population win probability, **not merely a null small-sample result**. SIX has a different asymmetric book; no such mathematical theorem is claimed for SIX.
+
+**Interpretation:** Genuine public target absence is useful only if the entire protocol can act on it before claimant rotation makes it obsolete. Merely adding a backup without silencing the existing owner can increase collisions: even a correct absence of an earlier owner does not certify that the **current** owner lacks the target. This explains the failed public-authorization overlay without disproving coordinated public *replacement* of a claimant. The next worthwhile test is coherent ownership rerouting, not unilateral overriding. This is an evidence-based correction to the H42 hypothesis ledger. Three-player two-card variant was not considered.
+
