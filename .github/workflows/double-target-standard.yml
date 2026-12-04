@@ -1,0 +1,29 @@
+name: Target multiplicity without hidden-hand leaks (4 5 6)
+on:
+  push:
+    paths:
+      - '.github/workflows/double-target-standard.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test one-card all counts and independent physical replay
+        run: python -m unittest -v test_double_target_standard
+  paired-training:
+    needs: skeptical-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: One fixed developmental cohort per player count
+        run: python -u double_target_standard.py
