@@ -80,7 +80,7 @@ class ClaimantRelay:
         if not hand or not 0 <= player < self.players:
             raise ValueError("active player and valid seat required")
         r = len(history)
-        if r >= 30 // self.players + 1:
+        if r >= (30 + self.players - 1) // self.players:
             raise ValueError("no STANDARD round available")
         values = sorted(set(hand))
         absent, previous = self.state(history)
