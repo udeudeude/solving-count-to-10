@@ -1,0 +1,85 @@
+name: Policy-conditioned posterior FIVE SIX STANDARD
+on:
+  push:
+    paths:
+      - 'policy_conditioned_posterior.py'
+      - 'test_policy_conditioned_posterior.py'
+      - '.github/workflows/policy-conditioned-posterior.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_policy_conditioned_posterior test_private_blocker_shield_standard test_advanced_early_shield_standard test_game
+
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 5 430500000 250 --audit 14 --optimize
+
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 6 430600000 120 --audit 12
+
+  five_holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 5 431500000 1000 --audit 35 --optimize
+
+  five_holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 5 432500000 1000 --audit 35 --optimize
+
+  six_holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 6 431600000 350 --audit 35
+
+  six_holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 6 432600000 350 --audit 35
