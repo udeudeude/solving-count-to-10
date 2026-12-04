@@ -2411,3 +2411,28 @@ strategic public signaling sacrifice. Making every eligible
 1+10 hand yield, without respecting certified 2/3 monopolies,
 is *not* the measured intervention and must be tested separately
 before anyone claims it is better.
+
+## Session 52: a wasted 10 is a zero-error public code, not an ambiguous signal (2026-12-04)
+
+**New proof:** Under the exact RebalancedSix first-round book, player 0 cannot ordinarily reveal 10 from a five-card initial hand. Therefore, under the already confirmed yield-ten modification, its publicly attributable first-round 10 proves player 0 retains **exactly one 1**. Exhaustive enumeration of C(30,5)=142,506 physical hands found zero ordinary 10s, exactly 20,754 intentional signals, and zero counterexamples. The previous hypothesis in YIELD_OPENING_POSTERIOR.md that a seat-0 opening 10 might arise naturally is **false for this fixed book**.
+
+The new legal [BeaconYieldSix](beacon_yield_six.py) exploits this public certificate. If a 10 was revealed by player 0 in the opening and the count still stands at 1, then on round two player 0 reveals its known 1 and every other player abstains from revealing 1 (choosing its normal-ranked non-1 alternative). This **provably guarantees counting 1 in round two** on that branch: each other player has four cards and cannot have only 1s, since there are at most three copies. Everyone sees only private cards and attributable public plays, without discussion or hidden-hand leaks. No Bayesian endgame is attached to this changed opening.
+
+A small **6,000-deal exploratory** comparison suggested +0.167 points. The frozen strategy then beat the exact Rebalanced+yield simple predecessor in **two disjoint standalone 100,000-deal paired cohorts**:
+184600000: 14,271 vs 14,082 wins, 255 rescues / 66 regressions, **+0.189 +/- 0.035 percentage points**;
+185600000: 14,278 vs 14,108, 236 / 66, **+0.170 +/- 0.034 points**.
+Pooled **28,549/200,000 (14.2745%) versus 28,190 (14.0950%)**, **+0.1795 +/- 0.0244 points**, 491 rescues / 132 regressions. These are independent whole-game observations from a *standalone* Python physical simulator; do not confuse with a canonical engine confirmation. Two untouched **40,000-deal canonical-engine confirmation cohorts**, 186600000 and 187600000, plus exhaustive skeptical and public replay checks were frozen in [.github/workflows/beacon-yield-six.yml](.github/workflows/beacon-yield-six.yml). Their outcome must be verified before promoting a simple champion. [Detailed proof and evidence](BEACON_YIELD_THEOREM.md).
+
+On a further disjoint 30,000-deal mechanistic audit, 4,401 beacon signals occurred; 2,147 led to a target-1 stall. Of those, the old strategy counted 1 in round two in 1,293, versus **all 2,147 for Beacon**. Full-game regression seed 188600003 demonstrates that guaranteed local progress is not guaranteed terminal victory; rescue seed 188600099 demonstrates the benefit. This is a new distributed-signaling insight: a seemingly useless card can convey **perfect private information** if the underlying opening cannot naturally produce that public move.
+
+**Completed earlier frozen six-player Bayesian holdouts** [Actions 47325422802](https://github.com/udeudeude/solving-count-to-10/actions/runs/47325422802) were independently retrieved from both passing jobs. Across 4,000 identical deals: BookSix advanced champion 849 wins, advanced nonyield RebalancedFour 864, yielded simple 546, yielded two responders 688, three responders 829, and four responders **870**. Yielded four beats its *own* yielded three by **+1.025 +/- about 0.511 points** (75 rescues / 34 regressions). Versus nonyield RebalancedFour it is **+0.150 points** (119/113), and versus BookSix BestValueFourthSix **+0.525 points** (626/605); neither cross-opening advantage is statistically resolved. **No six-player computational champion change.** All 5 GitHub workflow jobs passed.
+
+### Unorthodox hypotheses ledger, session 52
+
+- **Impossible ordinary move as a zero-error public code:** **proved** that a seat-0 first-round 10 under the combined Rebalanced+yield book reveals its exact surviving 1; **experimentally supported** 0.1795-point simple-game improvement from using the signal. Not a blanket statement about all opening books or numerical certificates.
+- **Public lock acquisition on the following round:** beacon protocol makes the sole signal-holder the **exclusive target-1 claimant** one round later. **Proved local guarantee**, empirically **not pointwise game superiority**, with concrete reversal seeds.
+- **Bayesian posterior over the beacon-specific continuation:** **open research**. Reusing either BookSix or Rebalanced+yield posterior past the modified second round is incorrect. The next potentially large gain is a correctly conditioned, jointly planned fourth/fifth-round response.
+- **No hidden-hand speech needed to communicate a bit:** a publicly attributable card can carry information without out-of-game conversation. Next explore code-rate versus sacrificed-card opportunity cost and earlier numbers beyond 1.
+
+**Seven-day pilot outcome:** New theorem, a legal reproducible variant-specific strategy, 200,000 independent paired simple games, observed failures, and a frozen source-engine challenge. Evaluate by replicated improvements, not by number of commits or successful workflow checks. Focus 4/5/6 primary; 3-player not optimized in this session.
+
