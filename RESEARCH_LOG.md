@@ -2365,3 +2365,49 @@ If they pass, report paired wins, uncertainty and witnesses, then design
 an independent opening-information experiment, especially whether the
 sacrifice signal changes opponent posterior entropy. Prioritize
 four/five/six STANDARD in subsequent work.
+
+
+### Session 51 supplementary result: exact yield-trigger rate and early paired development
+
+**New exact probability theorem.** For six-player STANDARD the opening
+RebalancedSix+yield-ten rule alters seat 0's first action on exactly
+**20,754 out of 142,506 physical five-card hands = 14.5635973222%**.
+[Complete derivation](YIELD_TRIGGER_THEOREM.md): choose one of three 1s,
+and at least one of three 10s among the other four cards:
+3(C(27,4)-C(24,4)) = 20,772. Remove **18** combinations containing
+all three copies of 2 or all three copies of 3 plus a 10, because the
+private monopoly-certificate rule correctly chooses 2 or 3 instead of
+the otherwise assigned target 1. This is a mathematically exact count.
+A separate local, complete 142,506-physical-hand enumeration
+independently found exactly 20,754 qualifying, 18 excluded hands.
+The new [automated skeptical test](test_exact_yield_trigger.py) repeats
+the exhaustive enumeration against the actual repository policy.
+This explains why an opening convention affecting a modest subset
+can have a small but genuine population win-rate effect. It gives
+**no** dealwise victory guarantee and does not transfer to FOUR/FIVE.
+
+**Development evidence, not independent promotion.** Both frozen 90-deal
+development jobs in [run 47325422802]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47325422802)
+PASSED. Pooled on the same 180 deals:
+BookSix BestValueFourthSix 39 wins; nonyield RebalancedSix
+four-responder 46; RebalancedSix+yield SIMPLE 27; yielding
+opening two responders 32, three responders 38, four
+responders **39**. Yield-four versus its own simple policy:
+17 rescues/5 regressions, **+6.667 +/-5.028 percentage points**;
+yield-four versus nonyield RebalancedFour 3 rescues/10 regressions,
+**-3.889 +/-3.896 points**; yielding four versus BookSix champion
+27 rescues/27 regressions, exactly **0.0 +/-8.024 points**.
+These are tiny, selected/development cohorts, not evidence of a
+new empirical champion. They emphasize the possibility that opening
+changes that help simple play may hurt advanced coordination. The
+unexamined 2,000+2,000-deal holdouts were still running when this
+addendum was written; their frozen analysis will control the conclusion.
+
+**Hypotheses ledger addition:** The 18 counterexamples where a private
+monopoly certificate suppresses the first-round sacrifice are a
+rare, exact interaction between resource-exclusivity logic and a
+strategic public signaling sacrifice. Making every eligible
+1+10 hand yield, without respecting certified 2/3 monopolies,
+is *not* the measured intervention and must be tested separately
+before anyone claims it is better.
