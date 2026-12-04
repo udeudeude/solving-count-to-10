@@ -282,3 +282,40 @@ The previously pending two-seat independent holdouts completed: Rebalanced openi
 Generalized three-seat selection and exact fourth-seat public role nomination to RebalancedSix, with the BookSix default preserved. New development: 20/120 four-seat versus 17/120 three-seat and 30/120 established BookSix four-seat champion; no promotion, although fourth versus third has exact conditional expected noninferiority for every physically reachable public history. [Passing checks](https://github.com/udeudeude/solving-count-to-10/actions/runs/47251191755). Independently paired 40,000-deal opening-only omniscient ceilings: Rebalanced 16,386 versus BookSix 16,248, paired +0.345 +/-0.631 pp (inconclusive). Simple opening gains +0.338 +/-0.426 pp (inconclusive). [Oracle checks](https://github.com/udeudeude/solving-count-to-10/actions/runs/47251326045). The new opening's observed full-info ceiling minus simple-policy gap is 27.4275 pp, strikingly near BookSix's 27.4200 pp, but without an equivalence theorem or established confidence interval on gap difference.
 
 **Decision:** Avoid promoting Rebalanced's four-responder policy or burning 12,000 expensive independent held-out hands until development substantially improves versus BestValueFourthSix. The major next conjecture should concern a newly designed opening *that changes which private alternatives can be signaled by public attributable card choices*, not routine rebalancing of fixed rows. Continue a separate five-player opening/posterior track and bounded four-player control. Seven-day pilot should score failed head-to-head hypotheses and new ceilings as useful learning, not count mere commits or green jobs.
+
+
+## Session 45 handoff: optimize decentralized MATCHING, not local collisions
+
+Confirmed exact full-information two-round solvability on entirely fresh
+STANDARD cohorts: FIVE **27,369/30,000 = 91.230%** and SIX
+**29,973/30,000 = 99.910%**. Independently checked by a non-solver
+enumerator and a separate integer feasibility model with constructive
+physical replay. FOUR global oracle handles (8,8,7,7) properly;
+35/35 new samples had three-round certificates, but an adversarial
+FOUR hand (136400038) provably requires at least four rounds. This is
+not a legal champion or a claim of universal solvability.
+[Proof and reproducible scripts](FULL_INFORMATION_ORACLE.md) ·
+[passing independent confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47307526852) ·
+[log](RESEARCH_LOG.md).
+
+Crucial new diagnosis: of 20,000 hands, FIVE two-round losses split
+**995** no adequate first-round chain and **766** adequate first round
+but no compatible second-round matching. SIX losses split **1** / **17**.
+A SIX Hall obstruction example 137600549 has numbers 1..4 all held
+by only THREE seats; SIX temporal-matching failure 137600893 has
+105 adequate first-round assignments yet none permits a winning second
+round. These are checks of omniscient possibility, not permitted
+in-game hidden-card knowledge.
+
+**Prioritize next:** predeal public coding that lets decentralised
+players approximate a matching of the next 4-6 required numbers to
+different seats, preserving future matching in rounds to come.
+Reframe new policies as approximate distributed assignment / bipartite
+matching, not just avoiding target collisions. Make first experimental
+challenge a concrete legal FIVE/SIX initial-round matching protocol,
+with FOUR as a control. Compare against SAME-seed existing simple
+book protocols and frozen champions when computationally feasible;
+keep Bayesian posterior opening-conditioned. Do not keep rerunning
+the now well-determined 99.91% oracle result without a distinct new
+hypothesis. All prior champions unchanged: FOUR PluralityRescue,
+FIVE FifthFive (37.533%), SIX BestValueFourthSix (20.783%).
