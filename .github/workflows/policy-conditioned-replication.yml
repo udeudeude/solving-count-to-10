@@ -1,0 +1,63 @@
+name: Policy-conditioned posterior large independent replication
+on:
+  push:
+    paths:
+      - '.github/workflows/policy-conditioned-replication.yml'
+  workflow_dispatch:
+
+# Predeclared before observing any of the four completely new seed blocks.
+# No adaptation or champion promotion permitted from development-only results.
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_policy_conditioned_posterior test_posterior_focal_likelihood test_private_blocker_shield_standard test_advanced_early_shield_standard test_game
+
+  five_holdout_c:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 5 433500000 5000 --audit 80 --optimize
+
+  five_holdout_d:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 5 434500000 5000 --audit 80 --optimize
+
+  six_holdout_c:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 6 433600000 800 --audit 50
+
+  six_holdout_d:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u policy_conditioned_posterior.py 6 434600000 800 --audit 50
