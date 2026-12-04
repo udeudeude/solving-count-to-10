@@ -1,0 +1,39 @@
+name: Fifth five-player posterior specialist
+on:
+  push:
+    paths:
+      - 'fifth_five.py'
+      - 'test_fifth_five.py'
+      - '.github/workflows/fifth-five-research.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent physical posterior and 4-5-6 one-card tests
+        run: python -m unittest -v test_fifth_five
+  development_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Distinct five-player paired development cohort A
+        run: python -u fifth_five.py 102100000 35
+  development_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Distinct five-player paired development cohort B
+        run: python -u fifth_five.py 102200000 35
