@@ -1,0 +1,35 @@
+name: Minimum joint repair order audit
+on:
+  push:
+    paths:
+      - 'shield_repair_order.py'
+      - '.github/workflows/shield-repair-order.yml'
+  workflow_dispatch:
+jobs:
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u shield_repair_order.py 4 380400000 30000
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u shield_repair_order.py 5 380500000 750
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u shield_repair_order.py 6 380600000 300
