@@ -31,6 +31,9 @@ def yielded_state():
         _, history = play(dealt, YIELD_REBALANCED,trace=True,cards_per_turn=1)
         if len(history) < 3 or history[2][2] > 10:
             continue
+        used = Counter(v for _,moves,_ in history[:3] for _,v in moves)
+        if any(used[v] == 3 for v in range(history[2][2],11)):
+            continue
         remaining = [list(hand) for hand in dealt]
         for _, moves, _ in history[:3]:
             for seat, value in moves:
