@@ -1,0 +1,48 @@
+name: SIX economical high-card beacon codes
+on:
+  push:
+    paths:
+      - '.github/workflows/high-beacon-six.yml'
+      - 'high_beacon_six.py'
+      - 'test_high_beacon_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_high_beacon_six test_beacon_yield_six test_rebalanced_zero_error_channels
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u high_beacon_six.py 206600000 4000 50
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u high_beacon_six.py 211600000 40000 50
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u high_beacon_six.py 212600000 40000 50
