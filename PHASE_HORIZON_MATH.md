@@ -57,3 +57,50 @@ Potential counterintuitive outcome: widening early certificate horizons
 could help by pushing more supposedly premature future cards into the same
 round's advancement chain, even if narrowing them later protects scarce
 copies. We test both directions rather than hardcoding this intuition.
+
+
+## Exact first-round scarcity lemma and a policy-change upper bound
+
+For a uniformly shuffled physical thirty-card deck dealt cyclically among
+`n` seats, fix a number `v` with its three distinct physical copies.
+Let seat hand sizes be `s_1,...,s_n`. The probability that some single seat
+starts with all three copies is exactly
+
+```
+P(all three v copies in one hand)
+    = [sum_i choose(s_i,3)] / choose(30,3).
+```
+
+Each possible triple of physical deck positions has equal probability.
+For each seat, `choose(s_i,3)` of those triples lie entirely inside that
+seat's initially dealt positions; events for different seats are disjoint.
+The probability formula follows by counting.
+
+For the STANDARD variants:
+
+| players | initial hand sizes | exact ratio | probability |
+|---|---|---:|---:|
+| 4 | 8,8,7,7 | 182/4060 | 4.4828% |
+| 5 | 6,6,6,6,6 | 100/4060 | 2.4631% |
+| 6 | 5,5,5,5,5,5 | 60/4060 | 1.4778% |
+
+At round zero the current target is 1 and no copy is publicly discarded.
+The *only* certificates added by increasing horizon 1 to horizon 5 are
+complete private ownership of card numbers 2,3,4,5. If none of these four
+numbers has all three copies in any single player's starting hand, the
+two policies' round-one choices are IDENTICAL for all players because their
+target-owner priority and full fallback ordering are identical.
+
+Thus the union bound proves that the fraction of deals on which a
+first-round decision **could** differ is at most four times the above
+single-number probability:
+
+- FOUR: 17.9310%;
+- FIVE: 9.8522%;
+- SIX: 5.9113%.
+
+These are intentionally loose bounds, since even some deals with a monopoly
+would select the same card anyway. They do not apply unchanged after the
+first round: published removals allow much more common private certificates.
+They also do not assert any bound on the total effect of later-round
+horizon changes.

@@ -100,9 +100,11 @@ def report(n, stage, start, scores, reference):
           "control_wins", sum(control), flush=True)
     for name, values in scores.items():
         resc, regress, gain, half = paired(values, control)
-        first_regression = next(
+        # Combined cohorts do not have a contiguous seed range. Avoid
+        # inventing meaningless "seed -1 + index" regression witnesses.
+        first_regression = (next(
             (start + i for i, (a, b) in enumerate(zip(values, control))
-             if b and not a), None)
+             if b and not a), None) if start >= 0 else None)
         print("  ", name, "wins", sum(values), "rescue", resc,
               "regress", regress, "paired_gain_pp", round(100 * gain, 5),
               "paired_95_half_pp", round(100 * half, 5),
