@@ -120,3 +120,49 @@ all 32 subsets of five bits. The nominal simultaneous subset-code
 capacity is bounded above by `log2(26) = 4.70044` bits, and actual
 private gates reduce the attainable information further. This
 does not invalidate zero-error decoding of any transmitted codeword.
+
+## Independent results: all four codewords tested (completed)
+
+[GitHub Actions 47353955335](https://github.com/udeudeude/solving-count-to-10/actions/runs/47353955335)
+passed exhaustive skeptical checks and both previously untouched 40,000-deal
+canonical one-card paired holdouts. No modified Bayesian continuation was
+used. The new s=10 code **exactly reproduces** the independently confirmed
+BeaconYieldSix on fresh full-game traces.
+
+| Beacon value | Holdout A wins | Holdout B wins | Total / 80,000 | Paired difference vs 10 (95% half-width) |
+| --- | ---: | ---: | ---: | ---: |
+| 7 | 5,347 | 5,446 | **10,793 (13.4913%)** | **-0.5775 +/-0.1547 pp** |
+| 8 | 5,461 | 5,621 | **11,082 (13.8525%)** | **-0.2163 +/-0.1514 pp** |
+| 9 | 5,496 | 5,690 | **11,186 (13.9825%)** | **-0.0863 +/-0.1536 pp** |
+| 10 (unchanged BeaconYieldSix) | 5,566 | 5,689 | **11,255 (14.0688%)** | reference |
+
+Paired rescues/regressions relative to 10:
+s=7 **1,764/2,226**; s=8 **1,822/1,995**;
+s=9 **1,930/1,999**. For s=7 and 8, both cohorts independently
+favored 10; the pooled losses remain significant even under a
+simple three-comparison Bonferroni correction. For s=9, the confidence
+interval includes zero. These results establish **that choosing a
+numerically earlier but still immediately useless signal imposes a
+measurable future-resource cost**. The four signal opportunities are
+identical by the exact theorem, but the success probabilities are not.
+
+This does **not** establish a universal ordering of all codewords or a
+best possible signal protocol. Nor should the 14.0688% from these
+particular 80,000 new deals replace the original separately frozen
+BeaconYieldSix historical benchmark of 14.1825%. The original
+advanced six-player champion is unaffected.
+
+The 4,000-deal development screen already leaned similarly but was
+insufficient: 7/8/9/10 won 512/545/538/552, respectively.
+Fresh rescue/regression seeds include s=7 211600040/211600005,
+s=8 211600040/211600005, s=9 211600040/211600002.
+In holdout B s=7 had 212600020/212600095 and s=9
+212600018/212600095. These are useful future failure replays.
+
+**Hypothesis ledger outcome:** "Earlier high-card codewords might be cheaper
+because they preserve 10": **rejected for 7 and 8 in this exact
+opening**; unresolved for 9. A more promising direction is conditional
+signaling only when the reserved card's marginal future matching
+value is low. But any such changed book must be conditioned correctly
+when deriving a Bayesian posterior. All four-, five-, six-player
+STANDARD rules remain unchanged, including one card per active seat.
