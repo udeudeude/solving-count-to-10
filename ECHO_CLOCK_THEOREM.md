@@ -111,3 +111,46 @@ holdouts, with uncertainty assessed, against the correct variant
 champion. For FIVE/SIX these simple-clock experiments are *not* yet
 comparisons to FifthFive or BestValueFourthSix. No optimization
 may use the frozen holdout ranges.
+
+
+## Canonical source-engine holdout results (completed)
+
+All four jobs in [the frozen study](https://github.com/udeudeude/solving-count-to-10/actions/runs/47397426625)
+**passed**. The skeptical job completed 25 tests; each independent
+12,000-deal count-specific job verified original engine legality,
+attributed play and physical replay on sampled games. The best echoed
+arms in the predeclared family were:
+
+| Players | Unmodified reference | Best echoed candidate | Paired gain in percentage points, 95% half-width |
+|---|---:|---:|---:|
+| 4 | 8046 / 12000 | 7258 / 12000, echo03 all-values ranked | -6.567 +/-0.869 |
+| 5 | 3447 / 12000 | 2986 / 12000, echo03 target-only ranked | -3.842 +/-0.647 |
+| 6 | 1150 / 12000 | 1116 / 12000, echo03 target-only obsolete-only | -0.283 +/-0.289 |
+
+The six-player narrow negative is **inconclusive**, and selecting the
+least unsuccessful candidate after observing these outcomes introduces
+selection bias. The results therefore neither establish optimality
+of the incumbent nor license cherry-picking an echo arm.
+
+The public-scarcity stampede is substantially more destructive:
+threshold-one overrides at or after round 2 yield **2455, 1081 and
+449 wins** for FOUR, FIVE and SIX respectively, versus the unmodified
+controls above. Paired changes: **-46.592 +/-0.925,
+-19.717 +/-0.746 and -5.842 +/-0.434 percentage points**.
+This replicates the anticipated coordination failure on independent
+physical deals, rather than merely illustrating a theoretical risk.
+
+Within the echoed family, ranked negative certificates actually
+improve some flawed schedules: for target-only echo02, FOUR wins
+increase from **5144** to **5901**, FIVE from **2594** to
+**2676**, but SIX decreases from **1065** to **1062**.
+This is the key distinction between **information value conditional
+on an ownership convention** and **whole-game success relative to a
+good existing convention**. Direct paired ablation confidence
+intervals are added in
+[commit d06ac817](https://github.com/udeudeude/solving-count-to-10/commit/d06ac817d878f4e53b9dd7e28536b0b27d739a29).
+
+The promising follow-up is not a faster repeating clock or
+unilateral target election. It is a uniquely assigned, publicly
+decodable claimant, perhaps chosen from physical-copy-weighted
+posterior probabilities conditional on the actual observed opening.
