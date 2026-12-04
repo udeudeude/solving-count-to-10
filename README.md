@@ -1,3 +1,32 @@
+## Session 56: THREE opening beacons for SIX, more noise but more wins? (2026-12-04)
+
+A new legal prearranged SIX STANDARD opening uses **10, then 9, then 8**
+as deliberate publicly attributable signals that seat 0 retains a 1.
+The 10 symbol remains absolutely trustworthy. Exact combinatorics gives
+**43,416 true and 126 false** initial signals among 142,506 possible
+five-card hands; true signaling opportunity increases **25.266%** over
+the previous two-symbol code. [Proof](TERNARY_BEACON_THEOREM.md) and
+[implementation](ternary_beacon_six.py).
+
+An independent local engine reproduced the preceding cohort exactly,
+then tested two additional 50,000-deal paired cohorts. New 10,9,8
+earned **14,480/100,000 (14.480%)** compared with the previous
+10-or-9 **14,379 (14.379%)**, **+0.101 +/-0.0703 percentage points**
+(694 rescues, 593 regressions). Both cohort estimates were positive.
+An alternative ordering 10,8,9 earned 14,458, and has not been
+independently separated from 10,9,8.
+
+**Independent skeptical verification PASSED 29 tests**, including all
+142,506 physical opening hands and physical FOUR/FIVE/SIX legal one-card
+replay, on [new GitHub Actions run 47374840793](https://github.com/udeudeude/solving-count-to-10/actions/runs/47374840793).
+The same run's **two newly frozen 50,000-deal source-engine holdouts**
+were still executing at handoff; until their outcome is inspected
+there is no independently confirmed simple-strategy promotion.
+[Tests](test_ternary_beacon_six.py) · [workflow](.github/workflows/ternary-beacon-six.yml) ·
+[research log](RESEARCH_LOG.md). The four-, five- and six-player
+*computational* champions remain PluralityRescue, FifthFive (37.533%)
+and BestValueFourthSix (20.783%), respectively.
+
 ## Session 55: expanding a perfect beacon into a nearly perfect alphabet (2026-12-04)
 
 **A confirmed new SIMPLE six-player strategy.** Seat 0 now opens with 10, if available as a deliberate certificate of retaining exactly one 1, or otherwise 8 (or 9) when it would have played that 1. Because the card distribution permits a handful of unavoidable ambiguous fallback hands, the second signal is not literally perfect. An exact enumeration of all 142,506 physical opening hands finds **34,659 true signal hands, 6 false-secondary hands**. A public 10 is still strictly perfect. Signal coverage improves **67%** over the previous single-card beacon, while the observed false fraction is only **0.0173%** of symbol occurrences. [Combinatorial proof and independent audit](ALPHABET_BEACON_THEOREM.md).
