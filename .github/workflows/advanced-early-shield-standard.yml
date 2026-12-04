@@ -1,0 +1,73 @@
+name: Advanced early shield FIVE SIX
+on:
+  push:
+    paths:
+      - 'advanced_early_shield_standard.py'
+      - 'test_advanced_early_shield_standard.py'
+      - 'EARLY_ADVANCED_SHIELD_THEOREM.md'
+      - '.github/workflows/advanced-early-shield-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_advanced_early_shield_standard test_game test_last_copy_shield_standard
+  five_development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 5 391500000 600 --audit 25
+  six_development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 6 391600000 250 --audit 20
+  five_holdout_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 5 392500000 2500 --audit 75
+  five_holdout_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 5 393500000 2500 --audit 75
+  six_holdout_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 6 392600000 850 --audit 45
+  six_holdout_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 6 393600000 850 --audit 45
