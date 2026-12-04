@@ -1,0 +1,30 @@
+name: Phase-dependent certificate horizon, 4 5 6 STANDARD
+on:
+  push:
+    paths:
+      - '.github/workflows/phase-horizon-standard.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent one-card replay, exact baseline parity, unequal hands
+        run: python -m unittest -v test_phase_horizon_standard
+
+  paired-cross-count:
+    needs: skeptical-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Train on 1200 and verify on two frozen 10000-deal cohorts per count
+        run: python -u phase_horizon_standard.py
