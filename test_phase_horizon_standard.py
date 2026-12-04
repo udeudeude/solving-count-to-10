@@ -61,6 +61,32 @@ class HorizonScheduleTests(unittest.TestCase):
                 win, hist = play(hands, p, trace=True, cards_per_turn=1)
                 self.assertEqual(independent_replay(hands, hist) > 10, win)
 
+    def test_public_absence_certificate_stays_sound_after_schedule_switch(self):
+        # Skeptical outsider uses actual private hands ONLY to verify soundness.
+        # No policy receives those hands. A non-target owner play always
+        # certifies absence of the target irrespective of horizon.
+        for n in (4, 5, 6):
+            inference = PublicInference(n, "cycle", "owner_certificate", 3)
+            for candidate in (HorizonSchedule(n, 1, 5, 2),
+                              HorizonSchedule(n, 5, 1, 3)):
+                for seed in (104000061, 104000073, 104000089):
+                    hands = deal(n, Random(seed))
+                    _, hist = play(hands, candidate, trace=True,
+                                   cards_per_turn=1)
+                    remaining = [list(h) for h in hands]
+                    for k, (_before, actions, _after) in enumerate(hist):
+                        absent, counts = inference.observed_absences(hist[:k])
+                        for p in range(n):
+                            self.assertFalse(absent[p] & set(remaining[p]),
+                                             (n, candidate, seed, k, p))
+                            self.assertEqual(len(remaining[p]),
+                                             len(hands[p]) - counts[p])
+                        for p, v in actions:
+                            remaining[p].remove(v)
+                    absent, counts = inference.observed_absences(hist)
+                    for p in range(n):
+                        self.assertFalse(absent[p] & set(remaining[p]))
+
     def test_paired_samples_reproducible(self):
         for n in (4, 5, 6):
             policies = {"base": human_base(n),
