@@ -1708,3 +1708,45 @@ FOUR PluralityRescue, FIVE FifthFive (37.533% independently confirmed),
 and SIX BestValueFourthSix (20.783%) with no promotion. No three-player
 optimization this session. The seven-day pilot still needs judged progress
 in actual successes, not hourly procedural compliance.
+
+
+### Session 43b: failure of maximal anti-collision target reservation (2026-12-04)
+
+**Unexpected negative experiment:** The six-player relay has exactly one
+*privileged* target claimant, yet nonclaimants can still play the target
+when ordinary unowned-future fallback picks that lowest number. We tested
+the seemingly safer rule **"every nonclaimant places the uncertified target
+at the end of its fallback list"**, leaving the owner's target-first rule
+and genuine triple-copy monopoly certificates intact. This is the
+[nonowner-target-last experiment](target_last_claimant.py) with
+[independent legal-play checks](test_target_last_claimant.py).
+
+Exploratory 5,000 paired deals: FIVE target-last 1,423 versus its simple
+cyclic baseline 1,505 (-1.640 +/-1.333 percentage points); SIX target-last
+534 versus BookSix 703 (**-3.380 +/-1.110 points**).
+
+The next disjoint 20,000 paired deals per count strengthened the result.
+FIVE seed 121500000: base 6,241, strict fixed 5,803,
+strict one-step 5,803, strict two-step 4,882.
+Strict fixed rescues/regressions 2,082/2,520,
+**-2.190 +/-0.664 points**.
+SIX seed 121600000: base 2,603, strict fixed 2,203,
+strict one-step 2,137, strict two-step 2,092.
+Strict fixed rescues/regressions 1,450/1,850,
+**-2.000 +/-0.562 points**.
+These were initially calculated in a local physical simulator of the exact
+public opening; a GitHub Actions run against the repository engine and
+independent replay is attached in
+[workflow](.github/workflows/target-last-claimant.yml). Do not claim
+repository verification until it passes.
+
+**Counterintuitive H43b ledger:** Forcing nonclaimants to avoid the target
+should prevent costly collisions. **Falsified.** The rule can destroy
+valuable opportunistic completions when the designated claimant lacks
+the target, and mere collision avoidance does not optimize the probability
+of finishing all ten numbers. The policy never consults real opponents'
+hidden hands; the test's physical-card replay is outside strategy execution.
+Future better designs should infer the value of a competing target play
+rather than suppress all such plays. This includes probabilistic
+public-signal decoding or a differentiated final-round coordination plan.
+No champion promotion and no three-player optimization.

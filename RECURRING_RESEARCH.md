@@ -1,3 +1,21 @@
+## Session 43b handoff: do not overcorrect by suppressing target fallback (2026-12-04)
+
+A new [nonclaimant-target-last](target_last_claimant.py) rule prioritizes
+alternative future numbers for all *nonnominated* seats, explicitly trying
+to avoid accidental collisions with the sole appointed target claimant.
+Yet in new disjoint 20,000-deal STANDARD cohorts it lost **2.190 +/-0.664
+points in FIVE** and **2.000 +/-0.562 in SIX** against their unchanged
+simple openings; strict relay versions were no better. Collisions are
+not a sufficient local optimization objective: nonowner target plays
+sometimes provide the only way to advance. The [workflow]
+(.github/workflows/target-last-claimant.yml) checks real engine parity.
+
+**Next promising uncertainty:** Infer which nonowner target attempts are
+worth taking from truthful public evidence or from a numerical posterior,
+rather than requiring zero such attempts. The original one-step relay
+has a new exact equivalence proof in FIVE, and flat SIX holdouts. Preserve
+all three established champions. No three-player optimization this session.
+
 ## Session 43 handoff: one target claimant is not enough (2026-12-04)
 
 A new [single-owner claimant relay](claimant_relay_standard.py) replaces,

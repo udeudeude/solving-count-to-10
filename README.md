@@ -1,3 +1,17 @@
+## Session 43b: Anti-collision target reservation fails (2026-12-04)
+
+The public single-owner relay study exposed an uncontrolled second avenue
+of target collisions: nonclaimants may play an unowned target through their
+ordinary fallback. [TargetLastClaimant](target_last_claimant.py) deliberately
+moves only that uncertified target to the end of every nonclaimant's
+fallback, retaining monopolies and compulsory plays. On two new disjoint
+20,000-deal STANDARD cohorts it **lost 2.190 +/-0.664 percentage points
+in FIVE** and **2.000 +/-0.562 in SIX** against their unchanged simple
+openings. An intuitive collision-minimization rule can harm whole-game
+success. The [independent test workflow](.github/workflows/target-last-claimant.yml)
+and [complete handoff](RESEARCH_LOG.md) preserve paired rescues and losses.
+No champion change.
+
 ## Session 43: claimant replacement is not enough (2026-12-04)
 
 [New public relay protocol](claimant_relay_standard.py) nominates exactly one

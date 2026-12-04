@@ -28,6 +28,7 @@ class ClaimantRelay:
     players: int
     mode: str = "baton_absent"
     hop: int = 1
+    nonowner_target_last: bool = False
 
     def __post_init__(self):
         if self.players not in (5, 6):
@@ -97,11 +98,19 @@ class ClaimantRelay:
         def owner(v):
             return nominee if v == target else self.starting(v, r)
 
+        unowned_future = [v for v in values if v >= target
+                          and owner(v) != player]
+        if self.nonowner_target_last:
+            # A nonnominee's ordinary fallback should not play the target
+            # while another unowned future card is available. It must still
+            # play SOMETHING, and a privately certified target still wins.
+            unowned_future = ([v for v in unowned_future if v != target]
+                              + [v for v in unowned_future if v == target])
         groups = (
             [v for v in values if v >= target and owner(v) == player],
             [v for v in values if v < target and owner(v) == player],
             [v for v in values if v < target and owner(v) != player],
-            [v for v in values if v >= target and owner(v) != player],
+            unowned_future,
         )
         return next(v for group in groups for v in group)
 

@@ -1,0 +1,40 @@
+name: Nonclaimant target-last stress test
+on:
+  push:
+    paths:
+      - '.github/workflows/target-last-claimant.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_target_last_claimant test_claimant_relay_standard
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -u target_last_claimant.py 5 120500000 5000
+          python -u target_last_claimant.py 6 120600000 5000
+  replication:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -u target_last_claimant.py 5 121500000 20000
+          python -u target_last_claimant.py 6 121600000 20000
