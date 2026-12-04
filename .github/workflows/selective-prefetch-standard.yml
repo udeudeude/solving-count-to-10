@@ -1,0 +1,48 @@
+name: Selective successor prefetch STANDARD discovery
+on:
+  push:
+    paths:
+      - 'selective_prefetch_standard.py'
+      - 'test_selective_prefetch_standard.py'
+      - '.github/workflows/selective-prefetch-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_selective_prefetch_standard test_prefetch_aware_standard test_rank_absence_standard
+  four_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u selective_prefetch_standard.py 4 360400000 30000 --audit 150
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u selective_prefetch_standard.py 5 360500000 30000 --audit 80
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u selective_prefetch_standard.py 6 360600000 30000 --audit 80
