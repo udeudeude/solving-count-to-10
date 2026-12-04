@@ -1,0 +1,22 @@
+name: Six-player opening-aware expected-value and information audit
+on:
+  push:
+    paths:
+      - 'opening_cross_expected.py'
+      - '.github/workflows/opening-cross-expectation.yml'
+  workflow_dispatch:
+jobs:
+  replicate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [101500000, 101600000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired exact value, separate opening priors and conditional support
+        run: python -u opening_cross_expected.py ${{ matrix.start }} 2000
