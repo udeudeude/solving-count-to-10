@@ -2503,3 +2503,88 @@ Both holdouts reject 7 and 8 at the ordinary 95% level, and pooled comparisons f
 **Unorthodox ledger:** (a) A "wasted" earlier high card might be better because it preserves a precious 10: **falsified for 7 and 8 on frozen whole-game holdouts**, unresolved for 9; (b) Perfect public information need not increase victory probability: confirmed in a new controlled experiment; (c) coding at one seat faces a hard two-symbol obstruction from the 3-copy/5-card arithmetic: proved; (d) independent publicly attributable beacon channels can share a physical-card bottleneck: proved. Future hypothesis: make signals **conditional on public future-match scarcity** instead of selecting a universally fixed sacrifice; avoid changing an opening without recomputing Bayesian posterior.
 
 **Seven-day pilot evaluation by outcomes, not compliance:** This session closed an outstanding advanced Bayesian holdout with an honest null cross-opening result; proved a new four-codeword exact protocol family and two signaling capacity limits; tested all four versions on 80,000 independently predeclared physical deals; and found replicated statistically harmful variants. Full repository tests triggered and were still in progress at handoff; dedicated skeptical plus all experiment jobs PASSED. The next task is to pursue lower-cost, future-aware signaling without using actual opponent hands. Primary focus remains 4/5/6 STANDARD, not three-player.
+
+
+### Session 54 mechanistic replication and causal correction (completed)
+
+The original 80,000-deal four-codeword comparison showed a reproducible
+difference among *whole protocols*, but its equal 20,754/142,506
+marginal signal eligibility did NOT mean that the same hands activated
+both candidates. We identified this confound before interpreting it
+as the cost of sacrificing an earlier card. [Proof and correction]
+(HIGH_BEACON_THEOREM.md). The new independently frozen [matched-gate
+mechanism workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47354547490)
+**PASSED** skeptical tests, 4,000 development and two untouched
+40,000-deal cohorts (214600000 and 215600000). Experiment uses
+seat-0 private hand only for *offline* stratum labels; policy never
+uses opponents' hidden cards, and matched physical hands get
+independent canonical one-card replay.
+
+**Exact theorem:** Both candidate high-card signals activate on
+precisely **6,849 of 142,506 physical initial hands**, for each
+s in {7,8,9}: one 1, at least one s and one 10; no private 2/3
+certificate can override because too few cards remain.
+The four hand classes have exact sizes both **6,849**, s-only
+**13,905**, ten-only **13,905**, neither **107,847**. The sampled
+80,000-deal class sizes are appropriately close to these predictions.
+
+**Matched-hand result:** On hands where both s and 10 trigger,
+the first-round target progression AND all five other players'
+first-round choices are strictly identical; only seat 0 discards
+a different unreachable high card, leaving a different private hand
+and publicly attributed history. Across independent 40,000+40,000
+source-engine holdouts:
+
+| s vs 10 | Both-trigger n | s wins | 10 wins | s rescues/regressions | Paired difference, 95% half |
+|---|---:|---:|---:|---:|---:|
+| 7 | 3,862 | 525 | 703 | 320/498 | **-4.609 +/-1.444 pp** |
+| 8 | 3,843 | 487 | 575 | 247/335 | **-2.290 +/-1.228 pp** |
+| 9 | 3,860 | 542 | 537 | 271/266 | +0.130 +/-1.177 pp |
+
+The two independently tested cohorts agreed in direction for 7
+(-3.672 and -5.576 points) and 8 (-3.723 and -0.878 points);
+the 9 signs disagreed (+0.935/-0.672). These conditional observations
+confirm a **downstream adverse consequence** of sending 7 or 8
+rather than 10, despite identical immediate counting. They do NOT
+separate depletion of earlier cards from changes to future public
+histories and certificates; do not call the conditional effect purely
+an inventory price without that additional factorization.
+
+**All four stratum decomposition, pooled across 80,000 deals:**
+- s=7: s-only 7,866 deals, **-0.687 pp**; 10-only 7,752,
+  **-4.270 pp**; both 3,862 **-4.609 pp**; neither 60,520
+  **+0.0116 pp** (rare ordinary fallback substitution).
+- s=8: s-only 7,709 **+3.100 pp**; 10-only 7,771
+  **-4.594 pp**; both 3,843 **-2.290 pp**; neither
+  60,677 **+0.0016 pp**.
+- s=9: s-only 7,728 **+3.791 pp**; 10-only 7,754
+  **-5.030 pp**; both 3,860 **+0.130 pp**; neither
+  60,658 **0.000 pp**.
+
+This resolves the equal-rate paradox: 8 and 9 can help when they
+are uniquely available for signaling, yet the opportunity of
+signaling via 10 on other hands is more valuable. For 7, a negative
+effect is already apparent even in s-only deals.
+
+**Independent whole-sample replication:** new signal7
+**10,855/80,000** vs 10 **11,411/80,000**
+(-0.695 +/-0.154 pp); signal8 **11,206** (-0.256 +/-0.151 pp);
+signal9 **11,319** (-0.115 +/-0.153 pp). Thus the original
+negative outcome is replicated, with consistent uncertainty.
+Important: the 11,411 here is a fresh cohort reference, not
+a correction of the prior 11,255/80,000.
+
+**Unorthodox hypothesis ledger update:** The alternative high-card
+selection is **not simply a switch in which number is saved**,
+because it also affects which hands signal. Matched-hand
+experimentation demonstrates how to isolate competing explanations
+in a decentralized public-protocol game. s=7 and s=8 are rejected
+as global defaults; s=9 is not established to differ. A
+hand-conditional choice between 9 and 10 is a plausible next
+hypothesis, but *two unconditional zero-error signal symbols at
+one seat are combinatorially impossible*, so it must be designed
+with a new decodable public convention or additional prearranged
+context, not by naively making both (0,9) and (0,10) assert ownership.
+All four-, five-, six-player champions unchanged. This study
+validates the last session's negative claim mechanistically rather
+than overreading a whole-protocol difference.
