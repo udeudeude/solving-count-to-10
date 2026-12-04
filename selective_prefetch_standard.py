@@ -22,13 +22,16 @@ from prefetch_aware_standard import candidate, paired
 
 
 GATES = {
-    "all": frozenset((0, 1, 2)),
-    "none": frozenset(),
-    "only0": frozenset((0,)),
-    "only1": frozenset((1,)),
-    "only2": frozenset((2,)),
-    "atleast1": frozenset((1, 2)),
-    "not1": frozenset((0, 2)),
+    # Three publicly spent target copies mean a doomed game. Keep the
+    # original action there in EVERY arm: it cannot affect victory and must
+    # not masquerade as an intervention in transcript-change counts.
+    "all": frozenset((0, 1, 2, 3)),
+    "none": frozenset((3,)),
+    "only0": frozenset((0, 3)),
+    "only1": frozenset((1, 3)),
+    "only2": frozenset((2, 3)),
+    "atleast1": frozenset((1, 2, 3)),
+    "not1": frozenset((0, 2, 3)),
 }
 
 
