@@ -112,12 +112,36 @@ of universal optimality.
 The opening's higher false-symbol fraction (0.289% versus 0.0173%
 for two symbols) did not erase the gains in these cohorts.
 A further *previously unused by local development* pair of source-engine
-50,000-deal holdouts, seed ranges 233600000 and 234600000, is frozen
-in [GitHub Actions](.github/workflows/ternary-beacon-six.yml);
-**do not call this an independent confirmed champion until those
-jobs finish successfully**. Tests additionally verify complete
-one-card physical play for FOUR, FIVE and SIX and 126 legal exception
-continuations.
+50,000-deal holdouts, seed ranges 233600000 and 234600000, was frozen
+in [GitHub Actions run 47374840793](https://github.com/udeudeude/solving-count-to-10/actions/runs/47374840793).
+**All three workflow jobs PASSED**, including 29 skeptical tests and
+the two independent 50,000-deal source-engine experiments. Tests verify
+complete one-card physical play for FOUR, FIVE and SIX and 126 legal
+exception continuations.
+
+| SIX STANDARD strategy | Holdout A wins | Holdout B wins | Pooled /100,000 |
+| --- | ---: | ---: | ---: |
+| 10 only | 7,046 | 7,092 | 14,138 |
+| 10 then 8 | 7,156 | 7,188 | 14,344 |
+| 10 then 9 | 7,284 | 7,258 | 14,542 |
+| **10,9,8 triple** | **7,355** | **7,314** | **14,669** |
+| 10,8,9 triple | 7,327 | 7,303 | 14,630 |
+
+**New triple versus prior best simple 10-or-9:** Cohort A
++0.142 +/-0.100 percentage points (362 rescues /291 regressions);
+cohort B +0.112 +/-0.101 (361/305). Pooled +**0.127 +/-0.0712**
+percentage points, **723 rescues and 596 regressions**. The
+independent confirmation and initial local two-cohort comparisons all
+favor 10,9,8, although no result proves dominance on every deal.
+Direct holdout rescue witnesses: 233600111 and 234600132.
+Regression witnesses: 233600197 and 234600101.
+The other triple priority also beat the previous two-symbol reference,
+but its head-to-head ordering against 10,9,8 is unresolved.
+
+**Champion status:** Promote 10,9,8 as the strongest independently
+confirmed **SIMPLE six-player beacon-family protocol**; the separate
+advanced SIX computational champion BestValueFourthSix (20.783%)
+remains unchanged.
 
 Examples from the two local new cohorts:
 - Triple rescue versus 10-or-9: 231600011, 232600049.
