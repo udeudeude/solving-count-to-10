@@ -1887,3 +1887,83 @@ constructive certificates were independently verified. Extremely rare
 SIX two-round losses are overwhelmingly **temporal bipartite-matching
 obstructions**, not simple absence of first-round progress. Full suite
 separately queued/running at latest check. No legal champion change.
+
+
+## 2026-12-04: Session 46, private Monte Carlo first-round best response
+
+**Research objective.** The previous full-information oracle demonstrated
+that approximately 99.91% of sampled SIX deals and 91.23% of FIVE deals
+can finish in two rounds given illegal global knowledge. A direct
+consequence is to investigate legal *individual inference*: can a
+preannounced seat choose its first card by averaging full-game outcomes over
+possible other hands, without observing actual other players' private cards?
+This deliberately attacks matching rather than local collision counts.
+
+**Implementation.** `opening_private_rollout.py` wraps the unchanged
+FOUR PluralityRescue, FIVE five_champion, and SIX BookSix. Only one
+preannounced seat may change its first reveal. For each of its own initial
+private multisets, the model samples physically possible other hands by
+shuffling the residual 30-card deck. It evaluates all held first cards on
+the SAME hypothetical worlds, keeps the baseline decision if its sampled
+paired result is not beaten by a discordance-based margin, and otherwise
+replaces only that single card. The random seed is derived solely from
+public settings and the player's own hand, never from actual dealing
+randomness or real opposing hands. Later moves remain attributable and
+unmodified. Unequal FOUR hand sizes are handled exactly.
+
+**Proof versus estimate.** The ideal conditional best response is
+mathematically noninferior in expectation to its fixed baseline when all
+other moves use the fixed baseline and the exact conditional physical
+distribution. The implemented 96-sample action choice does NOT enjoy
+that theorem: it is a noisy optimizer and suffers winner's-curse selection.
+Do not infer superiority from conditional simulated wins alone.
+[Explicit theorem and limits](OPENING_ROLLOUT_THEOREM.md).
+
+**Initial development observations, not a held-out result.** A separate
+self-contained Python implementation of the same opening idea and baseline
+rules reproduced the published four-player 64/100 plurality smoke result
+at seeds 53000000..53000099. For SIX, on seeds
+143600000..143601199 (1,200 paired STANDARD games, 100 private hypothetical
+samples per distinct private hand), the unchanged BookSix won **134** and the
+opening responder won **142**: **33 rescues, 25 regressions**, +0.667
+percentage points and approximate paired 95% half-width **1.24
+points**. This is inconclusive. A FIVE exploration over a 700-deal
+prefix was essentially flat and its larger requested run did not finish
+locally, so it is not used for strategy selection. A FOUR 100-deal pilot
+was also too small to interpret. No new champion.
+
+**Precommitted independent cohorts.** The new GitHub Actions
+`private-opening-rollout.yml` uses the repository's original `game.play`
+and `deal` plus independent history replay. It runs two disjoint frozen
+cohorts for each: FOUR 147400000/148400000, 300 each; FIVE
+147500000/148500000, 2,000 each; SIX 147600000/148600000,
+3,000 each. Each uses 96 hypothetical samples and penalty 1.0. These
+seeds and parameters were selected before seeing any result. The skeptical
+job checks physical-copy counts, 8/8/7/7 unequal FOUR hands, one-card
+play, deterministic private-only sampling, forced-action legality,
+and independent counting replay. Do not adapt to these seeds after
+release.
+
+**Interpretation / next:** These contrasts are against **simple**
+unchanged openings, NOT full computational champions FifthFive and
+BestValueFourthSix. Changed opening histories cannot be fed to the
+previously derived endgame posteriors. Read and interpret independent
+results with paired uncertainty and concrete regression seeds; if the
+effect survives, design an opening-aware coordinated posterior. If
+null, reject this attempted finite-sample first-round matching repair
+rather than silently increasing samples until a training win appears.
+
+### Unorthodox hypotheses ledger, H46
+- **A legal player can approximate an omniscient assignment benefit using
+  imaginary opponents rather than actual ones.** This is legal and has an
+  exact conditional optimal-response theorem in the infinite-sample limit.
+  Finite algorithm: independently frozen study pending; positive SIX
+  development direction is inconclusive.
+- **Opening actions should optimize full-game win probability, even when
+  they reduce immediate progress.** Tested structurally in Monte Carlo
+  objective, causal mechanism not established.
+- **Early public actions function as an implicit distributed matching
+  protocol.** Working hypothesis, not established by the omniscient oracle.
+- **The seven-day pilot should be judged by real independent strategy gains,
+  successful falsification, mathematical results, and research efficiency,
+  not by the number of tests or cron invocations.** Still under evaluation.

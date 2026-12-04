@@ -1,3 +1,40 @@
+## Session 46 handoff: opening counterfactuals rather than oracle peeking (2026-12-04)
+
+New `opening_private_rollout.py` implements a genuinely decentralized
+one-seat first-round intervention: given its private opening hand, it
+generates independent physically uniform hypothetical opposing hands
+with a private-hand-derived random seed, simulates all legal candidate
+first cards against fixed original partners and continuation, and picks
+an action only with an observed Monte Carlo discordance margin. Its ideal
+infinite-sample conditional optimizer has a simple noninferiority theorem;
+the finite version has no such guarantee. Unlike last session's
+full-information oracle, **this is a legal decision policy**.
+
+Only initial self-contained, non-heldout evidence exists until the new
+repository-engine workflow completes: SIX 142 versus 134 wins in 1,200
+paired development deals, 33 rescues and 25 regressions, +0.667 +/-1.24
+percentage points. Treat this as inconclusive and do not promote.
+Independent protected seed pairs and replay gates for all FOUR/FIVE/SIX
+are in `.github/workflows/private-opening-rollout.yml`. Check these
+jobs before further changes, especially whether the counterfactual
+simulation correctly matches each count's original opening.
+
+H46 wild idea: the assignment bottleneck can be partially solved by an
+opening seat that *imagines* possible team configurations, without anyone
+telling it their cards. A positive initial SIX direction is not yet a
+discovery. If it fails, use the exact H45 oracle to analyze whether the
+chosen cards improve remaining matchability or merely overfit finite
+rollouts. The rollout is not compatible with old-opening-conditioned
+Bayesian endgames without a new posterior.
+
+Priorities: FOUR PluralityRescue, FIVE FifthFive (37.533%), SIX
+BestValueFourthSix (20.783%) remain champions; continue 4/5/6
+standard focus, reserve separate seeds for training versus untouched
+tests, track failures, zero effort on three-player optimization here.
+Seven-day pilot: the new *research outcome* is a falsifiable legal
+counterfactual strategy with independent tests; the method is not vindicated
+by compliance with an hourly schedule.
+
 ## Session 44 handoff: optimize against the unseen target-attempt count (2026-12-04)
 
 The [exact one-round lemma](FRONTIER_HANDOFF_LEMMA.md) states that a

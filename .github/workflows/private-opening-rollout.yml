@@ -1,0 +1,52 @@
+name: Private opening rollout, exact engine and untouched cohorts
+on:
+  push:
+    paths:
+      - '.github/workflows/private-opening-rollout.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_opening_private_rollout test_game
+  four:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -u opening_private_rollout.py 4 147400000 300 --samples 96
+          python -u opening_private_rollout.py 4 148400000 300 --samples 96
+  five:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -u opening_private_rollout.py 5 147500000 2000 --samples 96
+          python -u opening_private_rollout.py 5 148500000 2000 --samples 96
+  six:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -u opening_private_rollout.py 6 147600000 3000 --samples 96
+          python -u opening_private_rollout.py 6 148600000 3000 --samples 96

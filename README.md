@@ -1,3 +1,20 @@
+## Session 46: a private first-round counterfactual matching specialist (2026-12-04)
+
+A new [legal, prearranged one-seat Monte Carlo opening responder](opening_private_rollout.py)
+directly targets the information gap exposed by the two-round omniscient
+oracle. It samples *hypothetical* opponent hands conditioned only on its own
+private cards and scores full-game results under the unchanged team policy,
+rather than inspecting actual hidden cards or optimizing short-term progress.
+[Exact conditional best-response theorem and its finite-sample limitations]
+(OPENING_ROLLOUT_THEOREM.md); [independent one-card and hidden-hand tests]
+(test_opening_private_rollout.py). The initial **self-contained development**
+study in SIX had BookSix **134/1200**, rollout **142/1200** (33 rescues, 25
+regressions, +0.667 +/-1.24 percentage points): **inconclusive**. The
+[untouched repository-engine confirmation](.github/workflows/private-opening-rollout.yml)
+reserves two separate cohorts each for FOUR, FIVE and SIX. This is a
+simple-opening experiment, **not** a new champion, and never attaches
+FifthFive or BestValueFourthSix posteriors to an altered opening.
+
 ## Session 45: exact global information gap benchmark (2026-12-04)
 
 **New exact theorem and independently verified bound:** an omniscient
