@@ -1,3 +1,20 @@
+## Session 44: narrow target-to-frontier handoff (2026-12-04)
+
+A new [one-round exact switch lemma](FRONTIER_HANDOFF_LEMMA.md) isolates
+when replacing a target play with the next future number can help:
+**exactly one other target play**. It hurts immediate progress with zero
+other target plays and cannot help immediate progress with two or more.
+A new [simple STANDARD FIVE/SIX protocol](frontier_handoff_standard.py)
+restricts that switch to nonappointed players and only from round 3.
+Across 40,000 separately paired games per count, FIVE gained **+0.220
++/-0.225 percentage points**; SIX **+0.1125 +/-0.234**. Both are
+**inconclusive**; SIX's two independent cohorts disagree in direction.
+Self-contained baseline replay matched two published 20,000-deal
+references exactly; the [GitHub repository-engine verification]
+(.github/workflows/frontier-handoff-standard.yml) is also provided.
+Neither simple variant supplants the computational champions. [Full
+research evidence](RESEARCH_LOG.md).
+
 ## Session 43c: exact first-round target reservation theorem (2026-12-04)
 
 An [exact combinatorial theorem](TARGET_RESERVATION_THEOREM.md) proves

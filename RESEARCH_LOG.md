@@ -1789,3 +1789,29 @@ the "one claimant" designation is only privileged authorization,
 not a prohibition on all other target moves. We should model
 *entire consecutive progress and remaining-card opportunity costs*
 rather than minimizing local target collisions or first-round stalls.
+
+
+### Session 44: a one-round target-switch lemma and failed-to-confirm frontier handoff (2026-12-04)
+
+**Predeclared idea:** Previous strict nonowner target reservation lost 2.19 points in FIVE and 2.00 in SIX. Instead, a *narrow* handoff lets a nonappointed player switch an unowned target play to the lowest of `target+1,target+2`, only from zero-indexed round 2 onward; appointments and target monopoly certificates remain untouched. This attempts simultaneous consecutive-number throughput, not collision minimization alone. Exact lemma and the applicable caveats are in [FRONTIER_HANDOFF_LEMMA.md](FRONTIER_HANDOFF_LEMMA.md). Four-player engine replay is an explicit test control; 3-player special variant received zero effort.
+
+**Seven-way development screen:** On 3,500 paired deals per count (FIVE seeds 126500000..126503499, SIX 126600000..126603499), k=1,2,3,5,9 full-time and k=2 early/late were compared to the same unchanged simple bases: `five_champion()` and `BookSix()`. FIVE k2_late won 1,091 versus 1,071 (+0.571 +/-0.755 percentage points), while SIX k2_late won 476 versus 477 (-0.029 +/-0.859): both inconclusive. SIX k9 all-time was decisively worse, 347 versus 477 (-3.714 +/-1.340). The narrow late variation was chosen for **replication**, not promotion. These are family-selected exploratory statistics.
+
+**Four separately frozen independent local paired cohorts,** all disjoint from screen, previous published frozen seeds, and the mechanism diagnostics:
+
+| Players / first seed | Deals | Base wins | Late-two wins | Rescues | Regressions | Difference and paired approximate 95% half-width |
+|---|---:|---:|---:|---:|---:|---:|
+| FIVE 128500000 | 20000 | 6096 | 6119 | 530 | 507 | +0.115 +/-0.316 pp |
+| FIVE 129500000 | 20000 | 6090 | 6155 | 566 | 501 | +0.325 +/-0.320 pp |
+| SIX 128600000 | 20000 | 2573 | 2654 | 623 | 542 | +0.405 +/-0.334 pp |
+| SIX 129600000 | 20000 | 2702 | 2666 | 537 | 573 | -0.180 +/-0.327 pp |
+
+Pooled FIVE: **12,274/40,000 vs 12,186/40,000**, 1,096 rescues/1,008 regressions, **+0.220 +/-0.225 pp**. Pooled SIX: **5,320/40,000 vs 5,275/40,000**, 1,160/1,115, **+0.1125 +/-0.234 pp**. Neither clears a 95% interval excluding zero; SIX cohorts actively disagree in sign. The selected simple strategy is NOT an established new champion, nor is it evidence that it beats FIVE FifthFive (37.533%) or SIX BestValueFourthSix (20.783%).
+
+**Skeptical independent baseline parity:** A separate, self-contained local physical-card simulator exactly replicated both previously published unchanged base outcomes over 20,000 seeds each: FIVE 121500000 = **6241**, SIX 121600000 = **2603**. The source and [independent suite](test_frontier_handoff_standard.py) now use the repository's original `game.play`, `five_champion`, `BookSix`, and `independent_replay`. The [new four-job frozen workflow](.github/workflows/frontier-handoff-standard.yml) independently rechecks all four cohorts on the repository engine. **Local result, pending Actions check at commit time**; do not call it Actions-confirmed until status is verified.
+
+**Mechanistic audit:** On separate 8,000 paired deals per count, compare only the *first* divergent public round, never later incompatible histories. FIVE first differences: 733 immediate-progress improvements, 500 worsenings, 49 ties (1,282 changed deals). Of the improved-prefix cases, **39 were eventual game regressions**; of the worsened-prefix cases **19 became eventual rescues**. SIX: 840 improved, 633 worsened, 129 tied (1,602 changed deals), with 38 improved-prefix regressions and 16 worsened-prefix rescues. The best immediate play is not necessarily the best whole-game play. Concrete FIVE rescue 128500047, regression 128500035; SIX rescue 128600006, regression 128600008. All per-deal tests preserve one revealed card per active seat, public attribution, no hand leak, and unequal four-player hands.
+
+**H44 unorthodox hypothesis ledger:** A target's *adjacent future-number* may be worth playing even by a player whose protocol would otherwise reveal the target. Exact one-round switch lemma proves this helps current-round progression precisely if one *other* player chooses the target; it hurts if none does and cannot help if two or more do. The sampled late-two policy does not have a reliably positive whole-game gain. Rather than more blind target-ranking sweeps, estimate the hidden other-target count from the public/private Bayesian posterior and optimize a complete multi-round expected objective.
+
+**Seven-day pilot assessment:** Outcome, not compliance: proved a sharp decision lemma, preserved another falsifiable counterexample to local-progress maximization, implemented a legal candidate and independent replication; no new champion. Continue only if successor tests distinguish materially different hypotheses and justify computational expense. The protocol has not been causally validated as a better research method by a controlled comparison.

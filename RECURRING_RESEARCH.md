@@ -1,3 +1,21 @@
+## Session 44 handoff: optimize against the unseen target-attempt count (2026-12-04)
+
+The [exact one-round lemma](FRONTIER_HANDOFF_LEMMA.md) states that a
+nonowner switching their target card to a later number improves
+immediate target completion **iff exactly one other player chooses
+the target**, hurts it if none do, and cannot help if two or more do.
+This suggests a calibrated Bayesian *other-target count* rather
+than a binary 'target reserved' rule. The narrow, late, two-number
+handoff gained only +0.220 +/-0.225 pp FIVE and +0.1125 +/-0.234
+SIX over 40,000 independent paired games per count: **no reliable
+advance**, and no computational-champion comparison. Its first
+divergent round sometimes improved immediate progress yet caused
+eventual failure. Stop naive local throughput ranking; build a
+proper posterior and full-horizon decision objective. Retain
+FOUR PluralityRescue, FIVE FifthFive, SIX BestValueFourthSix, with
+the FOUR unequal-hand rule checked in tests. Do not optimize
+against now-released 128*/129* holdout seeds.
+
 ## Session 43c handoff: optimize whole games, not local target progress (2026-12-04)
 
 The new [exact first-round theorem](TARGET_RESERVATION_THEOREM.md)

@@ -1,0 +1,35 @@
+name: Frontier handoff independent standard confirmation
+
+on:
+  push:
+    paths:
+      - 'frontier_handoff_standard.py'
+      - 'test_frontier_handoff_standard.py'
+      - '.github/workflows/frontier-handoff-standard.yml'
+  workflow_dispatch:
+
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - players: 5
+            seed: 128500000
+          - players: 5
+            seed: 129500000
+          - players: 6
+            seed: 128600000
+          - players: 6
+            seed: 129600000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently audit decisions and standard one-card legality
+        run: python -m unittest -v test_frontier_handoff_standard
+      - name: Confirm untouched paired cohort on repository engine
+        run: python -u frontier_handoff_standard.py confirm ${{ matrix.players }} ${{ matrix.seed }} 20000
