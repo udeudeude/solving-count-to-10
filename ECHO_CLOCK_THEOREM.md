@@ -190,3 +190,28 @@ It clarifies why knowing one seat lacks a target is radically weaker
 than certifying one seat has a monopoly. It must NOT be substituted
 for probabilities conditioned on the actual observed card-choice
 protocol.
+
+
+## Direct ranked-action information ablations: source-engine confirmed
+
+A follow-up [independent passing four-job workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47397862546)
+replayed the already frozen cohorts under the same code and recorded
+the pre-specified direct paired differences between identical echo
+schedules with versus without ranked absence inference.
+
+| Count | Echo schedule | Rank gain in percentage points | 95% paired half-width | Rescues / regressions |
+|---|---|---:|---:|---:|
+| FOUR | echo02 target-only | +6.308 | 0.594 | 1064 / 307 |
+| FOUR | echo03 target-only | +2.300 | 0.369 | 397 / 121 |
+| FIVE | echo02 target-only | +0.683 | 0.377 | 307 / 225 |
+| FIVE | echo03 target-only | +0.592 | 0.240 | 144 / 73 |
+| SIX | echo02 target-only | -0.025 | 0.229 | 97 / 100 |
+| SIX | echo03 target-only | -0.042 | 0.125 | 27 / 32 |
+
+This sharpens the scientific conclusion: **action-rank information can
+produce terminal victories when a chosen clock makes it actionable**,
+and does so for FOUR and FIVE. But the clock change itself causes
+larger losses than the gained information recovers. SIX has no
+demonstrated benefit in these variants. Repeating a deterministic
+holdout to derive paired intervals is not an additional independent
+deal cohort.
