@@ -1,0 +1,38 @@
+name: Sound neutral FOUR vs raw shield
+on:
+  push:
+    paths:
+      - 'neutral_raw_four_comparison.py'
+      - '.github/workflows/neutral-vs-raw-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_neutral_cut_four test_private_target_blocker_four
+      - run: python -u neutral_raw_four_comparison.py 425400000 200 --audit 200
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u neutral_raw_four_comparison.py 426400000 25000 --audit 300
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u neutral_raw_four_comparison.py 427400000 25000 --audit 300
