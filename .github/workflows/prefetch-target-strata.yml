@@ -1,0 +1,35 @@
+name: Independent prefetch target-strata mechanism audit
+on:
+  push:
+    paths:
+      - 'prefetch_target_strata.py'
+      - '.github/workflows/prefetch-target-strata.yml'
+  workflow_dispatch:
+jobs:
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_target_strata.py 4 361400000 12000
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_target_strata.py 5 361500000 12000
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_target_strata.py 6 361600000 12000
