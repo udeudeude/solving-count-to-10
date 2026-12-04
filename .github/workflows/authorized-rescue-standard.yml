@@ -1,0 +1,28 @@
+name: Five six publicly authorized target rescue
+on:
+  push:
+    paths:
+      - '.github/workflows/authorized-rescue-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently audit no hidden-hand leaks, physical replay and rules
+        run: python -m unittest -v test_authorized_rescue_standard
+  paired-training:
+    needs: skeptical-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Six target-vacancy rules on 2400 paired deals per player count
+        run: python -u authorized_rescue_standard.py
