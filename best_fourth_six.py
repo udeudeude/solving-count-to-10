@@ -24,7 +24,7 @@ from game import deal, play
 
 
 @lru_cache(maxsize=96)
-def public_best_fourth(history):
+def public_best_fourth(history, base=None):
     """Return (public seat, its hypothetical pair->action map, diagnostics).
 
     diagnostics = (winning_mass_with_selected_role,
@@ -34,12 +34,14 @@ def public_best_fourth(history):
     """
     if len(history) != 3:
         raise ValueError("requires three complete public rounds")
-    _, team_seats, team, d = best_public_nomination(history)
-    old_seat = fourth_public_seat(history)
+    book = BookSix() if base is None else base
+    _, team_seats, team, d = best_public_nomination(history, base=book)
+    target = history[-1][2]
+    first = (target-1) % 6
+    old_seat = next((first+i) % 6 for i in range(6)
+                    if (first+i) % 6 not in team_seats)
     if not d[1]:
         return old_seat, {}, (0, 0, 0, ())
-    target = history[-1][2]
-    book = BookSix()
     eligible = (old_seat,) + tuple(p for p in range(6)
                                   if p not in team_seats and p != old_seat)
     if len(eligible) != 3:

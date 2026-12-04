@@ -35,7 +35,7 @@ MODES = ("fixed", "productive", "reverse", "collided")
 
 
 @lru_cache(maxsize=256)
-def best_public_nomination(history, modes=MODES):
+def best_public_nomination(history, modes=MODES, base=None):
     """Return (mode, seats, public contingent action map, diagnostics).
 
     Diagnostics = (selected weighted payoff, physical posterior mass,
@@ -52,7 +52,7 @@ def best_public_nomination(history, modes=MODES):
     alternatives = []
     masses = set()
     for mode in modes:
-        seats, plan, diag = public_three_plan(history, mode)
+        seats, plan, diag = public_three_plan(history, mode, base)
         initial, third, best, mass, worlds, changes = diag
         if mass:
             if not (best >= third >= initial and worlds > 0):

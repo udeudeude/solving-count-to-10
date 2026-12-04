@@ -27,7 +27,7 @@ from final_round_reservation import independent_replay
 
 
 @lru_cache(maxsize=128)
-def public_three_plan(history, nomination_mode="fixed"):
+def public_three_plan(history, nomination_mode="fixed", base=None):
     """Return (three seats, public contingency maps, exact payoff diagnostics).
 
     Diagnostics = (JointSix score, third-seat best-response score,
@@ -39,7 +39,8 @@ def public_three_plan(history, nomination_mode="fixed"):
     if len(history) != 3:
         raise ValueError("requires three rounds of public history")
     target = history[-1][2]
-    first_two, joint, diag = public_team_plan(history, nomination_mode)
+    base = BookSix() if base is None else base
+    first_two, joint, diag = public_team_plan(history, nomination_mode, base)
     if nomination_mode == "fixed":
         third = third_seat(target)
     else:
@@ -49,7 +50,6 @@ def public_three_plan(history, nomination_mode="fixed"):
     if not joint:
         return seats, {}, (0, 0, 0, 0, 0, 0)
 
-    base = BookSix()
     discarded = Counter(v for _, moves, _ in history for _, v in moves)
     remaining = tuple(3-discarded[v] for v in range(1,11))
     pool = [v for v in range(1,11) for _ in range(remaining[v-1])]

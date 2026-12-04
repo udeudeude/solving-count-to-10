@@ -1,0 +1,34 @@
+name: Six-player opening-aware public four-seat research
+on:
+  push:
+    paths:
+      - 'opening_aware_meta_fourth_six.py'
+      - 'test_opening_aware_meta_fourth_six.py'
+      - 'joint_three_six.py'
+      - 'public_meta_team_six.py'
+      - 'best_fourth_six.py'
+      - '.github/workflows/opening-aware-meta-fourth.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_opening_aware_meta_fourth_six test_opening_aware_joint_six test_best_fourth_six test_multiplayer_protocols
+  development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [101700000, 101800000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u opening_aware_meta_fourth_six.py ${{ matrix.start }} 60
