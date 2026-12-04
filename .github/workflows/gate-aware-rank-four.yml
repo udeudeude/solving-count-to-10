@@ -1,0 +1,28 @@
+name: Gate-aware FOUR inverse-choice skeptical discovery
+on:
+  push:
+    paths:
+      - 'gate_aware_rank_four.py'
+      - 'test_gate_aware_rank_four.py'
+      - '.github/workflows/gate-aware-rank-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_gate_aware_rank_four test_selective_prefetch_standard test_rank_absence_standard
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u gate_aware_rank_four.py 363400000 15000 --audit 250
