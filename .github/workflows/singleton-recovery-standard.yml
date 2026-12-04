@@ -1,0 +1,70 @@
+name: Global singleton recovery FOUR FIVE SIX standard
+on:
+  push:
+    paths:
+      - 'singleton_recovery_standard.py'
+      - 'test_singleton_recovery_standard.py'
+      - '.github/workflows/singleton-recovery-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_singleton_recovery_standard test_game test_rank_absence_standard
+      - run: python -u singleton_recovery_standard.py 5 352500000 12 --advanced --audit 5
+      - run: python -u singleton_recovery_standard.py 6 352600000 12 --advanced --audit 5
+  four_holdout:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u singleton_recovery_standard.py 4 353400000 20000 --audit 50
+  five_holdout:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u singleton_recovery_standard.py 5 353500000 20000 --audit 50
+  six_holdout:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u singleton_recovery_standard.py 6 353600000 20000 --audit 50
+  advanced_five:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u singleton_recovery_standard.py 5 354500000 500 --advanced --audit 20
+  advanced_six:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u singleton_recovery_standard.py 6 354600000 350 --advanced --audit 20
