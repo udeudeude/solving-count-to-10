@@ -2278,3 +2278,90 @@ stronger than merely following an hourly checklist.
 Still far from a true decentralized solution and
 well short of the independently validated best
 SIX computational strategy 20.783%.
+
+
+## 2026-12-04: Session 51, exact endgame posterior after BOTH six-player opening interventions
+
+**Question.** The previous frozen 60,000-deal factorial confirmed that the
+human-playable RebalancedSix+yield-ten opening beats RebalancedSix alone by
++0.3567 +/-0.1387 percentage points in simple play, but our six-player
+Bayesian champion and all previous learned-opening posterior planners were
+conditioned on a *different* deterministic predeal opening. Can we coordinate
+the final two rounds under the actual combined opening, without retrospectively
+inspecting or revealing hidden cards?
+
+**Implemented.** New `yield_opening_aware_six.py` supplies a single stable
+`YieldWithOpening(RebalancedSix())` base to existing public two-seat,
+three-seat, and four-seat posterior algorithms. The three opening rounds
+follow exactly the precommitted combined human convention. Hypothetical
+opponent pairs are admitted only if they reproduce all attributable public
+actions under the SAME combined opening; complete physical 12-card
+allocations are weighted by actual copy combinatorics. The fourth-round
+contingency map for each appointed seat depends only on common public
+history and that player's own two remaining cards. No actions are conditioned
+on real opponents' private cards. All six players still submit one card
+simultaneously, with the fifth round compulsory.
+
+**Proof and methodological check.** [YIELD_OPENING_POSTERIOR.md]
+(YIELD_OPENING_POSTERIOR.md) derives conditional expected-success
+noninferiority for two versus combined-opening simple play, three versus two,
+and four versus three, all on the *same* public history distribution.
+This cannot compare different openings or guarantee deal-by-deal dominance.
+The independent skeptical test `test_yield_opening_aware_six.py` checks:
+4/5/6 legal one-card replay (and unequal four-player deal sizes), a real
+yielding hand rejected by the wrong RebalancedSix-only likelihood but
+accepted by the corrected likelihood, genuine private posterior support,
+agreement between independent physical-pair marginalization and the
+two-seat public plan's mass, identical first-three-round actions across
+coordinators, and nondecreasing public conditional values. The
+**first skeptical workflow job has passed** on [run 47325422802]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47325422802).
+
+**Frozen comparison design before evaluating outcomes.** The same workflow
+has two 90-deal developmental cohorts (177600000, 178600000), and
+two disjoint 2,000-deal independent holdouts (179600000, 180600000).
+All compare on identically dealt six-player STANDARD hands:
+BookSix-conditioned BestValueFourthSix champion, RebalancedSix
+four-responder prior candidate, combined-opening simple play, and combined
+opening with two, three, or four responders. Every actual-game contrast
+requires paired rescues/regressions, uncertainty and explicit failure seeds.
+The holdout jobs were running at the time of this handoff and are NOT yet
+result evidence. Never use those reserved seed ranges for changing the
+new algorithm. Research has remained focused on the priority 4/5/6 STANDARD
+variants, particularly six after its verified opening improvement; the
+three-player variant was not optimized.
+
+**Seven-day pilot judgment, evidence vs process:** The completed research
+artifact is a mathematically correct *candidate* bridge between two validated
+opening innovations and lawful decentralized Bayesian coordination, with
+a passing first independent likelihood audit. A new empirical champion is
+not claimed. Evaluate this direction from paired games when the frozen
+holdouts finish, not from the number of green checks or algorithm layers.
+
+### Unorthodox hypotheses ledger H51
+
+- **An intentionally wasted first-round 10 might function as a useful
+  probabilistic public message in addition to reducing collisions.**
+  Tested as an exact *likelihood model* in the new continuation, but actual
+  win-rate advantage over an unchanged-opening advanced controller is pending.
+  Merely observing 10 does NOT prove the sacrifice branch ran.
+- **An unusual publicly visible exception might INCREASE rather than
+  decrease uncertainty after conditioning.** Plausible since a 10 is
+  ambiguous between normal and sacrificial branches; quantitative entropy
+  experiment still needed.
+- **A stronger simple opening could lose after sophisticated posterior
+  continuation.** Cross-opening comparison has no dominance theorem;
+  explicitly included existing BestValueFourthSix and RebalancedSix advanced
+  controls on the frozen hands.
+- **Coordinate ascent without communication can improve decisions even
+  with only two cards left per player.** Theorem conditional on correct
+  deterministic prior and exact physical posterior, not an assertion about
+  human practicality or full optimality.
+
+**Next:** Read all five jobs from run 47325422802. If any fail,
+repair the underlying model or tests with a separate documented
+experimental version rather than quietly redefining the frozen holdouts.
+If they pass, report paired wins, uncertainty and witnesses, then design
+an independent opening-information experiment, especially whether the
+sacrifice signal changes opponent posterior entropy. Prioritize
+four/five/six STANDARD in subsequent work.
