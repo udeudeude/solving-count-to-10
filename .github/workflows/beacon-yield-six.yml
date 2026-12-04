@@ -1,0 +1,38 @@
+name: SIX public beacon yielding proof and confirmation
+on:
+  push:
+    paths:
+      - '.github/workflows/beacon-yield-six.yml'
+      - 'beacon_yield_six.py'
+      - 'test_beacon_yield_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_beacon_yield_six test_yield_rebalanced_factorial test_yield_opening_aware_six
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_yield_six.py 186600000 40000 60
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_yield_six.py 187600000 40000 60
