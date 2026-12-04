@@ -95,6 +95,34 @@ deals. Report wins, rescues, regressions, paired uncertainty,
 representative defeats and successes. Do not interpret an empirical
 gain until the jobs have passed.
 
+## Independent outcome: no confirmed improvement
+
+Both previously frozen 40,000-deal whole-game GitHub cohorts **passed**
+their skeptical gate and canonical repository-engine comparisons:
+
+| Seed start | BeaconYieldSix wins | DualBeaconSix wins | Rescues | Regressions | Paired difference |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 200600000 | 5,840 | 5,832 | 392 | 400 | -0.0200 +/-0.1379 pp |
+| 201600000 | 5,673 | 5,695 | 417 | 395 | +0.0550 +/-0.1396 pp |
+| **Combined 80,000** | **11,513** | **11,527** | **809** | **795** | **+0.0175 +/-0.0981 pp** |
+
+The half-widths are approximate paired 95% normal intervals. The
+separate cohorts disagree in direction, and the pooled interval
+includes zero. Thus the **second perfect codeword is real, but its
+whole-game advantage is not established**. Development's +0.300
+points on 4,000 games was selection noise or at least not reproduced
+at a useful magnitude; no champion changes. Note that rescues and
+regressions greatly outnumber their net difference, so the two
+strategies behave materially differently despite similar aggregate
+success rates. First independent rescue/regression seeds are
+200600015/200600023 and 201600272/201600106, respectively.
+
+[Passing two-cohort confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47343130420).
+The stronger next hypothesis is not merely to **add** codewords, but
+to optimize jointly who is allowed to transmit and what other seats
+will do in response, under an exact posterior and the actual cost of
+lost first-round progress.
+
 ## Unorthodox ledger
 
 **Codewords that collide without corrupting their message.** Unlike
