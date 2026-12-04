@@ -1,0 +1,51 @@
+name: Ranked-action public absence inference in primary STANDARD variants
+on:
+  push:
+    paths:
+      - '.github/workflows/rank-absence-standard.yml'
+      - 'rank_absence_standard.py'
+      - 'test_rank_absence_standard.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_rank_absence_standard test_game test_plurality_rescue test_reverse_clock
+      - run: python -u rank_absence_standard.py 4 307400000 4000 20
+      - run: python -u rank_absence_standard.py 4 308400000 12000 20
+  four_holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u rank_absence_standard.py 4 309400000 20000 40
+  four_holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u rank_absence_standard.py 4 310400000 20000 40
+  five_six_transfer:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u rank_absence_standard.py 5 309500000 5000 40
+      - run: python -u rank_absence_standard.py 6 309600000 5000 40
