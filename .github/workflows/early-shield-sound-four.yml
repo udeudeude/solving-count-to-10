@@ -1,0 +1,28 @@
+name: Sound inverse-choice protection FOUR development
+on:
+  push:
+    paths:
+      - 'early_shield_sound_four.py'
+      - '.github/workflows/early-shield-sound-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_last_copy_shield_standard test_gate_aware_rank_four
+      - run: python -u early_shield_sound_four.py 378400000 500 --audit 500
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u early_shield_sound_four.py 379400000 30000 --audit 300
