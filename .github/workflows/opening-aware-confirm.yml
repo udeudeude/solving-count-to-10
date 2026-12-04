@@ -1,0 +1,24 @@
+name: Frozen opening-aware six-player confirmation
+on:
+  push:
+    paths:
+      - 'confirm_opening_aware_six.py'
+      - '.github/workflows/opening-aware-confirm.yml'
+  workflow_dispatch:
+jobs:
+  fixed-cohort:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [101300000, 101400000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify no candidate or posterior changed since the development freeze
+        run: git diff --exit-code 6fa929926d75e3b5d8a234f4536240448855f2f2 -- joint_six.py opening_aware_joint_six.py rebalanced_six.py test_opening_aware_joint_six.py
+      - name: Independently replay six-player one-card policy on frozen holdout
+        run: python -u confirm_opening_aware_six.py ${{ matrix.start }} 6000
