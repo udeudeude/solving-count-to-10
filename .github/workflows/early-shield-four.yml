@@ -1,0 +1,28 @@
+name: Early FOUR fatal-copy shield exploration
+on:
+  push:
+    paths:
+      - 'early_shield_four.py'
+      - '.github/workflows/early-shield-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_last_copy_shield_standard test_prefetch_aware_standard
+      - run: python -u early_shield_four.py 375400000 300 --audit 200
+  four_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u early_shield_four.py 376400000 30000 --audit 200
