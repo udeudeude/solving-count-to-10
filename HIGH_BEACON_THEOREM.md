@@ -200,3 +200,55 @@ The separately frozen, previously unused [paired-strata workflow]
 (.github/workflows/high-beacon-mechanism.yml) tests two 40,000-deal
 cohorts, seeds 214600000 and 215600000, against a 4,000-deal
 development at 213600000. It is **not yet a completed confirmation**.
+
+## Matched-hand causal audit: completed, with two independent confirmations
+
+[Mechanism workflow 47354547490](https://github.com/udeudeude/solving-count-to-10/actions/runs/47354547490)
+**passed every job**, including exhaustive physical common-gate counting,
+paired replay and two untouched 40,000-deal cohorts. The 10 reference
+wins 11,411/80,000 in this *new* dataset, not the earlier 11,255.
+
+The most informative stratum consists of the **3,862 or 3,843**
+(depending on signal and sampled hands) deals where **both s and 10
+are present** and seat 0 would ordinarily reveal its sole 1. Both
+alternatives then signal with identical first-round target progress,
+against identical other-seat first-round choices. Differing outcomes
+can only arise downstream, from the spent card, remaining hand and
+the publicly attributable record (including future certificate
+decisions). Results:
+
+| Signal s vs 10 | Common-gate deals | s wins | 10 wins | Paired effect (95% half-width) |
+| --- | ---: | ---: | ---: | ---: |
+| 7 | 3,862 | 525 | 703 | **-4.609 +/-1.444 percentage points** |
+| 8 | 3,843 | 487 | 575 | **-2.290 +/-1.228 points** |
+| 9 | 3,860 | 542 | 537 | +0.130 +/-1.177 points |
+
+Both held-out cohorts independently favored 10 over 7 and 8 in
+the matched group. In this controlled stratum **changing the signaling
+high card (7 or 8 instead of 10) harms eventual victory**, despite
+identical immediate advancement, strongly supporting a downstream
+cost mechanism. For 9, no established difference.
+
+The complete 80,000-deal stratification separates this common-gate
+effect from differences in who qualifies:
+
+| s | s-only gate: effect and n | 10-only gate: effect and n | both: effect and n | neither: effect and n |
+| --- | --- | --- | --- | --- |
+| 7 | -0.687 pp / 7,866 | -4.270 pp / 7,752 | -4.609 pp / 3,862 | +0.0116 pp / 60,520 |
+| 8 | +3.100 pp / 7,709 | -4.594 pp / 7,771 | -2.290 pp / 3,843 | +0.0016 pp / 60,677 |
+| 9 | +3.791 pp / 7,728 | -5.030 pp / 7,754 | +0.130 pp / 3,860 | 0 pp / 60,658 |
+
+The four strata partition all 80,000 deals for each comparison.
+Unconditional paired results in this independently repeated sample:
+7 **-0.695 +/-0.154 pp**, 8 **-0.256 +/-0.151 pp**,
+9 **-0.115 +/-0.153 pp**. Importantly, 8 and 9 help in
+**s-only** hands but lose substantially in **10-only** hands;
+7's downsides are already evident even when only 7 qualifies.
+
+**Interpretation:** Equal marginal trigger frequency does not imply
+equivalent signal opportunity on particular hands. The matched
+substudy removes that confound and shows a real later-game harm
+from using 7 or 8 instead of 10, but cannot isolate inventory cost
+from differences in future public histories. The 9 codeword remains
+unresolved at both levels. No promotion or blanket numerical
+monotonicity theorem.
