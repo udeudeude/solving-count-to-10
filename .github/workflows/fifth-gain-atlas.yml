@@ -1,0 +1,43 @@
+name: Five-player fifth-seat stratified gain atlas
+
+on:
+  push:
+    paths:
+      - '.github/workflows/fifth-gain-atlas.yml'
+  workflow_dispatch:
+
+jobs:
+  independent-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Direct known-witness and stratification checks
+        run: python -m unittest -v test_fifth_gain_atlas test_fifth_five
+
+  atlas_a:
+    needs: independent-checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fresh first exploratory stratum cohort
+        run: python -u fifth_gain_atlas.py 103000000 500
+
+  atlas_b:
+    needs: independent-checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fresh independently sampled exploratory stratum cohort
+        run: python -u fifth_gain_atlas.py 103100000 500
