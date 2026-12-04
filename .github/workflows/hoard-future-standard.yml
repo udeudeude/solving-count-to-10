@@ -1,0 +1,28 @@
+name: Four five six future-card hoarding hypothesis
+on:
+  push:
+    paths:
+      - '.github/workflows/hoard-future-standard.yml'
+  workflow_dispatch:
+jobs:
+  hoarding-independent-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Skeptical parity and legal one-card tests for all 4/5/6
+        run: python -m unittest -v test_hoard_future_standard
+  exploratory-paired:
+    needs: hoarding-independent-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired exploratory 4/5/6 cohorts (1200 per variant)
+        run: python -u hoard_future_standard.py 103200000 1200
