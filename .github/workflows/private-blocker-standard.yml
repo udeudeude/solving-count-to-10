@@ -1,0 +1,78 @@
+name: Private monopoly blocker FIVE SIX STANDARD
+on:
+  push:
+    paths:
+      - 'private_blocker_shield_standard.py'
+      - 'test_private_blocker_shield_standard.py'
+      - '.github/workflows/private-blocker-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_private_blocker_shield_standard test_advanced_early_shield_standard test_game
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_blocker_shield_standard.py 5 410500000 800 --audit 50
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_blocker_shield_standard.py 6 410600000 250 --audit 30
+  five_holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_blocker_shield_standard.py 5 411500000 2500 --audit 100
+  five_holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_blocker_shield_standard.py 5 412500000 2500 --audit 100
+  six_holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_blocker_shield_standard.py 6 411600000 750 --audit 65
+  six_holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_blocker_shield_standard.py 6 412600000 750 --audit 65
