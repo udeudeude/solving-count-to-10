@@ -109,3 +109,45 @@ rather than optimizing local target collisions.
 Do **not** compare oracle rates directly to champion rates from other
 seed cohorts as a measured paired treatment effect. A proper paired
 comparison and useful decentralized signaling protocol are still needed.
+
+
+## Why the rare minimum-round failures happen
+
+The exhaustive checker provides a useful *bottleneck decomposition*. In
+the disjoint 20,000-deal development-confirmation cohorts:
+
+| Count | No first round can reach the required target | At least one adequate first round exists, but every second-round matching fails |
+|---|---:|---:|
+| FIVE | 995 | 766 |
+| SIX | 1 | 17 |
+
+The classes are exact, disjoint, and exhaustive among minimum-two-round
+failures. SIX's rare failures are overwhelmingly **not** caused by an
+inability to count four early values immediately. They arise because
+an otherwise productive first-round assignment leaves the second
+round without a compatible perfect matching and safe filler plays.
+
+Two concrete *proof witnesses* illustrate the mechanisms.
+
+- SIX seed `137600549`: all three copies of numbers 1,2,3,4
+  are confined to only seats 1,2,3. Four distinct numbers cannot be
+  uniquely revealed by three seats in one round (Hall's marriage
+  obstruction). Since the second round can count at most six
+  values, the game is necessarily unwinnable within two rounds.
+  It **is** solvable over its full five-round horizon.
+- FIVE seed `137500004`: seat 2 holds no value 1..5.
+  Five players must reveal 1..5 uniquely in round one of a two-round
+  victory; this seat cannot contribute one, so completion in two
+  rounds is impossible. This deal is also fully solvable with more
+  rounds.
+
+The second class is more subtle: SIX seed `137600893` has **105**
+first-round announcements that complete at least 1..4; not one
+permits a compatible second-round assignment. The limitation is
+*temporal matching*, not merely ordinary first-round coverage.
+
+**Implication for protocol design:** maximizing the number of early
+completed values is not the same as preserving a feasible second-round
+matching. The next genuinely new decentralized experiment should try
+communicating or preserving *future matchability*, rather than only
+current collision probability.
