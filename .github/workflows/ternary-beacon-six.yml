@@ -1,0 +1,38 @@
+name: SIX triple-beacon codebook and independent holdouts
+on:
+  push:
+    paths:
+      - '.github/workflows/ternary-beacon-six.yml'
+      - 'ternary_beacon_six.py'
+      - 'test_ternary_beacon_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_ternary_beacon_six test_game test_alphabet_beacon_six test_beacon_yield_six
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u ternary_beacon_six.py 233600000 50000 40
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u ternary_beacon_six.py 234600000 50000 40
