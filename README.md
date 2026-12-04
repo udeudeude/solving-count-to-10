@@ -1,3 +1,34 @@
+## Session 54: four perfect beacon symbols, unequal strategic costs (2026-12-04)
+
+A new [exact theorem](HIGH_BEACON_THEOREM.md) and
+[legal six-player one-card protocol family](high_beacon_six.py) show that
+seat 0 can use **7, 8, 9, or 10** as an unambiguous opening public
+certificate of retaining exactly one 1. Each has exactly **20,754**
+eligible physical five-card hands; natural fallback ambiguities
+(666, 120, 6, 0 hands) are eliminated without affecting immediate
+first-round score. The same-seat two-symbol zero-error channel is
+**impossible** for any two values other than 1 in a five-card hand from
+three copies each.
+
+But the perfect signal is not free. Two untouched 40,000-deal paired
+SIX STANDARD holdouts [passed all skeptical checks](https://github.com/udeudeude/solving-count-to-10/actions/runs/47353955335):
+s=7 **10,793/80,000**, s=8 **11,082**, s=9 **11,186**, incumbent
+s=10 **11,255** wins. Compared with unchanged BeaconYieldSix(10),
+s=7 lost **0.5775 +/-0.1547 percentage points** and s=8 lost
+**0.2163 +/-0.1514**, both confirmed across cohorts; s=9's
+**-0.0863 +/-0.1536** was inconclusive. No simple champion change.
+[Full log and failure seeds](RESEARCH_LOG.md).
+
+Earlier pending [BeaconAwareSix advanced Bayesian holdouts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47342969062)
+have also completed successfully: four-responder beacon **839/4,000**,
+BookSix advanced champion **814/4,000**; paired
+**+0.625 +/-1.712 points**, inconclusive, with conflicting cohort
+directions. Champions remain FOUR PluralityRescue, FIVE FifthFive
+(37.533%) and SIX BestValueFourthSix (20.783% established advanced).
+The research priority remains correctly conditioned, cost-aware
+coordination in FOUR/FIVE/SIX STANDARD, never optimizing THREE at the
+expense of primary counts.
+
 ## Session 53: beacon-aware Bayesian endgame and five zero-error opening codewords (2026-12-04)
 
 Implemented [BeaconAwareSix](beacon_aware_six.py), an exact physical Bayesian
