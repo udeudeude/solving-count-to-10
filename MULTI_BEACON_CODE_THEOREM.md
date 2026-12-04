@@ -1,0 +1,91 @@
+# Five error-free first-round 10 channels in six-player STANDARD
+
+## New theorem (not a simulation)
+
+Under the **fixed** RebalancedSix first-round ownership codebook
+
+```
+value:   1  2  3  4  5  6  7  8  9  10
+owner:   0  4  2  5  1  5  5  5  2   3
+```
+
+**Theorem.** An unmodified first-round RebalancedSix player **p != 3**
+can never reveal a 10, regardless of which legal five-card hand that
+player holds. Therefore a preagreed, exceptional first-round 10 by
+*any* of those five seats can act as a perfectly distinguishable public
+codeword. Seat 3 is excluded because its ordinary owner-assigned play
+can be 10.
+
+**Proof.** The first-round certificate rule can select only values
+1, 2, or 3, not 10. Otherwise the RebalancedSix rule selects a
+currently useful *owned* number if one exists. For p != 3, 10 is not
+owned, so this choice is never 10. If no owned number is held, all
+five initial cards are useful (target=1) and the fallback is the
+minimum card value in the five-card hand. For that minimum to be 10,
+all five cards would have to be 10s, impossible because the deck has
+only three 10s. These exhaust the decision rule. QED.
+
+**Collision-tolerant information.** A 10 shown by seats 0 and 4 in the
+same simultaneous round might collide as an attempted counting number,
+but each revealed (seat, 10) remains publicly attributable. Thus the
+two codewords are independently distinguishable. This is an
+information-theoretic consequence of the user-specified attribution
+rule, *not* a permission to communicate verbally or disclose hands.
+
+## New legal two-codeword experiment
+
+The original [BeaconYieldSix](beacon_yield_six.py) lets seat 0 encode
+the precise assertion, 'I retained exactly one 1', by substituting 10
+for its otherwise selected 1 under the frozen gate. Its second-round
+relay, when the public target is still 1, guarantees that exactly
+one 1 is played then.
+
+The new [DualBeaconSix](dual_beacon_six.py) adds a **separate gate
+for seat 4**: if in round 1 its ordinary choice is 2, it holds
+exactly one 2, and it holds a 10, it chooses 10. The opening (4,10)
+therefore proves that seat 4 retained exactly one 2. In round 2,
+*only when the target is 2*, seat 4 plays the certified retained 2,
+while the other five seats choose non-2 cards if their previous
+selection was 2. Every other seat has four cards, and at most three
+copies of 2 exist in the whole deck, so all have legal alternatives.
+Exactly one 2 is revealed: target 2 advances to at least 3.
+
+If the target is 1 in round 2, the first beacon, if activated, retains
+priority. A seat-4 codeword in a stalled target-1 game is NOT claimed
+to guarantee progression through 2: it merely remains a public signal.
+All later rounds revert to the original simple BeaconYieldSix policy.
+This creates no hidden-hand leak; each player uses only its own cards
+and prior publicly attributed actions.
+
+**A guaranteed local advancement is not an improved whole-game win
+rate.** Sacrificing 10 instead of revealing 2 in the opening can
+destroy simultaneous progress, and a second beacon may crowd out a
+valuable opening action. The effect must be measured against the
+already independently confirmed BeaconYieldSix baseline.
+
+## Predeclared and independent comparison
+
+Tests in [test_dual_beacon_six.py](test_dual_beacon_six.py) exhaustively
+inspect the C(30,5)=142,506 physical hands for seat 4's impossible
+ordinary 10. They also verify the conditional target-2 lock and
+independent public one-card replay for four, five and six players.
+
+Frozen experiment: [dual-beacon-six.yml](.github/workflows/dual-beacon-six.yml).
+Development seed 197600000 (4,000 paired deals).
+Independent, previously unused whole-game confirmation seeds
+200600000 and 201600000, each 40,000 paired deals. All compare the
+unchanged single-beacon policy against DualBeaconSix on identical
+deals. Report wins, rescues, regressions, paired uncertainty,
+representative defeats and successes. Do not interpret an empirical
+gain until the jobs have passed.
+
+## Unorthodox ledger
+
+**Codewords that collide without corrupting their message.** Unlike
+radio transmissions, card-play collisions eliminate scoring *but not
+the public attribution of who transmitted what*. A possible future
+strategy can encode multiple private certificates in simultaneous
+high-card sacrifices, then assign one known owner per number in
+subsequent rounds. Multiple codewords still consume scarce cards,
+and their simultaneous opportunity cost may swamp the benefits.
+DualBeaconSix is a first falsifiable test, not an established champion.
