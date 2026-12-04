@@ -1,3 +1,34 @@
+## Session 51 handoff: yielding six-player opening now has a correct Bayesian continuation (2026-12-04)
+
+New [six-player candidate](yield_opening_aware_six.py) attaches lawful
+two-, three-, and four-seat public contingency plans to the **actual
+combined** RebalancedSix+first-round-10-yield opening. This matters:
+RebalancedSix-only or BookSix-only prior-action likelihoods silently
+misinterpret an intentionally played 10. A frozen independent skeptical
+test found true hidden-hand support, wrong-opening rejection, independent
+physical posterior normalization, and identical legal opening moves;
+the skeptical job in [Actions 47325422802]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47325422802)
+PASSED. The exact same-opening noninferiority argument is in
+[YIELD_OPENING_POSTERIOR.md](YIELD_OPENING_POSTERIOR.md);
+it proves no superiority over the different-opening computational champion.
+
+Two precommitted 90-deal development sets (177600000, 178600000)
+and two untouched 2,000-deal holdouts (179600000, 180600000) run all
+six paired strategies including the previous 20.783% BookSix
+BestValueFourthSix champion and nonyield advanced RebalancedSix.
+At this handoff the outcome jobs are still running, so **no numerical
+advantage or champion is claimed**. Capture rescue, regression,
+uncertainty and actual negative witnesses. The same long-term primary
+focus remains 4/5/6 one-card STANDARD, with six emphasized here for
+its confirmed early-yield improvement.
+
+The high-value new unconventional question: is the deliberately sacrificed
+10 also an information signal, or does its ambiguity increase posterior
+uncertainty? Do not infer a deterministic private 1 from seeing a public 10.
+Work from exact physical posterior support and independently tested
+end-to-end outcomes. No reliance on three-player transfer.
+
 ## Session 50 handoff: target-attempt probability is the decisive local mechanism (2026-12-04)
 
 Frozen [GitHub mechanism study 47318383791]
