@@ -48,7 +48,7 @@ could not possibly win that deal. No continuation, however poor, can
 turn a base victory into a loss. This proves **pointwise weak dominance**,
 not a positive gain by itself.
 
-The new rule is strictly stronger as a *certificate family* than the
+The new private blocker provides a *complementary additional certificate* to the
 former [distant last-copy theorem](EARLY_ADVANCED_SHIELD_THEOREM.md):
 the old `v >= t + active_seats` condition proves `v` uncountable
 from round capacity alone. The new private blocker condition can rule
