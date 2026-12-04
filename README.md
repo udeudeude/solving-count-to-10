@@ -1,3 +1,24 @@
+## Session 51: opening-correct Bayesian plan after rebalancing AND target sacrifice (2026-12-04)
+
+The previously independently confirmed SIX RebalancedSix+yield-ten SIMPLE
+opening now has an implemented [two-, three-, and four-responder legal
+Bayesian continuation](yield_opening_aware_six.py). It recomputes prior-action
+compatibility under **the combined opening**, rather than illegitimately
+reusing BookSix's posterior or RebalancedSix's nonyield posterior.
+[Conditional mathematical theorem and limits](YIELD_OPENING_POSTERIOR.md).
+An independent test of global physical posterior mass against private-pair
+marginalization, a real first-round yield witness, 4/5/6 one-card legality,
+and opening identity **passed** in [the new skeptical workflow]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47325422802).
+Two 90-deal developmental cohorts and two untouched 2,000-deal paired
+confirmation cohorts have been frozen there and are running. No new
+empirical champion is claimed until those whole-game results pass.
+
+**Previously established computational champions remain:** 4-player
+PluralityRescue; 5-player FifthFive (37.533%); 6-player
+BestValueFourthSix (20.783%). The combined six-player SIMPLE
+opening's prior independent 60,000-deal result remains 13.970%.
+
 ## Session 50: independent explanation of SIX first-turn sacrifice (2026-12-04)
 
 A separate, untouched [150,000-deal first-round mechanism experiment]
