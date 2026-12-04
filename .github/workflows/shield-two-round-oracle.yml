@@ -1,0 +1,35 @@
+name: Two-round oracle audit of last-copy shield
+on:
+  push:
+    paths:
+      - 'shield_two_round_oracle.py'
+      - '.github/workflows/shield-two-round-oracle.yml'
+  workflow_dispatch:
+jobs:
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u shield_two_round_oracle.py 4 377400000 30000
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u shield_two_round_oracle.py 5 377500000 900
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u shield_two_round_oracle.py 6 377600000 350
