@@ -2436,3 +2436,13 @@ On a further disjoint 30,000-deal mechanistic audit, 4,401 beacon signals occurr
 
 **Seven-day pilot outcome:** New theorem, a legal reproducible variant-specific strategy, 200,000 independent paired simple games, observed failures, and a frozen source-engine challenge. Evaluate by replicated improvements, not by number of commits or successful workflow checks. Focus 4/5/6 primary; 3-player not optimized in this session.
 
+### Session 52 independent source-engine confirmation, completed
+
+The **precommitted canonical-engine** [GitHub run 47334351486](https://github.com/udeudeude/solving-count-to-10/actions/runs/47334351486) now has three PASS jobs. Twelve skeptical tests independently enumerated all initial hands, verified first-round signal exclusivity, verified 4/5/6 STANDARD one-card legal public replays, and reproduced a standalone simulation rescue and regression using the original game engine. Both untouched 40,000-deal paired tests confirm the beacon effect:
+
+- Cohort A, seed 186600000: unchanged RebalancedSix+yield **5,657/40,000**, BeaconYieldSix **5,731/40,000**; 99 rescues / 25 regressions; **+0.1850 +/-0.0545 percentage points** (approximate paired 95% half-width), first rescue 186600343, first regression 186600072.
+- Cohort B, seed 187600000: unchanged RebalancedSix+yield **5,551/40,000**, BeaconYieldSix **5,615/40,000**; 86 rescues /22 regressions; **+0.1600 +/-0.0509 points**, first rescue 187600081, first regression 187601583.
+- Pooled 80,000 independent canonical paired deals: **11,346/80,000=14.1825%** Beacon versus **11,208/80,000=14.0100%** baseline, **185 rescues/47 regressions**, **+0.1725 +/-0.0373 points**. Independently replicates the smaller exploratory result and both disjoint standalone 100,000-deal confirmation cohorts.
+
+**Champion judgment:** BeaconYieldSix replaces RebalancedSix+yield as the best confirmed SIMPLE six-player protocol in this lineage. It has *not* been evaluated against BestValueFourthSix with a correctly beacon-conditioned Bayesian continuation and does not replace the six-player COMPUTATIONAL champion. Four-player PluralityRescue and five-player FifthFive remain unchanged. This verified success came from a theorem identifying zero-error information in a nominally wasted card, not from a new search over hundreds of arbitrary heuristics.
+
