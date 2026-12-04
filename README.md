@@ -1,3 +1,18 @@
+## Session 43c: exact first-round target reservation theorem (2026-12-04)
+
+An [exact combinatorial theorem](TARGET_RESERVATION_THEOREM.md) proves
+that the strict nonowner-target-last opening can reveal exactly one 1
+with probability **52.1182% for FIVE** and **44.5813% for SIX**.
+Its privileged target owner is actually missing 1 in **49.8522%**
+and **56.6502%** of initial deals, respectively. All 4,060
+possible physical placements of the three 1s per count are
+[independently checked](test_first_round_target_theorem.py).
+Surprisingly, 50,000 paired first-round observations per count found
+very similar initial target progress under the simpler incumbent.
+The large whole-game losses instead expose the importance of
+other simultaneously revealed numbers and future-round opportunity
+cost. These are not global optimization theorems.
+
 ## Session 43b: Anti-collision target reservation fails (2026-12-04)
 
 The public single-owner relay study exposed an uncontrolled second avenue

@@ -1750,3 +1750,42 @@ Future better designs should infer the value of a competing target play
 rather than suppress all such plays. This includes probabilistic
 public-signal decoding or a differentiated final-round coordination plan.
 No champion promotion and no three-player optimization.
+
+
+### Session 43c: exact target-reservation theorem and a throughput warning (2026-12-04)
+
+The target-last policy's loss motivated an exact first-round theorem,
+now formalized with a 4,060-placement-per-count exhaustive cross-check
+in [TARGET_RESERVATION_THEOREM.md](TARGET_RESERVATION_THEOREM.md)
+and [test_first_round_target_theorem.py](test_first_round_target_theorem.py).
+
+With FIVE/SIX equal-size hands and one public target claimant, the
+strict nonowner-target-last convention plays 1 from a nonowner **only
+if that player privately holds all three 1s**. Therefore the
+probability of exactly one 1 appearing in round zero is exactly
+\(1-[\binom{30-s}{3}-(n-1)\binom{s}{3}]/\binom{30}{3}\),
+where \(s=30/n\): **52.1182% in FIVE**, **44.5813% in SIX**.
+The designated claimant starts without a 1 in **49.8522% (FIVE)**
+and **56.6502% (SIX)** of deals. This is a proof about the
+initial round, not a global optimality claim.
+
+Separate, previously unused **50,000 paired first-round observations**
+per count (FIVE 123500000 and SIX 123600000) found the simple
+reference's one-1 probability almost indistinguishable from
+target-last: FIVE 26,039 versus 26,034 (+5 for simple, paired
+difference -0.010 +/-0.541 percentage points), SIX 22,334 versus
+22,124 (+210 for simple, -0.420 +/-0.628). Both first-round
+comparisons are inconclusive. Nevertheless whole-game strict losses
+are large on independent 20,000-deal experiments. This supports a
+crucial *interpretive correction*: the whole-game damage cannot be
+explained just by whether the initial 1 is played. The other revealed
+numbers and their influence on subsequent rounds matter.
+
+Concrete SIX seed 121600004: original BookSix starts
+[3,2,1,10,5,4], immediately reaches target 6 and eventually wins;
+the new strict policy starts [3,2,2,10,5,4], stalls at 1 and loses.
+Conversely 121600009 is an actual strict rescue. This shows why
+the "one claimant" designation is only privileged authorization,
+not a prohibition on all other target moves. We should model
+*entire consecutive progress and remaining-card opportunity costs*
+rather than minimizing local target collisions or first-round stalls.

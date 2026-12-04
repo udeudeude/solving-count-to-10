@@ -1,3 +1,20 @@
+## Session 43c handoff: optimize whole games, not local target progress (2026-12-04)
+
+The new [exact first-round theorem](TARGET_RESERVATION_THEOREM.md)
+quantifies how often a target-only claimant lacks 1
+(**49.8522% FIVE; 56.6502% SIX**), and proves that strict
+nonowner target-reservation produces exactly one 1 in **52.1182%**
+and **44.5813%** of initial rounds. A 4,060-placement-per-count
+independent exhaustive check is committed. But 50,000 paired
+first-round deals per count show little conclusive progress
+difference against baseline despite substantial whole-game losses.
+The next useful experiment should optimize entire simultaneous
+consecutive runs and the value of unrevealed future cards, not a
+proxy such as collisions, target possession, or first-round
+target-advancement frequency. Use only public attributable plays
+and one's private hand. Preserve negative evidence, the seven-day
+pilot criterion, and current 4/5/6 champions.
+
 ## Session 43b handoff: do not overcorrect by suppressing target fallback (2026-12-04)
 
 A new [nonclaimant-target-last](target_last_claimant.py) rule prioritizes
