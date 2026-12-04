@@ -1,3 +1,27 @@
+## Session 45: exact global information gap benchmark (2026-12-04)
+
+**New exact theorem and independently verified bound:** an omniscient
+six-player team could complete all ten values in just TWO simultaneous
+rounds on **29,973/30,000 = 99.910%** of fresh random deals; FIVE could
+do so on **27,369/30,000 = 91.230%**. These results were produced by
+an independent exhaustive first-round enumeration and exact second-round
+matching algorithm, not by using actual hidden hands during legal play.
+All six skeptical tests passed, and a four-player global integer-program
+oracle verified three-round feasibility for 35/35 new deals (though a
+separate four-player deal provably needs at least four rounds).
+
+**This is a deliberately illegal full-information ceiling experiment,
+not a new strategy or proof that all deals are solvable.** Its striking
+implication is that coordination, not the physical deck, is the central
+unsolved obstacle, particularly for six players. Legal computational
+champions remain FOUR PluralityRescue, FIVE FifthFive (37.533%), and
+SIX BestValueFourthSix (20.783%). [Mathematical proof and limits]
+(FULL_INFORMATION_ORACLE.md), [reproducible exact checker]
+(two_round_independent.py), [global one-card integer oracle]
+(global_oracle.py), [passing independent GitHub confirmation]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47307526852),
+and [full research record](RESEARCH_LOG.md).
+
 **Verification update:** [Four-job GitHub Actions replay]
 (https://github.com/udeudeude/solving-count-to-10/actions/runs/47297669138)
 passed: all four 20,000-deal results match the separate local
