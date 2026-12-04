@@ -71,7 +71,10 @@ class BeaconPosteriorTests(unittest.TestCase):
             hands=deal(6,Random(seed))
             _,hist=play(hands,BEACON,trace=True,cards_per_turn=1)
             if (len(hist)>=3 and hist[0][1][0]==(0,10)
-                    and hist[0][2]==1 and hist[2][2]<=10):
+                    and hist[0][2]==1 and hist[2][2]<=10
+                    and not any(Counter(v for _,moves,_ in hist[:3]
+                                        for _,v in moves)[value] == 3
+                                for value in range(hist[2][2],11))):
                 selected=(hands,hist[:3])
                 break
         self.assertIsNotNone(selected)
