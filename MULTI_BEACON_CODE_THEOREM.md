@@ -63,6 +63,22 @@ destroy simultaneous progress, and a second beacon may crowd out a
 valuable opening action. The effect must be measured against the
 already independently confirmed BeaconYieldSix baseline.
 
+## Exact codeword opportunity count
+
+**A second exact result:** the seat-4 private gate is eligible in exactly
+**20,754 of the 142,506** possible physical five-card initial hands,
+the same count as the original seat-0/1 beacon gate, by symmetry of their
+single owned low-number values and certificate exclusions.
+
+Choose the sole copy of 2 in 3 ways, then the remaining four cards
+from the 27 non-2 cards, requiring at least one 10. There are
+`3 * (C(27,4) - C(24,4)) = 20,772` combinations. Exclude the
+9 cases with all three 1s and one 10, and the 9 cases with all three
+3s and one 10: a certificate for 1 or 3 takes precedence over 2.
+Thus the exact count is `20,772 - 9 - 9 = 20,754`, or
+**14.5636%** of physical seat-4 hands. This is a *private trigger rate*,
+not a probability of second-round target-2 rescue or a winning rate.
+
 ## Predeclared and independent comparison
 
 Tests in [test_dual_beacon_six.py](test_dual_beacon_six.py) exhaustively
