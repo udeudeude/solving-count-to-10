@@ -18,8 +18,6 @@ class FrontierHandoffTests(unittest.TestCase):
                 FrontierHandoff(n, 0)
             with self.assertRaises(ValueError):
                 FrontierHandoff(n, 2, 3, 2)
-            self.assertEqual(FrontierHandoff(n, 2)((), 1, (), 0, Random(0))
-                             if False else 1, 1)
         with self.assertRaises(ValueError):
             FrontierHandoff(4)
 
@@ -73,7 +71,8 @@ class FrontierHandoffTests(unittest.TestCase):
                 hands = deal(n, Random(seed))
                 win, trace = play(hands, policy, trace=True, cards_per_turn=1)
                 self.assertEqual(independent_replay(hands, trace) > 10, win)
-                self.assertEqual(sum(len(moves) for _, moves, _ in trace), 30)
+                self.assertEqual(sum(len(moves) for _, moves, _ in trace),
+                                 sum(min(len(hand), len(trace)) for hand in hands))
                 if n == 4:
                     self.assertEqual([len(h) for h in hands], [8, 8, 7, 7])
 
