@@ -1,0 +1,80 @@
+name: Prefetch-aware FOUR FIVE SIX STANDARD confirmation
+on:
+  push:
+    paths:
+      - 'prefetch_aware_standard.py'
+      - 'test_prefetch_aware_standard.py'
+      - '.github/workflows/prefetch-aware-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_prefetch_aware_standard test_singleton_recovery_standard test_rank_absence_standard
+      - run: python -u prefetch_aware_standard.py 5 355900000 15 --advanced --audit 8
+      - run: python -u prefetch_aware_standard.py 6 355910000 15 --advanced --audit 8
+  four_holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_aware_standard.py 4 356400000 20000 --audit 100
+  four_holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_aware_standard.py 4 357400000 20000 --audit 100
+  five_holdout:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_aware_standard.py 5 356500000 20000 --audit 100
+  six_holdout:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_aware_standard.py 6 356600000 20000 --audit 100
+  advanced_five:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_aware_standard.py 5 357500000 1500 --advanced --audit 40
+  advanced_six:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_aware_standard.py 6 357600000 900 --advanced --audit 40
