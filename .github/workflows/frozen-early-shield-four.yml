@@ -1,0 +1,38 @@
+name: Frozen early FOUR protection holdouts
+on:
+  push:
+    paths:
+      - 'frozen_early_shield_four.py'
+      - '.github/workflows/frozen-early-shield-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_last_copy_shield_standard test_prefetch_aware_standard
+      - run: python -u frozen_early_shield_four.py 381400000 300 --audit 300
+  cohort_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u frozen_early_shield_four.py 382400000 50000 --audit 250
+  cohort_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u frozen_early_shield_four.py 383400000 50000 --audit 250
