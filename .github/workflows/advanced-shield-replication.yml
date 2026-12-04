@@ -1,0 +1,43 @@
+name: Advanced FIVE SIX early shield independent replication
+on:
+  push:
+    paths:
+      - '.github/workflows/advanced-shield-replication.yml'
+  workflow_dispatch:
+jobs:
+  five_holdout_c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 5 405500000 5000 --audit 150
+  five_holdout_d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 5 406500000 5000 --audit 150
+  six_holdout_c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 6 405600000 1200 --audit 90
+  six_holdout_d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u advanced_early_shield_standard.py 6 406600000 1200 --audit 90
