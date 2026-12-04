@@ -166,3 +166,37 @@ signaling only when the reserved card's marginal future matching
 value is low. But any such changed book must be conditioned correctly
 when deriving a Bayesian posterior. All four-, five-, six-player
 STANDARD rules remain unchanged, including one card per active seat.
+
+## Important causal limitation and frozen matched-hand study
+
+**Correction to the preliminary resource-cost interpretation:** Equal
+*probability* of activating a signal is NOT the same as activation on
+the same *hands*. A seat that has a 7 but no 10 may signal 7 and not
+10, while the reverse may hold on another physical deal. Therefore the
+80,000-game headline differences, by themselves, show a **difference
+between the complete protocols**, not a causal estimate of the cost of
+discarding a particular number while holding all else fixed.
+
+A new [diagnostic](high_beacon_mechanism.py) separately compares four
+private hand strata for each s=7,8,9, defined by whether s and/or 10
+would both activate on the actual seat-0 hand. These labels are used
+**only in offline research**, never in decisions by other players.
+There are exactly **6,849/142,506** possible five-card physical hands
+where BOTH signal variants activate, for each s, since the sole 1
+can be selected in three ways and the other four cards include at
+least one of each signal value:
+
+`3 * (C(27,4) - 2*C(24,4) + C(21,4)) = 6,849`.
+
+On this matched stratum both variants necessarily produce **exactly
+the same first-round target advancement and the same other-seat
+first-round moves**; their subsequent histories and remaining high
+cards differ. That isolates *downstream strategic consequences*
+from differences in signaling opportunity, though it still does not
+separate future resource scarcity from the public-history effects
+of which number was revealed.
+
+The separately frozen, previously unused [paired-strata workflow]
+(.github/workflows/high-beacon-mechanism.yml) tests two 40,000-deal
+cohorts, seeds 214600000 and 215600000, against a 4,000-deal
+development at 213600000. It is **not yet a completed confirmation**.
