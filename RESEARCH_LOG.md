@@ -1869,3 +1869,21 @@ behavior, not a universal theorem. Cross-checks against the integer
 oracle passed. FOUR's 35 positive certificates do not imply every
 four-player deal can finish in three rounds (seed 136400038 is a
 counterexample).
+
+
+**Second independent confirmation with failure diagnosis (completed):**
+[GitHub Actions 47307924831](https://github.com/udeudeude/solving-count-to-10/actions/runs/47307924831)
+passed all four jobs, now **seven skeptical tests**, including explicit
+Hall-obstruction and second-round temporal-matching witnesses with fully
+replayed full-horizon rescues. New disjoint holdout FIVE 139500000:
+9,130/10,000 two-round feasible, 501 failures with zero qualifying first
+round, 369 after one or more qualifying first rounds but no second
+matching. SIX 139600000: 9,991/10,000 feasible, 1 no-qualifying-first
+failure and 8 second-matching failures. Adding to the 20,000-deal prior
+cohorts: FIVE 27,369/30,000 feasible, failures **1,496 first-round
+and 1,135 temporal**; SIX 29,973/30,000 feasible, failures **2
+first-round and 25 temporal**. FOUR 35/35 new three-round
+constructive certificates were independently verified. Extremely rare
+SIX two-round losses are overwhelmingly **temporal bipartite-matching
+obstructions**, not simple absence of first-round progress. Full suite
+separately queued/running at latest check. No legal champion change.
