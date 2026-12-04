@@ -1,0 +1,48 @@
+name: No-regret last-copy shield STANDARD development
+on:
+  push:
+    paths:
+      - 'last_copy_shield_standard.py'
+      - 'test_last_copy_shield_standard.py'
+      - '.github/workflows/last-copy-shield-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_last_copy_shield_standard test_selective_prefetch_standard test_prefetch_aware_standard
+  four_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u last_copy_shield_standard.py 4 372400000 40000 --audit 120
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u last_copy_shield_standard.py 5 372500000 1500 --audit 60
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u last_copy_shield_standard.py 6 372600000 600 --audit 45
