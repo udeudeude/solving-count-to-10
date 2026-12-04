@@ -1,0 +1,30 @@
+name: Six-player opening counterfactual oracle ceiling
+on:
+  push:
+    paths:
+      - 'opening_oracle_comparison.py'
+      - 'test_opening_oracle_comparison.py'
+      - '.github/workflows/opening-oracle-comparison.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_opening_oracle_comparison test_sparse_rescue_oracle test_game
+  paired-ceiling:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [101900000, 102000000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u opening_oracle_comparison.py ${{ matrix.start }} 20000
