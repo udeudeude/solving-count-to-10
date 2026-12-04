@@ -1,0 +1,58 @@
+name: SIX beacon-conditioned Bayesian continuation
+on:
+  push:
+    paths:
+      - '.github/workflows/beacon-aware-six.yml'
+      - 'beacon_aware_six.py'
+      - 'test_beacon_aware_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_beacon_aware_six
+  development_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_aware_six.py 190600000 70 --audit 15
+  development_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_aware_six.py 190700000 70 --audit 15
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_aware_six.py 195600000 2000 --audit 24 --arms book_champion,yield_four,beacon_simple,beacon_four
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_aware_six.py 196600000 2000 --audit 24 --arms book_champion,yield_four,beacon_simple,beacon_four
