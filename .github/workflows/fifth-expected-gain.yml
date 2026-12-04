@@ -1,0 +1,28 @@
+name: Five-player exact expected-win gain diagnostic
+on:
+  push:
+    paths:
+      - 'fifth_expected_gain.py'
+      - '.github/workflows/fifth-expected-gain.yml'
+  workflow_dispatch:
+jobs:
+  cohort_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: First independent exploratory conditional-gain cohort
+        run: python -u fifth_expected_gain.py 102500000 240
+  cohort_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Second independent exploratory conditional-gain cohort
+        run: python -u fifth_expected_gain.py 102600000 240
