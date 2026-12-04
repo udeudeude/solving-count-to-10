@@ -20,9 +20,9 @@ when exactly one 1 is held.
 Among all equally likely physical five-card hands of player 0, the
 number meeting the singleton-1 and at-least-one-10 conditions is
 
-$
+$$
 3\left[\binom{27}{4}-\binom{24}{4}\right]=20{,}772.
-$
+$$
 
 Three choices select the sole physical 1; the remaining four cards
 come from 27 non-1 cards, excluding the 24 non-1, non-10 cards if
@@ -31,26 +31,26 @@ no 10 was drawn.
 Of these, the obstructed hands contain either all three 2s or all
 three 3s, plus exactly one 10 and one 1. They have
 
-$
+$$
 2\times3\times3=18
-$
+$$
 
 physical possibilities. The two obstruction types are disjoint because
 only four slots remain after the singleton 1.
 
 Thus the opening rule changes player 0's first card on exactly
 
-$
+$$
 20{,}772-18=20{,}754
-$
+$$
 
 of the $\binom{30}{5}=142{,}506$ physical five-card hands:
 
-$
+$$
 \Pr(\text{opening sacrifices 10})
 =\frac{20{,}754}{142{,}506}
 \approx\boxed{14.5635973\%}.
-$
+$$
 
 This is an *exact theorem*, not a simulation estimate. A completely
 separate exhaustive enumeration of all 142,506 physical hands, plus
