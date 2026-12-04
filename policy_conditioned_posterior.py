@@ -103,7 +103,15 @@ class PolicyConditionedPosterior:
                                   players, me, self.total))
 
     def supports(self, actual_remaining):
-        """An AUDITOR may supply real residual hands; never part of a decision."""
+        """AUDIT ONLY: verify the focal seat AND each hypothetical peer.
+
+        An old mismatched model may still normalize across hypothetical
+        opponents when the focal player's OWN observed past moves have
+        zero likelihood under it. Omitting this check hides silent drift.
+        """
+        if not prior_play_compatible(self.policy, tuple(sorted(self.hand)),
+                                      self.history, self.me):
+            return False
         for i, p in enumerate(self.others):
             h = tuple(sorted(actual_remaining[p]))
             if not any(pair == h for pair, _ in self.options[i]):
