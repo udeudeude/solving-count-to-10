@@ -1,3 +1,21 @@
+## Session 47: intentionally wasting a 10 may improve SIX (2026-12-04)
+
+A human-playable counterintuitive candidate emerged from the private
+opening-rollout case study: **the six-player BookSix target owner (seat 0),
+on round one only, should play 10 instead of 1 if holding exactly one
+1 and at least one 10.** It knowingly wastes the 10 (six first-round
+plays cannot count ten values). [Exact local collision identity and
+predeclared study](TARGET_YIELD_TEN.md). A 38-candidate development
+screen found this simple rule **772 versus 724 BookSix wins / 6,000
+paired SIX deals**, +0.800 +/-0.462 percentage points, while the same
+rule harmed FOUR (-8.833 points / 600) and FIVE (-1.350 / 6,000).
+These are NOT independent confirmations or champion gains. Two
+untouched 30,000-deal SIX tests plus FOUR/FIVE negative-transfer
+controls and skeptical parity checks are frozen in the [new workflow]
+(.github/workflows/target-yield-six.yml). Established computational
+champions stay FOUR PluralityRescue, FIVE FifthFive, SIX
+BestValueFourthSix.
+
 ## Session 46: a private first-round counterfactual matching specialist (2026-12-04)
 
 A new [legal, prearranged one-seat Monte Carlo opening responder](opening_private_rollout.py)

@@ -1967,3 +1967,84 @@ rather than silently increasing samples until a training win appears.
 - **The seven-day pilot should be judged by real independent strategy gains,
   successful falsification, mathematical results, and research efficiency,
   not by the number of tests or cron invocations.** Still under evaluation.
+
+
+## 2026-12-04: Session 47, deliberate first-round sacrifice of a 10
+
+**New falsifiable hypothesis derived from H46's legal private
+rollouts.** For the SIX BookSix opening, let player 0 with exactly one
+1 and at least one 10 intentionally play a 10 rather than the
+appointed 1, and follow BookSix otherwise. The 10 **cannot count**
+in the first round because the six players reveal at most six
+numbers but reaching 10 from 1 needs ten. Its purpose is to let
+some other player's 1 be uniquely revealed rather than collide.
+This deliberately tests whether wasting a needed future card can
+improve end-to-end success.
+
+**Exact proof, not simulation:** Holding all other players' first
+actions fixed, ordinary play uniquely reveals 1 iff exactly zero
+other players choose 1, while the sacrifice uniquely reveals 1
+iff exactly one other player chooses 1. This identity isolates the
+immediate target opportunity, but it does not settle the effect
+of wasting 10 on future rounds.
+
+**Quantitative private-hand insight.** SIX seed 145600002 gives
+player 0 hand (5,10,5,2,1) and the opening changes from 1 to
+10, permitting the actual game's count to advance from 1 to 4
+instead of stalling at 1. On 12,000 fresh independently sampled
+counterfactual partner deals, all conditioned on that own hand,
+forced 1 won 1,331 and forced 10 won 2,189:
++7.15 +/-0.85 percentage points with 1,812 rescues/954
+regressions. This is a precise conditional Monte Carlo estimate,
+not a population-wide proof. An independent 50,000-model-deal
+sample found 16,931 zero-other-1 openings versus 25,446
+exactly-one-other-1 openings, explaining why yielding 1 can
+improve immediate advancement.
+
+**Development design and results:** A 38-strategy SIX candidate
+family scanned future target-sacrifice values and gates on private
+single versus double 1s at seeds 152600000..152605999 (6,000
+paired deals). Several high-card choices tied; the simplest
+memorizable rule, exact 1+10 singleton gate, scored **772**
+versus **724** for unchanged BookSix; 124 rescued losses,
+76 regressions, paired +0.800 +/-0.462 percentage points
+(approximate normal 95% half-width). Selection among 38 hypotheses
+means this is exploratory evidence, not confirmation. Regress
+seed 152600096; rescue seed 152600029.
+
+**Crucial cross-count negative controls:** Applying precisely
+the same rule to unchanged FIVE `five_champion` on 6,000
+separate paired developmental deals (152500000..) produced 1,672
+versus 1,753 wins, -1.350 +/-0.632 points. Applying it to FOUR
+PluralityRescue on 600 deals (152400000..) produced 359
+versus 412 wins, -8.833 +/-2.622 points. Witness regressions
+FIVE 152500041 and FOUR 152400024. The game is not amenable
+to a one-size-fits-all target-sacrifice rule.
+
+**Untouched freeze before examination:** SIX 155600000 and
+156600000, 30,000 each, run with a separate skeptical test gate,
+one-card game engine, independent physical replay and paired
+rescues/regressions. FOUR 155400000 (8,000), FIVE 155500000
+(10,000) are transfer controls. All parameters are fully
+frozen in `.github/workflows/target-yield-six.yml`. The
+hypothesis will be rejected if the SIX gain is absent in new
+cohorts. Regardless, its comparison is only to simple BookSix,
+not the computational BestValueFourthSix; no Bayesian posterior
+can be reused after altered first-round action.
+
+### Unorthodox hypotheses ledger H47
+- **Deliberately and provably wasting a 10 on the first turn can improve
+  the entire game.** Positive selected development data in SIX;
+  independent confirmation pending.
+- **The same counterintuitive convention reverses sign with player count.**
+  FOUR/FIVE negative exploratory results; new independent controls frozen.
+- **Sometimes an appointed owner should surrender a target to an
+  unappointed holder who is more likely to play it.** Exact
+  uniqueness identity; distributional benefit is empirical.
+- **A locally strong first-round advance can still harm eventual victory.**
+  Retain rescues and regressions; never optimize only collisions.
+
+**Seven-day pilot:** This session produced a directly human-executable
+mechanism, an exact local lemma, and a falsifiable independent
+30,000+30,000-deal experiment. The research value is conditional on
+independent results, not on running another workflow.

@@ -1,0 +1,48 @@
+name: Sacrifice 10 target-yield skeptical independent test
+on:
+  push:
+    paths:
+      - '.github/workflows/target-yield-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_target_yield_six test_opening_private_rollout test_game
+  six_first:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u target_yield_six.py 6 155600000 30000
+  six_second:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u target_yield_six.py 6 156600000 30000
+  negative_transfer:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -u target_yield_six.py 4 155400000 8000
+          python -u target_yield_six.py 5 155500000 10000

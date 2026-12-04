@@ -1,3 +1,35 @@
+## Session 47 handoff: deliberately sacrifice a 10 to save 1 (2026-12-04)
+
+A particularly valuable SIX first-round private hand
+(5,10,5,2,1) suggested the odd but simple intervention: player 0
+deliberately reveals 10 instead of 1 if privately holding exactly
+one 1 and any 10, only on round one. The 10 cannot possibly count
+in six simultaneous one-card plays, so this is genuine sacrifice,
+not secret hand knowledge. For fixed opponents' actions, playing 1
+completes target 1 iff nobody else plays 1; yielding it completes
+target 1 iff exactly one other plays it. This is an exact local
+identity, not a whole-game superiority proof.
+
+The SAME human protocol was screened on 4/5/6 with unchanged simple
+references: SIX +0.800 +/-0.462 points (772 vs724, 6,000 training
+deals), FIVE -1.350 +/-0.632 (1672 vs1753, 6,000),
+FOUR -8.833 +/-2.622 (359 vs412, 600). This strong and
+unexpected sign reversal cautions against transferring strategies
+between player counts. SIX selected among 38 simple candidates,
+so its training estimate is vulnerable to multiple testing.
+Fixed design before validation: SIX cohorts 155600000/156600000,
+30,000 each; FOUR 155400000 8,000; FIVE 155500000 10,000.
+[Code/tests/workflow](target_yield_six.py) and
+[exact lemma and limitations](TARGET_YIELD_TEN.md).
+
+**Next:** Confirm with original repository engine before making any
+claim of a new simple champion; if SIX holds, challenge RebalancedSix
+and ensure BookSix posteriors are not reused. Check existing H46
+rollout jobs; one specialist's hypothetical-world action is legal,
+but may overfit. The user prioritizes 4/5/6 STANDARD; three-player
+research remains secondary. Judge pilot by replicated game progress,
+not process volume.
+
 ## Session 46 handoff: opening counterfactuals rather than oracle peeking (2026-12-04)
 
 New `opening_private_rollout.py` implements a genuinely decentralized
