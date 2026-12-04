@@ -1,0 +1,51 @@
+name: Frozen five-player fifth responder confirmation
+on:
+  push:
+    paths:
+      - '.github/workflows/fifth-five-confirm.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen fifth responder source
+        run: git diff --exit-code 62d78e3137aeaa56ad8549607aa8e3171ce0d2da HEAD -- fifth_five.py
+      - name: Independent physical posterior and local-global feasibility checks
+        run: python -m unittest -v test_fifth_five
+  holdout_a:
+    needs: skeptical-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen fifth responder source
+        run: git diff --exit-code 62d78e3137aeaa56ad8549607aa8e3171ce0d2da HEAD -- fifth_five.py
+      - name: Untouched five-player paired cohort A
+        run: python -u fifth_five.py 102300000 3000
+  holdout_b:
+    needs: skeptical-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen fifth responder source
+        run: git diff --exit-code 62d78e3137aeaa56ad8549607aa8e3171ce0d2da HEAD -- fifth_five.py
+      - name: Untouched five-player paired cohort B
+        run: python -u fifth_five.py 102400000 3000

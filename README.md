@@ -1,5 +1,10 @@
 # Solving Hunter's Count to 10
 
+## Session 39: fifth five-player responder and frozen empirical confirmation (2026-12-03)
+
+The four-specialist FIVE-player STANDARD endgame now has a [legal fifth-seat Bayesian best response](fifth_five.py), built from each seat's own two cards and the publicly attributable opening. [Exact conditional noninferiority proof](FIFTH_FIVE_PROOF.md) and six passing independent skeptical checks. A genuine initial failure showed that a hypothetical private pair can fit one seat's public opening while being globally impossible under the physical deck; this case is now excluded. On 70 development paired deals, the five-seat strategy won **26** versus **24** for FourthFive (+2.857 +/-3.931 percentage points, statistically inconclusive). Two untouched 3,000-deal cohorts are [precommitted for independent confirmation](.github/workflows/fifth-five-confirm.yml) against frozen source [62d78e3](https://github.com/udeudeude/solving-count-to-10/commit/62d78e3137aeaa56ad8549607aa8e3171ce0d2da); no new champion is established. [Detailed evidence](RESEARCH_LOG.md).
+
+
 ## Session 38: opening-aware four-responder test and opening solvability ceiling (2026-12-03)
 
 The previous frozen six-player two-seat opening-aware 12,000-deal confirmation [passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47244072207). On identical deals, RebalancedSix plus its own correctly conditioned two-seat team won **2,052**, versus RebalancedSix plus its exact single responder **1,853** (paired +1.658 +/-0.396 percentage points, 394 rescues / 195 regressions). But BookSix plus its two-seat team won **2,099** on those same deals: the different-opening comparison is **-0.392 +/-0.896 points**, inconclusive.

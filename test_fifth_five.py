@@ -9,7 +9,7 @@ from fourth_five import FourthFive, fourth_seat
 from fifth_five import FifthFive, fifth_seat, fifth_scores, public_fourth_table
 from joint_five import designated_seats
 from third_five import third_seat
-from exact_belief import prior_play_compatible
+from exact_belief import prior_play_compatible, candidate_pairs
 from final_round_reservation import independent_replay
 
 
@@ -119,6 +119,69 @@ class FifthFiveTests(unittest.TestCase):
                     self.assertEqual(len(moves),len({p for p,_ in moves}))
                     self.assertLessEqual(len(moves),players)
 
+
+    def test_local_possible_does_not_always_mean_global_possible(self):
+        """Independently check the formerly crashing hypothesis against
+        *full* five-seat physical-card assignments, not only local replay.
+        """
+        from functools import lru_cache
+        from fourth_five import FourthFive
+        opening=five_champion()
+        identified=[]
+        for seed in range(102100008,102100035):
+            hands=deal(5,Random(seed))
+            _,hist=play(hands,opening,trace=True)
+            if len(hist)<5:
+                continue
+            h=hist[:4]
+            target=h[-1][2]
+            revealed=Counter(v for _,moves,_ in h for _,v in moves)
+            if any(revealed[v]==3 for v in range(target,11)):
+                continue
+            residual=tuple(3-revealed[v] for v in range(1,11))
+            p=fourth_seat(target)
+            options=candidate_pairs([v for v in range(1,11)
+                                    for _ in range(residual[v-1])])
+            for pair in options:
+                if not prior_play_compatible(opening,pair,h,p):
+                    continue
+                try:
+                    FourthFive()(pair,target,h,p,Random(0))
+                except AssertionError as exc:
+                    if "no hypothetical hands for" not in str(exc):
+                        raise
+                    left=list(residual)
+                    for v in pair:
+                        left[v-1]-=1
+                    if min(left)<0:
+                        continue
+                    others=[q for q in range(5) if q!=p]
+                    possibilities={
+                        q:[x for x in candidate_pairs([
+                            v for v in range(1,11)
+                            for _ in range(left[v-1])])
+                           if prior_play_compatible(opening,x,h,q)]
+                        for q in others
+                    }
+                    @lru_cache(None)
+                    def possible(i,remain):
+                        if i==4:
+                            return not any(remain)
+                        for a,b in possibilities[others[i]]:
+                            nxt=list(remain)
+                            nxt[a-1]-=1
+                            nxt[b-1]-=1
+                            if min(nxt)>=0 and possible(i+1,tuple(nxt)):
+                                return True
+                        return False
+                    self.assertFalse(possible(0,tuple(left)),
+                        ("unexpected true world excluded",seed,p,pair))
+                    identified.append((seed,p,pair))
+                    break
+            if identified:
+                break
+        self.assertTrue(identified,"expected a locally plausible globally impossible pair")
+        print("LOCAL_NOT_GLOBAL_WITNESS",identified[0],flush=True)
 
 if __name__=="__main__":
     unittest.main()
