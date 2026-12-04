@@ -115,3 +115,53 @@ what public reveals imply about private inventory.
 4. A policy could protect the last copy of a number too far ahead to
    count this round: **exact inevitability theorem**, strategic value
    not yet established.
+
+
+## Independent source-engine evidence (2026-12-04)
+
+The first 20,000-deal paired developmental screen per count showed zero
+changed transcripts for the plain singleton-rescue override, confirming
+it was already implemented by the simple clocks' private numerical
+certificates. Successor prefetch showed exploratory gains of +1.285
+(FOUR), +1.750 (FIVE simple), and +0.925 (SIX simple) percentage points.
+These figures were used to choose the one-step prefetch arm and are
+NOT independent confirmations.
+
+A critical decoder correction was needed. The original FOUR rank-based
+absence rule is unsound if a player prefetches the globally singleton
+target+1 and still holds preferred future cards. The fixed decoder in
+prefetch_aware_standard.py withholds deductions specifically on this
+publicly ambiguous action. The independent auditor caught **41 and 43**
+false old-decoder absence assertions, respectively, in 100 audited deals
+of each new FOUR cohort; **zero** with the corrected decoder.
+
+[Independent confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47407840674):
+
+| STANDARD comparison | Baseline wins | Prefetch wins | Gain +/-95% half-width (percentage points) |
+|---|---:|---:|---:|
+| FOUR A, 20,000 fresh deals | 13,501 | 13,755 | +1.270 +/-0.324 |
+| FOUR B, 20,000 fresh deals | 13,393 | 13,727 | +1.670 +/-0.339 |
+| **FOUR pooled, 40,000** | **26,894 (67.235%)** | **27,482 (68.705%)** | **+1.470 +/-0.234** |
+| FIVE simple reverse, 20,000 | 5,726 | 6,078 | +1.760 +/-0.304 |
+| SIX simple reverse, 20,000 | 1,874 | 2,050 | +0.880 +/-0.200 |
+
+FOUR had 1,441 rescues and 853 regressions across the two holdouts.
+This promotes a **new FOUR STANDARD champion, PrefetchAwareFour**,
+implemented as the FOUR candidate in prefetch_aware_standard.py.
+FIVE/SIX simple controls are not their advanced champions.
+
+[New independent 8,000-deal mechanism audits per count](https://github.com/udeudeude/solving-count-to-10/actions/runs/47408186747)
+confirmed the binary theorem and positive simple-policy direction.
+Among deals with a first forced prefetch, the current target was
+simultaneously unique in **1,529/2,058 (74.3%) FOUR**,
+**1,455/2,307 (63.1%) FIVE** and **968/1,779 (54.4%) SIX**.
+Every prefetch hit advanced at least two numbers; every miss made
+future victory impossible. Total champion/control wins in those
+audits were FOUR 5,502/5,333, FIVE 2,419/2,285, SIX 793/739.
+
+The independent **advanced FIVE** holdout (1,500 deals, opening
+four rounds held fixed) found FifthFive 538 versus forced prefetch
+520 wins, **-1.200 +/-0.610 percentage points**. Overriding a
+conditioned exact Bayesian endgame with a simple heuristic is harmful
+in this tested scenario. This is an empirical contrast, not a universal
+no-benefit theorem for optimized integrated successor signaling.
