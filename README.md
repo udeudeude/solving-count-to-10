@@ -1,3 +1,35 @@
+## Session 53: beacon-aware Bayesian endgame and five zero-error opening codewords (2026-12-04)
+
+Implemented [BeaconAwareSix](beacon_aware_six.py), an exact physical Bayesian
+fourth-round continuation conditioned on the **actual** three-round
+BeaconYieldSix opening, including its conditional second-round 1 relay.
+[Five skeptical tests](test_beacon_aware_six.py) passed after correcting
+an initial impossible-state test selection. It preserves original opening
+actions, uses only own cards and attributable public history, and rejects
+old-opening posterior mismatches. Two 70-deal development cohorts found
+31/140 wins versus 30/140 for the established BookSix advanced champion;
+**inconclusive**. Two independently frozen 2,000-deal whole-game holdouts
+are [running](https://github.com/udeudeude/solving-count-to-10/actions/runs/47342969062);
+no champion promotion before their outcome. [Proof](BEACON_AWARE_POSTERIOR.md).
+
+[New exact theorem](MULTI_BEACON_CODE_THEOREM.md): Under RebalancedSix's
+first-round book, **five of six seats can NEVER naturally play 10**. Each
+can therefore use a deliberately played 10 as an unambiguous public
+codeword, even if several 10s collide, because public actions are
+attributable. A second signal, seat 4 yielding its assigned 2 for 10,
+is eligible in precisely **20,754 of 142,506** physical five-card
+hands and guarantees unique-2 progress in round two if the target
+is 2. But its independent [80,000-game two-cohort test PASSED]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47343130420)
+with **11,527 wins versus 11,513** for the existing single-beacon simple
+strategy, paired **+0.0175 +/-0.0981 percentage points**: no demonstrated
+improvement. [Code](dual_beacon_six.py) · [research log](RESEARCH_LOG.md).
+
+**Confirmed champions remain:** 4-player PluralityRescue, 5-player
+FifthFive (37.533%), 6-player BestValueFourthSix (20.783% advanced).
+BeaconYieldSix is the strongest independently confirmed *simple*
+six-player lineage. All primary work retains the one-card STANDARD rules.
+
 ## Session 52: SIX public 10 is a perfect signal; new proven beacon relay (2026-12-04)
 
 **Unexpected exact result:** With the frozen RebalancedSix first-round codebook, player 0 can **never naturally play 10**. Thus, its opening 10 under the agreed yield-ten modification *proves* it still holds exactly one 1, with no post-deal communication. Exhaustive inspection of **142,506 physical five-card hands** found 20,754 such signals and zero false positives. [Proof](BEACON_YIELD_THEOREM.md) · [legal protocol](beacon_yield_six.py) · [skeptical tests](test_beacon_yield_six.py).
