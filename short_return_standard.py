@@ -148,6 +148,16 @@ def cohort(players, start, n, audit=25):
               "wins", wins, "reference", sum(out["baseline"]),
               "rescue", r, "regress", l, "gain_pp", gain,
               "95_half_pp", half, flush=True)
+    # Pre-specified direct ablations: identical ownership schedule and
+    # card deals, only ranked versus obsolete-only inference changes.
+    for plain, ranked in (("echo02:0:0", "echo02:0:1"),
+                          ("echo03:0:0", "echo03:0:1")):
+        saved, lost, diff, interval = paired(out[ranked], out[plain])
+        print("RANKED_ECHO_ABLATION", players, start, n,
+              "plain", plain, "ranked", ranked,
+              "wins", sum(out[plain]), sum(out[ranked]),
+              "rescue", saved, "regress", lost,
+              "gain_pp", diff, "95_half_pp", interval, flush=True)
     print("SHORT_RETURN_WITNESSES", players, earliest, flush=True)
     return out
 
