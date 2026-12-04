@@ -57,6 +57,23 @@ class GlobalOracleTests(unittest.TestCase):
         self.assertEqual(q.status,"feasible")
         self.assertLessEqual(q.completion_round,3)
 
+    def test_hall_bottleneck_and_full_horizon_rescue(self):
+        # TWO rounds can fail even though the full game is physically winnable.
+        for n,seed in ((5,137500004),(6,137600549),(6,137600893)):
+            hands=deal(n,Random(seed))
+            yes,_,_,eligible=exhaustive_two_round(hands)
+            self.assertFalse(yes)
+            self.assertEqual(eligible==0,seed!=137600893)
+            full=solve_oracle(hands,time_limit=8)
+            self.assertEqual(full.status,"feasible",(n,seed,full.message))
+            self.assertTrue(replay_schedule(hands,full.schedule))
+        five=deal(5,Random(137500004))
+        self.assertFalse(set(five[2]) & set(range(1,6)))
+        six=deal(6,Random(137600549))
+        seats={p for p,hand in enumerate(six)
+               if set(hand) & {1,2,3,4}}
+        self.assertEqual(seats,{1,2,3})
+
     def test_three_count_global_schedule_replay(self):
         for n in (4,5,6):
             for seed in (139400001,139500001,139600001):
