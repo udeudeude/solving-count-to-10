@@ -1,3 +1,28 @@
+## Session 50: independent explanation of SIX first-turn sacrifice (2026-12-04)
+
+A separate, untouched [150,000-deal first-round mechanism experiment]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47318383791)
+PASSED skeptical checks and actual-engine parity for **all FOUR/FIVE/SIX**
+STANDARD variants. Among hands where seat 0 ordinarily chooses its lone
+1 and also holds a 10, yielding its 1 for a 10 changes the probability
+of an immediately unique 1 by **-57.505 +/-1.342 percentage points
+(FOUR)**, **-23.847 +/-1.889 (FIVE)**, but **+14.366 +/-2.098
+(SIX)**. These are conditional probabilities of first-round target
+uniqueness, NOT whole-game win rates; they provide a replicated
+mechanistic explanation for the previously independently confirmed
+opposite signs of the whole-game yield-ten experiment.
+
+A separate legal [private opening rollout](opening_private_rollout.py)
+also finished all three independent jobs
+([workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47316656897)):
+FOUR **393 vs391 wins /600**, FIVE **1251 vs1256 /4000**,
+SIX **839 vs812 /6000**, each compared with its own unchanged
+SIMPLE opening. All paired differences are statistically
+inconclusive; no additional champion. The original full test
+suite was initially blocked only by missing numerical dependencies;
+[corrected workflow](https://github.com/udeudeude/solving-count-to-10/commit/82ace63eff616068bccabbfa1444b2f93628a775)
+subsequently **passed 321 tests** (11 skipped).
+
 ## Session 49: BookSix and RebalancedSix improvements combine (2026-12-04)
 
 The untouched [full 2x2 factorial](https://github.com/udeudeude/solving-count-to-10/actions/runs/47318044058)

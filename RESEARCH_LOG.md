@@ -2203,3 +2203,78 @@ the exact frozen first-round gate.
   rather than vacant.** Hypothesis consistent with
   measured 4/5/6 sign reversal, mechanism replication
   precommitted.
+
+
+## 2026-12-04: Session 50, independent first-turn mechanism confirmation; private rollout fully resolved
+
+**Predeclared 4/5/6 exact-engine K-mechanism confirmation.
+All four GitHub Actions jobs passed**, including separate
+skeptical tests and 50,000 previously untouched dealt
+hands per STANDARD player count
+([workflow 47318383791](https://github.com/udeudeude/solving-count-to-10/actions/runs/47318383791)).
+On private hands qualifying for the same fixed original
+seat-0 1-to-10 sacrifice:
+
+| Players | Qualifying / 50,000 | K=0 | K=1 | K=2 | Immediate unique-1 change, paired conditional 95% halfwidth |
+|---|---:|---:|---:|---:|---:|
+| FOUR | 14,070 | 11,010 | 2,919 | 141 | -57.505 +/-1.342 percentage points |
+| FIVE | 9,565 | 5,662 | 3,381 | 522 | -23.847 +/-1.889 points |
+| SIX | 7,274 | 2,583 | 3,628 | 1,063 | +14.366 +/-2.098 points |
+
+K is the number of *other* players who would reveal
+the initial target 1 under their baseline simultaneous
+opening, deliberately observed **OFFLINE for diagnosis
+only**. Original designated owner playing 1 makes a
+unique 1 iff K=0; owner yielding to 10 makes unique 1
+iff K=1. This exact counting identity plus the observed
+distribution establishes the *conditional initial-target
+mechanism* for the SIX sign reversal.
+It does **NOT prove** any effect on whole-game success,
+which was separately determined from 60,000 whole-game
+holdouts. Evidence rejects a simple blanket rule across
+player counts. Witnesses (K0, K1, K2):
+FOUR 166400001,166400011,166400241;
+FIVE 166500002,166500014,166500036;
+SIX 166600057,166600004,166600058.
+
+**Independent H46 private Monte Carlo opening response,
+all three player-count cohorts completed and passed**
+([Actions 47316656897](https://github.com/udeudeude/solving-count-to-10/actions/runs/47316656897)).
+All use only private cards to construct hypothetical
+partner hands and simulate full-game continuation,
+with one specialist's first card flexible and 96 simulated
+physical worlds per distinct private hand.
+FOUR 147400000 300 and148400000 300: baseline391
+vs intervention393/600, 5 rescues/3 regressions,
++0.333 +/-0.924 percentage points, inconclusive.
+FIVE 147500000 and148500000 2000 each: baseline
+617+639=1256, new614+637=1251, 77 rescues/82
+regressions, -0.125 +/-0.619 points, inconclusive.
+SIX 147600000 and148600000 3000 each: baseline
+429+383=812, new436+403=839, 172 rescues/
+145 regressions, +0.450 +/-0.582 points,
+inconclusive. *The exact infinite-sample
+conditional best-response theorem does not prove
+finite-sample improvement.* No H46 champion change.
+
+**Full test recovery:** Full
+[unittest CI](https://github.com/udeudeude/solving-count-to-10/actions/runs/47316657368)
+first failed because a newly included global mixed-integer
+oracle imports numpy and scipy but the workflow did not
+install them; 309 tests ran with one import error, 11 skips.
+[Fix commit 82ace63](https://github.com/udeudeude/solving-count-to-10/commit/82ace63eff616068bccabbfa1444b2f93628a775)
+added both pip dependencies. The corrected
+[full CI run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47317771496)
+completed **successfully with 321 tests** and 11 skips.
+The new mechanism dedicated skeptical gate also passed.
+Ongoing later full-suite runs can be checked independently.
+
+**Seven-day pilot:** The measurable scientific outcome
+is a new validated SIMPLE SIX protocol and a quantified
+causal first-target counting mechanism with independently
+held-out results, alongside a well-structured null
+Monte Carlo policy and a genuine CI recovery. This is
+stronger than merely following an hourly checklist.
+Still far from a true decentralized solution and
+well short of the independently validated best
+SIX computational strategy 20.783%.

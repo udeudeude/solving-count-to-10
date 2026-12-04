@@ -1,3 +1,47 @@
+## Session 50 handoff: target-attempt probability is the decisive local mechanism (2026-12-04)
+
+Frozen [GitHub mechanism study 47318383791]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47318383791)
+passed skeptical checks and separate 50,000-deal cohorts for
+4/5/6 STANDARD. On qualifying private hands (one 1, a 10,
+and prearranged owner would play its 1), the number K of
+OTHER first-round 1 attempts was:
+FOUR 14,070 qualifying, K0=11,010, K1=2,919,
+K2=141; conditional immediate-unique-1 yield effect
+**-57.505 +/-1.342 pp**.
+FIVE 9,565 qualifying, K0=5,662, K1=3,381,
+K2=522; **-23.847 +/-1.889 pp**.
+SIX 7,274 qualifying, K0=2,583, K1=3,628,
+K2=1,063; **+14.366 +/-2.098 pp**.
+These quantify the exact theorem's Pr(K=1)-Pr(K=0)
+condition but cannot substitute for full-game end-to-end
+simulation. They independently explain why the SAME
+sacrifice hurts FOUR/FIVE but helps SIX.
+
+The [private 96-sample opening rollout confirmation]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47316656897)
+finished all three counts:
+FOUR 393 vs391/600 (+0.333 pp),
+FIVE 1251 vs1256/4000 (-0.125 pp),
+SIX 839 vs812/6000 (+0.450 pp), all inconclusive.
+Preserve negative evidence. The continuous approximation
+theorem is NOT a finite Monte Carlo guarantee.
+Full suite with dependencies installed also passed 321
+tests (11 skipped) on corrected CI.
+
+**Main research conclusion to carry forward:** six-player
+RebalancedSix+yield-ten SIMPLE won 8,382/60,000
+(13.970%) on untouched paired hands versus 8,168 for
+RebalancedSix, yielding a replicated +0.3567 +/-0.1387pp.
+Do not confuse with the proven computational champion
+BestValueFourthSix 20.783%, nor apply its old-opening
+posterior to a changed opening. For next substantive
+progress, design an opening-aware Bayesian continuation
+for the already confirmed revised-and-yield opening,
+or study game-long posterior target-attempt probabilities.
+Avoid spending more resources on the H46 standalone
+first-turn finite rollout without a new mathematical insight.
+
 ## Session 49 handoff: two independent opening innovations combine (2026-12-04)
 
 A fully independent frozen 2x2 SIX factorial on 60,000 paired
