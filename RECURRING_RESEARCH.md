@@ -1,5 +1,15 @@
 # Recurring Research Protocol (pilot v1)
 
+## Session 40 handoff: five-player fifth responder confirmed; conserve-future hypothesis rejected (2026-12-03)
+
+**Champions:** FOUR `PluralityRescue` (~66.9% on earlier independent confirmation), FIVE **`FifthFive` (2,252/6,000 = 37.533% paired to FourthFive 2,211/6,000, gain +0.683 +/-0.308 pp)**, SIX `BestValueFourthSix` (20.783% independently confirmed). The fifth-seat frozen [6,000-deal holdout](https://github.com/udeudeude/solving-count-to-10/actions/runs/47259676261) was verified with 65 rescues, 24 regressions; it is computational, not a hand-playable convention. Do not call FourthFive the current FIVE champion.
+
+The prospective [exact fifth-gain atlas](https://github.com/udeudeude/solving-count-to-10/actions/runs/47266752922) finished with 36 strictly beneficial fifth-seat private-state choices among 1,000 fresh observations and an estimated +1.024 +/-0.482 expected percentage points. The hypothesis that such gains are middle-target-specific was rejected: they also occur for target 8,9,10; [strict target-9 witness](fifth_gain_atlas.py) privately chooses obsolete 5 over current 9 and improves conditional win probability by 30/30. Do not interpret this as a general heuristic.
+
+The unorthodox cross-count future-card conservation hypothesis **failed** on 1,200 paired development hands per count in [completed training](https://github.com/udeudeude/solving-count-to-10/actions/runs/47266881841): deferring all remote owned future cards loses -18.75 pp FOUR, -17.58 FIVE, -5.42 SIX versus the unchanged PublicInference baseline. The gap-9 control exactly reproduced reference outcomes and independent one-card legality tests passed. The FOUR gap-4 candidate had an inconclusive +1.92 pp improvement versus its weaker base but remains below PluralityRescue; do not promote it. Preserve both positive and negative experiments.
+
+**Next:** Prefer substantive improvement of FIVE/SIX first-four/three-round public *information-transmitting* conventions. Only attach an exact Bayesian endgame if its posterior is conditioned on the actual new opening. Test a human-memorizable strategy alongside computational improvements; do not keep adding low-return isolated endgame experts. Continue critical skeptical replay, separate seeds, and 85-90% allocation to 4/5/6. [Complete Session 40 evidence](RESEARCH_LOG.md).
+
 Purpose: produce cumulative, independently verifiable advances toward solving Hunter's Count to 10. This protocol is experimental; revise it when evidence shows a better way.
 
 ## Research target: standard four-, five-, and six-player games (priority update, 2026-12-02)
