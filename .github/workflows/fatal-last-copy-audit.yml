@@ -1,0 +1,53 @@
+name: Distant last-copy fatality independent audit STANDARD
+on:
+  push:
+    paths:
+      - 'fatal_last_copy_audit.py'
+      - '.github/workflows/fatal-last-copy-audit.yml'
+  workflow_dispatch:
+jobs:
+  four_champion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u fatal_last_copy_audit.py 4 369400000 20000
+  five_simple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u fatal_last_copy_audit.py 5 369500000 20000
+  six_simple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u fatal_last_copy_audit.py 6 369600000 20000
+  five_advanced:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u fatal_last_copy_audit.py 5 369550000 500 --advanced
+  six_advanced:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u fatal_last_copy_audit.py 6 369650000 250 --advanced
