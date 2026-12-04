@@ -1,0 +1,48 @@
+name: FOUR private target blocker shield
+on:
+  push:
+    paths:
+      - 'private_target_blocker_four.py'
+      - 'test_private_target_blocker_four.py'
+      - '.github/workflows/private-target-blocker-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_private_target_blocker_four test_personal_shield_rank_four test_game
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_target_blocker_four.py 415400000 10000 --audit 120
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_target_blocker_four.py 416400000 25000 --audit 250
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_target_blocker_four.py 417400000 25000 --audit 250
