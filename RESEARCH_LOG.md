@@ -2912,3 +2912,56 @@ A separate **sound-decoder early shield** conservatively suppresses inverse rank
 6. **Every one-sided guaranteed-safe modification is worth adopting:** false as a research-value judgment. If its terminal outcomes match the original through large independent samples, the extra complexity has no evidenced benefit.
 
 **Outcome-based pilot checkpoint:** independently verified exact non-regression, a decisive negative/zero penultimate experiment covering all three primary counts, and a replicated positive early FOUR result with an independently audited epistemically sound alternative. Continued emphasis on net terminal victories rather than number of invented protocols, and on proof/audit distinctions. A seven-day evaluation cannot be settled from the first 2-3 days.
+
+
+## 2026-12-04: Session 63, advanced FIVE/SIX early shielding confirmed; new FOUR/FIVE/SIX private-cut experiments
+
+**Startup and rules.** Re-read README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md, `game.py`, FOUR sound/raw shields, FIVE FifthFive, SIX BestValueFourthSix, existing skeptical tests and Actions workflows. The original engine draws exactly three copies of 1..10, deals 8/8/7/7 for FOUR, 6 each for FIVE, 5 each for SIX; precisely one simultaneously revealed card per nonempty hand, with publicly attributable plays, no post-deal conversation and no opponent private-hand parameter to any strategy. All novel research in this run targets FOUR/FIVE/SIX STANDARD; ZERO three-player optimization.
+
+### Collecting the prior fully frozen advanced FIVE/SIX experiment
+
+[All seven independent verification jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47430282240), including 20 skeptical tests and original physical source-engine holdouts. Previously pending exact paired outcome counts:
+
+| Variant and cohort | Advanced original | Safe early shield | Obsolete early shield | Highest early shield |
+|---|---:|---:|---:|---:|
+| FIVE seed 392500000, 2,500 | 953 | 959 (+6) | 961 (+8) | 958 (+5) |
+| FIVE seed 393500000, 2,500 | 921 | 935 (+14) | 936 (+15) | 930 (+9) |
+| **FIVE total 5,000** | **1,874** | **1,894 (+20)** | **1,897 (+23)** | **1,888 (+14)** |
+| SIX seed 392600000, 850 | 163 | 164 (+1) | 164 (+1) | 166 (+3) |
+| SIX seed 393600000, 850 | 177 | 179 (+2) | 179 (+2) | 178 (+1) |
+| **SIX total 1,700** | **340** | **343 (+3)** | **343 (+3)** | **344 (+4)** |
+
+No paired regressions against the original advanced champions were found in **any** tested count/cohort/arm, as demanded by the exact [first-divergence theorem](EARLY_ADVANCED_SHIELD_THEOREM.md). FIVE obsolete pooled is **37.940% vs 37.480%, +0.460 +/- 0.188 percentage points** (23 rescues, zero regressions), both cohorts positive. SIX safe/obsolete are **20.176% vs 20.000%, +0.176 +/- 0.200 pp** (3 rescues, zero regressions), both cohorts positive but sample-rate effect remains imprecise. SIX highest is +0.235 +/- 0.230 pp (4 rescues). Relative ranking of the three choices is not established. The theorem plus an independently reproducible witness proves pointwise *strict* improvement on at least one physically possible deal, even when a conventional two-sided effect interval crosses zero. No claim of a precise population gain is made for SIX.
+
+Representative independently frozen rescue seeds: FIVE **392500608**, **393500259**; SIX **392600238**, **393600293**. [Fixed-seed physical replay test](test_advanced_shield_witnesses.py) independently checks base defeat, corrected victory, first divergent doomed copy and one-card source history. [Second set of prospectively frozen FIVE 5,000 + 5,000 and SIX 1,200 + 1,200 cohorts](.github/workflows/advanced-shield-replication.yml) has been committed and launched; do not quote those outcomes until completed.
+
+**Epistemic caution discovered on code review:** The fallback catches an *exception* from the old exact posterior after a shielded early opening. If a modified transcript happens also to be compatible with the ORIGINAL opening policy under some hypothetical hidden deal, the old posterior can return without an exception, even though its conditioning is no longer calibrated to the *new* policy. The continuation is always legal and the no-regret theorem remains true, but **posterior soundness after divergence is NOT certified** merely by absence of an exception. Label post-divergence posterior-based choices as heuristics until their actual policy-conditioned likelihood is reconstructed. This is distinct from the sound FOUR public absence requirement.
+
+### New exact public-inference refinement, independently negative on actual victories
+
+Proved a [per-seat shield-absence lemma](PERSONAL_SHIELD_RANK_THEOREM.md): if public certificates already establish that a specific player lacks *every* risky distant last copy, that player's own action cannot have been altered by the early shield. They may safely regain original ranked-action absence deductions even if OTHER seats could shield on that same round. [Implementation](personal_shield_rank_four.py) and [skeptical tests](test_personal_shield_rank_four.py) were frozen before experimental cohorts.
+
+[All FOUR workflow jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47436996325), including original physical replay and sound-absence audits. Over independent 25,000-deal cohorts 401400000 and 402400000, the new per-seat decoder and the original conservative sound decoder won **17,444/25,000 and 17,438/25,000 respectively, IDENTICALLY**; pooled **34,882/50,000 each** with **zero paired rescues and zero regressions**. There was exactly **one** transcript difference on 50,000 frozen deals, without a change to victory. The separately frozen development 15,000 games also showed identical wins, 10,535 for each decoder, with no changed transcripts. It is a real additional mathematically sound possibility, but *no demonstrated strategic payoff*. The same 50,000 holdouts confirm that the previously established conservative early shield improves over WitnessedPrefetchFour (old wins 17,261 + 17,267 = 34,528 versus 34,882; do not double-count as a new discovery).
+
+### New unorthodox private-monopoly obstruction: a near-future last copy can be DOOMED even within round capacity
+
+Proved [PRIVATE_BLOCKER_SHIELD_THEOREM.md](PRIVATE_BLOCKER_SHIELD_THEOREM.md): suppose a seat intends to reveal the last copy of v>t, and holds **every remaining copy of an earlier required k in [t,v)**. No teammate can play k concurrently, so v cannot count *this round*, and no copies of v survive; the baseline loses. Replacing v with the earliest such privately monopolized k is pointwise non-regressive. This is a one-seat Hall-style cut in numerical supply and is not captured by the earlier simple v>=t+active-seat round-capacity test.
+
+Implemented [PrivateBlockerShield for advanced FIVE/SIX](private_blocker_shield_standard.py), composed with the established obsolete early shield, with [physical skeptical tests](test_private_blocker_shield_standard.py) and independent [development and frozen source-engine cohorts](.github/workflows/private-blocker-standard.yml) (FIVE 800 development plus two 2,500-deal holdouts; SIX 250 development plus two 750-deal holdouts). First FIVE development result: **289 original, 293 early shield, 294 new blocker wins /800**, one extra rescue over early shield, zero regressions; **not** holdout confirmation. All untouched outcomes were still pending at this log entry.
+
+Also proved an unusually useful FOUR exception: when the privately monopolized k equals the **current target**, change the fatal last-v play to target. That target is guaranteed unique in the simultaneous round, and (crucially) the **only newly emitted symbol** is the present target, for which the established FOUR ranked decoder already makes NO inverse-rank deductions. Thus this extension can retain provable *public inference soundness*, unlike indiscriminate raw FOUR shields. [Exact argument](PRIVATE_TARGET_BLOCKER_FOUR_THEOREM.md) · [implementation](private_target_blocker_four.py) · [skeptical physical tests](test_private_target_blocker_four.py). A 10,000-deal FOUR development cohort and two independently predeclared 25,000-deal confirmation cohorts are [running](.github/workflows/private-target-blocker-four.yml); do not claim champion impact until actual results. The base is the conservative sound FOUR early shield; no baseline wins may regress under this targeted correction.
+
+### Unorthodox hypotheses ledger, Session 63
+
+1. **Correcting a known fatal action always yields noticeable victories:** false in general (penultimate shield had none); FIVE early shielding produced confirmed positive mass this time.
+2. **An action that could have been shielded is uninformative for EVERY seat:** mathematically false; per-seat negative certificates can eliminate the possibility. Empirically nearly inert in current FOUR decoder (one changed transcript /50,000 and zero wins).
+3. **A last copy is safe to sacrifice if its value lies within current round capacity:** mathematically false in the presence of a private monopolist of an earlier required number.
+4. **Sound FOUR ranked inferences are necessarily broken by any additional private rescue rule:** false for an override whose new public symbol is the current target, already excluded from inverse-rank inference.
+5. **A posterior that returns a numerical answer must still be the correctly conditioned posterior after an intervention:** false. Old-model compatible histories need not have correct NEW-policy likelihoods; do not call them exact.
+6. **Proof of pointwise non-regression plus one genuinely distinct victory seed establishes a *strict* game-theoretic policy improvement, even without a narrow confidence interval on its prevalence:** true, provided the witness is physically audited and the policy is deterministic/legal.
+
+### Pilot evaluation and next handoff
+
+The meaningful outputs are a separately replicated FIVE advanced improvement, the first independent positive SIX advanced shield witnesses (prevalence uncertain), a fully audited **negative** 50,000-deal FOUR rank-refinement result, and a new exact private-monopoly blocker family with reproducible tests and frozen experiments. This is evidence of mathematical and experimental progress, not proof of global optimality and not yet a seven-day causal evaluation of scheduled work. Do not overinterpret multiple candidate ordering screens as independent statistical discoveries.
+
+**NEXT FIRST:** retrieve completed private-blocker FOUR/FIVE/SIX development and prospective holdouts, second advanced shield replication, fixed witness tests, and complete repository suite. Keep proof, candidate, pointwise dominance, posterior-model calibration and statistical confirmation distinct. If new FOUR target blocker has positive sound holdouts, consider promoting; if not, retain the negative finding. Independently record first rescue/regression physical traces and keep the seven-day assessment focused on verified outcomes.
