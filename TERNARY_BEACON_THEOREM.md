@@ -53,7 +53,7 @@ actual successive true-beacon populations are
 | 8 (or 9 when third) | 8,757 |
 | **Total** | **43,416** |
 
-This is 25.267% more true beacon opportunities than the previous
+This is 25.266% more true beacon opportunities than the previous
 10-or-9 protocol's 34,659.
 
 A false codeword occurs only if the five-card hand lies entirely in
