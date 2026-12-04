@@ -1,0 +1,56 @@
+name: Public target-gated six-player opening verification
+on:
+  push:
+    paths:
+      - target_gated_six.py
+      - target_gated_study.cpp
+      - check_target_gated_six.py
+      - .github/workflows/target-gated-six.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce_development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Prove independent canonical game and C++ parity
+        run: |
+          python -m unittest -q test_game test_evolved_codebook
+          python -u check_target_gated_six.py
+      - name: Reproduce frozen training-only selection and separate development
+        run: |
+          python codebook_deals.py 6 99100000 20000 /tmp/train.bin
+          python codebook_deals.py 6 99200000 20000 /tmp/development.bin
+          c++ -O3 -std=c++17 target_gated_study.cpp -o /tmp/gated
+          /tmp/gated search /tmp/train.bin /tmp/development.bin
+  frozen_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently sample new seed cohort A
+        run: |
+          python codebook_deals.py 6 100100000 60000 /tmp/a.bin
+          c++ -O3 -std=c++17 target_gated_study.cpp -o /tmp/gated
+          /tmp/gated confirm /tmp/a.bin 100100000
+  frozen_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently sample new seed cohort B
+        run: |
+          python codebook_deals.py 6 100200000 60000 /tmp/b.bin
+          c++ -O3 -std=c++17 target_gated_study.cpp -o /tmp/gated
+          /tmp/gated confirm /tmp/b.bin 100200000
