@@ -1,3 +1,11 @@
+## Session 55: expanding a perfect beacon into a nearly perfect alphabet (2026-12-04)
+
+**A confirmed new SIMPLE six-player strategy.** Seat 0 now opens with 10, if available as a deliberate certificate of retaining exactly one 1, or otherwise 8 (or 9) when it would have played that 1. Because the card distribution permits a handful of unavoidable ambiguous fallback hands, the second signal is not literally perfect. An exact enumeration of all 142,506 physical opening hands finds **34,659 true signal hands, 6 false-secondary hands**. A public 10 is still strictly perfect. Signal coverage improves **67%** over the previous single-card beacon, while the observed false fraction is only **0.0173%** of symbol occurrences. [Combinatorial proof and independent audit](ALPHABET_BEACON_THEOREM.md).
+
+In [two independently confirmed 50,000-deal paired SIX STANDARD holdouts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47364946223), existing BeaconYieldSix won **14,094/100,000 (14.094%)**, new 10-or-8 won **14,394 (14.394%)**, and new 10-or-9 won **14,443 (14.443%)**. Gains of **+0.300 +/-0.087** and **+0.349 +/-0.091 percentage points** are independently replicated; the 8-vs-9 ordering is unresolved. The skeptical checks and both holdouts PASSED, preserving one-card STANDARD, public attribution, no discussion after dealing and physical four-/five-/six-player replay. The secondary signal is **probabilistic**, so any future Bayesian continuation must explicitly model its six exceptions. [Code](alphabet_beacon_six.py) · [tests](test_alphabet_beacon_six.py) · [workflow](.github/workflows/alphabet-beacon-six.yml) · [full research log](RESEARCH_LOG.md).
+
+The new strategies are strongest confirmed SIMPLE six-player beacon variants, **not new computational champions**. Established advanced champions remain FOUR PluralityRescue, FIVE FifthFive (37.533%) and SIX BestValueFourthSix (20.783%). Next: develop zero-error two-symbol signaling for FOUR's larger hand size, test conditional subgroups, and recompute an exact opening-correct six-player posterior. 
+
 ## Session 54: four perfect beacon symbols, unequal strategic costs (2026-12-04)
 
 A new [exact theorem](HIGH_BEACON_THEOREM.md) and
