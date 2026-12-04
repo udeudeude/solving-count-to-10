@@ -95,3 +95,28 @@ correspondingly modified posterior likelihood.
 
 A positive finding in this experiment cannot be imported to FOUR or
 FIVE without separate complete variant-specific evaluation.
+
+## Information-theoretic obstruction: not two reserved symbols at one seat
+
+Suppose a single five-card seat attempts to reserve **two distinct**
+opening card values `a` and `b`, neither equal to 1, so that playing
+*either* value would publicly certify retaining a 1. There are three
+physical copies of each value. It is possible for that seat to receive
+five cards chosen entirely from the six cards bearing `a` and `b`.
+The seat then has **no 1** and MUST play either `a` or `b`. Therefore
+at least one of these two codewords produces a false certificate on
+that hand, regardless of what deterministic or randomized strategy is
+used. This is an exact impossibility theorem for two universally
+zero-error card-value signals at the *same seat* (if both mean
+"I retain a 1" without side conditions). It is not a bound on
+time-sequenced or context-dependent codebooks.
+
+The previously proved five independent **seat-specific** 10 channels
+also have a shared physical resource bound: only three tens exist.
+Across the five eligible seats, at most three can emit a 10 in the
+same round. Their joint simultaneous signaling pattern therefore
+has at most `sum(C(5,k), k=0..3) = 26` distinct subsets, rather than
+all 32 subsets of five bits. The nominal simultaneous subset-code
+capacity is bounded above by `log2(26) = 4.70044` bits, and actual
+private gates reduce the attainable information further. This
+does not invalidate zero-error decoding of any transmitted codeword.
