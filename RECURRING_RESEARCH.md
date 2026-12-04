@@ -1,5 +1,11 @@
 # Recurring Research Protocol (pilot v1)
 
+## Session 42 handoff: a frequent private plurality is not enough (2026-12-04)
+
+[Exact initial-deal theorem](DUPLICATE_TARGET_MATH.md) gives a nonowner two-copy opening target probability of **37.438% in FIVE** and **32.020% in SIX**, much larger than the chance of a complete monopoly. But independent [four-test skeptical gate and exploratory 2,400-paired-deal-per-count workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47281354775) found **no** predeclared qualifying candidate from eight late/early double-target overrides: selected FIVE +0.750 +/-1.429 percentage points, SIX +0.625 +/-0.761, both inconclusive. FOUR late round-four rescue reproduced `PluralityRescue` as a positive control; FOUR premature round-two override was **-2.875 +/-1.158 points**, a clear failure example. These are exploratory selected estimates, not holdouts. Do not spend frozen cohorts 114x/115x on these candidates without a newly justified, predeclared protocol.
+
+The idea that private two-copy ownership should always override a public claimant is falsified. **Next:** Try public claimant-vacancy certification and coordination-aware alternatives; compare separately for FOUR/FIVE/SIX, avoid any hidden-hand dependence, and rebuild exact Bayesian posteriors whenever opening actions change. All current champions unchanged. This session used zero three-player optimization.
+
 ## Session 41 handoff: phase-dependent certificates, mostly rejected (2026-12-04)
 
 **Confirmed on independent paired holdouts:** SIX 20,000-deal phase-horizon changes do not beat its simple base, let alone its computational champion; FIVE has no positive confirmed phase-horizon advantage. FOUR early-three/late-one certificate horizon at round four gains **+3.165 +/-0.527 percentage points** (approximate 95% half-width) over its constant-horizon simple reference but scores fewer wins (13,237) than the previously established FOUR PluralityRescue (13,438) on the same 20,000 hands. Both independent 10,000-deal cohorts favored the FOUR change. This is a promising easy **simple** rule, not a new champion or a theorem of superiority.
