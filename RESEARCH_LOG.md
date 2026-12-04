@@ -2048,3 +2048,69 @@ can be reused after altered first-round action.
 mechanism, an exact local lemma, and a falsifiable independent
 30,000+30,000-deal experiment. The research value is conditional on
 independent results, not on running another workflow.
+
+
+## 2026-12-04: Session 48, independently confirmed SIX target sacrifice and frozen synergy test
+
+**Six-player human-playable result CONFIRMED.** The original
+predeclared 30,000-deal untouched SIX cohort
+155600000..155629999 produced BookSix 3,901 wins,
+BookSix+SacrificeTen 4,035 (500 rescues / 366 regressions),
+paired **+0.44667 +/-0.19220 percentage points**. The fully
+independent cohort 156600000..156629999 produced BookSix
+3,951, changed policy 4,049 (483 rescues / 385 regressions),
+paired **+0.32667 +/-0.19245 points**. Pooled 60,000
+paired games: **7,852 BookSix (13.0867%) versus 8,084
+BookSix+yield (13.4733%)**, 983 rescues, 751 regressions,
+**+0.38667 +/-0.13599 percentage points** approximate
+paired 95% interval. Each individual cohort's interval excludes
+zero. [Full independent gate and two SIX jobs]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47317704564)
+passed with the actual repository one-card engine and independent
+replay. Regression witnesses: 155600152 and 156600025;
+rescue witnesses: 155600052 and 156600141.
+
+**Crucial independent cross-count falsification:** Applying
+the IDENTICAL fixed rule to FIVE 155500000..155509999
+gave 2,893 versus 3,035, 256 rescues /398 regressions,
+-1.420 +/-0.500 points. FOUR 155400000..155407999
+gave 4,726 versus PluralityRescue 5,343, 214 rescues
+/831 regressions, -7.7125 +/-0.7738 points.
+Thus the six-player mechanism is demonstrably not a rule
+for all player counts. Neither negative transfer is explained
+by statistical noise in these tests, although deeper causal
+interpretation remains an open question.
+
+**Research judgment:** The simple BookSix improvement survives
+replication but cannot be pronounced the global SIX champion:
+the already confirmed RebalancedSix opening has its own
+BookSix-relative gains on other cohorts, and the stronger
+BestValueFourthSix Bayesian strategy wins ~20.783%.
+Do not compare separate-cohort win percentages as if paired.
+The simple yield rule does **not** maintain the mathematical
+posterior used by the BookSix endgame.
+
+**Next independent factorial (precommitted before looking):**
+a new `yield_rebalanced_factorial.py` tests the four policies
+BookSix, BookSix+yield, RebalancedSix and RebalancedSix+yield
+on **two completely new** 30,000-deal cohorts
+159600000..159629999 and 160600000..160629999. It also
+tests the 2x2 interaction, avoiding the fallacy that individually
+good opening interventions must add. There are no competing
+candidate parameters on the confirmatory cohorts, and no
+3-player optimization. [Workflow]
+(.github/workflows/yield-factorial-six.yml).
+The original local 6-player oracle still establishes a large
+headroom for honest distributed-matching conventions.
+
+### Unorthodox hypotheses ledger H48
+- **Knowingly discarding a unique opportunity to play a 10 can yield
+  more actual six-player victories.** Confirmed for the exact
+  prearranged seat-0 opening gate, not a general recommendation to
+  discard 10s.
+- **A mathematically sensible rescue convention can make performance
+  much worse at smaller player counts.** Independently confirmed
+  with 8,000 FOUR and 10,000 FIVE controls.
+- **Two apparently beneficial simple-opening innovations may interfere
+  destructively (or synergistically).** Now predeclared as a
+  2x2 interaction test; no numerical conclusion yet.

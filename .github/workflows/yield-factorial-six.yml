@@ -1,0 +1,36 @@
+name: SIX Book vs Rebalanced target-yield factorial
+on:
+  push:
+    paths:
+      - '.github/workflows/yield-factorial-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_yield_rebalanced_factorial test_target_yield_six
+  cohort_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u yield_rebalanced_factorial.py 159600000 30000
+  cohort_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u yield_rebalanced_factorial.py 160600000 30000

@@ -1,3 +1,38 @@
+## Session 48 handoff: six-player sacrifice confirmed, new opening interaction test (2026-12-04)
+
+The [SIX first-turn ten-sacrifice](TARGET_YIELD_TEN.md), initially
+selected from 38 developmental variations, independently replicated
+on two untouched 30,000-deal cohorts:
+SIX unchanged BookSix **7,852/60,000**, BookSix+yield
+**8,084/60,000**, 983 rescues / 751 regressions,
+paired **+0.3867 +/-0.1360 percentage points**, both
+cohorts positive. The exact rule is human-playable: player 0
+first round, if exactly one 1 and any 10, play 10 instead of
+assigned 1. It intentionally wastes a 10 to avoid sometimes
+colliding with another holder's 1. The same frozen rule damaged
+FIVE **-1.420 +/-0.500** points on 10,000 and FOUR
+**-7.713 +/-0.774** on 8,000: strong variant-specific reversal.
+[All four confirmation jobs and skeptical checks passed]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47317704564).
+The result is not a new full-computational champion.
+
+**Now genuinely consequential:** independently test 2x2 interaction
+between BookSix/RebalancedSix and yield/no-yield. Frozen
+untouched seeds: 159600000 and 160600000, 30,000 each,
+in `.github/workflows/yield-factorial-six.yml`, with public
+one-card trace replay. A same-sign BookSix effect does NOT imply
+the yield helps RebalancedSix. Report paired marginal effects,
+the factorial interaction, and simple-policy rankings. If a
+strong new SIMPLE protocol emerges, it is still below the
+untouched computational BestValueFourthSix until directly
+challenged. A future Bayesian extension MUST condition on
+the revised opening's own decision rule. H46 private rollout
+heldouts should be checked separately; its six-seat positive
+trend was inconclusive.
+
+Keep 4/5/6 STANDARD primary, avoid history leakage and overclaiming;
+evaluate the pilot by validated game outcomes, not green checks.
+
 ## Session 47 handoff: deliberately sacrifice a 10 to save 1 (2026-12-04)
 
 A particularly valuable SIX first-round private hand

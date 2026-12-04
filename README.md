@@ -1,3 +1,26 @@
+## Session 48: yield-ten independently verified for SIX, now test opening synergy (2026-12-04)
+
+**Confirmed:** The deliberately wasted first-round 10 improves SIX's
+unchanged BookSix simple opening on **both** untouched 30,000-deal
+cohorts: 4,035 versus 3,901 and 4,049 versus 3,951,
+total **8,084/60,000 vs 7,852/60,000**, +0.3867 +/-0.1360
+percentage points with 983 rescued losses and 751 regressions.
+[Passing independent confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47317704564).
+Precisely the same rule **fails** in FIVE (-1.420 +/-0.500
+points on 10,000 paired) and FOUR (-7.713 +/-0.774 points
+on 8,000 paired). This is a verified human-playable **BookSix
+improvement**, not a six-player computational champion.
+
+Because the distinct RebalancedSix opening has also shown a simple
+advantage over BookSix, a new predeclared full 2x2 factorial compares
+BookSix, BookSix+yield, RebalancedSix, and RebalancedSix+yield on
+two untouched 30,000-deal cohorts. [Reproducible code]
+(yield_rebalanced_factorial.py) and [independent workflow]
+(.github/workflows/yield-factorial-six.yml). Do not extrapolate the
+gain to a modified opening or reuse the BookSix Bayesian posterior.
+Established computational champions remain FOUR PluralityRescue,
+FIVE FifthFive (37.533%), SIX BestValueFourthSix (20.783%).
+
 ## Session 47: intentionally wasting a 10 may improve SIX (2026-12-04)
 
 A human-playable counterintuitive candidate emerged from the private
