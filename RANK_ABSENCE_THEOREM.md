@@ -131,6 +131,46 @@ promotion of **RankedPluralityRescue** over the prior FOUR champion
 within the tested protocol class. FIVE FifthFive (37.533%) and SIX
 BestValueFourthSix (20.783% advanced) remain untouched.
 
+## Exact cyclic-recurrence obstruction for FIVE and SIX
+
+**Theorem.** For an `n`-seat clock whose round-`r` unrerouted owner
+of value `v` is `(v-1-r) mod n`, whose absence deductions refer
+only to numbers assigned to the revealing seat in that round,
+and whose rerouting skips publicly absent seats, supplementing
+obsolete-card deductions with the ranked-action deductions above
+**cannot change any decision before round `n`** (zero-indexed).
+Consequently, with 30 cards and one obligatory card per active seat,
+it cannot change a FIVE- or SIX-player game's outcome at all,
+assuming the same choice rule and no other new overrides.
+
+**Proof by earliest divergence.** Consider any additional absence
+`(seat p, value v)` established at round `k`. Its pre-reroute owner
+in that round is `p=(v-1-k) mod n`, provided the two clock variants
+have agreed up to that round. For this new absence to alter any
+future owner assignment, the same seat `p` must be encountered
+again as the unrerouted owner of `v` in some round `r>k`.
+The congruence `(v-1-r) mod n = p` requires `r-k` to be a positive
+multiple of `n`, so the earliest opportunity is `r=k+n`.
+Until that point the new deduction cannot cause any reroute,
+and all original inferences and all moves match by induction.
+Therefore no first divergence occurs before `n`.
+
+For SIX, hands have five cards and there are at most five rounds
+`r=0..4`, all less than `n=6`. For FIVE, all hands have six cards:
+the only possible owner-map difference starts at `r=5`, when each
+active player has **exactly one card** and therefore no choice.
+No differing action or win/loss is possible. For FOUR, initial
+7/8-card hands leave discretionary moves after the first owner
+recurrence `r=4`. QED.
+
+The theorem is restricted to this cyclic owner schedule,
+number-specific public absence inferences, the specified policy
+priority, and obligatory one-card play. It does not rule out
+a bespoke FIVE/SIX protocol that redesigns the ownership
+schedule, changes what is inferred, or exploits the information
+through a non-clock Bayesian endgame. It also does not say that
+the absent-card information itself is uninformative.
+
 ## Limits and next hypothesis
 
 The gain is modest in absolute terms, around half a percentage point.
