@@ -1,3 +1,11 @@
+## Session 57: publicly revealed action *rank* gives a new FOUR STANDARD champion (2026-12-04)
+
+**New independently confirmed legal FOUR improvement.** Without changing a single opening move or making a sacrificial signal, a player's **choice of a high assigned card** proves which lower assigned cards that player cannot have. A noncertified high *unassigned* reveal proves absence of all presently owned future cards. This extends the old obsolete-card absence inference. The private numerical monopoly-certificate horizon is explicitly protected; no hidden-hand access or post-deal discussion. [Proof](RANK_ABSENCE_THEOREM.md) · [implementation](rank_absence_standard.py) · [exhaustive physical count](rank_absence_exact.py) · [skeptical tests](test_rank_absence_standard.py).
+
+**Two independently frozen 20,000-deal FOUR STANDARD holdouts PASSED** in [Actions 47386498227](https://github.com/udeudeude/solving-count-to-10/actions/runs/47386498227): former PluralityRescue **26,850/40,000 (67.125%)**, new **RankedPluralityRescue 27,060/40,000 (67.650%)**, with **413 rescued losses /203 regressions**, paired **+0.525 +/-0.1215 percentage points** (95% approximate half-width). Both independent cohorts favored the improvement. The original first-choice codebook and late two-copy target override remain intact. This is now the strongest confirmed **FOUR STANDARD champion in this protocol class**. A source-engine skeptical job passed 30 tests and reproduced independent development cohorts exactly.
+
+**Exact informational result:** Among FOUR seat-0's 5,852,925 possible physical 8-card hands, **2,220,075 (37.931%)** support a new public first-round absence proof. FIVE and SIX moving-clock controls gained **zero wins and no changed transcripts** on 5,000 new deals apiece, an important warning against uncritical transfer; their stronger advanced champions remain **FifthFive (37.533%)** and **BestValueFourthSix (20.783%)**. The likely cause is that the assigned seat does not recur before the last forced round in larger groups. [Research log, uncertainty and failure seeds](RESEARCH_LOG.md).
+
 ## Session 56: THREE opening beacons for SIX, more noise but more wins? (2026-12-04)
 
 A new legal prearranged SIX STANDARD opening uses **10, then 9, then 8**
