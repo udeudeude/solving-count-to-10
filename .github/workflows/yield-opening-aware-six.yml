@@ -1,0 +1,58 @@
+name: SIX yielding opening exact Bayesian continuation
+on:
+  push:
+    paths:
+      - '.github/workflows/yield-opening-aware-six.yml'
+      - 'yield_opening_aware_six.py'
+      - 'test_yield_opening_aware_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_yield_opening_aware_six test_yield_rebalanced_factorial test_opening_aware_independent
+  development_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u yield_opening_aware_six.py 177600000 90
+  development_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u yield_opening_aware_six.py 178600000 90
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u yield_opening_aware_six.py 179600000 2000 --audit 40
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u yield_opening_aware_six.py 180600000 2000 --audit 40
