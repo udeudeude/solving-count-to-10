@@ -1,0 +1,43 @@
+name: Six-player complete opening row factorial
+on:
+  push:
+    paths:
+      - opening_row_interactions.cpp
+      - check_opening_row_interactions.py
+      - .github/workflows/opening-row-interactions.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  untouched_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Canonical four/five/six one-card engine and policy tests
+        run: python -m unittest -q test_game test_evolved_codebook test_plurality_rescue
+      - name: Independently validate ALL eight C++ masks against the canonical Python game
+        run: python -u check_opening_row_interactions.py
+      - name: Freeze six-player cohort A before inspecting outcomes
+        run: |
+          python codebook_deals.py 6 99500000 60000 /tmp/deals.bin
+          c++ -O3 -std=c++17 opening_row_interactions.cpp -o /tmp/opening_rows
+          /tmp/opening_rows /tmp/deals.bin
+  untouched_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently validate codebook selection and six-player one-card rules
+        run: python -m unittest -q test_game test_evolved_codebook
+      - name: Independent six-player holdout B (never touched in development)
+        run: |
+          python codebook_deals.py 6 99600000 60000 /tmp/deals.bin
+          c++ -O3 -std=c++17 opening_row_interactions.cpp -o /tmp/opening_rows
+          /tmp/opening_rows /tmp/deals.bin
