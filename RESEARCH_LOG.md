@@ -1852,3 +1852,20 @@ suite on the corrected code is still being monitored separately.
 **H45 unexpected hypothesis, tested:** The major obstacle in SIX is not the availability of cards to count all ten values, but the decentralized inability to solve the *assignment problem* fast enough. Exact two-round feasibility of 99.91% of 20k previously unused SIX deals strongly supports that diagnosis in an empirical/combinatorial sense, and FIVE 91.195% suggests the same. Next: reverse-engineer compact predeal public conventions that approximately implement the first- and second-round matching, with a principled information budget and legal-history-conditioned decoding; use the new oracle to separate physically infeasible cases from coordination failures on identical seed cohorts. Explore adversarial concentration and proof or counterexample of universal omniscient solvability. Do not spend the next hour merely enlarging omniscient samples without a falsifiable new coordination idea.
 
 **Seven-day pilot judgment:** Genuine new mathematical optimization equivalence, independent exact matching algorithm and falsifiable extreme information-gap finding, but no legal winning-strategy advance and no proof hourly cadence is beneficial. Every claimed individual witness is directly replayable, and uncertainty is labeled. Judge future work by playable gains, reproducible confirmation and elimination of wrong models, not green pipeline counts.
+
+
+**Independent GitHub confirmation (same Session 45, completed):**
+[Workflow 47307526852](https://github.com/udeudeude/solving-count-to-10/actions/runs/47307526852)
+passed all four jobs: six skeptical tests (including frozen negative
+two-round witnesses and actual-engine dealing/replay), FIVE 10,000
+additional untouched seeds 139500000..139509999 **9,130 feasible / 870
+infeasible**, SIX 139600000..139609999 **9,991 feasible / 9
+infeasible**, and FOUR 35 fresh seeds 139400000..139400034
+**35 three-round feasible, zero unknowns**. Pooled disjoint large
+FIVE cohorts: **27,369/30,000 = 91.230%** two-round feasible;
+SIX: **29,973/30,000 = 99.910%**. These are exact exhaustive
+combinatorial results on tested hands; rates estimate random-deal
+behavior, not a universal theorem. Cross-checks against the integer
+oracle passed. FOUR's 35 positive certificates do not imply every
+four-player deal can finish in three rounds (seed 136400038 is a
+counterexample).
