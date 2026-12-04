@@ -1,0 +1,55 @@
+name: Full-information short-round oracle independent check
+
+on:
+  push:
+    paths:
+      - 'global_oracle.py'
+      - 'two_round_independent.py'
+      - 'test_global_oracle.py'
+      - '.github/workflows/global-oracle.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install scipy
+      - run: python -m unittest -v test_global_oracle
+
+  independent-two-round:
+    needs: skeptical-tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - players: 5
+            seed: 139500000
+          - players: 6
+            seed: 139600000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact exhaustive disjoint holdout
+        run: python -u two_round_independent.py ${{ matrix.players }} ${{ matrix.seed }} 10000
+
+  four-player-bound:
+    needs: skeptical-tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install scipy
+      - name: Four-player three-round feasibility with unknowns preserved
+        run: python -u global_oracle.py 4 139400000 35 --deadline 3 --limit 1.2
