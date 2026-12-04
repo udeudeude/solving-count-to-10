@@ -1,0 +1,17 @@
+name: Four early-shield physical inference audit
+on:
+  push:
+    paths:
+      - 'early_shield_epistemic_audit.py'
+      - '.github/workflows/four-early-inference-audit.yml'
+  workflow_dispatch:
+jobs:
+  independent_development_audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u early_shield_epistemic_audit.py 394400000 20000 --audit 350
