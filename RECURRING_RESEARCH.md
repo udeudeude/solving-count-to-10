@@ -1,3 +1,43 @@
+## Session 49 handoff: two independent opening innovations combine (2026-12-04)
+
+A fully independent frozen 2x2 SIX factorial on 60,000 paired
+STANDARD deals ([passed Actions 47318044058]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47318044058))
+measured BookSix **7,844 wins**, BookSix+yield-ten **8,086**,
+RebalancedSix **8,168**, RebalancedSix+yield-ten **8,382**.
+Combining the revised first-three-round ownership table with the
+single predeal rule "if player 0 has exactly one 1 and any 10,
+open with 10 rather than 1" yields +0.3567 +/-0.1387
+percentage points over RebalancedSix on identically dealt
+60k hands, 1,009 rescues / 795 regressions, positive
+separately in both cohorts. Versus original BookSix, the
+combined simple policy gained +0.8967 +/-0.3556 points.
+The 2x2 *interaction* was -0.0467 +/-0.1757 points,
+inconclusive. Do not call the two innovations synergistic.
+No proof of globally optimal simple play. Computational
+SIX BestValueFourthSix (20.783%) still far ahead, and its
+posterior is NOT valid after changing the opening.
+
+A new offline mechanism study counts **K**, the number of other
+players who would reveal 1 in round one on the same dealt
+hands. The exact lemma says a designated owner yields an
+immediate unique 1 precisely when K=1; ordinarily the
+owner obtains uniqueness iff K=0. A separate small self-contained
+diagnostic of 25k deals/count observed conditional K1-K0
+**-56.65 percentage points FOUR; -22.45 FIVE; +17.42 SIX**,
+consistent with the sign reversal in actual wins, but this is
+only a mechanistic exploratory comparison. A new actual
+repository-engine 50k per count skeptical experiment is frozen
+at FOUR 166400000, FIVE 166500000, SIX 166600000 in
+`.github/workflows/target-yield-mechanism.yml`. Do not
+use postdeal hands inside any playing policy. Record results
+and failures once verified.
+
+Still check all FIVE private rollout results and corrected full
+suite. Research outcome is a measured improvement to human
+simple SIX, not a new 20.783% full-computational champion.
+Keep four/five/six priority, no three-player optimization.
+
 ## Session 48 handoff: six-player sacrifice confirmed, new opening interaction test (2026-12-04)
 
 The [SIX first-turn ten-sacrifice](TARGET_YIELD_TEN.md), initially

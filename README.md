@@ -1,3 +1,30 @@
+## Session 49: BookSix and RebalancedSix improvements combine (2026-12-04)
+
+The untouched [full 2x2 factorial](https://github.com/udeudeude/solving-count-to-10/actions/runs/47318044058)
+PASSED two independent 30,000-game cohorts, comparing
+BookSix, BookSix+yield-ten, RebalancedSix, RebalancedSix+yield-ten.
+The combination **RebalancedSix+yield** won **8,382/60,000 = 13.970%**
+versus RebalancedSix **8,168/60,000 = 13.613%**: paired
+**+0.3567 +/-0.1387 percentage points** (1,009 rescues, 795
+regressions), with both cohorts positive. BookSix+yield won
+8,086/60,000 (13.477%) versus original BookSix 7,844/60,000
+(13.073%); rebalancing and yield both improve simple play.
+The combined protocol beat original BookSix **+0.8967 +/-0.3556
+points**, although the formal nonadditive interaction was
+**-0.0467 +/-0.1757 points, inconclusive**. All are legitimate
+one-card simple strategies, not Bayesian computational champions.
+**New strongest jointly verified SIMPLE SIX convention** on this
+specific 60,000-paired-deal comparison is RebalancedSix+yield.
+FOUR PluralityRescue, FIVE FifthFive (37.533%) and SIX
+BestValueFourthSix (20.783%) remain established computational
+champions.
+
+[New exact-mechanism audit](target_yield_mechanism.py) tests how the
+unobserved number of *other* first-round target attempts varies
+by player count. Its held-out 50,000-deal cohorts per count are
+frozen in [workflow](.github/workflows/target-yield-mechanism.yml).
+This is offline analysis, not hidden-hand access by the strategy.
+
 ## Session 48: yield-ten independently verified for SIX, now test opening synergy (2026-12-04)
 
 **Confirmed:** The deliberately wasted first-round 10 improves SIX's

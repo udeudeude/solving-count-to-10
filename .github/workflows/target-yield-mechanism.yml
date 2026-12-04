@@ -1,0 +1,46 @@
+name: SIX target-yield mechanism across 4, 5, and 6
+on:
+  push:
+    paths:
+      - '.github/workflows/target-yield-mechanism.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_target_yield_mechanism test_target_yield_six test_game
+  four:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u target_yield_mechanism.py 4 166400000 50000
+  five:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u target_yield_mechanism.py 5 166500000 50000
+  six:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u target_yield_mechanism.py 6 166600000 50000

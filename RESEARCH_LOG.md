@@ -2114,3 +2114,92 @@ headroom for honest distributed-matching conventions.
 - **Two apparently beneficial simple-opening innovations may interfere
   destructively (or synergistically).** Now predeclared as a
   2x2 interaction test; no numerical conclusion yet.
+
+
+## 2026-12-04: Session 49, independent two-factor opening validation and target-attempt mechanism
+
+**Confirmatory 2x2 SIX factorial passed.** The frozen
+`yield_rebalanced_factorial.py` ran on 60,000 untouched,
+paired one-card deals, in disjoint blocks beginning 159600000 and
+160600000; a separate skeptical-check job passed. Results:
+
+- Cohort A (30k): BookSix 3,913; BookSix+yield 4,049;
+  RebalancedSix 4,063; RebalancedSix+yield **4,171**.
+  Within rebalanced opening, yield rescues 502 and regresses
+  394: +0.360 +/-0.1955 percentage points. Factorial
+  interaction -0.0933 +/-0.2467, inconclusive.
+- Cohort B (30k): BookSix 3,931; BookSix+yield 4,037;
+  RebalancedSix 4,105; RebalancedSix+yield **4,211**.
+  Within rebalanced opening, yield rescues 507 and regresses
+  401: +0.3533 +/-0.1968 points. Interaction 0.000
+  +/-0.2503 points.
+- **Pooled (60k):** BookSix **7,844 (13.0733%)**;
+  BookSix+yield **8,086 (13.4767%)**;
+  RebalancedSix **8,168 (13.6133%)**; new combination
+  **8,382 (13.970%)**. Paired RebalancedSix+yield minus
+  RebalancedSix: 1,009 rescues, 795 regressions,
+  **+0.35667 +/-0.13872 percentage points**, positive
+  separately in both untouched cohorts. RebalancedSix+yield
+  minus BookSix: 6,195 rescues, 5,657 regressions,
+  **+0.89667 +/-0.35556 points**. In the other arms:
+  BookYield-Book +0.40333 +/-0.13576 points, Rebalanced-Book
+  +0.540 +/-0.34879 points. The *nonadditive* interaction
+  estimate -0.04667 +/-approximately0.17574 points is
+  inconclusive. **These two simple improvements combine,
+  but measurable synergy is NOT established.**
+- Independent one-card replay/physical deck tests passed.
+  [Workflow and raw cohort logs]
+  (https://github.com/udeudeude/solving-count-to-10/actions/runs/47318044058).
+  These are actual-game results, not mathematical optimality
+  or a valid reuse of old Bayesian posteriors. The best
+  validated SIX computational method remains
+  BestValueFourthSix 20.783% on its prior independent holdouts.
+
+**New mechanism diagnostic, not a legal strategy input.**
+A separate self-contained 25,000-deal simulation per count
+(161400000 FOUR, 161500000 FIVE, 161600000 SIX)
+examined only deals where the preannounced first target owner
+would ordinarily play their sole 1 but also held 10. The
+number of other target-1 attempts K, which is *hidden at
+decision time*, was counted OFFLINE:
+  FOUR 6,852 qualifying: K0=5,324, K1=1,442,
+  K2=86; conditional expected first-target uniqueness
+  effect -56.655 percentage points.
+  FIVE 4,797 qualifying: K0=2,795, K1=1,718,
+  K2=284; effect -22.452 points.
+  SIX 3,617 qualifying: K0=1,228, K1=1,858,
+  K2=531; effect +17.418 points.
+The exact proof is `K=0` for original unique 1,
+`K=1` for yielding owner's unique 1, keeping
+opponent choices fixed. This is a mechanistic sample,
+not proof that whole-game success always follows
+first-round target uniqueness. The original private
+strategy is completely lawful because it has no
+access to K.
+
+**Independent mechanism experiment frozen:** The new
+`target_yield_mechanism.py`, focused skeptical tests,
+and GitHub Actions workflow independently reproduce
+first-round K from the repository's ORIGINAL policies
+on 50,000 new deals per count. Frozen seeds
+166400000/166500000/166600000, all distinct from
+confirmation cohorts. The diagnosis will quantify
+whether the unusual sign reversal is robust.
+Do not tune the playing strategy against mechanism
+data: the independently confirmed strategy remains
+the exact frozen first-round gate.
+
+### Unorthodox hypotheses ledger H49
+- **Two different modest early-play innovations may
+  combine without appreciable interaction.** Supported
+  by new 60k factorial with positive main gains and
+  statistically inconclusive interaction.
+- **An apparently foolish play is wise only when someone
+  else is likely to cover its target.** Exact local
+  K=1 versus K=0 identity; empirical group-dependent
+  first-round probabilities in exploratory model.
+- **Larger groups may need a deliberate 10 sacrifice
+  precisely because their first target is contested
+  rather than vacant.** Hypothesis consistent with
+  measured 4/5/6 sign reversal, mechanism replication
+  precommitted.
