@@ -85,9 +85,24 @@ but well-resolved improvement against **RebalancedSix+yield SIMPLE**:
 separate implementation; independent execution against the *canonical
 repository engine* is preregistered in
 `.github/workflows/beacon-yield-six.yml` at new seed ranges
-186600000 and 187600000, 40,000 each. Do not interpret those outcomes
-until skeptical source parity has passed. It is **not** a victory
-against the established advanced Bayesian champion (20.783%).
+186600000 and 187600000, 40,000 each. All three independent
+[GitHub workflow jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47334351486),
+including 12 skeptical tests, the complete physical-hand proof
+enumeration, four-/five-/six-player one-card replay, and both
+canonical-engine paired holdouts:
+
+| Canonical-engine holdout | Base wins | Beacon wins | Rescues | Regressions | Gain (percentage points) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 186600000..186639999 | 5,657 | 5,731 | 99 | 25 | +0.1850 +/- 0.0545 |
+| 187600000..187639999 | 5,551 | 5,615 | 86 | 22 | +0.1600 +/- 0.0509 |
+| **Combined 80,000** | **11,208 (14.0100%)** | **11,346 (14.1825%)** | **185** | **47** | **+0.1725 +/- 0.0373** |
+
+This *independently confirms* the narrow simple six-player
+improvement with the repository's canonical game engine. BeaconYieldSix
+supersedes RebalancedSix+yield as the best confirmed **simple** variant
+in this lineage; it is **not** a victory against the established
+advanced Bayesian champion (20.783%). The simple policy's 14.1825%
+reported rate is cohort-specific, not an exact population success rate.
 
 A separate exploratory 30,000-deal mechanism audit (188600000 onward)
 observed 4,401 beacon openings. In the 2,147 of those where the first
