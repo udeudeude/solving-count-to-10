@@ -1654,3 +1654,57 @@ These are selected from several **development-only** rules, not independent conf
 
 **Interpretation:** Genuine public target absence is useful only if the entire protocol can act on it before claimant rotation makes it obsolete. Merely adding a backup without silencing the existing owner can increase collisions: even a correct absence of an earlier owner does not certify that the **current** owner lacks the target. This explains the failed public-authorization overlay without disproving coordinated public *replacement* of a claimant. The next worthwhile test is coherent ownership rerouting, not unilateral overriding. This is an evidence-based correction to the H42 hypothesis ledger. Three-player two-card variant was not considered.
 
+
+
+### Session 43: single-owner public claimant relay and a second vacuity theorem (2026-12-04)
+
+We implemented a **single** publicly designated target claimant, with absolute
+target-first priority and a public deterministic transfer after a documented
+miss, in [claimant_relay_standard.py](claimant_relay_standard.py). Compared
+five-player cyclic owner-certificate opening and six-player asymmetric
+BookSix, one card per active player, with unchanged physical deck and exact
+public attributable actions. Every optional relay chooses **one** privileged
+claimant, not an extra overlapping backup. The publicly inferred vacancy is
+audited against actual hidden hands only in separate tests.
+
+**Predeclared exploratory:** paired 10,000 seeds FIVE 117500000 (base
+3,039 wins; one-step 3,039; two-step 2,756), SIX 117600000 (base 1,313;
+target-first 1,328; one-step 1,335; two-step 1,326). The tempting six-player
+one-step gain of +0.220 +/-0.211 percentage points was NOT a replicated
+confirmation and was selected from several alternatives.
+
+**Disjoint prospective confirmations**, audited in an independent local
+physical simulator with precisely the published ownership and one-card rules:
+FIVE 118500000..118519999 (20k) base 6,107, first-hop 6,107, second-hop
+5,448; SIX cohorts 118600000..118619999 and 119600000..119619999
+(40k) base 2,708+2,674=5,382, target-first 2,711+2,675=5,386,
+first-hop 2,720+2,658=5,378, second-hop 2,673+2,602=5,275.
+Six-player first-hop totals: 252 rescues, 256 regressions, **-0.010 +/-0.110
+percentage points**; the two cohorts disagree in direction. Five-player
+two-hop: 656 rescues, 1,315 regressions, **-3.295 +/-0.433 points**.
+No SIX gain and a large FIVE loss. The follow-up GitHub Actions workflow
+runs the *repository's actual* game engine and independent skeptical tests;
+the locally replicated experiments should not be described as an Actions
+confirmation before that workflow completes.
+
+**New proved result:** Under FIVE cyclic target-first ownership, a certified
+miss followed by next-seat rerouting is **winwise redundant** because that
+seat was already scheduled. Before round 6, successive appointments for the
+same stalled target cannot revisit a known absentee; the only possible
+revisit is target 1 in round 6, already mathematically unwinnable. Proof:
+[CLAIMANT_RELAY_THEOREM.md](CLAIMANT_RELAY_THEOREM.md). Consequently even
+a coherent public **replacement** protocol can transmit no useful decision
+information if its new claimant is determined by the same old cyclic clock.
+This tightens rather than contradicts [the earlier vacancy-signal limit]
+(VACANCY_SIGNAL_LIMIT.md).
+
+**Research judgment / H43 ledger:** Falsify the simplistic hypothesis
+that removing competing target claims and electing a new next-seat claimant
+must improve the game. Test information-bearing public *target-possession
+predictions* or alternative predeal assignment policies instead; numerical
+monopoly certificates are collision-free, but a previous claimant's
+absence by itself has little incremental allocation value. We retain
+FOUR PluralityRescue, FIVE FifthFive (37.533% independently confirmed),
+and SIX BestValueFourthSix (20.783%) with no promotion. No three-player
+optimization this session. The seven-day pilot still needs judged progress
+in actual successes, not hourly procedural compliance.

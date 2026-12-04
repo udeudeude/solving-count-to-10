@@ -1,0 +1,45 @@
+name: Public claimant relay skeptical confirmation
+on:
+  push:
+    paths:
+      - '.github/workflows/claimant-relay-standard.yml'
+  workflow_dispatch:
+jobs:
+  independent-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent legal-play, physical-copy and absence auditor
+        run: python -m unittest -v test_claimant_relay_standard
+  paired-screen:
+    needs: independent-checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reproduce exploratory five-player and six-player cohorts
+        run: |
+          python -u claimant_relay_standard.py 5 117500000 10000
+          python -u claimant_relay_standard.py 6 117600000 10000
+  independent-holdouts:
+    needs: independent-checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check five-player 20,000 untouched deals
+        run: python -u claimant_relay_standard.py 5 118500000 20000 --shortlist
+      - name: Check six-player 20,000 untouched deals A
+        run: python -u claimant_relay_standard.py 6 118600000 20000 --shortlist
+      - name: Check six-player 20,000 untouched deals B
+        run: python -u claimant_relay_standard.py 6 119600000 20000 --shortlist

@@ -1,3 +1,18 @@
+## Session 43: claimant replacement is not enough (2026-12-04)
+
+[New public relay protocol](claimant_relay_standard.py) nominates exactly one
+target claimant after proven misses, preserving the FIVE cyclic or SIX BookSix
+opening for all other numbers. A second [exact theorem](CLAIMANT_RELAY_THEOREM.md)
+shows next-seat relay is **winwise identical** to the five-player cyclic
+strategy; two-seat jumps are much worse (-3.295 +/-0.433 percentage
+points on 20,000 disjoint paired deals). On **40,000 new paired SIX deals**,
+one-step public relay scored 5,378 wins versus BookSix 5,382
+(**-0.010 +/-0.110 points**), after a misleading positive development
+result. The separate source parity and skeptical Actions verification
+are attached in the [new workflow](.github/workflows/claimant-relay-standard.yml).
+This is negative evidence, not a champion change. FOUR PluralityRescue,
+FIVE FifthFive, SIX BestValueFourthSix remain established.
+
 # Solving Hunter's Count to 10
 
 ## Session 42b: an exact theorem about strategically useless truthful signals (2026-12-04)

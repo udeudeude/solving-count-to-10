@@ -1,3 +1,25 @@
+## Session 43 handoff: one target claimant is not enough (2026-12-04)
+
+A new [single-owner claimant relay](claimant_relay_standard.py) replaces,
+rather than supplements, a publicly certified target absentee. Surprisingly,
+the one-seat relay has **no effect on winnability** in FIVE under cyclic
+target-first ownership, as established by a [second exact theorem]
+(CLAIMANT_RELAY_THEOREM.md); skipping two seats makes FIVE worse by
+**-3.295 +/-0.433 pp** on 20,000 paired deals. SIX's asymmetric BookSix
+one-step relay is numerically **-0.010 +/-0.110 pp** versus unchanged
+BookSix over 40,000 fresh paired deals, after a misleading +0.220-point
+10,000-deal development gain. Actual no-hidden-hand rule, public physical
+replay, and independent absent-card auditor are included in the new tests.
+The separate GitHub Actions confirmation must pass before calling repository
+engine parity complete.
+
+**Next:** Stop spending new frozen cohorts on naive next-seat claimant
+rerouting. Seek rules that predict *which remaining seat holds the target*
+from attributable public information, or a radically different opening
+that communicates possession more efficiently. Any Bayesian champion
+must infer from the actual new opening; do not reuse prior histories.
+Maintain 4/5/6 STANDARD priority, no work on three-player this cycle.
+
 # Recurring Research Protocol (pilot v1)
 
 ## Session 42b handoff: do not add a second target owner after a public miss (2026-12-04)
