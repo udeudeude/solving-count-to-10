@@ -154,3 +154,39 @@ The promising follow-up is not a faster repeating clock or
 unilateral target election. It is a uniquely assigned, publicly
 decodable claimant, perhaps chosen from physical-copy-weighted
 posterior probabilities conditional on the actual observed opening.
+
+
+## Stronger exact collision theorem for a symmetric target claim
+
+Let `m` be the number of unplayed copies of the target at the
+beginning of a round (`1 <= m <= 3`). Suppose every active player
+holding at least one such copy reveals that target, regardless of
+nominal ownership. Then **the target advances in that round if
+and only if all `m` copies are held by ONE player**.
+
+Proof: Each target-holding player emits exactly one target. Counting
+advances only on a value revealed exactly once. Therefore precisely
+one holder must exist, equivalent to all remaining copies being in
+that holder's hand. No assumption about hidden information is used.
+
+Public absences prove only that some players are NOT holders. Unless
+they imply one unique possible holder, they do not establish the
+theorem's necessary and sufficient condition. A symmetric
+`ScarcityClaimClock` can therefore turn individually sensible
+risk estimates into simultaneous target collisions.
+
+As an **illustrative exchangeable-slot model, not the exact
+posterior of our public strategy transcript**, suppose there are
+`m` target copies uniformly distributed among `S` remaining
+slots on eligible players, with player `i` holding `s_i` slots.
+The exact probability that the universal-claim mechanism advances is
+
+`sum_i C(s_i, m) / C(S, m)`,
+
+because success requires every target copy in one player's slots.
+For five eligible seats with four cards each and three remaining
+target copies, this is `5*C(4,3)/C(20,3) = 20/1140 = 1.754386%`.
+It clarifies why knowing one seat lacks a target is radically weaker
+than certifying one seat has a monopoly. It must NOT be substituted
+for probabilities conditioned on the actual observed card-choice
+protocol.
