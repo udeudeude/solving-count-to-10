@@ -29,6 +29,18 @@ The research priority remains correctly conditioned, cost-aware
 coordination in FOUR/FIVE/SIX STANDARD, never optimizing THREE at the
 expense of primary counts.
 
+**Additional Session 54 matched-hand confirmation:** The
+[second independent 80,000-deal mechanism study](https://github.com/udeudeude/solving-count-to-10/actions/runs/47354547490)
+separately classified hands eligible for both 10 and a competing
+codeword. On common eligible hands, swapping signal 10 for 7 or 8
+does not change initial count progress, yet reduces final success by
+**4.609 +/-1.444** and **2.290 +/-1.228 percentage points**
+respectively; signal 9 was inconclusive (**+0.130 +/-1.177**).
+This provides direct evidence of a downstream cost, not merely
+different rates of triggering the signal. Nevertheless, the public
+history and remaining private cards *both* change, so pure inventory
+cost is not separately identified. [Full causal audit](HIGH_BEACON_THEOREM.md).
+
 ## Session 53: beacon-aware Bayesian endgame and five zero-error opening codewords (2026-12-04)
 
 Implemented [BeaconAwareSix](beacon_aware_six.py), an exact physical Bayesian
