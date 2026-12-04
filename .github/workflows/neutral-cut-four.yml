@@ -1,0 +1,48 @@
+name: FOUR neutral monopoly blocker
+on:
+  push:
+    paths:
+      - 'neutral_cut_four.py'
+      - 'test_neutral_cut_four.py'
+      - '.github/workflows/neutral-cut-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_neutral_cut_four test_private_target_blocker_four test_game
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u neutral_cut_four.py 420400000 15000 --audit 120
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u neutral_cut_four.py 421400000 25000 --audit 250
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u neutral_cut_four.py 422400000 25000 --audit 250
