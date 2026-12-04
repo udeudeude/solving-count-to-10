@@ -1,0 +1,47 @@
+name: Singleton prefetch binary mechanism audit
+on:
+  push:
+    paths:
+      - 'prefetch_mechanism_standard.py'
+      - '.github/workflows/prefetch-mechanism-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_prefetch_aware_standard
+  four:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_mechanism_standard.py 4 358400000 8000
+  five:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_mechanism_standard.py 5 358500000 8000
+  six:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u prefetch_mechanism_standard.py 6 358600000 8000
