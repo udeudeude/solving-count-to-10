@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m unittest -v test_personal_shield_rank_four test_game test_early_shield_sound_four
+      - run: python -m unittest -v test_personal_shield_rank_four test_game test_prefetch_aware_standard
   development:
     needs: skeptical
     runs-on: ubuntu-latest
