@@ -1,3 +1,11 @@
+## Session 52: SIX public 10 is a perfect signal; new proven beacon relay (2026-12-04)
+
+**Unexpected exact result:** With the frozen RebalancedSix first-round codebook, player 0 can **never naturally play 10**. Thus, its opening 10 under the agreed yield-ten modification *proves* it still holds exactly one 1, with no post-deal communication. Exhaustive inspection of **142,506 physical five-card hands** found 20,754 such signals and zero false positives. [Proof](BEACON_YIELD_THEOREM.md) · [legal protocol](beacon_yield_six.py) · [skeptical tests](test_beacon_yield_six.py).
+
+A new SIMPLE continuation, BeaconYieldSix, uses that public information: if the first round stalls at target 1 after player 0's 10, player 0 plays its known 1 in round two, and all other players avoid 1. This **guarantees round-two progress past 1 on that branch**. In two nonoverlapping standalone **100,000-deal paired tests**, Beacon won **28,549/200,000 = 14.2745%** against RebalancedSix+yield **28,190/200,000 = 14.0950%**, a paired **+0.1795 +/-0.0244 percentage-point** improvement (491 rescues, 132 regressions). These are independent simulator results; **canonical repo-engine holdouts** of 40,000 each were frozen in [beacon-yield-six.yml](.github/workflows/beacon-yield-six.yml), pending separate results. No advanced computational champion promotion.
+
+The preceding [six-player yielded Bayesian continuation holdouts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47325422802) have now **both passed**. Across 4,000 identical deals, the yielded four-responder won 870, nonyield RebalancedFour 864, and established BookSix BestValueFourthSix 849. Cross-opening differences were **inconclusive**, so the established four-, five-, and six-player advanced champions remain PluralityRescue, FifthFive (37.533%) and BestValueFourthSix (20.783%). [Complete handoff](RESEARCH_LOG.md).
+
 ## Session 51: opening-correct Bayesian plan after rebalancing AND target sacrifice (2026-12-04)
 
 The previously independently confirmed SIX RebalancedSix+yield-ten SIMPLE
