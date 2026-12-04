@@ -19,9 +19,12 @@ independently separated from 10,9,8.
 **Independent skeptical verification PASSED 29 tests**, including all
 142,506 physical opening hands and physical FOUR/FIVE/SIX legal one-card
 replay, on [new GitHub Actions run 47374840793](https://github.com/udeudeude/solving-count-to-10/actions/runs/47374840793).
-The same run's **two newly frozen 50,000-deal source-engine holdouts**
-were still executing at handoff; until their outcome is inspected
-there is no independently confirmed simple-strategy promotion.
+The same run's **two independently frozen 50,000-deal source-engine holdouts**
+also PASSED: 10-or-9 14,542 versus 10,9,8 **14,669 wins /100,000**,
+a paired **+0.127 +/-0.0712 percentage-point** improvement (723 rescues,
+596 regressions). Both cohorts were positive. **10,9,8 is now the
+strongest independently confirmed SIMPLE six-player beacon strategy**,
+not a new advanced computational champion.
 [Tests](test_ternary_beacon_six.py) · [workflow](.github/workflows/ternary-beacon-six.yml) ·
 [research log](RESEARCH_LOG.md). The four-, five- and six-player
 *computational* champions remain PluralityRescue, FifthFive (37.533%)
