@@ -1,0 +1,39 @@
+name: FIVE public seed-ensemble development and skeptical proof audit
+on:
+  push:
+    paths:
+      - '.github/workflows/five-public-seed-ensemble.yml'
+      - 'public_seed_ensemble_five.py'
+      - 'test_public_seed_ensemble_five.py'
+      - 'PUBLIC_SEED_ENSEMBLE_FIVE_THEOREM.md'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_public_seed_ensemble_five test_public_team_five test_game test_standard_four_five_six
+  cohort_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_seed_ensemble_five.py 520500000 350 --audit 36
+  cohort_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_seed_ensemble_five.py 521500000 350 --audit 36
