@@ -3619,3 +3619,20 @@ The ceilings include actual early wins and are for a **fixed champion opening fo
 
 **Champion judgment unchanged:** FOUR private-monopoly-guarded DualLateFour, FIVE PublicTeamFive best3/shield, SIX protected shield. No new strategy confirmation this session. The seven-day pilot continues, now with both an independently confirmed FIVE and FOUR champion improvement and a completed SIX ceiling decomposition.
 
+
+
+### Session 78 follow-through: H96 FOUR/FIVE replicated geometry; H97 first playable risk-tax development
+
+**H96 independent skeptical original-engine tests PASSED** ([run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47525226040)). The two disjoint n=1,000 cohorts for each of FOUR and FIVE also completed with PASS:
+
+| Variant | Total deals | Current champion wins | Defeats already physically winnable at fixed cut | Defeats physically impossible at fixed cut | Fatal earlier exhaustion (cannot repair final opening) | One changed opening-seat card enables omniscient endgame | Two changed opening-seat cards | Unrescued within two |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| FOUR | 2,000 | 1,445 | 16 | 539 | 375 | **145** | 12 | 7 |
+| FIVE | 2,000 | 782 | 211 | 1,007 | 672 | **317** | 16 | 2 |
+
+FOUR A/B had 73/72 one-seat rescues; FIVE A/B had 155/162. Each rescue is exactly a physical omniscient certificate conditional on identical earlier moves, NOT an implementable policy. A one-seat change at the **last opening**, plus perfect omniscient terminal play, could theoretically gain 7.25 points in FOUR and 15.85 points in FIVE on these particular deals. These are extremely loose ceilings on realistic gains, and the exact source verification does not establish who knows to intervene. SIX's two independent n=1,000 H96 cohorts remained in progress when recorded.
+
+**H97 counterintuitive practical test**: [risk-tax protocol](frontier_risk_tax_standard.py) replaces a publicly endangered last-copy future card with a safer available obsolete/frontier card only at the last opening, independently for each seat using own hand and public trace. It explicitly tolerates potential regressions and restores a predeclared fallback if an altered Bayesian opening makes the incumbent posterior impossible. [Skeptic passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47525445841). All six n=250 paired DEVELOPMENT cohorts were frozen before results. FOUR n500 (two independent completed cohorts): gap0 obsolete 9 rescues/8 regressions, gap1 obsolete **6/0**, gap2 obsolete 4/0, gap0 frontier 8/10. Differences exploratory, multiple comparisons; not proof. The single FOUR gap1 obsolete candidate was **frozen with no tuning**, and two untouched 4,000-deal independent confirmation cohorts were committed in [H97 preregistration](FROZEN_H97_FOUR_HOLDOUT.md) and [workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47525569931). Results MUST be checked before promotion. FIVE/SIX development runs still pending.
+
+Unorthodox ledger: **H96** says apparent physical-depletion barriers are often one local *earlier* choice away from recovery. **H97** says foregoing a prospective count advance to conserve a threatened future singleton may dominate a high-throughput opening, or might regress outcomes if that singleton would have counted immediately. Both have rigorous falsifiability conditions; neither is a global winning theorem. Current confirmed champions remain FOUR guarded DualLateFour; FIVE PublicTeamFive best3/shield; SIX protected shield.
+
