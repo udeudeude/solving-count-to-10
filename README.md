@@ -1,3 +1,9 @@
+## H125 FIVE independent original-posterior confirmation
+
+[All H124 developmental jobs passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47566171036): corrected public-team FIVE won **206/500** against H75's **204/500**, with two independently positive exact true-expected-gain estimates of approximately **1.0 and 1.23 percentage points**. [H125](H125_FROZEN_FIVE_TRUE_PRIOR_HOLDOUT.md) freezes the mathematically selected two-pass corrected candidate on two untouched 3,000-deal original FIVE cohorts. No promotion until verified independent paired evidence.
+
+---
+
 ## H124: Corrected exact planning reaches FIVE STANDARD
 
 H122's independent selection-bias discovery also applies to the established FIVE PublicTeamFive champion. [H124](H124_CORRECT_FIVE_THEOREM.md) now starts from that whole champion public contingent plan, reweights hypothetical physical deals using the original 30-card probabilities, and provably does not reduce its true population expected victory rate. [Independent developmental FIVE source and paired experiments](.github/workflows/h124-correct-five.yml) test one and two passes on new cohorts; no champion promotion yet.

@@ -4314,3 +4314,35 @@ produces a credible case. H124 A/B/C hypotheses ledger
 in theorem. Main focus remains FOUR/FIVE/SIX one-card.
 H123 pending SIX independent two-cohort confirmation is
 separate and must not be confused with H124.
+
+
+## H124 FIVE completed and H125 independently frozen confirmation (2026-12-05)
+
+[H124 all skeptical and n250+n250 developmental source jobs PASS]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47566171036).
+A: H75 99, one-pass corrected 101, two-pass corrected 99;
+two-pass rescued/regressed 6/6. B: H75 105,
+one-pass corrected 105, two-pass corrected 107;
+two-pass rescued/regressed 8/6. Pooled 500 physical FIVE:
+H75 **204**, corrected two-pass **206** (14 rescues, 12 regressions;
++0.400 points, inconclusive binary sample).
+Exact TRUE-original-prior Rao-Blackwellized conditional expected
+gains two-pass: A +0.99754526 ±0.34908175 percentage points,
+B +1.23467386 ±0.3906249 points; each ± is approximate 95%
+sample-mean uncertainty. Strict source-reachable public
+prefixes yielding true positive gains: 57 and 62.
+Thus the corrected population expected noninferiority theorem
+is not merely an artifact of an unused planner state.
+
+New [H125 prospective exact two-pass FIVE holdout]
+(H125_FROZEN_FIVE_TRUE_PRIOR_HOLDOUT.md) and
+[original-source auditor](h125_holdout_five.py) with [skeptic]
+(test_h125_holdout_five.py) and
+[workflow](.github/workflows/h125-independent-five.yml).
+One precommitted challenger, chosen via mathematical conditional
+two-pass dominance over one pass, not noise in developmental results.
+Two untouched n3000 original FIVE physical seed cohorts
+998500000..998502999 and 999500000..999502999.
+No H125 results may be presumed; do not promote H124 until
+verified original engine and paired evidence. H123 SIX n2000+n2000
+frozen independent confirmation runs separately.

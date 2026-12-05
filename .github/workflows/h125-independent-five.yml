@@ -1,0 +1,30 @@
+name: "H125 FIVE independent corrected-posterior holdout"
+on:
+  push:
+    paths:
+      - ".github/workflows/h125-independent-five.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_public_team_five test_h124_correct_five test_h125_holdout_five
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h125_holdout_five.py 998500000 3000 --audit 48
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h125_holdout_five.py 999500000 3000 --audit 48
