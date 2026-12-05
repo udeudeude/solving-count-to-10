@@ -1,0 +1,17 @@
+name: "H95 physical FOUR 4+2 asymmetric cut witness"
+on:
+  push:
+    paths:
+      - '.github/workflows/h95-constructive-witness.yml'
+      - 'test_terminal_cut_balance_witness.py'
+  workflow_dispatch:
+jobs:
+  source_witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_terminal_cut_balance_witness
