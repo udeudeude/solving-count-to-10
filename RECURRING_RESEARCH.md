@@ -1314,3 +1314,11 @@ independent holdouts. H121A/B/C unorthodox hypotheses ledger in spec.
 If matched signal proves nonbeneficial, stop tuning it and redirect
 toward public-prescription design for earlier rounds; a single positive
 development point estimate is not champion evidence.
+
+H121 preregistration correction BEFORE experimental outcomes: source code audit
+caught that the diagnostic's champion reference was already a policy
+instance, whereas the signal path needed construction; normalize both to
+callable policy instances before posterior verification. Add an independent
+two-deal runner smoke test using nondevelopment 984600100..984600101 seeds,
+and retrigger workflow via a same-path workflow change. No H121 cohort
+outcomes had been read or compared when this correction was committed.

@@ -122,11 +122,11 @@ def cohort(start, count, audit=20):
                     continue
                 prefix = tuple(public[:3])
                 residual = _residual(physical, prefix)
-                reference = champion_standard(6) if label == "h116" else H120SignalOpening
+                reference = champion_standard(6) if label == "h116" else H120SignalOpening()
                 for seat in range(6):
                     pair = tuple(sorted(residual[seat]))
                     assert len(pair) == 2
-                    assert prior_play_compatible(reference(), pair, prefix, seat), (
+                    assert prior_play_compatible(reference, pair, prefix, seat), (
                         seed, label, seat, "true physical world removed")
                 if len(public) > 3:
                     for cap in (2000, 10000):

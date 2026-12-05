@@ -55,6 +55,15 @@ class H121SixTests(unittest.TestCase):
                 self.assertEqual(traces["base"][2][2],
                                  traces["signal"][2][2])
 
+    def test_experiment_runner_smoke_on_distinct_skeptic_seeds(self):
+        # This also exercises the audit-only policy instance and paired runner.
+        from h121_h116_ablation_six import cohort
+        data = cohort(984600100, 2, audit=2)
+        self.assertEqual(sorted(data), sorted((
+            "h116", "unsignaled_2000", "unsignaled_10000",
+            "signal_only", "signaled_2000", "signaled_10000")))
+        self.assertTrue(all(len(values) == 2 for values in data.values()))
+
     def test_correct_h116_tables_and_physical_support(self):
         eligible = 0
         for seed in (945600022, 946600006, 973600024, 983600101):

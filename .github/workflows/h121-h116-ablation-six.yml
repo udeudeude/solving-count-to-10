@@ -28,3 +28,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python -u h121_h116_ablation_six.py 982600000 300 --audit 24
+
+# H121 source-audit runner smoke test included before both independent cohorts.
