@@ -5,7 +5,8 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, pre_h110_four, champion_standard, CHAMPION_EVIDENCE)
+    baseline_standard, pre_h97_four, pre_h110_four, pre_h116_six,
+    champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
 from frontier_risk_tax_standard import FrontierRiskTax
@@ -36,7 +37,11 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(pre_h110_four(), four.reference)
         self.assertIsInstance(pre_h97_four(), PrivateMonopolyShield)
         self.assertEqual(five, PublicTeamFive("best", 3, "shield"))
-        self.assertEqual(type(six), type(actual_shield(6)))
+        self.assertIsInstance(six, AnonymousTerminal)
+        self.assertEqual((six.players, six.seat_mode, six.threshold_percent,
+                          six.zero_only), (6, "all", 0, True))
+        self.assertEqual(type(six.reference), type(actual_shield(6)))
+        self.assertEqual(type(pre_h116_six()), type(actual_shield(6)))
         for n in (3, 7):
             with self.assertRaises(ValueError):
                 champion_standard(n)
@@ -122,6 +127,38 @@ class ChampionRegistryTests(unittest.TestCase):
                     physical, old_trace[:6], p, value))
                 changes+=1
             self.assertGreater(changes,0)
+
+    def test_h116_independent_six_holdout_rescues_and_physical_certificates(self):
+        """Frozen H116 seeds from disjoint 6,000-deal source-verified cohorts."""
+        from anonymous_terminal_standard import anonymous_scores
+        from zero_certificate_standard import physical_fixed_action_impossible
+        control, guarded = pre_h116_six(), champion_standard(6)
+        for seed in (955600794, 956602669):
+            physical = deal(6, Random(seed))
+            old, old_trace = play(physical, control, Random(seed+10_000_000),
+                                  cards_per_turn=1, trace=True)
+            new, new_trace = play(physical, guarded, Random(seed+10_000_000),
+                                  cards_per_turn=1, trace=True)
+            self.assertEqual((old,new), (False,True), seed)
+            self.assertEqual(old_trace[:3], new_trace[:3])
+            self.assertEqual(independent_replay(physical, old_trace)>10, old)
+            self.assertEqual(independent_replay(physical, new_trace)>10, new)
+            left = [list(h) for h in physical]
+            for _before, moves, _after in old_trace[:3]:
+                for p,v in moves: left[p].remove(v)
+            before, baseline_moves, _after = old_trace[3]
+            filtered_moves = dict(new_trace[3][1])
+            nchanges = 0
+            for p,rank in baseline_moves:
+                if filtered_moves[p] == rank: continue
+                scores, _denom = anonymous_scores(
+                    6, tuple(sorted(left[p])), before, old_trace[:3])
+                self.assertEqual(dict(scores)[rank], 0)
+                self.assertGreater(dict(scores)[filtered_moves[p]], 0)
+                self.assertTrue(physical_fixed_action_impossible(
+                    physical, old_trace[:3], p, rank))
+                nchanges += 1
+            self.assertGreater(nchanges, 0)
 
 
 if __name__=="__main__":

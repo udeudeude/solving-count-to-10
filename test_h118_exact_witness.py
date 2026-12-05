@@ -5,12 +5,12 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from exact_public_team_six import ExactPublicTeamSix, exact_public_team_plan_six
 from public_team_six import public_team_plan_six
-from standard_champions import champion_standard
+from standard_champions import pre_h116_six
 
 
 class FrozenDevelopmentWitnessTests(unittest.TestCase):
     def test_rescues_regression_and_independent_physical_normalization(self):
-        champion = champion_standard(6)
+        champion = pre_h116_six()
         challenger = ExactPublicTeamSix(10000, 2, "forward")
         for seed, old_expected, new_expected in (
             (945600022, False, True),

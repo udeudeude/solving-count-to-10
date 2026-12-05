@@ -1,0 +1,30 @@
+name: "H119 SIX exact public team plus certified physical veto"
+on:
+  push:
+    paths:
+      - ".github/workflows/h119-certified-exact-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_zero_certificate_standard test_h118_exact_witness test_h119_safe_exact_six
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h119_safe_exact_six.py 971600000 250 --audit 24
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h119_safe_exact_six.py 972600000 250 --audit 24

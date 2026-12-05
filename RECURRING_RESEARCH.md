@@ -1,3 +1,45 @@
+## Session 83: independent SIX confirmation and certified-team follow-through (2026-12-05 UTC)
+
+**PROMOTED verified SIX computational champion**: H116 zero-support guard
+`AnonymousTerminal(6, pre_h116_six(), "all", 0, True)` now replaces
+the previous `actual_shield(6)`. [Both untouched n6000 cohorts and skeptic PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47547826808):
+old shield 1186+1269=**2455/12000 (20.4583%)**; new guard
+1190+1274=**2464/12000 (20.5333%)**, **9 rescues / 0 regressions**,
++0.075 percentage points, paired half95 0.04898 points, exact two-sided
+paired sign p=0.00390625. Every changed deal and 29 source physical
+seat-divergence opportunities across both cohorts audited by independent
+actual-hand exhaustive enumeration; specifically changed deals 13+15=28,
+certified overrides 13+16=29. First independent rescue seeds
+955600794 and 956602669 replayed in standard champion tests.
+This is a **proved pointwise non-regressive protocol**, not a solved game.
+
+**H118 SIX frozen exact-public-team confirmation COMPLETED, NOT PROMOTED**:
+[all three jobs pass](https://github.com/udeudeude/solving-count-to-10/actions/runs/47548538337),
+old shield 814+824=**1638/8000 (20.475%)**, exact-plan
+830+837=**1667/8000 (20.8375%)**, 125 rescues/96 regressions,
++0.3625 points, paired 95% interval approximately [-0.0016,+0.7266],
+exact p=**0.0593893**. Cohorts each positive (+16,+13) but
+**inconclusive** after development selection. Do not repurpose H118 seeds;
+witness first rescues 963600049, 964600042; regressions 963600162,
+964600011. Do not assert pointwise performance guarantee for exact planning.
+Frozen H118 comparator and original H106/H116 control preserved by
+`pre_h116_six()`; old paired runs remain reproducible after promotion.
+
+**New mathematical direction H119:** H110 full-support veto can
+wrap an exact jointly planned policy and *provably never destroy any of
+that planner's victories*, even though the joint plan by itself is
+not pointwise safe versus the SIX shield. New code
+[h119_safe_exact_six.py](h119_safe_exact_six.py), theorem and
+[unorthodox ledger](H119_CERTIFIED_PUBLIC_TEAM_SIX.md),
+skeptical tests and reproducible [fresh paired experiments](.github/workflows/h119-certified-exact-six.yml)
+use disjoint 250+250 SIX STANDARD development seeds 971600000 / 972600000.
+No result presumed until job logs pass. THREE two-card untouched; this
+cycle **100% FOUR/FIVE/SIX STANDARD**. Current champions FOUR H110,
+FIVE PublicTeamFive, SIX H116. Seven-day pilot now has a confirmed
+SIX improvement in addition to FOUR and FIVE; judge outcomes, not job count.
+
+---
+
 ## Session 81 verified FOUR H110 champion, and remaining H106 SIX follow-through (2026-12-05)
 
 **NEW independently confirmed FOUR champion:** `AnonymousTerminal(4,pre_h110_four(),"all",0,True)`. [Original frozen 2×4,000 H110 confirmation, all 3 jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47541722771): H97 predecessor 2,897+2,894=5,791/8,000, H110 shield 2,900+2,899=**5,799/8,000**, **8 rescues, 0 regressions**, +0.100 percentage points, approximate 95% paired interval [+0.031,+0.169] points, exact paired sign p **0.0078125**. 28 changed physical games and 29 changed seat actions were exhaustively, skeptically audited via original-game residual hands. The first frozen successes 921401204 and 922400401 are source replay regression tests. H110 has a **proved pointwise no-regression theorem** under the original simultaneous one-card rules: the intentionally inaccurate H106 exchangeable-opponent probability model has full physical support, so score zero on incumbent action means **no** opponent actual plays could win the two compulsory final rounds with that action. Wrong *probabilities*, sound *zero-support* certificate. See [proof](H110_ZERO_SUPPORT_STANDARD_THEOREM.md), [code](zero_certificate_standard.py), [champion registry](standard_champions.py), [complete log](RESEARCH_LOG.md). Preserve H97 frozen predecessor in `pre_h110_four()` and H92 in `pre_h97_four()`. Post-promotion 14 skeptical tests PASS.

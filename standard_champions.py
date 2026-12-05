@@ -34,11 +34,19 @@ def pre_h110_four():
     return FrontierRiskTax(4, pre_h97_four(), 1, "obsolete")
 
 
+def pre_h116_six():
+    """Frozen SIX shield; original H106/H116/H117/H118 comparator."""
+    return actual_shield(6)
+
+
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
         from anonymous_terminal_standard import AnonymousTerminal
         return AnonymousTerminal(4, pre_h110_four(), "all", 0, True)
+    if players == 6:
+        from anonymous_terminal_standard import AnonymousTerminal
+        return AnonymousTerminal(6, pre_h116_six(), "all", 0, True)
     return baseline_standard(players)
 
 
@@ -47,6 +55,6 @@ CHAMPION_EVIDENCE = {
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47541722771"),
     5: ("PublicTeamFive best3/shield",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47504007072"),
-    6: ("protected shield",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47446388366"),
+    6: ("H116 zero-support protected SIX shield (verified 2 x 6000)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47547826808"),
 }

@@ -12,7 +12,7 @@ from random import Random
 from anonymous_terminal_standard import (CUT, AnonymousTerminal,
                                          anonymous_scores, advance)
 from game import deal, play
-from standard_champions import champion_standard, pre_h110_four
+from standard_champions import champion_standard, pre_h110_four, pre_h116_six
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
 
@@ -48,7 +48,8 @@ def physical_fixed_action_impossible(physical, prefix, actor, fixed_rank):
 def cohort(players,start,count,audit=20):
     if players not in CUT or count<2:
         raise ValueError("FOUR/FIVE/SIX STANDARD only")
-    reference=pre_h110_four() if players==4 else champion_standard(players)
+    reference=(pre_h110_four() if players==4 else
+               pre_h116_six() if players==6 else champion_standard(players))
     new=AnonymousTerminal(players,reference,"all",0,True)
     old_wins=bytearray(count);new_wins=bytearray(count)
     metrics=Counter();witness={}

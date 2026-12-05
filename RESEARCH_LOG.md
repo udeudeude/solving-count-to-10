@@ -3870,3 +3870,52 @@ Exact 10,000 team: **+1.667 percentage points**, approximate paired 95% interval
 Before inspecting **ANY** H118 physical deal, [frozen protocol](H118_FROZEN_SIX_EXACT_TEAM_HOLDOUT.md), [separate source-audited holdout runner](h118_confirm_exact_six.py), [independent normalized-mass and real regression/rescue witness tests](test_h118_exact_witness.py), and [two disjoint n=4,000 holdout workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47548538337) were committed. Freeze: ONE `ExactPublicTeamSix(10000,2,"forward")` challenger versus `champion_standard(6)`, seeds 963600000..963603999 and 964600000..964603999. **H118 skeptical prerequisite PASS** before both cohorts started, including comparison with the independently implemented public_team_six mass. Every actual changed game receives independent original-engine replay and true-pair public-table support checks. Do not use these seeds to adjust cap/order/optimization. If results negative, record them and stop testing the same exact cap absent a fundamentally new hypothesis.
 
 **Separate H116:** The previously frozen anonymous SIX zero-only certificate (12,000 disjoint seeds 955/956) remains independently running at this handoff with skeptical prerequisite PASS. Its evidence and confidence calculation must be kept distinct from H118. If both improve, distinguish the frozen common-control comparisons and independently resolve promotion relative to the **current** champion; avoid claiming H118 pointwise no-regression. This session's most consequential potential improvement is H117's exact public team, but no SIX champion promotion has yet been established.
+
+
+## Session 83: independent SIX confirmation and certified-team follow-through (2026-12-05 UTC)
+
+**PROMOTED verified SIX computational champion**: H116 zero-support guard
+`AnonymousTerminal(6, pre_h116_six(), "all", 0, True)` now replaces
+the previous `actual_shield(6)`. [Both untouched n6000 cohorts and skeptic PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47547826808):
+old shield 1186+1269=**2455/12000 (20.4583%)**; new guard
+1190+1274=**2464/12000 (20.5333%)**, **9 rescues / 0 regressions**,
++0.075 percentage points, paired half95 0.04898 points, exact two-sided
+paired sign p=0.00390625. Every changed deal and 29 source physical
+seat-divergence opportunities across both cohorts audited by independent
+actual-hand exhaustive enumeration; specifically changed deals 13+15=28,
+certified overrides 13+16=29. First independent rescue seeds
+955600794 and 956602669 replayed in standard champion tests.
+This is a **proved pointwise non-regressive protocol**, not a solved game.
+
+**H118 SIX frozen exact-public-team confirmation COMPLETED, NOT PROMOTED**:
+[all three jobs pass](https://github.com/udeudeude/solving-count-to-10/actions/runs/47548538337),
+old shield 814+824=**1638/8000 (20.475%)**, exact-plan
+830+837=**1667/8000 (20.8375%)**, 125 rescues/96 regressions,
++0.3625 points, paired 95% interval approximately [-0.0016,+0.7266],
+exact p=**0.0593893**. Cohorts each positive (+16,+13) but
+**inconclusive** after development selection. Do not repurpose H118 seeds;
+witness first rescues 963600049, 964600042; regressions 963600162,
+964600011. Do not assert pointwise performance guarantee for exact planning.
+Frozen H118 comparator and original H106/H116 control preserved by
+`pre_h116_six()`; old paired runs remain reproducible after promotion.
+
+**New mathematical direction H119:** H110 full-support veto can
+wrap an exact jointly planned policy and *provably never destroy any of
+that planner's victories*, even though the joint plan by itself is
+not pointwise safe versus the SIX shield. New code
+[h119_safe_exact_six.py](h119_safe_exact_six.py), theorem and
+[unorthodox ledger](H119_CERTIFIED_PUBLIC_TEAM_SIX.md),
+skeptical tests and reproducible [fresh paired experiments](.github/workflows/h119-certified-exact-six.yml)
+use disjoint 250+250 SIX STANDARD development seeds 971600000 / 972600000.
+No result presumed until job logs pass. THREE two-card untouched; this
+cycle **100% FOUR/FIVE/SIX STANDARD**. Current champions FOUR H110,
+FIVE PublicTeamFive, SIX H116. Seven-day pilot now has a confirmed
+SIX improvement in addition to FOUR and FIVE; judge outcomes, not job count.
+
+---
+
+Detailed H116/H118 numerical provenance and H119 frozen seeds,
+theorem, alternative hypothesis and source audit are in
+[H119_CERTIFIED_PUBLIC_TEAM_SIX.md](H119_CERTIFIED_PUBLIC_TEAM_SIX.md).
+Independently observed H118 wins are relative to the old shield, not the
+newly promoted H116 champion. This is not a SIX champion upgrade on H118.

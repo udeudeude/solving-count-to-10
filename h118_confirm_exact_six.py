@@ -6,13 +6,13 @@ from exact_public_team_six import ExactPublicTeamSix, exact_public_team_plan_six
 from final_round_reservation import independent_replay
 from game import deal, play
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h116_six
 
 
 def cohort(start, count, audit=48):
     if count < 2:
         raise ValueError("a physical paired cohort needs two or more deals")
-    reference = champion_standard(6)
+    reference = pre_h116_six()  # preserve frozen H118 shield comparator
     challenger = ExactPublicTeamSix(10000, 2, "forward")
     old, new = bytearray(count), bytearray(count)
     stats, witness = Counter(), {}
