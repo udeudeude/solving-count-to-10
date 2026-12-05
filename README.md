@@ -1,3 +1,26 @@
+## H120 SIX STANDARD: obsolete-card signaling and a correct common posterior (2026-12-05 UTC)
+
+New [two-stage playable protocol](h120_signal_six.py) and
+[proof/hypotheses](H120_SIGNALING_SIX_THEOREM.md): an otherwise obsolete
+third-round card choice can convey a preagreed private bit, followed by
+shared exact fourth-round contingent planning. An obsolete-to-obsolete
+substitution provably cannot change immediate counting progress, but
+may spend a different physical card. The joint planner conditions
+hypothetical worlds on the **modified** opening and begins with confirmed
+SIX H116 prescriptions, not the old H118 shield. This makes the
+conditional optimization theorem sound; population improvement remains
+**unverified** and is not implied by it.
+
+[All 31 H120 dedicated/source skeptical tests passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198).
+Two separately seeded 300-deal SIX exploratory cohorts in that workflow
+compare H116, H118, signaling alone and two exact caps; their outcomes
+were pending at this handoff. No new champion or independent holdout
+claim. The seven-day pilot still has five independently verified
+improvements. [Evidence log](RESEARCH_LOG.md) and
+[next handoff](RECURRING_RESEARCH.md).
+
+---
+
 ## H119 follow-through: certified exact-team veto failed to activate (2026-12-05 UTC)
 
 [All three H119 source and experimental jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47553696719):
