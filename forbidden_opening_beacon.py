@@ -22,6 +22,13 @@ from fifth_five import fifth_seat
 from last_copy_shield_standard import paired
 
 
+def sender_seat(players):
+    # FIVE's PublicInference decoder would falsely conclude owner seat 0
+    # lacks target 1 if seat 0 deliberately revealed a beacon 10.
+    # Seat 1 is NOT opening owner of 1; its opening 10 is also forbidden.
+    return 1 if players == 5 else 0
+
+
 @dataclass(frozen=True)
 class ForbiddenOpeningBeacon:
     reference: object
@@ -34,14 +41,14 @@ class ForbiddenOpeningBeacon:
 
     def __call__(self, hand, target, history, player, rng):
         old = self.reference(hand,target,history,player,rng)
-        if not history and player == 0:
+        if not history and player == sender_seat(self.players):
             # This precisely matches the branch proved by exhaustive support.
             if old == 1 and hand.count(1) == 1 and 10 in hand:
                 return 10
             return old
         if (self.relay and len(history) == 1 and target == 1
-                and dict(history[0][1]).get(0) == 10):
-            if player == 0:
+                and dict(history[0][1]).get(sender_seat(self.players)) == 10):
+            if player == sender_seat(self.players):
                 if hand.count(1) != 1:
                     raise AssertionError("public 10 certificate of retained one violated")
                 return 1
@@ -89,11 +96,11 @@ def cohort(players,start,count,audit=20):
         baseline=results["incumbent"]
         for name in ("beacon_raw","beacon_relay"):
             trace=results[name]
-            if dict(trace[0][1])[0]==10:
+            if dict(trace[0][1])[sender_seat(players)]==10:
                 seen[(name,"signals")]+=1
-                assert physical[0].count(1)==1, ("false opening beacon",seed)
+                assert physical[sender_seat(players)].count(1)==1, ("false opening beacon",seed)
                 if name=="beacon_relay" and len(trace)>1 and trace[1][0]==1:
-                    assert dict(trace[1][1])[0]==1
+                    assert dict(trace[1][1])[sender_seat(players)]==1
                     assert sum(card==1 for _,card in trace[1][1])==1
                     assert trace[1][2]>1
                     seen[(name,"certified_relay")]+=1
@@ -125,7 +132,7 @@ def cohort(players,start,count,audit=20):
               "incumbent",sum(outcomes["incumbent"]),
               "rescues",r,"regressions",l,
               "delta_pp",round(d,5),"half95_pp",round(h,5),
-              "signals",seen[(name,"signals")],
+              "sender",sender_seat(players),"signals",seen[(name,"signals")],
               "guaranteed_relay",seen[(name,"certified_relay")],
               "changed_openings",seen[(name,"changed_opening")],
               "worlds_supported",seen[(name,"actual_world_supported")],
