@@ -1,0 +1,38 @@
+name: Exact public-belief FIVE team-wide coordinate ascent
+on:
+  push:
+    paths:
+      - '.github/workflows/public-team-five.yml'
+      - 'public_team_five.py'
+      - 'test_public_team_five.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_public_team_five test_policy_conditioned_posterior test_game
+  development_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_five.py 507500000 80 --audit 12
+  development_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_five.py 508500000 80 --audit 12
