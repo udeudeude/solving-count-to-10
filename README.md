@@ -1,3 +1,47 @@
+## H119 follow-through: certified exact-team veto failed to activate (2026-12-05 UTC)
+
+[All three H119 source and experimental jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47553696719):
+fresh TWO disjoint 250-deal SIX development cohorts compared old shield,
+confirmed H116 champion, frozen H118 exact public team, and H119
+zero-only certified(H118). A: old/H116 **50/250**, H118/H119 **48/250**
+(3 rescues/5 regressions). B: old/H116 **45/250**, H118/H119 **45/250**
+(5 rescues/5 regressions). Pooled old/H116 **95/500**, H118/H119
+**93/500** (8 rescues, 10 regressions), difference **-0.40 points**,
+paired 95% interval approximately **[-2.06,+1.26] points**,
+two-sided exact sign p=**0.814529**.
+**H119 zero-support veto activated ZERO times in 500 development deals**.
+Its pointwise theorem is intact but empirical added benefit is absent.
+Actual H118 rescue seed 971600012 and regression 971600007
+were source-replayed; no championship change.
+Never use this cohort to tune H119 or promote H118; all FOUR/FIVE/SIX
+variants retain their frozen individual champions.
+
+**H120 unorthodox next hypothesis, motivated by decentralized-control
+common-information theory:** a *virtual coordinator* can be computed
+independently by each player from the public attributable history,
+selecting functions of their own private hand. Rather than optimize
+only SIX's last opening, jointly optimize the **information revealed
+by earlier public actions** and the subsequent contingent plan.
+A deliberately non-progressing early reveal could increase expected
+future wins by transmitting useful constraints about a hand, even if
+it sacrifices immediate progress. This is conjecture, NOT evidence.
+The rigorous methodological analogue is Nayyar, Mahajan, Teneketzis,
+[Decentralized Stochastic Control with Partial History Sharing:
+A Common Information Approach](https://arxiv.org/abs/1209.1695)
+(2012; subsequent journal publication 2013), where public information
+indexes prescriptions from each agent's private observations.
+For Hunter's rules no coordinator is actually present or consulted:
+each player can derive the same publicly indexed prescription, with
+no after-deal talk. First experiment: small bounded-exact TWO-stage
+SIX public-belief prescriptor versus H116 on previously unused
+development seeds; evaluate whether expected information from
+attributable third-round actions offsets immediate rank loss. Freeze
+later independent holdout only after genuine paired improvement.
+The seven-day pilot has **five independently confirmed advances**
+(H92, H75, H97, H110, H116), no universal solution.
+
+---
+
 ## Session 83: independent SIX confirmation and certified-team follow-through (2026-12-05 UTC)
 
 **PROMOTED verified SIX computational champion**: H116 zero-support guard
