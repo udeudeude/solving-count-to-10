@@ -1,0 +1,38 @@
+name: FIVE public nomination for one exact terminal seat
+on:
+  push:
+    paths:
+      - '.github/workflows/dynamic-fifth.yml'
+      - 'dynamic_fifth.py'
+      - 'test_dynamic_fifth.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_dynamic_fifth test_policy_conditioned_posterior test_game
+  five_development_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u dynamic_fifth.py 502500000 600 --audit 25
+  five_development_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u dynamic_fifth.py 503500000 600 --audit 25
