@@ -1,0 +1,30 @@
+name: "H124 FIVE original-deal posterior corrected team"
+on:
+  push:
+    paths:
+      - ".github/workflows/h124-correct-five.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_public_team_five test_h122_physical_posterior_six test_h124_correct_five
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h124_correct_five.py 993500000 250 --audit 24
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h124_correct_five.py 994500000 250 --audit 24

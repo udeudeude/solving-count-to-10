@@ -1,3 +1,9 @@
+## H124: Corrected exact planning reaches FIVE STANDARD
+
+H122's independent selection-bias discovery also applies to the established FIVE PublicTeamFive champion. [H124](H124_CORRECT_FIVE_THEOREM.md) now starts from that whole champion public contingent plan, reweights hypothetical physical deals using the original 30-card probabilities, and provably does not reduce its true population expected victory rate. [Independent developmental FIVE source and paired experiments](.github/workflows/h124-correct-five.yml) test one and two passes on new cohorts; no champion promotion yet.
+
+---
+
 ## H122: Corrected six-player exact team planning tested
 
 [Two verified developmental cohorts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565591018) on 500 paired original physical deals found **131 victories for the corrected unsignaled 10,000-world plan versus 125 for SIX champion H116** (18 rescues, 12 regressions; statistically inconclusive). The corrected original-deal posterior supports a genuine mathematical expected-value improvement, independently estimated at roughly **+1.425 percentage points** through exact conditional team-mass scoring. The communication signal again cost victories. [Previously frozen independent confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098) compares H116, the older legacy-weight strategy and the corrected-weight strategy over two untouched 2,000-deal cohorts. Current champions unchanged until that evidence passes. [Detailed research log](RESEARCH_LOG.md).

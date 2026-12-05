@@ -1493,3 +1493,35 @@ FOUR H110, FIVE PublicTeamFive, SIX H116 remain confirmed champions
 until prospective cohort evidence is complete. H122 now offers a
 strong theoretical direction rather than the previous overconfident
 claim of exactness for misspecified weights.
+
+
+## H124 FIVE research expands posterior correction beyond SIX
+
+Read original [FIVE H75 team planner](public_team_five.py) and
+source posterior: H75's frozen 3,173/8,000 independent result remains
+real, but its "exact" residual-labeled weight shares the same H122
+selection bias. The mathematically correct ORIGINAL 30-card
+initial-deal weight is product_v 3! / product_seat factorial
+(public_seat_rank_count+residual_seat_rank_count). For FIVE each
+initial seat has six cards; its hand-order factor cancels.
+
+New [H124 exact FIVE theorem/ledger](H124_CORRECT_FIVE_THEOREM.md),
+[separate correction code](h124_correct_five.py),
+[skeptical tests](test_h124_correct_five.py) and
+[prospective workflow](.github/workflows/h124-correct-five.yml).
+This begins from the ENTIRE already confirmed H75 champion's
+private-pair->card contingency table, then accepts only changes
+that raise the TRUE initial-deal conditional team winning mass.
+Thus H124 is proven true-population expectation NONINFERIOR
+to current FIVE champion H75, NOT pointwise nonregressive.
+Unchanged public opening, no opponents' true cards, preserves
+H75 baseline code and source replay.
+
+Two fresh disjoint n250 five-player DEVELOPMENT seeds
+993500000..993500249 and 994500000..994500249; H75 vs
+one-pass and two-pass corrected. No wins or pending results
+assumed. No independent FIVE holdout until new development
+produces a credible case. H124 A/B/C hypotheses ledger
+in theorem. Main focus remains FOUR/FIVE/SIX one-card.
+H123 pending SIX independent two-cohort confirmation is
+separate and must not be confused with H124.
