@@ -1,4 +1,4 @@
-name: Private numerical monopoly certificates: 4/5/6 STANDARD research
+name: "Private numerical monopoly certificates: 4/5/6 STANDARD research"
 on:
   push:
     paths:
