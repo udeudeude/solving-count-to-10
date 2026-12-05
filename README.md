@@ -1,3 +1,13 @@
+## Session 74: Joint public FIVE planner shows exploratory gain; independent test underway (2026-12-05 UTC)
+
+[Two completed, independently seeded DEVELOPMENT cohorts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47498981698) found **573 wins in 1,500** for a shared-public-belief five-player coordinated table, versus **559** for established ConditionedFifth. The difference was **29 rescued games, 15 regressions**, +0.933 percentage points; nominal exact paired p=0.0488, **not confirmatory after comparing several exploratory candidates**. A single challenger was frozen without further tuning in [new 8,000-deal independent FIVE holdout](https://github.com/udeudeude/solving-count-to-10/actions/runs/47504007072); skeptical tests passed and both physical-deal jobs were running at handoff. No FIVE champion change pending independent results.
+
+A second new strategy, [SIX sampled joint public posterior](public_team_six.py), uses mathematically exact sampling from the 12 residual physical cards to construct one prearranged, all-seat action table, with separate public training and validation samples. Its [skeptical workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47504166262) passed and two small exploratory physical-deal jobs were running. The exact sampler is proven; the **sample-optimized play policy has no expected-win guarantee**. [Mathematical proof and limitations](SAMPLED_PUBLIC_TEAM_SIX_THEOREM.md).
+
+The existing FOUR confirmed champion remains DualLateFour first1; SIX remains protected shield. Every new experiment uses one simultaneous attributable play per player, private hands, and no post-deal discussion. Details, negative audits, and the pilot outcome assessment are preserved in [RESEARCH_LOG.md](RESEARCH_LOG.md) and [RECURRING_RESEARCH.md](RECURRING_RESEARCH.md).
+
+---
+
 ## Session 73: SIX rescue geometry replicates FIVE; full-team public coordination protocol (2026-12-05 UTC)
 
 **Previously pending independent SIX holdout settled:** [8,000-deal all-PASS confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47494218464): protected shield **1,622 wins**, fixed high spare **1,624**, fixed low spare **1,635**, preselected public frontier-seven **1,632**. The frontier-seven challenger rescued 24 incumbent defeats but regressed 14 victories, **+0.125 +/-0.151 percentage points**, exact paired p=0.143. Its positive development result did **not** establish improvement; no promotion. The low spare had an intriguing but post-hoc 13-victory advantage with similarly inadequate evidence. [Complete raw results](RESEARCH_LOG.md).
