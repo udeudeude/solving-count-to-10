@@ -3388,3 +3388,26 @@ The existing four-player endgame remains near its fixed-opening exact ceiling (4
 **SIX adaptive seat cohort A finished, exploratory NOT confirmation:** [development job](https://github.com/udeudeude/solving-count-to-10/actions/runs/47493727673) seed 496600000, n450: shield 108 wins, high spare 104, low spare 109, parity104, target>=5 gate107, target>=7 gate109, collision-max107, collision-min106, singleton-max106. Low vs high 7 rescues/2 regressions, +1.111 +/-1.304 points; severe uncertainty, and the second independent DEVELOPMENT cohort was still running. As predicted algebraically, collision-min and singleton-max results and nomination frequencies are exactly equal. The first high policy appeared four wins below shield in this tiny cohort; this is not a contradiction of the correct conditional *expected* no-regret theorem. Continue measuring outcomes rather than cherry-picking the apparent best branch.
 
 **Pilot judgment:** FOUR champion retained. FIVE champion retained. SIX champion retained. New substantive result is a strongly replicated *structural* refutation of the idea that multi-seat changes are normally needed to exploit FIVE's 11+ point oracle gap. The bottleneck is more plausibly identification of which seat to change under information restrictions. This insight justifies testing public delegation but NOT claiming any playable improvement yet.
+
+
+### Session 72 completion: SIX public delegation developmental evidence and independent follow-up
+
+The six-player publicly nominated specialist [two-cohort DEVELOPMENT workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47493727673) has now **PASSED all three jobs**, including 25 skeptical one-card/physical-posterior tests. Results across separately frozen 450+450 paired deals:
+
+| SIX policy | Cohort A wins | Cohort B wins | Combined wins / 900 |
+| --- | ---: | ---: | ---: |
+| Confirmed safe shield | 108 | 115 | 223 |
+| Fixed high-index specialist | 104 | 118 | 222 |
+| Fixed low-index specialist | 109 | 118 | 227 |
+| Public target parity | 104 | 116 | 220 |
+| Public frontier >=5 chooses high | 107 | 118 | 225 |
+| **Public frontier >=7 chooses high** | **109** | **119** | **228** |
+| Public collision-max | 107 | 119 | 226 |
+| Public collision-min | 106 | 118 | 224 |
+| Public singleton-max | 106 | 118 | 224 |
+
+The predeclared 7-frontier challenger is **+6/900 (+0.667 +/-0.811 percentage points)** versus high, with 10 rescues and four regressions across both cohorts; versus the confirmed shield it is **+5/900 (+0.556 +/-0.654 points)** with 7 rescues and 2 regressions. These are exploratory effects with confidence intervals containing zero, subject to choosing among several candidate role rules. Every original game replay and checked changed-role physical posterior passed; collision-min and singleton-max are exactly identical in both cohorts as the mathematical checksum predicts. This is a potentially promising correlated nomination, **not a champion promotion**. Even though the first cohort's static high fell below shield, it was higher in the second cohort, demonstrating why isolated cohort rankings should not be promoted.
+
+The single preselected frontier-seven rule is now frozen BEFORE independent replication in [six_frontier7_holdout.py](six_frontier7_holdout.py) and [workflow 47494218464](https://github.com/udeudeude/solving-count-to-10/actions/runs/47494218464): 2 x 4,000 **new untouched SIX STANDARD physical deals**, seeds 504600000 and 505600000, comparing ONLY public-frontier7 with shield, fixed high, fixed low. Strictly the preselected policy uses public_role(history, "frontier7"), not tuned on these holdouts. A substantial expected-winning gain and statistical multiplicity discipline are necessary before promotion. The workflow was newly queued when this entry was committed; DO NOT claim outcomes from it yet.
+
+Five-player [public expert nomination development](https://github.com/udeudeude/solving-count-to-10/actions/runs/47494071107) skeptical prerequisite PASSED; two n600 development cohorts still in progress. The FIVE/SIX exact rescue atlas SIX n700+n700 jobs also still running. In the seven-day pilot, development exploration is not a win until its effect replicates independently.
