@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from random import Random
 
 from game import deal, play
-from standard_champions import champion_standard
+from standard_champions import baseline_standard
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
 
@@ -91,7 +91,7 @@ class PrivateMonopolyShield:
 
 
 def cohort(players,start,count,audit=24):
-    baseline=champion_standard(players)
+    baseline=baseline_standard(players)
     guard=PrivateMonopolyShield(players,baseline)
     old,new=bytearray(count),bytearray(count)
     first={}
