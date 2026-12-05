@@ -59,9 +59,13 @@ class NineForbiddenBeaconTests(unittest.TestCase):
                 self.assertEqual(independent_replay(physical,trace)>10,won)
                 self.assertTrue(all(len(moves)==n for _,moves,_ in trace))
                 if n==5:
+                    # The inherited FifthFive may sacrifice an owner-held
+                    # target in round five, so the simple owner's
+                    # non-target absence rule is not sound afterward.
+                    # Verify the critical opening-prefix inference instead.
                     audit_absences(physical,
                         PublicInference(5,"cycle","owner_certificate",3),
-                        trace)
+                        trace[:4])
                 if dict(trace[0][1])[sender_seat(n)]==9:
                     seen += 1
                     self.assertEqual(physical[sender_seat(n)].count(1),1)
