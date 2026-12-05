@@ -125,7 +125,8 @@ def recognized_model_invalidation(exc):
     message=str(exc).lower()
     return any(x in message for x in (
         "posterior", "observed transcript impossible", "likelihood",
-        "hypothetical hands", "prior play incompatible"))
+        "hypothetical hands", "prior play incompatible",
+        "own publicly attributed opening contradicts"))
 
 def cohort(players,start,count,audit=16):
     if players not in (4,5,6) or count < 1:
