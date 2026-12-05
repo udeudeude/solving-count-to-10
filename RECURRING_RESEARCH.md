@@ -1430,3 +1430,66 @@ Independent full original-source replay of changed outcomes and
 actual-pair posterior support are mandatory. The mathematical H122
 expected-population superiority of corrected vs H116 does NOT imply
 a difference on each physical game. Await complete jobs for evidence.
+
+
+## H122 development complete: corrected public posterior improves expectation but communication still loses (2026-12-05)
+
+[H122 skeptic and both separate n250 SIX one-card development cohorts PASS]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47565591018).
+Corrected physical INITIAL-deal weights were used for all H122
+exact plans, NOT H117/H120's misspecified residual weighting.
+Every altered real transcript was original-engine replayed, public
+actions attributed, true physical pair audited on prefix samples, and
+exact conditional mass required not to decrease. Both cohorts
+independently found strict positive corrected no-signal conditional
+winning mass on 78 and 74 distinct public states at cap10000.
+
+| SIX n250 original physical cohort | H116 | Correct no-signal cap2k | Correct no-signal cap10k | Signal only | Correct signal+2k | Correct signal+10k |
+|---|---:|---:|---:|---:|---:|---:|
+| A seeds 986600000..986600249 | 64 | 63 | 69 | 53 | 60 | 66 |
+| B seeds 987600000..987600249 | 61 | 60 | 62 | 47 | 52 | 55 |
+| **Pooled 500** | **125** | **123** | **131** | **100** | **112** | **121** |
+
+Correct no-signal cap10k vs H116: A 14 rescues / 9 regressions,
++5 wins /250 (+2.0 percentage points); B 4/3, +1 win /250
+(+0.4 points). Pooled **18 rescues, 12 regressions, +6 wins /500**
+(+1.2 points; nominal paired exact two-sided sign
+p=0.3615946081). This is an encouraging but statistically
+uncertain binary development result, NOT confirmation or a champion.
+
+The mathematically CORRECT expected-value gain can be estimated more
+efficiently by evaluating the exact public conditional gain on
+H116-distributed physical prefixes (Rao-Blackwellization):
+cap2000 A **+0.69489256 ±0.28997822 percentage points**,
+B **+1.01874773 ±0.40102935**; cap10000 A
+**+1.38140128 ±0.3597579**, B **+1.46936268 ±0.42100026**,
+where ± denotes an approximate 95% sample-mean interval halfwidth,
+NOT an independent strategy win count. Positive strict gains on
+78+74 cap10k public prefixes prove strictly positive expected
+population improvement under uniform original dealing because
+each is source-reachable with positive probability. The overall
+cap10k estimated mean is ~**+1.425 percentage points** over H116.
+The rigorous conditional theorem predicts nonnegative true
+population expected effect, not zero individual regressions.
+
+The communication ablation is unfavorable: signal-only pooled
+100 vs H116 125 (3 rescue / 28 regression); signaled cap10k
+121 vs unsignaled cap10k 131, i.e. ten fewer wins; B signal-vs-
+unsignaled cap10k 3 rescues /10 regressions, A 4/7.
+The added obsolete-choice information is generally not repaying its
+physical card cost. Hypotheses H121A and H122C have negative
+developmental support. Do not misattribute the no-signal exact
+coordination gain to signaling.
+
+[H123 preregistered independent n2000+n2000 confirmation]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098)
+was committed BEFORE opening any H122 development results, comparing
+H116, H121 legacy no-signal cap10k, H122 corrected no-signal cap10k.
+Its skeptical prerequisite PASS; cohorts still pending at this
+handoff. Important: H121's +14/600 earlier developmental improvement
+is entirely empirical despite wrong posterior weights; correct
+H122's positive expected-gain theorem is genuinely mathematical.
+FOUR H110, FIVE PublicTeamFive, SIX H116 remain confirmed champions
+until prospective cohort evidence is complete. H122 now offers a
+strong theoretical direction rather than the previous overconfident
+claim of exactness for misspecified weights.

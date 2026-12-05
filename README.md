@@ -1,3 +1,9 @@
+## H122: Corrected six-player exact team planning tested
+
+[Two verified developmental cohorts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565591018) on 500 paired original physical deals found **131 victories for the corrected unsignaled 10,000-world plan versus 125 for SIX champion H116** (18 rescues, 12 regressions; statistically inconclusive). The corrected original-deal posterior supports a genuine mathematical expected-value improvement, independently estimated at roughly **+1.425 percentage points** through exact conditional team-mass scoring. The communication signal again cost victories. [Previously frozen independent confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098) compares H116, the older legacy-weight strategy and the corrected-weight strategy over two untouched 2,000-deal cohorts. Current champions unchanged until that evidence passes. [Detailed research log](RESEARCH_LOG.md).
+
+---
+
 ## H123: Independent SIX posterior-planner confirmation frozen
 
 Following [replicated 600-deal H121 development](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565247082), the historical H116-initialized no-signal public team won **143/600** against H116's **129/600**; it remained a model-misspecified exploratory candidate. [H123](H123_FROZEN_SIX_POSTERIOR_HOLDOUT.md) now prospectively compares H116, the frozen legacy 10,000-world strategy, and the mathematically corrected original-deal version on two untouched independent 2,000-deal SIX STANDARD cohorts. [Original-source audited workflow](.github/workflows/h123-independent-posterior-six.yml). No promotion until completed holdout evidence.
