@@ -8,7 +8,7 @@ from game import deal,play
 from h124_correct_five import CorrectedChampionFive,corrected_public_team_five,cohort
 from policy_conditioned_posterior import actual_shield
 from public_team_five import public_team_plan_five
-from standard_champions import champion_standard
+from standard_champions import pre_h127_five
 
 
 class H124FiveTests(unittest.TestCase):
@@ -23,7 +23,7 @@ class H124FiveTests(unittest.TestCase):
         for seed in range(996500000,996500009):
             physical=deal(5,Random(seed))
             traces=[]
-            for policy in (champion_standard(5),
+            for policy in (pre_h127_five(),
                            CorrectedChampionFive(1),
                            CorrectedChampionFive(2)):
                 win,trace=play(physical,policy,Random(seed+10_000_000),
@@ -36,7 +36,7 @@ class H124FiveTests(unittest.TestCase):
         checked=0
         for seed in range(996500100,996500140):
             physical=deal(5,Random(seed))
-            won,trace=play(physical,champion_standard(5),
+            won,trace=play(physical,pre_h127_five(),
                            Random(seed+10_000_000),trace=True,cards_per_turn=1)
             if len(trace)<=4:continue
             prefix=trace[:4]

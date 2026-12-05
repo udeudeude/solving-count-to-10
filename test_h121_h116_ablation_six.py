@@ -9,7 +9,7 @@ from game import deal, play
 from h120_signal_six import H120SignalOpening, H120SignaledTeamSix
 from h121_h116_ablation_six import H121ExactChampionSix
 from policy_conditioned_posterior import actual_shield
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 
 
 class H121SixTests(unittest.TestCase):
@@ -22,7 +22,7 @@ class H121SixTests(unittest.TestCase):
             exact_public_team_plan_six((), 2000, 2, "forward", "invalid")
 
     def test_same_prior_opening_but_not_same_fourth_prescription(self):
-        h116 = champion_standard(6)
+        h116 = pre_h126_six()
         older = actual_shield(6)
         # H116 only intervenes at the fourth-round private two-card cut.
         for seed in range(983600000, 983600016):
@@ -35,7 +35,7 @@ class H121SixTests(unittest.TestCase):
             self.assertEqual(independent_replay(hands, new)>10, new_win)
 
     def test_causal_groups_are_legal_and_publicly_coordinated(self):
-        base = champion_standard(6)
+        base = pre_h126_six()
         signal = H120SignalOpening()
         unsig = H121ExactChampionSix(2000)
         sigteam = H120SignaledTeamSix(2000)
@@ -68,7 +68,7 @@ class H121SixTests(unittest.TestCase):
         eligible = 0
         for seed in (945600022, 946600006, 973600024, 983600101):
             physical = deal(6, Random(seed))
-            _win, trace = play(physical, champion_standard(6),
+            _win, trace = play(physical, pre_h126_six(),
                                Random(seed+10_000_000),
                                trace=True, cards_per_turn=1)
             if len(trace) < 4:
@@ -89,7 +89,7 @@ class H121SixTests(unittest.TestCase):
                 pair = tuple(sorted(hand))
                 self.assertEqual(len(pair), 2)
                 self.assertTrue(prior_play_compatible(
-                    champion_standard(6), pair, prefix, player))
+                    pre_h126_six(), pair, prefix, player))
                 self.assertIn(pair, tables[player])
                 self.assertIn(tables[player][pair], pair)
         self.assertGreaterEqual(eligible, 1)

@@ -61,8 +61,8 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     elif reference_id == "h116":
         # H116 has the same first three rounds as the old shield, but
         # a different fourth-round prescription in certified-zero states.
-        from standard_champions import champion_standard
-        reference=champion_standard(6)
+        from standard_champions import pre_h126_six
+        reference=pre_h126_six()
     else:
         reference=actual_shield(6)
     options=[]

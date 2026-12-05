@@ -1,3 +1,13 @@
+## H126/H127: TWO independent corrected-posterior STANDARD champions confirmed (2026-12-05)
+
+[H123 SIX original-engine verification and two untouched 2,000-deal cohorts PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098): H116 **803/4,000**, original-prior corrected unsignaled planner **865/4,000** (**147 rescues, 85 regressions**); **+1.550 ±0.745 percentage points** (approximate paired 95% halfwidth), exact two-sided paired **p=0.00005648**. Cohorts separately 404→436 and 399→429. The historical misweighted planner achieved 835/4,000.
+
+[H125 FIVE original-engine verification and two untouched 3,000-deal cohorts PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47566437045): H75 **2,379/6,000**, original-prior two-pass planner **2,426/6,000** (**154 rescues, 107 regressions**); **+0.783 ±0.527 percentage points**, exact paired **p=0.004319**. Cohorts separately 1,186→1,216 and 1,193→1,210. Empirical improvements, not pointwise guarantees. Original labeled-deal posterior supports a separate conditional expectation theorem.
+
+**PROMOTED:** FOUR H110 unchanged; FIVE H127 corrected two-pass PublicTeamFive; SIX H126 corrected initial-prior 10,000-world team plan. Frozen H75/H116 controls `pre_h127_five()` and `pre_h126_six()` preserve the historical experiments. [Full source evidence and failure witnesses](H126_H127_INDEPENDENT_CONFIRMATION.md) · [Research log](RESEARCH_LOG.md).
+
+---
+
 ## H125 FIVE independent original-posterior confirmation
 
 [All H124 developmental jobs passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47566171036): corrected public-team FIVE won **206/500** against H75's **204/500**, with two independently positive exact true-expected-gain estimates of approximately **1.0 and 1.23 percentage points**. [H125](H125_FROZEN_FIVE_TRUE_PRIOR_HOLDOUT.md) freezes the mathematically selected two-pass corrected candidate on two untouched 3,000-deal original FIVE cohorts. No promotion until verified independent paired evidence.

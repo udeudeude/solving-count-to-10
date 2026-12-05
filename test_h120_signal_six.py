@@ -8,7 +8,7 @@ from exact_public_team_six import exact_public_team_plan_six
 from final_round_reservation import independent_replay
 from game import deal, play
 from h120_signal_six import H120SignalOpening, H120SignaledTeamSix
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 
 
 class H120SignalSixTests(unittest.TestCase):
@@ -21,7 +21,7 @@ class H120SignalSixTests(unittest.TestCase):
             H120SignaledTeamSix(2000, 9)
 
     def test_source_engine_prefix_privacy_and_signal_semantics(self):
-        old = champion_standard(6)
+        old = pre_h126_six()
         signal = H120SignalOpening()
         team = H120SignaledTeamSix(2000, 2)
         for seed in range(975600000, 975600016):

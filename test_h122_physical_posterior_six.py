@@ -10,7 +10,7 @@ from exact_public_team_six import exact_public_team_plan_six
 from final_round_reservation import independent_replay
 from game import deal,play
 from h122_physical_posterior_six import CorrectedTeamSix,cohort
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 
 
 class H122PhysicalPriorTests(unittest.TestCase):
@@ -79,7 +79,7 @@ class H122PhysicalPriorTests(unittest.TestCase):
     def test_corrected_support_and_monotone_exact_mass(self):
         for seed in (945600022,946600006,973600024):
             physical=deal(6,Random(seed))
-            old,trace=play(physical,champion_standard(6),
+            old,trace=play(physical,pre_h126_six(),
                            Random(seed+10_000_000),cards_per_turn=1,trace=True)
             self.assertEqual(independent_replay(physical,trace)>10,old)
             if len(trace)<4:continue
@@ -95,7 +95,7 @@ class H122PhysicalPriorTests(unittest.TestCase):
             for seat,pair in enumerate(rem):
                 pair=tuple(sorted(pair))
                 self.assertTrue(prior_play_compatible(
-                    champion_standard(6),pair,prefix,seat))
+                    pre_h126_six(),pair,prefix,seat))
                 self.assertIn(pair,tables[seat])
                 self.assertIn(tables[seat][pair],pair)
 
@@ -103,7 +103,7 @@ class H122PhysicalPriorTests(unittest.TestCase):
         # Both default paths remain identical; H118/H120 are historical
         # observations, not silently retroactively rewritten.
         physical=deal(6,Random(945600022))
-        _win,history=play(physical,champion_standard(6),
+        _win,history=play(physical,pre_h126_six(),
                           Random(945600022+10_000_000),
                           trace=True,cards_per_turn=1)
         prefix=history[:3]
@@ -116,7 +116,7 @@ class H122PhysicalPriorTests(unittest.TestCase):
     def test_new_playable_policy_against_original_source(self):
         for seed in range(988600000,988600008):
             hands=deal(6,Random(seed))
-            for policy in (champion_standard(6),CorrectedTeamSix(2000),
+            for policy in (pre_h126_six(),CorrectedTeamSix(2000),
                            CorrectedTeamSix(2000,True)):
                 won,trace=play(hands,policy,Random(seed+10_000_000),
                                 trace=True,cards_per_turn=1)

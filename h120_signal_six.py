@@ -17,7 +17,7 @@ from random import Random
 from final_round_reservation import independent_replay
 from game import deal, play
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 from exact_public_team_six import exact_public_team_plan_six, ExactPublicTeamSix
 
 
@@ -25,7 +25,7 @@ from exact_public_team_six import exact_public_team_plan_six, ExactPublicTeamSix
 class H120SignalOpening:
     """Precommitted binary signal on an otherwise nonprogressing third move."""
     def __call__(self, hand, target, history, player, rng):
-        original = champion_standard(6)(hand, target, history, player, rng)
+        original = pre_h126_six()(hand, target, history, player, rng)
         if len(history) != 2 or len(hand) != 3 or original >= target:
             return original
         old = sorted(set(v for v in hand if v < target))
@@ -66,7 +66,7 @@ class H120SignaledTeamSix:
 
 def policies():
     return {
-        "h116": champion_standard(6),
+        "h116": pre_h126_six(),
         "h118": ExactPublicTeamSix(10000, 2),
         "signal_only": H120SignalOpening(),
         "signal_team_2000": H120SignaledTeamSix(2000, 2),

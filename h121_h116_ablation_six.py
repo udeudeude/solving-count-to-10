@@ -14,7 +14,7 @@ from final_round_reservation import independent_replay
 from game import deal, play
 from h120_signal_six import H120SignalOpening, H120SignaledTeamSix
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 
 
 @dataclass(frozen=True)
@@ -28,7 +28,7 @@ class H121ExactChampionSix:
             raise ValueError("unregistered H121 complexity convention")
 
     def __call__(self, hand, target, history, player, rng):
-        reference = champion_standard(6)(hand, target, history, player, rng)
+        reference = pre_h126_six()(hand, target, history, player, rng)
         if len(history) != 3 or len(hand) != 2:
             return reference
         tables, mass, stats = exact_public_team_plan_six(
@@ -46,7 +46,7 @@ class H121ExactChampionSix:
 
 def policies():
     return {
-        "h116": champion_standard(6),
+        "h116": pre_h126_six(),
         "unsignaled_2000": H121ExactChampionSix(2000),
         "unsignaled_10000": H121ExactChampionSix(10000),
         "signal_only": H120SignalOpening(),
@@ -122,7 +122,7 @@ def cohort(start, count, audit=20):
                     continue
                 prefix = tuple(public[:3])
                 residual = _residual(physical, prefix)
-                reference = champion_standard(6) if label == "h116" else H120SignalOpening()
+                reference = pre_h126_six() if label == "h116" else H120SignalOpening()
                 for seat in range(6):
                     pair = tuple(sorted(residual[seat]))
                     assert len(pair) == 2

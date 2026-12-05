@@ -18,7 +18,7 @@ from game import deal,play
 from last_copy_shield_standard import paired
 from policy_conditioned_posterior import actual_shield
 from public_team_five import public_team_plan_five
-from standard_champions import champion_standard
+from standard_champions import pre_h127_five
 
 
 @lru_cache(maxsize=128)
@@ -142,7 +142,7 @@ class CorrectedChampionFive:
         if self.passes not in (1,2,3):
             raise ValueError("unsupported public FIVE passes")
     def __call__(self,hand,target,history,player,rng):
-        reference=champion_standard(5)(hand,target,history,player,rng)
+        reference=pre_h127_five()(hand,target,history,player,rng)
         if len(history)!=4 or len(hand)!=2:
             return reference
         tables,mass,stats=corrected_public_team_five(tuple(history),self.passes)
@@ -158,7 +158,7 @@ class CorrectedChampionFive:
 def cohort(start,n,audit=24):
     if n<2:raise ValueError("at least two source deals")
     controls={
-        "h75":champion_standard(5),
+        "h75":pre_h127_five(),
         "corrected_five_1pass":CorrectedChampionFive(1),
         "corrected_five_2pass":CorrectedChampionFive(2),
     }

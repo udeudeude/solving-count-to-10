@@ -16,7 +16,7 @@ from final_round_reservation import independent_replay
 from game import deal, play
 from h120_signal_six import H120SignalOpening
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 
 
 @dataclass(frozen=True)
@@ -31,7 +31,7 @@ class CorrectedTeamSix:
 
     def __call__(self, hand, target, history, player, rng):
         reference = (H120SignalOpening() if self.signal else
-                     champion_standard(6))
+                     pre_h126_six())
         original = reference(hand,target,history,player,rng)
         if len(history) != 3 or len(hand) != 2:
             return original
@@ -52,7 +52,7 @@ class CorrectedTeamSix:
 
 def policies():
     return {
-        "h116": champion_standard(6),
+        "h116": pre_h126_six(),
         "correct_unsignaled_2000": CorrectedTeamSix(2000,False),
         "correct_unsignaled_10000": CorrectedTeamSix(10000,False),
         "signal_only": H120SignalOpening(),
@@ -122,7 +122,7 @@ def cohort(start,n,audit=20):
                         for p,v in moves:remaining[p].remove(v)
                     for p in range(6):
                         pair=tuple(sorted(remaining[p]))
-                        selfref=champion_standard(6)
+                        selfref=pre_h126_six()
                         assert prior_play_compatible(selfref,pair,public,p),(seed,p)
                         if tables:
                             assert pair in tables[p]

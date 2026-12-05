@@ -1,3 +1,15 @@
+## Session 87: H126/H127 independent confirmations promoted (2026-12-05 UTC)
+
+Both previously frozen comparisons **COMPLETED PASS**. H125 FIVE: untouched n3,000+n3,000 old 2,379 vs new 2,426; 154 rescues/107 regressions, net +47, exact paired p=0.004319. H123 SIX: untouched n2,000+n2,000 old 803 vs new 865; 147/85, net +62, exact paired p=0.00005648. Both disjoint cohorts improved; FIVE's second cohort alone was not statistically significant. [SIX verification workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098) (38 tests) · [FIVE verification workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47566437045) (34 tests). The gains are **empirical** and the corrected initial-deal true-posterior noninferiority theorem is an independent **mathematical** statement; neither strategy is pointwise safe. [Full report](H126_H127_INDEPENDENT_CONFIRMATION.md).
+
+**Promoted and version-frozen:** `champion_standard(5)` = H127 `CorrectedChampionFive(2)`; `champion_standard(6)` = H126 `CorrectedTeamSix(10000,False,2)`; FOUR H110 unchanged. Historical H75/H116 are explicitly available as `pre_h127_five()` and `pre_h126_six()`. H119-H125 historical comparison modules and the SIX public reference-id="h116" exact planner explicitly use those frozen controls so later registry changes cannot invalidate original evidence. Dedicated post-promotion original-engine witness/tests workflow should be checked before claiming that *post-promotion* code is fully verified; the already completed pre-promotion holdouts themselves passed.
+
+**Highest-value next research:** (1) FOUR original-initial-deal posterior audit in one-card engine, especially earlier rotating ownership/private numerical monopoly selection. (2) SIX earlier opening decisions selected to maximize subsequent public-posterior value, preserving H126 as the frozen fourth-round controller. (3) FIVE coordinate order, conditional complexity limits, and alternate initial-prior team prescriptions, using NEW development physical seeds only. For each variant, isolate first stage vs continuation, use paired source-replayed deals, record regressions and credible uncertainties, and freeze an independent untouched holdout only for a genuine prospect. THREE two-distinct-card is secondary only.
+
+**Unorthodox hypotheses ledger:** H126A mathematically correcting selection-biased probability, without acquiring new data, improves fully decentralized group play (empirically supported FIVE/SIX); H126B a publicity channel that spends an alternative physical card can hurt (previous H120 negative); H126C a mutable champion symbol can corrupt otherwise exact scientific reproducibility (source dependency invariant); H126D corrected likelihood may help FOUR even though its earlier safeguards are mathematically pointwise sound (untested). Seven-day pilot now **seven** independently confirmed incremental strategy improvements, not a universal solution.
+
+---
+
 ## H120 completed exploratory findings (2026-12-05 UTC)
 
 **All three H120 SIX jobs PASS**, including 31 skeptical original-engine,

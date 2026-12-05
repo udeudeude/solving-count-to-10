@@ -1,0 +1,19 @@
+name: "H126 H127 independently promoted champions regression audit"
+on:
+  push:
+    paths:
+      - ".github/workflows/h126-h127-champions.yml"
+      - "standard_champions.py"
+      - "test_h126_h127_promotion.py"
+  workflow_dispatch:
+jobs:
+  promotion_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_h126_h127_promotion test_h124_correct_five test_h125_holdout_five test_h122_physical_posterior_six test_h123_holdout_six test_h121_h116_ablation_six test_h120_signal_six test_h119_safe_exact_six

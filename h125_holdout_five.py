@@ -8,7 +8,7 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from exact_belief import prior_play_compatible
 from policy_conditioned_posterior import actual_shield
-from standard_champions import champion_standard
+from standard_champions import pre_h127_five
 from h124_correct_five import CorrectedChampionFive, corrected_public_team_five
 from last_copy_shield_standard import paired
 
@@ -20,7 +20,7 @@ def exact_sign_p(a,b):
 
 def cohort(start,n,audit=48):
     if n<2:raise ValueError("at least two paired games")
-    strategies={"h75":champion_standard(5),
+    strategies={"h75":pre_h127_five(),
                 "corrected":CorrectedChampionFive(2)}
     out={key:bytearray(n) for key in strategies}
     touched=0

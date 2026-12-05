@@ -5,7 +5,7 @@ from game import deal, play
 from h123_holdout_six import cohort, exact_paired_p
 from h121_h116_ablation_six import H121ExactChampionSix
 from h122_physical_posterior_six import CorrectedTeamSix
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 from final_round_reservation import independent_replay
 
 
@@ -18,7 +18,7 @@ class H123HoldoutTests(unittest.TestCase):
         for seed in range(994600000,994600006):
             physical=deal(6,Random(seed))
             traces=[]
-            for strategy in (champion_standard(6),
+            for strategy in (pre_h126_six(),
                              H121ExactChampionSix(10000,2),
                              CorrectedTeamSix(10000,False,2)):
                 won,trace=play(physical,strategy,Random(seed+10_000_000),

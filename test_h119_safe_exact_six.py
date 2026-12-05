@@ -6,7 +6,7 @@ from exact_public_team_six import ExactPublicTeamSix
 from final_round_reservation import independent_replay
 from game import deal,play
 from h119_safe_exact_six import policies
-from standard_champions import champion_standard, pre_h116_six
+from standard_champions import pre_h126_six, pre_h116_six
 
 
 class H119CertifiedExactTests(unittest.TestCase):
@@ -14,7 +14,7 @@ class H119CertifiedExactTests(unittest.TestCase):
         arms=policies()
         self.assertIsInstance(arms["h119_certified_exact"],AnonymousTerminal)
         self.assertIsInstance(arms["h119_certified_exact"].reference,ExactPublicTeamSix)
-        self.assertIsInstance(champion_standard(6),AnonymousTerminal)
+        self.assertIsInstance(pre_h126_six(),AnonymousTerminal)
         self.assertEqual(type(pre_h116_six()),type(arms["old_shield"]))
         for seed in (945600022,946600003,946600006,955600794,956602669):
             physical=deal(6,Random(seed))

@@ -15,7 +15,7 @@ from game import deal, play
 from h121_h116_ablation_six import H121ExactChampionSix
 from h122_physical_posterior_six import CorrectedTeamSix
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h126_six
 
 
 def exact_paired_p(rescues, regressions):
@@ -28,7 +28,7 @@ def exact_paired_p(rescues, regressions):
 def cohort(start,n,audit=32):
     if n<2:raise ValueError("at least two physical deals")
     arms={
-        "h116":champion_standard(6),
+        "h116":pre_h126_six(),
         "legacy_unsignaled_10000":H121ExactChampionSix(10000,2),
         "corrected_unsignaled_10000":CorrectedTeamSix(10000,False,2),
     }
@@ -75,7 +75,7 @@ def cohort(start,n,audit=32):
                 for seat in range(6):
                     pair=tuple(sorted(remaining[seat]))
                     assert len(pair)==2
-                    assert prior_play_compatible(champion_standard(6),
+                    assert prior_play_compatible(pre_h126_six(),
                                                  pair,public,seat),(seed,seat)
                     if tables:
                         assert pair in tables[seat],(seed,name,seat)

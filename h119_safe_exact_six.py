@@ -13,7 +13,7 @@ from exact_public_team_six import ExactPublicTeamSix
 from final_round_reservation import independent_replay
 from game import deal, play
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard, pre_h116_six
+from standard_champions import pre_h126_six, pre_h116_six
 from zero_certificate_standard import physical_fixed_action_impossible
 
 
@@ -21,7 +21,7 @@ def policies():
     exact = ExactPublicTeamSix(10000, 2, "forward")
     return {
         "old_shield": pre_h116_six(),
-        "h116_champion": champion_standard(6),
+        "h116_champion": pre_h126_six(),
         "h118_exact": exact,
         "h119_certified_exact": AnonymousTerminal(6, exact, "all", 0, True),
     }

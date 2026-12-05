@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, pre_h110_four, pre_h116_six,
+    baseline_standard, pre_h97_four, pre_h110_four, pre_h116_six, pre_h126_six, pre_h127_five,
     champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
@@ -13,6 +13,8 @@ from frontier_risk_tax_standard import FrontierRiskTax
 from anonymous_terminal_standard import AnonymousTerminal
 from public_team_five import PublicTeamFive
 from policy_conditioned_posterior import actual_shield
+from h122_physical_posterior_six import CorrectedTeamSix
+from h124_correct_five import CorrectedChampionFive
 
 
 class ChampionRegistryTests(unittest.TestCase):
@@ -36,11 +38,15 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(four.reference.base.reference.first_seat, 1)
         self.assertEqual(pre_h110_four(), four.reference)
         self.assertIsInstance(pre_h97_four(), PrivateMonopolyShield)
-        self.assertEqual(five, PublicTeamFive("best", 3, "shield"))
-        self.assertIsInstance(six, AnonymousTerminal)
-        self.assertEqual((six.players, six.seat_mode, six.threshold_percent,
-                          six.zero_only), (6, "all", 0, True))
-        self.assertEqual(type(six.reference), type(actual_shield(6)))
+        self.assertEqual(pre_h127_five(), PublicTeamFive("best", 3, "shield"))
+        self.assertEqual(five, CorrectedChampionFive(2))
+        self.assertEqual(six, CorrectedTeamSix(10000, False, 2))
+        old_six = pre_h126_six()
+        self.assertIsInstance(old_six, AnonymousTerminal)
+        self.assertEqual((old_six.players, old_six.seat_mode,
+                          old_six.threshold_percent, old_six.zero_only),
+                         (6, "all", 0, True))
+        self.assertEqual(type(old_six.reference), type(actual_shield(6)))
         self.assertEqual(type(pre_h116_six()), type(actual_shield(6)))
         for n in (3, 7):
             with self.assertRaises(ValueError):
@@ -132,7 +138,7 @@ class ChampionRegistryTests(unittest.TestCase):
         """Frozen H116 seeds from disjoint 6,000-deal source-verified cohorts."""
         from anonymous_terminal_standard import anonymous_scores
         from zero_certificate_standard import physical_fixed_action_impossible
-        control, guarded = pre_h116_six(), champion_standard(6)
+        control, guarded = pre_h116_six(), pre_h126_six()
         for seed in (955600794, 956602669):
             physical = deal(6, Random(seed))
             old, old_trace = play(physical, control, Random(seed+10_000_000),

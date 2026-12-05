@@ -39,22 +39,36 @@ def pre_h116_six():
     return actual_shield(6)
 
 
+def pre_h126_six():
+    """Frozen H116 SIX winner for original controls and comparison."""
+    from anonymous_terminal_standard import AnonymousTerminal
+    return AnonymousTerminal(6, pre_h116_six(), "all", 0, True)
+
+
+def pre_h127_five():
+    """Frozen H75 FIVE winner for original controls and comparison."""
+    return baseline_standard(5)
+
+
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
         from anonymous_terminal_standard import AnonymousTerminal
         return AnonymousTerminal(4, pre_h110_four(), "all", 0, True)
+    if players == 5:
+        from h124_correct_five import CorrectedChampionFive
+        return CorrectedChampionFive(2)
     if players == 6:
-        from anonymous_terminal_standard import AnonymousTerminal
-        return AnonymousTerminal(6, pre_h116_six(), "all", 0, True)
-    return baseline_standard(players)
+        from h122_physical_posterior_six import CorrectedTeamSix
+        return CorrectedTeamSix(10000, False, 2)
+    raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
 
 
 CHAMPION_EVIDENCE = {
     4: ("H110 zero-support protected FrontierRiskTax (H97)",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47541722771"),
-    5: ("PublicTeamFive best3/shield",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47504007072"),
-    6: ("H116 zero-support protected SIX shield (verified 2 x 6000)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47547826808"),
+    5: ("H127 corrected original-deal posterior PublicTeamFive (2 x 3000)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47566437045"),
+    6: ("H126 corrected original-deal posterior team SIX (2 x 2000)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098"),
 }
