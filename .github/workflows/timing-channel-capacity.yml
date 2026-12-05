@@ -1,0 +1,47 @@
+name: FIVE SIX FOUR obsolete timing channel capacity
+on:
+  push:
+    paths:
+      - '.github/workflows/timing-channel-capacity.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Physical one-card and constructed witness skepticism
+        run: python -m unittest -v test_timing_channel_capacity test_indistinguishable_terminal_worlds test_game
+  four_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u timing_channel_capacity.py 4 481400000 1500 --audit 20
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u timing_channel_capacity.py 5 481500000 700 --audit 20
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u timing_channel_capacity.py 6 481600000 300 --audit 20
