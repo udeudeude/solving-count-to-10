@@ -1027,3 +1027,14 @@ keep Bayesian posterior opening-conditioned. Do not keep rerunning
 the now well-determined 99.91% oracle result without a distinct new
 hypothesis. All prior champions unchanged: FOUR PluralityRescue,
 FIVE FifthFive (37.533%), SIX BestValueFourthSix (20.783%).
+
+
+## Session 79 research handoff (2026-12-05): distinguish first witness from all possible rescuers
+
+H96 SIX replication now fully complete: two independent 1,000-deal cohorts, all jobs PASS ([run 47525829979](https://github.com/udeudeude/solving-count-to-10/actions/runs/47525829979)). Combined: champion 438 wins; 1,562 losses. Of losses, 686 already irreparably lost a necessary rank **before** the last opening; 405 could already have been won by perfect terminal coordination with that opening; 403 had a one-seat last-opening physical repair, 66 a two-seat repair, and 2 no repair within two seats. These are full-information outcome diagnostics only.
+
+**H98 crucial methodological correction:** Prior `rescuing_seat_p` data are *lexicographically first* witnesses; early-seat concentration is partially or wholly compatible with enumeration-order bias. Never infer public delegation seat advantage from those raw counts. New [auditor](rescuer_set_geometry_standard.py), [theorem](RESCUER_SET_GEOMETRY_STANDARD_THEOREM.md), skeptical tests and two disjoint 400-deal development cohorts for EACH of FOUR, FIVE and SIX count all rescuing seats, exclusive rescuer opportunities, and equal per-deal fractional credit. Workflow: [H98](.github/workflows/rescuer-set-geometry-standard.yml). Verify actual run results and original-engine tests, append them to RESEARCH_LOG, distinguish empirical support from mathematical relabeling proof. No champion changes based solely on new offline labels.
+
+Next: (1) complete H98 six-job replication; (2) compare first-index, eligible, exclusive, and fair-credit rescuer histograms, examining 5/6 policies separately and FOUR's asymmetric withdrawals; (3) construct an online **public-only** nominator for special interventions, without importing actual hands or oracle labels; (4) pair new candidates against frozen champions on DEVELOPMENT seeds, then lock and confirm independent disjoint HOLDOUT seeds only if promising; (5) continue distinct early-opening protection and human-compression experiments for all three counts, especially SIX's severe public depletion and roughly 20-point terminal coordination ceiling. No more than secondary mathematical insights from the three-player two-card game. Assess seven-day pilot on reproducible victories/proofs/falsifications, not passing workflows.
+
+Champions: FOUR FrontierRiskTax gap1/obsolete; FIVE PublicTeamFive best3/shield; SIX protected shield. H97 transfer to FIVE/SIX was negative; do not assume it generalizes.
