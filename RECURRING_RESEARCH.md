@@ -1322,3 +1322,44 @@ callable policy instances before posterior verification. Add an independent
 two-deal runner smoke test using nondevelopment 984600100..984600101 seeds,
 and retrigger workflow via a same-path workflow change. No H121 cohort
 outcomes had been read or compared when this correction was committed.
+
+
+## H122: Independent counterexample exposed incorrect posterior weights (2026-12-05)
+
+**Mathematical error identified before reading H121 cohort results.**
+Legacy H117/H118/H120/H121 public-team planners weighted hypothetical
+residual two-card rank allocations as if the remaining 12 cards were
+freshly dealt at random. This is NOT the correct conditional likelihood
+after three observed, private-hand-dependent public plays. Exact
+posterior SUPPORT survived; exact PHYSICAL probabilities did not.
+
+[H122 independent proof and counterexample](H122_PHYSICAL_POSTERIOR_SIX.md):
+in a fully enumerated six-card, three-player toy game, publicly observed
+rank plays (1,1,2) leave three rank worlds with physical multiplicities
+64,64,32 but legacy weighting 2,2,2. The true original 30-card
+conditional weight in SIX is product_v 3! / product_seat
+(played_seat_v + residual_seat_v)!; all ranks have exactly three copies.
+This is a mathematical correction, not a simulation-dependent guess.
+
+The [extended exact public planner](exact_public_team_six.py) preserves
+historical weight mode "legacy" as default so frozen older H118/H120
+results remain reproducible, while new "initial" mode uses exact
+labeled ORIGINAL deals. New [H122 policy](h122_physical_posterior_six.py)
+and [independent skeptical tests](test_h122_physical_posterior_six.py)
+compare H116 versus corrected unsignaled and signaled public-team
+policies with cap2k/10k. Under hand-order-invariant deterministic H116,
+the corrected UNSIGNALED cap10000 policy weakly dominates cap2000
+and H116 in TRUE population expected wins, not pointwise on deals.
+The old physically-exact posterior claim must NOT be repeated for the
+legacy H117/H118/H120 methods. Existing source-engine win counts remain
+facts, and zero-support impossibility proofs may be unaffected.
+
+[H122 frozen NEW six-player paired DEVELOPMENT workflow]
+(.github/workflows/h122-corrected-physical-six.yml), cohorts
+986600000..986600249 and 987600000..987600249, six arms and
+original-engine adversarial audits. Reports both binary paired wins
+and Rao-Blackwellized exact conditional expected advantage.
+NO results or passing jobs may be assumed before logs complete.
+No new champion promotion and THREE two-card remains secondary.
+H121 old-weight cohorts 981/982 run independently as diagnostics,
+not corrected confirmation.

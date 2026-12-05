@@ -1,0 +1,30 @@
+name: "H122 corrected original-deal SIX posterior"
+on:
+  push:
+    paths:
+      - ".github/workflows/h122-corrected-physical-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_exact_public_team_six test_h120_signal_six test_h122_physical_posterior_six
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h122_physical_posterior_six.py 986600000 250 --audit 24
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h122_physical_posterior_six.py 987600000 250 --audit 24

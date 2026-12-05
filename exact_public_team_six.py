@@ -1,4 +1,4 @@
-"""H117: EXACT joint contingent team plan for information-rich SIX histories.
+"""H117 legacy / H122 corrected-prior public SIX contingent team plans.
 
 On the fourth round, all six seats reconstruct the same publicly conditioned
 physical-card world list, choose common private-pair -> card tables, and
@@ -14,7 +14,7 @@ hidden opposing cards never enter a live decision.
 from collections import Counter
 from dataclasses import dataclass
 from functools import lru_cache
-from math import comb
+from math import comb, factorial, prod
 from random import Random
 
 from exact_belief import candidate_pairs, prior_play_compatible
@@ -23,7 +23,7 @@ from policy_conditioned_posterior import actual_shield
 
 
 @lru_cache(maxsize=64)
-def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old"):
+def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old", weighting="legacy"):
     """Return (seat-specific public hypothetical-pair tables, mass, statistics).
 
     statistics=(number of rank worlds, reference winning weighted mass,
@@ -35,9 +35,11 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         raise ValueError("six-player public third-round cut and fixed complexity")
     if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116"):
         raise ValueError("preagreed ordering and opening only")
+    if weighting not in ("legacy", "initial"):
+        raise ValueError("preagreed posterior weighting only")
     if order=="best":
-        f=exact_public_team_plan_six(history,cap,passes,"forward",reference_id)
-        r=exact_public_team_plan_six(history,cap,passes,"reverse",reference_id)
+        f=exact_public_team_plan_six(history,cap,passes,"forward",reference_id,weighting)
+        r=exact_public_team_plan_six(history,cap,passes,"reverse",reference_id,weighting)
         return r if r[2][2]>f[2][2] else f
     for _before,moves,_after in history:
         if len(moves)!=6 or tuple(p for p,_v in moves)!=tuple(range(6)):
@@ -99,12 +101,38 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     if nworld>cap:
         return ((),0,(nworld,0,0,0))
 
+    # H122: old experiments weight just the twelve residual rank copies.
+    # That is NOT the physical likelihood conditional on rank-dependent
+    # public plays. Correct likelihood counts all 30 ORIGINAL labeled-card
+    # assignments to initial five-card hands. Preserve legacy outputs
+    # unchanged for historical frozen experiment reproducibility.
+    initial_denominators = None
+    if weighting == "initial":
+        shown_by_seat = [Counter(v for _before, moves, _after in history
+                                for p, v in moves if p == seat)
+                         for seat in range(6)]
+        initial_denominators = tuple(
+            tuple(prod(factorial(shown_by_seat[seat][v] + pair.count(v))
+                       for v in range(1, 11))
+                  for pair, _baseline in seat_options)
+            for seat, seat_options in enumerate(options))
     world_indices=[]
     chosen=[0]*6
-    def visit(seat,left,weight):
+    def visit(seat,left,weight,denominator=1):
         if seat==6:
             if any(left):raise AssertionError("world left physical cards unused")
-            world_indices.append((tuple(chosen),weight))
+            if weighting == "legacy":
+                actual_weight = weight
+            else:
+                # For each rank v the ORIGINAL three labeled copies are
+                # allocated across six initial hands in
+                # 3! / product_seat factorial(played_sv + held_sv) ways.
+                # The numerator 6**10 is constant for the entire deck.
+                numerator = 6**10
+                if numerator % denominator:
+                    raise AssertionError("noninteger initial-deal multiplicity")
+                actual_weight = numerator // denominator
+            world_indices.append((tuple(chosen),actual_weight))
             return
         for idx,(pair,_baseline) in enumerate(options[seat]):
             x,y=pair[0]-1,pair[1]-1
@@ -112,13 +140,18 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
             ways=comb(left[x],2) if x==y else left[x]*left[y]
             nxt=list(left);nxt[x]-=1;nxt[y]-=1
             chosen[seat]=idx
-            visit(seat+1,tuple(nxt),weight*ways)
+            visit(seat+1,tuple(nxt),
+                  weight*ways if weighting == "legacy" else weight,
+                  denominator*initial_denominators[seat][idx]
+                  if weighting == "initial" else denominator)
     visit(0,remaining,1)
     if len(world_indices)!=nworld:
         raise AssertionError(("inconsistent rank-world counts",len(world_indices),nworld))
     mass=sum(weight for _indices,weight in world_indices)
-    if not 0<mass<=7484400:
-        raise AssertionError(("bad labeled physical world mass",mass))
+    bound = (7484400 if weighting == "legacy"
+             else factorial(30)//factorial(5)**6)
+    if not 0 < mass <= bound:
+        raise AssertionError(("bad physical world mass",weighting,mass))
 
     tables=[[baseline for _pair,baseline in seat_options]
             for seat_options in options]

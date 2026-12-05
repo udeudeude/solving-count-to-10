@@ -1,3 +1,9 @@
+## H122: Correcting the exact SIX physical posterior (2026-12-05)
+
+An [independently exhaustive counterexample](H122_PHYSICAL_POSTERIOR_SIX.md) revealed a probability error in the H117/H118/H120 legacy public-team planner: allocating remaining cards uniformly does **not** give the correct hidden-hand posterior after rank-dependent public choices. The original 30-card initial-deal multiplicity has now been implemented separately, preserving all frozen legacy controls. [Corrected strategies](h122_physical_posterior_six.py) and [skeptical tests](test_h122_physical_posterior_six.py) are committed with [two new developmental SIX cohorts](.github/workflows/h122-corrected-physical-six.yml). Older real-game results remain valid as measured, but their purported exact conditional likelihood was not. No new champion is claimed pending original-source verification.
+
+---
+
 ## H121 SIX matched-baseline signaling ablation (2026-12-05)
 
 The [new H121 experiment](H121_H116_ABLATION_SIX.md) isolates the incremental effect of H120's costly obsolete-card communication from exact team planning: **both** signaled and unsignaled planners now initialize from the confirmed H116 SIX champion at equal public complexity limits. Two independent new 300-deal SIX STANDARD development cohorts, skeptical source tests and strict matched physical pairing are specified in [the workflow](.github/workflows/h121-h116-ablation-six.yml). Results remain exploratory pending completed jobs; no new champion is claimed. See [research log](RESEARCH_LOG.md).
