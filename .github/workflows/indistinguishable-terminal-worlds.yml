@@ -1,4 +1,4 @@
-name: Five six indistinguishable terminal information audit
+name: Five six obsolete-timing information audit
 on:
   push:
     paths:

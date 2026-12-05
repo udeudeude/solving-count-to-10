@@ -57,16 +57,28 @@ def common_public_prefix(players):
         v for h in second for v in h)
     used = Counter(v for h in first for v in h)
     pool = Counter({v: 3 for v in range(1, 11)}) - used
-    opening = [1, 2, 3, 3]
-    for v in opening:
-        pool[v] -= 1
-        assert pool[v] >= 0
-    for v in sorted(v for v in pool if v > 3):
-        while len(opening) < players and pool[v] > 0:
-            opening.append(v)
-            pool[v] -= 1
-    opening += list(pool.elements())
+    # Arrange for seat 1's next TWO scheduled plays to be distinct
+    # OBSOLETE numbers 1 and 2 once the public target has reached 3.
+    # Reordering them broadcasts a timing bit without affecting progress.
+    first_round = [1, 4, 2, 3, 3] + ([5] if players == 6 else [])
     rounds = 30 // players - 2
+    slots = [[None] * players for _ in range(rounds)]
+    slots[0][:] = first_round
+    slots[1][1] = 1
+    slots[2][1] = 2
+    if players == 5:
+        slots[3][1] = 9  # Preserve 5/8 marker exclusivity for seat 1.
+    for row in slots:
+        for v in row:
+            if v is not None:
+                pool[v] -= 1
+                assert pool[v] >= 0
+    remain = iter(list(pool.elements()))
+    for row in slots:
+        for seat in range(players):
+            if row[seat] is None:
+                row[seat] = next(remain)
+    opening = [v for row in slots for v in row]
     assert len(opening) == rounds * players
     history = []
     target = 1

@@ -58,8 +58,7 @@ demonstrates exactly how changing the public prefix can defeat that obstruction.
 
 Before the deal, every seat agrees that seat 1 may reverse the timing of its
 scheduled second- and third-round cards, based only on **its own current
-hand**. In FIVE its private marker is holding 5, and it swaps **1 and 6**;
-in SIX its marker is holding 6, and it swaps **1 and 8**. The second-round
+hand**. In FIVE the private marker is holding 5; in SIX it is holding 6. In both cases the signal swaps **1 and 2**, already obsolete after the first round. The second-round
 attributed public play broadcasts the bit. All players then use a
 previously agreed, publicly selected terminal action codeword.
 
@@ -85,3 +84,28 @@ Independent literal physical-copy enumeration, not relying on the
 weighted recursion or its terminal scoring routine, reproduces ALL
 four census categories exactly for FIVE and SIX:
 [independent_labeled_census.py](independent_labeled_census.py).
+
+### Obsolete timing-exchange lemma (stronger constructive result)
+
+Let the public target before round r be `t`. A seat privately holds two
+distinct numbers `a,b<t`, which its pre-agreed protocol would reveal in
+rounds r and r+1 respectively. Assume every other player's plays in both
+rounds are independent of whether this seat reveals `a,b` or `b,a`,
+and that all intervening players retain their ability to act.
+
+**Then swapping their order does not change either target transition or
+the remaining physical cards after round r+1.** Both numbers are already
+obsolete and targets never decrease; neither can contribute to counting in
+either round. Yet the **attributed public order** distinguishes the two
+possibilities, transmitting one bit. If others alter their intervening
+decisions in response to the signal, that invariance claim needs renewed
+proof, not assumption.
+
+The revised explicit FIVE and SIX examples use exactly this stronger
+construction. Target becomes 3 after round 1, then seat 1 reveals **2,1**
+in witness A versus **1,2** in witness B during rounds 2 and 3. All other
+early actions follow the same precommitted schedule, and both terminal
+completions are victorious. Thus the bit costs **zero additional cards and
+zero counting progress in these demonstrated histories**. It is not
+universally free on arbitrary deals where two distinct already obsolete
+cards may be unavailable or where teammates react during the exchange.
