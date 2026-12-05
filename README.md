@@ -1,3 +1,11 @@
+## Session 70B: certified signals with no erasure cost (2026-12-05 UTC)
+
+Exhaustively enumerating the *actual* advanced FIVE/SIX first-round actions revealed publicly attributable plays that are **mathematically impossible without a deliberate signal**. FIVE seat 1 can never naturally play 10 (35,199 of 593,775 local physical hands could deliberately certify a retained 1); SIX seat 0 likewise cannot naturally play 10 (20,754 of 142,506 signal-eligible). A preagreed 10 therefore certifies the sender retains 1; if the count stalls at 1, the sender plays it and every other player can avoid 1, guaranteeing progress the next round. This requires no misleading erasure sentinels. [Proof and exact census](FORBIDDEN_OPENING_BEACON_THEOREM.md) · [passing exact verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47483685084).
+
+Correctly conditioned developmental simulations: FIVE incumbent 132/350, relay challenger 135/350 (6 rescues, 3 regressions, statistically uncertain); SIX incumbent 48/200, relay challenger 46/200 (1 rescue, 3 regressions, statistically uncertain). [Passing development](https://github.com/udeudeude/solving-count-to-10/actions/runs/47483888912). **No champion changes.** The preselected FIVE relay challenger is now being tested against its incumbent in [two independent, untouched 5,000-deal paired holdouts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47484095016). Do not interpret the pending holdouts as results.
+
+---
+
 ## Session 70: adaptive obsolete-codeword signals and an exact conditional target relay (2026-12-05 UTC)
 
 A legal publicly determined alphabet chooses obsolete codewords by fixed 1/2, frontier recency, or an **exact unconditioned hypergeometric occupancy score**. A sender with both codewords can reveal one to certify whether it retains the current target; without both, a noncodeword erasure prevents false decoding. A certified positive bit can force **exactly one current target** on the following round if that target remains needed. A public next-round hand-size gate is necessary to preserve this theorem under unequal FOUR hands. [Proof](ADAPTIVE_OBSOLETE_RELAY_THEOREM.md) · [implementation](adaptive_obsolete_beacon.py).
