@@ -23,7 +23,7 @@ from policy_conditioned_posterior import actual_shield
 
 
 @lru_cache(maxsize=64)
-def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward"):
+def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old"):
     """Return (seat-specific public hypothetical-pair tables, mass, statistics).
 
     statistics=(number of rank worlds, reference winning weighted mass,
@@ -33,11 +33,11 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward"):
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best"):
-        raise ValueError("preagreed ordering only")
+    if order not in ("forward","reverse","best") or reference_id not in ("old","signal"):
+        raise ValueError("preagreed ordering and opening only")
     if order=="best":
-        f=exact_public_team_plan_six(history,cap,passes,"forward")
-        r=exact_public_team_plan_six(history,cap,passes,"reverse")
+        f=exact_public_team_plan_six(history,cap,passes,"forward",reference_id)
+        r=exact_public_team_plan_six(history,cap,passes,"reverse",reference_id)
         return r if r[2][2]>f[2][2] else f
     for _before,moves,_after in history:
         if len(moves)!=6 or tuple(p for p,_v in moves)!=tuple(range(6)):
@@ -51,7 +51,13 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward"):
         return ((),0,(0,0,0,0))
     pool=[v for v in range(1,11) for _ in range(remaining[v-1])]
     pairs=candidate_pairs(pool)
-    reference=actual_shield(6)
+    if reference_id == "signal":
+        # H120's alternate opening changes the posterior likelihood;
+        # never reuse the old H117 tables for a signaling history.
+        from h120_signal_six import H120SignalOpening
+        reference=H120SignalOpening()
+    else:
+        reference=actual_shield(6)
     options=[]
     for seat in range(6):
         available=[]
