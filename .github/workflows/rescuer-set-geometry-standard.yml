@@ -1,0 +1,61 @@
+name: "H98 unbiased single-seat rescue set geometry 4/5/6 STANDARD"
+on:
+  push:
+    paths:
+      - 'rescuer_set_geometry_standard.py'
+      - 'test_rescuer_set_geometry_standard.py'
+      - 'RESCUER_SET_GEOMETRY_STANDARD_THEOREM.md'
+      - '.github/workflows/rescuer-set-geometry-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_rescuer_set_geometry_standard
+  four_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u rescuer_set_geometry_standard.py 4 661400000 400 --audit 12
+  four_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u rescuer_set_geometry_standard.py 4 662400000 400 --audit 12
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u rescuer_set_geometry_standard.py 5 661500000 400 --audit 12
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u rescuer_set_geometry_standard.py 5 662500000 400 --audit 12
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u rescuer_set_geometry_standard.py 6 661600000 400 --audit 12
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u rescuer_set_geometry_standard.py 6 662600000 400 --audit 12
