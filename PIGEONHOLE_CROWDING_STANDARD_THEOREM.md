@@ -87,3 +87,33 @@ counts. A positive exploratory result requires a separately frozen,
 untouched physical holdout before champion promotion. A zero-gain
 result is scientifically useful because it constrains the reach of
 last-copy local repairs.
+
+
+## Constructive source-game validation, not merely a count argument
+
+The [fully specified legal witness](test_pigeonhole_constructive_witness.py)
+was verified by the [independent original-game skeptical workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47514843799), all tests PASS.
+Take a FOUR physical deal formed by six preagreed 4-seat rounds:
+
+    (1,2,3,4), (5,6,7,8), (1,2,3,3),
+    (4,4,5,5), (6,6,7,7), (8,8,10,10).
+
+Each of the four seats receives its six scheduled cards initially, plus
+residual private hands `(1,10), (2,9), (9), (9)`, respectively. These
+hands have the correct 8/8/7/7 lengths and contain exactly three physical
+copies of every number 1 through 10. The six simultaneous rounds leave
+current target 9; all prior moves are attributable. A prearranged scripted
+reference policy that chooses seventh-round `(10,2,9,9)` necessarily loses:
+9 collides, the sole 10 is spent, and final `(1,9)` cannot count 10.
+The H94 legal shield instead changes seat 0's seventh-round play to 1,
+producing `(1,2,9,9)`; then two remaining long-hand seats reveal
+`(10,9)` in round eight, both singleton, advancing the count to 11 and
+**winning**. This proves strict rescue is possible in the original model,
+with no discussion, absent hidden-hand leaks and no hand reveal.
+
+The scripted reference is a universal deterministic policy using only
+round number, own hand, and seat, with a legal fallback. It is **not**
+the current advanced champion and is **not** representative evidence of
+population-level improvements. In two independent advanced FOUR
+2,500-development cohorts, there were zero H94 activations and zero
+extra wins; [all FOUR and skeptical jobs passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47514706736).
