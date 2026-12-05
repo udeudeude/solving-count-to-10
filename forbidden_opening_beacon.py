@@ -114,7 +114,7 @@ def cohort(players,start,count,audit=20):
                             residual[p].remove(v)
                     chosen=(fifth_seat(trace[cutoff-1][2]) if players==5
                             else spare_seats(trace[:cutoff])[1])
-                    reference=policy.reference
+                    reference=arms[name].reference
                     posterior=PolicyConditionedPosterior(
                         players,reference,residual[chosen],trace[:cutoff],chosen)
                     assert posterior.supports(tuple(tuple(h) for h in residual)), (
