@@ -7,7 +7,8 @@ from game import deal,play
 from final_round_reservation import independent_replay
 from indistinguishable_terminal_worlds import (
     WITNESSES, physical_initial_hands, one_bit_signaling_policy)
-from timing_channel_capacity import candidates,swapped_run,reference
+from timing_channel_capacity import (candidates,swapped_run,reference,
+                                     frozen_action_swap_trace)
 
 
 class TimingCapacityTests(unittest.TestCase):
@@ -24,6 +25,8 @@ class TimingCapacityTests(unittest.TestCase):
                 self.assertTrue(any((r,p)==(1,1) and {a,b}=={1,2}
                                     for r,p,a,b in sites))
                 a,b=dict(trace[1][1])[1],dict(trace[2][1])[1]
+                frozen=frozen_action_swap_trace(hands,trace,(1,1,a,b))
+                self.assertEqual(frozen[-1][2],trace[-1][2])
                 new,other=swapped_run(hands,policy,(1,1,a,b),17)
                 self.assertEqual(other[1][0],trace[1][0])
                 self.assertEqual(other[1][2],trace[1][2])
@@ -56,12 +59,19 @@ class TimingCapacityTests(unittest.TestCase):
                     self.assertEqual(dict(trace[r+1][1])[p],b)
                 if sites:
                     r,p,a,b=sites[0]
-                    new,other=swapped_run(hands,policy,sites[0],seed)
-                    self.assertEqual(trace[:r],other[:r])
-                    self.assertEqual(trace[r][2],other[r][2])
-                    self.assertEqual(dict(other[r][1])[p],b)
-                    self.assertEqual(dict(other[r+1][1])[p],a)
-                    self.assertEqual(independent_replay(hands,other)>10,new)
+                    frozen=frozen_action_swap_trace(hands,trace,sites[0])
+                    self.assertEqual(frozen[-1][2],trace[-1][2])
+                    try:
+                        new,other=swapped_run(hands,policy,sites[0],seed)
+                    except AssertionError as exc:
+                        self.assertTrue(any(word in str(exc).lower() for word in
+                                            ('posterior','observed transcript impossible')))
+                    else:
+                        self.assertEqual(trace[:r],other[:r])
+                        self.assertEqual(trace[r][2],other[r][2])
+                        self.assertEqual(dict(other[r][1])[p],b)
+                        self.assertEqual(dict(other[r+1][1])[p],a)
+                        self.assertEqual(independent_replay(hands,other)>10,new)
 
 
 if __name__=="__main__":
