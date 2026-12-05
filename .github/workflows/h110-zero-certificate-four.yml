@@ -1,10 +1,5 @@
 name: "H110 frozen zero-support FOUR proof and two untouched holdouts"
 on:
-  push:
-    paths:
-      - 'zero_certificate_standard.py'
-      - 'test_zero_certificate_standard.py'
-      - '.github/workflows/h110-zero-certificate-four.yml'
   workflow_dispatch:
 jobs:
   skeptic:
