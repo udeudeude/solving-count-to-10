@@ -1,0 +1,49 @@
+name: STANDARD zero-error obsolete erasure beacon
+on:
+  push:
+    paths:
+      - '.github/workflows/erasure-beacon-standard.yml'
+      - 'erasure_beacon_standard.py'
+      - 'test_erasure_beacon_standard.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exhaustive four-card messages and source-engine skepticism
+        run: python -m unittest -v test_erasure_beacon_standard test_timing_channel_capacity test_game
+  four_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u erasure_beacon_standard.py 4 483400000 2500 --audit 24
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u erasure_beacon_standard.py 5 483500000 1500 --audit 24
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u erasure_beacon_standard.py 6 483600000 900 --audit 24
