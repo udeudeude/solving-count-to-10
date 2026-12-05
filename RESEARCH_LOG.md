@@ -3470,3 +3470,18 @@ Selected *one* challenger based on DEVELOPMENT only: `PublicTeamFive("best",3,"s
 **Skeptical workflow PASS:** [SIX study workflow 47504166262](https://github.com/udeudeude/solving-count-to-10/actions/runs/47504166262): original source-game/attribution and private-hands support tests, reproducible public table, exact mass checks, and non-holdout smoke completed successfully. Two distinct 100-deal exploratory SIX STANDARD development cohorts, seeds 514600000 and 515600000, were running at this handoff. Their results must be read before assessing H89. No SIX champion promotion, no holdout claim.
 
 This implements a deliberately surprising test: public coordination through **agreed simulated hypothetical worlds** rather than trying to guess or transmit actual hidden information. The only shared inputs are legal predeal conventions and past public attributable plays. Its purpose is to address the large SIX terminal oracle gap, not to replace source-engine rules. All this work remains within the primary 4/5/6 STANDARD priority.
+
+
+### Session 74 completed SIX sampled-public-team development, independent two-cohort verification
+
+[All three workflow jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47504166262), including 20 selected skeptical tests, a separate original-engine smoke and two disjoint n100 DEVELOPMENT physical-deal cohorts:
+
+| SIX seed start | Shield wins | Sampled team wins | Rescues | Regressions | Eligible/terminal prefixes | Accepted team plans |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 514600000 | 23 | 24 | 2 | 1 | 43/97 | 10 |
+| 515600000 | 24 | 24 | 0 | 0 | 38/95 | 6 |
+| **Pooled** | **47/200** | **48/200** | **2** | **1** | **81/192** | **16** |
+
+The pooled paired delta is **+0.500 +/-1.700 percentage points** (normal 95% half-width), exact two-sided discordant-pair p=**1.0**. 111 of 192 physically reached terminal prefixes were already mathematically irreversible due to exhausted indispensable target values. Of 81 nontrivially eligible prefixes, the public validation gate accepted a change in only 16. This helps explain why an ingenious coordination device can have almost no population-wide effect if applied too late; even a perfectly coordinated late strategy cannot resurrect an exhausted needed number. This is **negative/neutral developmental evidence**, not a basis for any SIX promotion or an independent SIX champion claim. The first rescue/regression witnesses are 514600009 and 514600007. H89 remains interesting but weak at this tested setting. Do not optimize it on the future confirmation data reserved for FIVE.
+
+The five-player independent [8,000-deal holdout 47504007072](https://github.com/udeudeude/solving-count-to-10/actions/runs/47504007072) still had two jobs running at this update; both dedicated skeptics PASS.
