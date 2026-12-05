@@ -1,0 +1,36 @@
+name: Public temporal cut FIVE SIX STANDARD pilot
+on:
+  push:
+    paths:
+      - '.github/workflows/temporal-cut-pilot.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_temporal_cut_relay_standard test_terminal_cut_logic_standard test_terminal_ceiling_standard test_game
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u temporal_cut_relay_standard.py 5 469500000 600 --audit 24
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u temporal_cut_relay_standard.py 6 469600000 240 --audit 24
