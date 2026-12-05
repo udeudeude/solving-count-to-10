@@ -98,3 +98,44 @@ future effort should attack early signaling/shielding or final-round
 coordination. FOUR has a distinct 8/8/7/7 geometry and a preexisting
 [2x2 oracle](late_four_oracle_gap.py); it is not silently forced into
 the equal-hand FIVE/SIX geometry.
+
+
+## Stronger result: a temporal-cut Boolean satisfiability equivalence
+
+There is an exact alternative to simulating either round. For any terminal
+binary action vector, let `A_k` and `B_k` be the number of copies of value
+`k` revealed in the penultimate and final round respectively. The
+vector is winning **if and only if** there exists an integer cut `c`
+between the current target `t` and 11 (inclusive) such that
+
+- for **every** integer `k` with `t <= k < c`, `A_k = 1`;
+- for **every** integer `k` with `c <= k <= 10`, `B_k = 1`.
+
+There are no constraints on obsolete values, or on values played in the
+wrong round outside their assigned range. This is a disjunction of
+`12-t` Boolean exact-one constraint systems, one per candidate cut,
+with one binary variable per player's physical pair.
+
+**Proof (both directions):** If the profile wins, set `c` equal to the
+target immediately after the first round, or 11 if that round already
+wins. Every prior target was advanced exactly once in `A`; every
+remaining target was advanced exactly once in `B`, establishing the
+conditions. Conversely, a satisfying cut implies that the first round
+advances to at least `c`. All integers from `c` through 10 appear
+exactly once in the final round, so it advances from that point to
+victory. This equivalence also handles duplicates in a private pair:
+the two choices may be behaviorally identical, but both physical
+binary assignments are represented.
+
+Unlike a generic game-tree search, this transforms the endgame into
+a **small exact-one constraint satisfaction problem with a monotone
+temporal frontier**. It suggests a new, not-yet-validated distributed
+protocol: publicly preselect a temporal cut and let every seat locally
+allocate its two private values between the immediate and final
+rounds, instead of assigning exclusive numerical owners. Global
+satisfiability is not itself public, so one cannot transfer the
+omniscient witness into the legal policy. That obstruction is precisely
+the research challenge.
+
+[Independent cut constraint engine](terminal_cut_logic_standard.py) and
+[tests against the separate advance()-based oracle](test_terminal_cut_logic_standard.py).
