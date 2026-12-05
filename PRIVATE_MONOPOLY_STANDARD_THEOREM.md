@@ -1,5 +1,7 @@
 # Private numerical monopoly certificate in STANDARD (H92)
 
+> **Prior-work attribution:** The near-future private Hall-blocker theorem was already implemented and tested in [private_blocker_shield_standard.py](private_blocker_shield_standard.py) for FIVE/SIX. This session is **not claiming discovery of a new mathematical certificate**. H92 extends the already-known mechanism to FOUR's uneven hand sizes, composes it with the newly confirmed FIVE team planner and current SIX protected baseline, and independently rechecks first-divergence nonregression for all three. Whether this adaptation produces any new victories is an empirical question. See the original implementation before interpreting results.
+
 **Status: proved first-divergence safety under the game model, conditional on
 the baseline policy being deterministic and legal. Empirical improvement over
 any champion has NOT yet been demonstrated by this theorem.**
