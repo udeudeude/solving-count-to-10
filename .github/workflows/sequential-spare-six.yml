@@ -5,6 +5,8 @@ on:
       - '.github/workflows/sequential-spare-six.yml'
   workflow_dispatch:
 
+# v2 correction: nested posterior skips globally impossible hypothetical pairs.
+# The first run failed at a zero-mass hypothetical; no holdout results used.
 # Frozen before viewing ANY of these new deal outcomes.
 # Prior high-only discovery and confirmation used disjoint seeds.
 jobs:

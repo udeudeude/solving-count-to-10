@@ -73,7 +73,17 @@ class PolicyConditionedPosterior:
             for pair in candidates:
                 if not prior_play_compatible(policy, pair, history, p):
                     continue
-                action = policy(pair, self.target, history, p, Random(0))
+                try:
+                    action = policy(pair, self.target, history, p, Random(0))
+                except AssertionError as exc:
+                    # A nested Bayesian teammate may discover that a locally
+                    # compatible hypothetical pair has ZERO globally feasible
+                    # worlds under the public opening. It can never contribute
+                    # to this outer posterior. Skip ONLY that precise failure;
+                    # do not catch malformed actions or other genuine defects.
+                    if "actual policy makes observed transcript impossible" in str(exc):
+                        continue
+                    raise
                 if action not in pair:
                     raise AssertionError("hypothetical action outside hypothetical hand")
                 choices.append((pair, action))

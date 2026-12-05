@@ -47,7 +47,14 @@ def literal_six_policy_scores(reference, own_pair, history, me):
             hand.remove(predicted)
         if tuple(sorted(hand)) != pair:
             return None
-        choice = reference(tuple(pair),target,history,p,Random(0))
+        try:
+            choice = reference(tuple(pair),target,history,p,Random(0))
+        except AssertionError as exc:
+            # Independent literal enumeration: impossible locally proposed
+            # pair with zero complete-world mass is not a physical branch.
+            if "actual policy makes observed transcript impossible" in str(exc):
+                return None
+            raise
         if choice not in pair:
             raise AssertionError("hypothetical policy returned absent card")
         return choice
