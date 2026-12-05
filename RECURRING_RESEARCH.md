@@ -1,3 +1,47 @@
+## H120 completed exploratory findings (2026-12-05 UTC)
+
+**All three H120 SIX jobs PASS**, including 31 skeptical original-engine,
+FOUR/FIVE/SIX one-card, champion, and new private-support tests:
+[completed workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198).
+Two independently seeded 300-deal SIX STANDARD development cohorts
+recorded 126/600 games (21.0%) with actual third-round obsolete-card
+signal modifications, 160 seat actions changed. The channel activates,
+but communication alone appears costly.
+
+Pooled SIX paired results vs the frozen confirmed H116 champion
+129/600: H118 exact-old opening 126/600 (4 rescues,7 regressions);
+H120 signal-only 114/600 (8/23, -2.50 percentage points,
+exploratory unadjusted paired p=0.01067); H120 signal+exact2000
+130/600 (14/13, +0.167 points, paired 95% about [-1.53,+1.86],
+p=1); H120 signal+exact10000 127/600 (15/17, -0.333 points).
+The 2000-world arm is +2 victories in cohort A but -1 in cohort B,
+not a replicable benefit; **NO champion promotion or new holdout**.
+The [new posterior-correct mathematics](H120_SIGNALING_SIX_THEOREM.md)
+remains sound: sending information by consuming a card is not
+cost-free, and conditional fourth-round coordination does not
+establish a global improvement.
+
+**NEXT STRONG AVENUE:** Implement H116-initialized exact fourth-round
+team planning without *any* third-round signal as a factorial control
+versus H120 signaling, on NEW disjoint SIX development seeds. The prior
+H118 team baseline started from pre-H116 shield, so current H120
+comparison confounds enhanced starting table with an actual
+information effect. Measure opening-signal coverage, residual rank
+loss, cut impossibility, conditioned posterior world counts, rescues
+and regressions; preserve all old cohorts for historical reproducibility.
+If the signaling effect remains negative, abandon this channel and
+return to higher-leverage early rank preservation or distributed
+conditional endgame designs. Four/five STANDARD remain important
+research comparators. THREE two-card remains secondary.
+
+**Current confirmed champions unchanged:** FOUR H110,
+FIVE PublicTeamFive, SIX H116. Five independently confirmed advances
+within the seven-day pilot; no universal solution and no improvement
+this round. This cycle's outcome is a mechanically verified playable
+negative test plus a confound requiring an independent ablation.
+
+---
+
 ## H120 new experiment and handoff (2026-12-05 UTC)
 
 **FIRST NEXT ACTION:** Check [H120 SIX signal + exact-team workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198), including skeptical test and BOTH disjoint 300-deal cohort logs. All work is for SIX one-card STANDARD, while skeptical prerequisite covers FOUR/FIVE/SIX. The current independently confirmed champions remain FOUR H110, FIVE PublicTeamFive, SIX H116. Do not promote on developmental comparisons or use H118 previously viewed holdout seeds for selection.
