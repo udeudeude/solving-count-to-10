@@ -17,7 +17,7 @@ Here C(n,h)=0 for n<h. Inclusion-exclusion proves the expression, and S divided 
 
 ## Theorem 2: exact zero-error erasure
 
-The sender nominates a seat and round before dealing, with one of the public alphabet rules. If target is at least 3, the sender has at least four cards, and its ordinary action is already obsolete, it may transmit:
+The sender nominates a seat and round before dealing, with one of the public alphabet rules. If target is at least 3, the sender has at least four cards, **every other seat will still hold at least three cards in the following round**, and its ordinary action is already obsolete, it may transmit:
 
 1. With both codewords a and b in hand, play a to certify that it has the current target, or b to certify absence of that target.
 2. Without both codewords, replace any ordinary a/b play with a card outside the alphabet, a publicly unambiguous **erasure**.
@@ -27,11 +27,13 @@ Why an erasure is always available: without both values, at most three cards cou
 
 ## Theorem 3: conditional guaranteed target relay
 
-A decoded ONE certifies that the sender retained at least one copy of previous target t. If the next public round still targets t, preagree that the sender plays t and all other players avoid t. At most two t-cards can be in other hands because the sender possesses one of the three physical copies. Each other player still has at least three cards in the round after any eligible beacon slot: initial hand sizes are 7/8, 6 or 5 and the slot requires at least four remaining. Thus every other player has a non-t choice. Exactly one t is revealed, and counting **must** advance beyond t. This is a conditional round-progress guarantee, not a guarantee of eventual victory.
+A decoded ONE certifies that the sender retained at least one copy of previous target t. If the next public round still targets t, preagree that the sender plays t and all other players avoid t. At most two t-cards can be in other hands because the sender possesses one of the three physical copies. **The explicit public safety gate** also requires every other seat to have at least three cards on the relay round. This is necessary because FOUR deals unequally: if an eight-card sender attempts to signal in round index 4 (its fifth reveal), a seven-card opponent has only two cards in the following round and could hold both remaining target copies, so the supposed collision-free relay would be false without the gate. FIVE and SIX uniform hand sizes make this guard automatic when the sender still has four cards. With the guard, every opponent has a non-t choice. Exactly one t is revealed, and counting **must** advance beyond t. This is a conditional round-progress guarantee, not a guarantee of eventual victory.
 
 ## Test design and limitations
 
 Source: [adaptive_obsolete_beacon.py](adaptive_obsolete_beacon.py).
+A separate counterexample audit detected and repaired the late FOUR unequal-hand corner case before reporting results. The published fixed second-round cohorts are unaffected.
+
 Skeptical tests: [test_adaptive_obsolete_beacon.py](test_adaptive_obsolete_beacon.py).
 Frozen development workflow:
 [adaptive-obsolete-beacon.yml](.github/workflows/adaptive-obsolete-beacon.yml).
