@@ -5,14 +5,14 @@ from random import Random
 from anonymous_terminal_standard import CUT, AnonymousTerminal, anonymous_scores
 from zero_certificate_standard import physical_fixed_action_impossible
 from game import deal,play
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h110_four
 from final_round_reservation import independent_replay
 
 class ZeroCertificateTests(unittest.TestCase):
     def test_two_independent_four_development_rescues_and_certificate(self):
         for seed in (911400502, 912400724):
             hands=deal(4,Random(seed))
-            incumbent=champion_standard(4)
+            incumbent=pre_h110_four()
             candidate=AnonymousTerminal(4,incumbent,"all",0,True)
             old,oh=play(hands,incumbent,Random(seed+10_000_000),
                         trace=True,cards_per_turn=1)
