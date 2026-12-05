@@ -140,7 +140,7 @@ def cohort(players, start, n, audit=12):
           "first",first, flush=True)
     print("TERMINAL_CEILING_PAIRED", players,start,n,
           "specialist_vs_shield",r,l,
-          "delta_pp",round(100*d,6),"half95_pp",round(100*h,6),
+          "delta_pp",round(d,6),"half95_pp",round(h,6),
           "oracle_vs_specialist_gap",sum(oracle)-sum(wins["specialist"]),
           "gap_pp",round(100*(sum(oracle)-sum(wins["specialist"]))/n,6),
           flush=True)
