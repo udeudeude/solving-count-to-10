@@ -3761,3 +3761,33 @@ Read README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md, actual game.py, champion
 **Unorthodox hypotheses H106-109:** (106) numerically exact but misspecified anonymous predictor might outperform a better-informed opponent-conditioned champion due to congestion/countermodel regularization; (107) nominate one optimizer to avoid independent-all-seat greed; (108) factorially separate policy conditioning from joint team coordination; (109) an action with zero chance under the random model can win against deterministic teammates. These are testable hypotheses, not theorems. The full conceptual rationale and conditions are in the new H106 document.
 
 **Pilot outcome accounting:** Independent champion gains still stand at FOUR H92 guard (+0.300 points), FIVE H75 shared public plan (+1.475 points), FOUR H97 risk tax (+0.675 points), each with own frozen 8,000-deal holdout. No SIX confirmation. H106 makes no new champion claim. Next: read all seven H106 job statuses and logs, diagnose skeptical failures if any, record paired rescues/regressions and failure seeds, reject or independently hold out a promising candidate; otherwise model the joint policy-conditioned SIX continuation. Do not turn developing H106 evidence into confirmation.
+
+
+### Session 81 follow-through: H110 proved zero under a wrong probability model can be a sound certificate; new FOUR champion
+
+**[All three H110 frozen holdout jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47541722771)**, with new predeclared 921400000 and 922400000 seed cohorts of n=4,000 each. The proposal was frozen after only 2/1,500 exploratory FOUR rescues with zero regressions; the untouched holdouts were not used to choose thresholds or variants. The [H110 zero-support theorem](H110_ZERO_SUPPORT_STANDARD_THEOREM.md) proves **pointwise no-regression on every physical deal**, not merely expected value: when the incumbent's H106 anonymous full-continuation score is zero, *every possible simultaneous opponent choice* is correctly represented with strictly positive physical-copy weight; no two-round finish can win with that incumbent card. Thus even a wrong model of probabilities can correctly identify physical impossibility from zero support. Contrary to naive readings, nonzero model scores are NOT calibrated true winning probabilities. This is stricter than a mathematical assertion of merely weak conditional expectation under the misspecified model.
+
+**Complete H110 independent results:**
+
+| FOUR STANDARD | Frozen n=4,000 A | Frozen n=4,000 B | Pooled n=8,000 |
+| --- | ---: | ---: | ---: |
+| Previous H97 FrontierRiskTax wins | 2,897 | 2,894 | **5,791 (72.3875%)** |
+| H110 zero-support guard wins | **2,900** | **2,899** | **5,799 (72.4875%)** |
+| Rescued/previous wins lost | 3 / 0 | 5 / 0 | **8 / 0** |
+| Physically audited changed deals | 13 | 15 | 28 |
+| Certified changed seat actions | 13 | 16 | 29 |
+
+Improvement **+0.100 percentage points**, approximate 95% paired interval **+0.031 to +0.169** percentage points, exact two-sided 8-versus-0 discordant-pair sign p **0.0078125**. Both independent cohorts favored the guarded candidate. These absolute rates are from these new cohorts; they do not contradict the previously published 72.925% for H97 on different old holdout seeds. H110 all 28 first-divergence physical changes were **exhaustively source-hand audited** by [zero_certificate_standard.py](zero_certificate_standard.py); source engine replay passed and zero proof held for every one. First frozen independent rescue seeds: **921401204** (cohort A) and **922400401** (cohort B). A dedicated skeptical prerequisite passed 14 tests and a real originally failing development witness.
+
+**CHAMPION PROMOTED** in [standard_champions.py](standard_champions.py): FOUR `AnonymousTerminal(4, pre_h110_four(), "all", 0, True)`. Predecessor remains reproducible as `pre_h110_four()`; earlier H92 guarded control remains `pre_h97_four()`. [test_standard_champions.py](test_standard_champions.py) now explicitly verifies the frozen H97 old rescues/regressions against `pre_h110_four()`, and new H110 frozen rescue witnesses versus that predecessor. Post-promotion H110 skeptical suite also PASS; initial H110 run is the untouched evidence and should not be replaced by subsequent automatically triggered post-promotion workflows.
+
+**H106 DEVELOPMENT totals already completed in independent two-cohort paired source-engine runs**, not new holdouts:
+
+| STANDARD | Deals | Previous champion victories | Anonymous all-seat | Zero-only candidate |
+| --- | ---: | ---: | ---: | ---: |
+| FOUR | 1,500 | **1,064** | 1,048 (8 rescues / 24 regressions) | **1,066 (2/0)** |
+| FIVE | 700 | **259** | 247 (9/21) | 259 (0/0) |
+
+The unguarded policy's costly regressions and H110's certified safe but rare improvements show why the zero-support distinction matters. FOUR zero-only H106 rescue seeds 911400502 and 912400724 were further independently brute enumerated, prior to holdout confirmation. Other H106 exploratory variants: pooled FOUR seat-zero 1,061, nominee 1,061, gate10 1,048; FIVE seat-zero 257, nominee257, gate10 254. All underperformed the corresponding champion except FOUR zero-only. TWO SIX H106 jobs remained running when this follow-through was written; retrieve those and add evidence before final pilot assessment, never invent results.
+
+**Remaining research priority:** SIX's sizeable terminal full-information ceiling gap and delayed-only one-seat rescues demand policy-conditioned all-seat continuation, not random target contention. H110/H111 ledger tests whether full-support zero certificates can improve SIX/FIVE as pointwise shields, but their explored development samples have no positive evidence yet. The strongest actual pilot outcome so far is three independently established FOUR advances (H92/H97/H110) plus independently confirmed FIVE team-wide contingent optimization. No solved perfect protocol is claimed.
