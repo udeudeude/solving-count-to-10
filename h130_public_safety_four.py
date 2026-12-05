@@ -55,9 +55,6 @@ def certified_public_plan(prefix):
                 continue
             old0 = reference(h0, target, prefix, 0, Random(0))
             old1 = reference(h1, target, prefix, 1, Random(0))
-            assert h0 in candidate[0] and h1 in candidate[1]
-            new0 = candidate[0][h0]
-            new1 = candidate[1][h1]
             for h2 in allowed[2]:
                 left2 = subtract(left1, h2)
                 if left2 is None:
@@ -66,6 +63,11 @@ def certified_public_plan(prefix):
                     left3 = subtract(left2, h3)
                     if left3 is None or any(left3):
                         continue
+                    # Only jointly feasible worlds belong to H128's tables.
+                    # A locally compatible pair may have no completion.
+                    assert h0 in candidate[0] and h1 in candidate[1]
+                    new0 = candidate[0][h0]
+                    new1 = candidate[1][h1]
                     seen += 1
                     before = winner(target, h0, h1, h2, h3, old0, old1)
                     after = winner(target, h0, h1, h2, h3, new0, new1)

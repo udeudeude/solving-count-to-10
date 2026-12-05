@@ -1,3 +1,9 @@
+### H130 skeptic repair after observed failed test
+
+[First H130 source parity run 47577804204](https://github.com/udeudeude/solving-count-to-10/actions/runs/47577804204) correctly rejected a bad *partial-world assertion*. Some single-seat private pairs can individually replay the public H110 prefix but have no **jointly feasible completion** with other seats. H128 public tables include only complete physical worlds. The H130 enumerator mistakenly required a table entry before checking the remaining seats. Code now asserts table membership only for complete physical worlds, preserving the exhaustive ORIGINAL game oracle test unchanged. New workflow triggers on source/test changes. Recheck skeptic and both independent development jobs; do not count phantom partial allocations as real failures or weaken the proof.
+
+---
+
 ## Session 91: H130 publicly certified FOUR common plan (2026-12-05 UTC)
 
 **New proof and legal implementation:** [H130 theorem](H130_PUBLIC_TEAM_CERTIFICATE.md), [policy](h130_public_safety_four.py), [skeptical independent original-engine parity](test_h130_public_safety_four.py), [two new n400 developmental cohorts](.github/workflows/h130-public-safety-four.yml). At the six-round FOUR 2,2,1,1 cutoff all active seats compute a PUBLIC, complete, physically compatible H110-originated support set. They reject H128's 2-seat contingent plan for the *entire team* when ANY hypothetical actual H110-winnable world would lose under that plan. A plan is used only if this cannot happen in ANY such world. The candidate is therefore *provably pointwise nonregressive versus frozen H110*, given exhaustive support and correct original-source winner evaluation. Unlike H128's exact physical likelihood improvement, this theorem does not depend on probability weights. No opponent's actual hidden hands are passed to an acting policy. No added after-deal discussion.

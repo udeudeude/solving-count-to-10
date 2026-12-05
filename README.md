@@ -4,6 +4,9 @@
 
 A new adversarial twist: rather than accepting a higher-expectation H128 team plan, **publicly veto it whenever even one physically compatible H110-winning original deal would lose with that plan**. The entire team calculates the same public veto, then every real seat acts from only its own private hand. Exact public-support completeness proves no individual H110 victory can be lost if the source-engine terminal oracle agrees with the original rules. This is a mathematical pointwise nonregression theorem; it does NOT imply that the veto retains H128's independently confirmed extra wins. Newly written original-source exhaustive tests and 2×400 development evaluations await the verification workflow, no promotion or benefit assumed. The confirmed champions remain FOUR H129, FIVE H127, SIX H126.
 
+**H130 independent test follow-through:** The first H130 skeptic run [47577804204](https://github.com/udeudeude/solving-count-to-10/actions/runs/47577804204) exposed an enumerator implementation error: it demanded an H128 table entry for *locally compatible but globally impossible* partial allocations. That assertion is not mathematically justified. The code now checks H128 table entries only AFTER a complete physically compatible 2/2/1/1 allocation exists; the test itself remains unweakened. A fresh source-triggered skeptical run is required. The H129 confirmed champion evidence and publication are unaffected.
+
+
 ---
 
 ## H129: New FOUR STANDARD champion independently confirmed (2026-12-05)

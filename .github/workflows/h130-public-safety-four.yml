@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - ".github/workflows/h130-public-safety-four.yml"
+      - "h130_public_safety_four.py"
+      - "test_h130_public_safety_four.py"
   workflow_dispatch:
 jobs:
   skeptic:

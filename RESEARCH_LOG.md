@@ -4428,3 +4428,7 @@ frozen independent confirmation runs separately.
 
 **Unorthodox ledger H130:** self-disclosed information via public plays may suffice for worst-case certification, rather than prediction; quantum-like all-world worst-case constraint protects individual games while giving up some expectation; tiny FOUR residual support makes exhaustive adversarial decision feasible.
 
+
+### H130 original-source implementation correction (2026-12-05)
+
+[Initial H130 skeptic job 47577804204](https://github.com/udeudeude/solving-count-to-10/actions/runs/47577804204) failed 3/27 tests with an assertion in `certified_public_plan`, **before** the independent endgame oracle could run. Cause: a *locally* history-compatible H110 residual pair does not necessarily have a *globally* feasible completion into the entire original 30-card 8/8/7/7 deal. The original H128 plan correctly keeps only pairs occurring in fully supported worlds; our new guard prematurely asserted all locally compatible pairs were in its tables. Repaired guard places assert and candidate lookup **inside the completed-world check**. We retained the stronger independent source-engine all-compatible-worlds test unchanged. Not a mathematical disproof of the exhaustive support theorem, but an actual caught source bug. Dedicated workflows re-trigger on new source and tests. No H130 empirical performance asserted yet.
