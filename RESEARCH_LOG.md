@@ -3461,3 +3461,12 @@ Selected *one* challenger based on DEVELOPMENT only: `PublicTeamFive("best",3,"s
 
 **Seven-day pilot, outcome-based:** Confirmed FOUR champion improvement still stands; FIVE public-team design has a new development-only +0.93-point lead; SIX retains an unclosed ~20-point full-information endgame gap and no independently verified new playable improvement. This pilot is **not yet seven days old**; no claim of completion. All work this run targeted FIVE STANDARD within the primary 4/5/6 family; THREE not optimized.
 
+
+
+### Session 74 follow-through: a new sampled, common-public-belief SIX STANDARD strategy
+
+**New cross-disciplinary H89:** Shared public pseudo-random posterior worlds may be a legal coordination mechanism among six noncommunicating players, without pretending those worlds are their actual private hands. [Implementation](public_team_six.py), [mathematical derivation](SAMPLED_PUBLIC_TEAM_SIX_THEOREM.md), [skeptical tests](test_public_team_six.py). SIX has twelve remaining physical cards after three rounds, and at most 7,484,400 labeled allocations; a dynamic program calculates the exact multiplicity of prefix-consistent physical worlds, allowing *exact posterior draws*. The optimization itself uses 192 sampled worlds and a **separate** 512-world validation pool with eight-win margin; unlike FIVE's exhaustive planner, this algorithm has **no population expected-win noninferiority theorem**. It may overfit sampled worlds or regress individual games.
+
+**Skeptical workflow PASS:** [SIX study workflow 47504166262](https://github.com/udeudeude/solving-count-to-10/actions/runs/47504166262): original source-game/attribution and private-hands support tests, reproducible public table, exact mass checks, and non-holdout smoke completed successfully. Two distinct 100-deal exploratory SIX STANDARD development cohorts, seeds 514600000 and 515600000, were running at this handoff. Their results must be read before assessing H89. No SIX champion promotion, no holdout claim.
+
+This implements a deliberately surprising test: public coordination through **agreed simulated hypothetical worlds** rather than trying to guess or transmit actual hidden information. The only shared inputs are legal predeal conventions and past public attributable plays. Its purpose is to address the large SIX terminal oracle gap, not to replace source-engine rules. All this work remains within the primary 4/5/6 STANDARD priority.
