@@ -29,9 +29,9 @@ class TimingCapacityTests(unittest.TestCase):
                 self.assertEqual(other[1][2],trace[1][2])
                 self.assertEqual(other[2][1][1][1],a) # attributable seat one
                 self.assertEqual(independent_replay(hands,other)>10,new)
-                self.assertEqual(Counter(v for _,m,_ in trace[:4]
+                self.assertEqual(Counter(v for _,m,_ in trace[:30//n-2]
                                          for _,v in m),
-                                 Counter(v for _,m,_ in other[:4]
+                                 Counter(v for _,m,_ in other[:30//n-2]
                                          for _,v in m))
                 # Different public symbol may change later prescribed actions.
                 self.assertNotEqual(other,trace)
