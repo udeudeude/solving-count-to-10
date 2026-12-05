@@ -10,7 +10,7 @@
 
 **Champions unchanged:** FOUR DualLateFour first1, FIVE ConditionedFifth, SIX advanced protected shield (high spare a marginal, undecided numerical contender). All research this turn concentrates on FIVE/SIX under STANDARD, with FOUR engine/rules and earlier champion retained; no three-player two-card optimization. The seven-day pilot remains judged by independently established gains, rigorous negatives, proofs, source-engine skepticism and useful new designs, not by number of jobs or files.
 
-**Next:** Inspect SIX nine signal cohort and full-suite status. If FIVE/SIX nine remains negative, redirect to decentralized late-round information-efficient matching, not more wasteful high-number opening beacons. Preserve paired witnesses. Full evidence is appended to [RESEARCH_LOG.md](RESEARCH_LOG.md).
+**Next:** FIVE/SIX NINE trials are now both complete and unpromising; preserve witnesses and do NOT spend large holdouts on these candidates. Prioritize new decentralized FIVE/SIX late-round joint matching or earlier resource-preservation schemes with meaningful expected-win gains; evaluate them on new DEVELOPMENT seeds and then independent holdouts. Review the full-suite workflow as it completes. Full results, mathematical limits and pilot accounting are in [RESEARCH_LOG.md](RESEARCH_LOG.md).
 
 ---
 
