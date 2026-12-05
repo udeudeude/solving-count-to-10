@@ -1,0 +1,16 @@
+name: FIVE SIX temporal-cut exact-one proof audit
+on:
+  push:
+    paths:
+      - '.github/workflows/temporal-cut-skeptic.yml'
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_terminal_cut_logic_standard test_terminal_ceiling_standard test_game
