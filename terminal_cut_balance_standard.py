@@ -13,7 +13,7 @@ import argparse
 
 from game import deal, play
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h97_four
 
 CUT_ROUNDS = {4: 6, 5: 4, 6: 3}
 CAPACITIES = {4: (4, 2), 5: (5, 5), 6: (6, 6)}
@@ -103,7 +103,7 @@ def first_public_death(prefix):
 def cohort(players, start, n, audit=32):
     if players not in CUT_ROUNDS or n < 2:
         raise ValueError("4,5,6 STANDARD, at least two physical deals")
-    base = champion_standard(players)
+    base = pre_h97_four() if players==4 else champion_standard(players)
     cutoff = CUT_ROUNDS[players]
     capacities = CAPACITIES[players]
     cats = Counter()
