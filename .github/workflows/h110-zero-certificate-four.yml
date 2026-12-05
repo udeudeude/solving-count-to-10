@@ -1,0 +1,33 @@
+name: "H110 frozen zero-support FOUR proof and two untouched holdouts"
+on:
+  push:
+    paths:
+      - 'zero_certificate_standard.py'
+      - 'test_zero_certificate_standard.py'
+      - '.github/workflows/h110-zero-certificate-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_anonymous_terminal_standard test_zero_certificate_standard test_standard_champions
+      - run: python -u zero_certificate_standard.py 4 911400500 8 --audit 8
+  four_holdout_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u zero_certificate_standard.py 4 921400000 4000 --audit 40
+  four_holdout_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u zero_certificate_standard.py 4 922400000 4000 --audit 40
