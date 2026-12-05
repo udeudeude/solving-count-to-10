@@ -1,0 +1,39 @@
+name: FIVE champion-initialized public team optimization
+on:
+  push:
+    paths:
+      - '.github/workflows/public-team-five-phase2.yml'
+  workflow_dispatch:
+# Phase-one 80+80 deals were insufficient: reverse rescued one and lost one.
+# Phase-two uses new DEVELOPMENT seeds, not candidate-confirmation holdouts.
+# For actual promotion a separate prospectively frozen run is required.
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_public_team_five test_policy_conditioned_posterior test_game
+  five_development_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_five.py 509500000 750 --audit 28
+  five_development_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_five.py 510500000 750 --audit 28
