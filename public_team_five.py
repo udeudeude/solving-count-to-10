@@ -19,21 +19,25 @@ from random import Random
 
 from exact_belief import candidate_pairs, prior_play_compatible
 from exact_expectation import win_from_fourth
-from policy_conditioned_posterior import actual_shield
+from policy_conditioned_posterior import actual_shield, ConditionedFifth
 
 
 @lru_cache(maxsize=128)
-def public_team_plan_five(history, order="forward", passes=2):
+def public_team_plan_five(history, order="forward", passes=2, start="shield"):
     """Return (immutable public lookup tables, physical mass, scores, flips).
 
     Scores use the SAME conditional weighted physical posterior. The pass
     order is public and predetermined. All enumerated hands are hypothetical.
     """
     history = tuple(history)
-    if len(history) != 4 or order not in ("forward", "reverse"):
+    if len(history) != 4 or order not in ("forward", "reverse", "best"):
         raise ValueError("requires four public rounds and a known seat order")
-    if passes not in (1, 2, 3):
-        raise ValueError("predeclared pass count must be 1, 2, or 3")
+    if passes not in (1, 2, 3) or start not in ("shield", "conditioned"):
+        raise ValueError("unsupported predeclared pass count or starting policy")
+    if order == "best":
+        forward = public_team_plan_five(history, "forward", passes, start)
+        reverse = public_team_plan_five(history, "reverse", passes, start)
+        return forward if forward[2][1] >= reverse[2][1] else reverse
     if any(len(moves) != 5 or tuple(p for p, _ in moves) != tuple(range(5))
            for _, moves, _ in history):
         raise ValueError("requires five attributable cards in each round")
@@ -47,13 +51,19 @@ def public_team_plan_five(history, order="forward", passes=2):
         return ((), 0, (0, 0), 0)
 
     reference = actual_shield(5)
+    first = reference if start == "shield" else ConditionedFifth(reference)
     pool = [v for v in range(1, 11) for _ in range(surviving[v-1])]
     options = []
     for player in range(5):
         admissible = []
         for pair in candidate_pairs(pool):
             if prior_play_compatible(reference, pair, history, player):
-                original = reference(pair, target, history, player, Random(0))
+                try:
+                    original = first(pair, target, history, player, Random(0))
+                except AssertionError as exc:
+                    if "actual policy makes observed transcript impossible" in str(exc):
+                        continue  # zero-mass imaginary local pair, never a real world
+                    raise
                 if original not in pair:
                     raise AssertionError("hypothetical reference play illegal")
                 admissible.append((pair, pair.index(original)))
@@ -146,9 +156,12 @@ def public_team_plan_five(history, order="forward", passes=2):
 class PublicTeamFive:
     order: str = "forward"
     passes: int = 2
+    start: str = "shield"
 
     def __post_init__(self):
-        if self.order not in ("forward", "reverse") or self.passes not in (1, 2, 3):
+        if (self.order not in ("forward", "reverse", "best") or
+                self.passes not in (1, 2, 3) or
+                self.start not in ("shield", "conditioned")):
             raise ValueError("invalid predeal public team protocol")
 
     def __call__(self, hand, target, history, player, rng):
@@ -156,7 +169,7 @@ class PublicTeamFive:
         if len(history) != 4 or len(hand) != 2:
             return old
         tables, _, _, _ = public_team_plan_five(
-            tuple(history), self.order, self.passes)
+            tuple(history), self.order, self.passes, self.start)
         if not tables:
             return old
         pair = tuple(sorted(hand))
@@ -180,7 +193,9 @@ def cohort(start, count, audit=12):
     base = actual_shield(5)
     arms = {"shield":base, "conditioned":ConditionedFifth(base),
             "public_forward":PublicTeamFive("forward", 2),
-            "public_reverse":PublicTeamFive("reverse", 2)}
+            "public_reverse":PublicTeamFive("reverse", 2),
+            "best_shield":PublicTeamFive("best",3,"shield"),
+            "best_conditioned":PublicTeamFive("best",3,"conditioned")}
     out = {name:bytearray(count) for name in arms}
     gains = Counter()
     witnesses = {}
@@ -208,13 +223,16 @@ def cohort(start, count, audit=12):
                     rem[p].remove(v)
             assert all(prior_play_compatible(base, tuple(sorted(rem[p])),
                                               prefix, p) for p in range(5))
-        for name, direction in (("public_forward","forward"),
-                                ("public_reverse","reverse")):
+        for name, direction, start in (
+                ("public_forward","forward","shield"),
+                ("public_reverse","reverse","shield"),
+                ("best_shield","best","shield"),
+                ("best_conditioned","best","conditioned")):
             _,mass,(before,after),flips = public_team_plan_five(
-                prefix,direction,2)
-            gains[(direction,"mass_total")] += mass
-            gains[(direction,"weighted_gain")] += after-before
-            gains[(direction,"flips")] += flips
+                prefix,direction,3 if direction=="best" else 2,start)
+            gains[(direction,start,"mass_total")] += mass
+            gains[(direction,start,"weighted_gain")] += after-before
+            gains[(direction,start,"flips")] += flips
             for ref in ("conditioned","shield"):
                 if out[name][i] and not out[ref][i]:
                     witnesses.setdefault((name,ref,"rescue"),seed)
@@ -224,7 +242,7 @@ def cohort(start, count, audit=12):
           "wins",{name:sum(w) for name,w in out.items()},
           "exact_objective",dict(gains),
           "witnesses",{str(k):v for k,v in witnesses.items()},flush=True)
-    for name in ("public_forward","public_reverse"):
+    for name in ("public_forward","public_reverse","best_shield","best_conditioned"):
         for ref in ("shield","conditioned"):
             r,l,d,h = paired(out[name],out[ref])
             print("PUBLIC_TEAM_FIVE_PAIRED",start,count,name,"versus",ref,
