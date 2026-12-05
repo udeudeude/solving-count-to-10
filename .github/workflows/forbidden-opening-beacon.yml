@@ -1,0 +1,39 @@
+name: Forbidden opening 10 beacon advanced FIVE SIX
+on:
+  push:
+    paths:
+      - '.github/workflows/forbidden-opening-beacon.yml'
+      - 'forbidden_opening_beacon.py'
+      - 'test_forbidden_opening_beacon.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exhaustive natural-action support and physical replay
+        run: python -m unittest -v test_forbidden_opening_beacon test_forbidden_opening_census test_game
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u forbidden_opening_beacon.py 5 491500000 350 --audit 30
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u forbidden_opening_beacon.py 6 491600000 200 --audit 30
