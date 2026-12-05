@@ -1,3 +1,11 @@
+## H131: Exact pointwise-safe subset synthesis experiment (FOUR STANDARD)
+
+[New formal-methods theorem](H131_SAFE_SUBTEAM_FOUR_THEOREM.md) · [source implementation](h131_safe_subteam_four.py) · [skeptical tests](test_h131_safe_subteam_four.py) · [two independently seeded development blocks](.github/workflows/h131-subteam-four.yml).
+
+Instead of rejecting H128's entire team plan when H130 finds a dangerous hypothetical world, H131 searches **subsets of its private-hand-type changes**, accepting only those that cannot sacrifice any victory H110 would achieve on *any* physically compatible deal. Among safe subsets it maximizes the true original-deal weighted victory mass. This is a finite publicly verifiable **safety-controller synthesis** problem, not an oracle looking at real opponents' cards. It is mathematically pointwise nonregressive versus historical H110 and conditionally no worse in expected winning mass than H130's all-or-nothing veto, subject to stated complexity cap. The newly written source and two n400 development cohorts require independent verification before any empirical or promotion claim. Current champions FOUR H129, FIVE H127, SIX H126.
+
+---
+
 ## H130: Counterfactual whole-team public safety certificate (FOUR STANDARD)
 
 [New proof](H130_PUBLIC_TEAM_CERTIFICATE.md) · [playable public-only protocol](h130_public_safety_four.py) · [independent exhaustive source-engine checks](test_h130_public_safety_four.py) · [two disjoint n400 developmental cohorts](.github/workflows/h130-public-safety-four.yml).

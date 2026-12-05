@@ -1,0 +1,32 @@
+name: "H131 FOUR pointwise-safe subteam formal synthesis"
+on:
+  push:
+    paths:
+      - ".github/workflows/h131-subteam-four.yml"
+      - "h131_safe_subteam_four.py"
+      - "test_h131_safe_subteam_four.py"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h129_promotion test_h130_public_safety_four test_h131_safe_subteam_four
+  develop_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h131_safe_subteam_four.py 837400000 400 --audit 24
+  develop_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h131_safe_subteam_four.py 838400000 400 --audit 24
