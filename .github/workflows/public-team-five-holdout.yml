@@ -1,0 +1,39 @@
+name: Frozen FIVE public team independent holdout
+on:
+  push:
+    paths:
+      - '.github/workflows/public-team-five-holdout.yml'
+      - 'public_team_five_holdout.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_public_team_five test_policy_conditioned_posterior test_game
+      - name: Holdout runner smoke test on non-holdout physical deals
+        run: python -u public_team_five_holdout.py 511000000 16 --audit 16
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_five_holdout.py 511500000 4000 --audit 48
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_five_holdout.py 512500000 4000 --audit 48
