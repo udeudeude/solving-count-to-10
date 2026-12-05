@@ -1,0 +1,61 @@
+name: "H96 exact last-opening rescue atlas"
+on:
+  push:
+    paths:
+      - 'last_opening_rescue_standard.py'
+      - 'test_last_opening_rescue_standard.py'
+      - 'LAST_OPENING_RESCUE_STANDARD_THEOREM.md'
+      - '.github/workflows/last-opening-rescue-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_last_opening_rescue_standard
+  four_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u last_opening_rescue_standard.py 4 619400000 1000 --audit 24
+  four_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u last_opening_rescue_standard.py 4 620400000 1000 --audit 24
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u last_opening_rescue_standard.py 5 619500000 1000 --audit 24
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u last_opening_rescue_standard.py 5 620500000 1000 --audit 24
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u last_opening_rescue_standard.py 6 619600000 1000 --audit 24
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u last_opening_rescue_standard.py 6 620600000 1000 --audit 24
