@@ -4063,8 +4063,8 @@ optimization remains mathematically sound on the altered opening.
 
 **Research direction and scientific caution:** The 2000-world variant
 was the only arm with a positive pooled point estimate, but it won
-just ONE net additional game and lost nine relative to H116 in cohort
-B (8 rescues, 9 regressions). Do NOT select it as a new champion.
+just ONE net additional game and in cohort B it rescued eight H116 defeats but also forfeited
+nine H116 victories (net -1). Do NOT select it as a new champion.
 A next clean ablation is H116-initialized exact planning WITHOUT the
 third-round signal versus WITH signaling, on separate fresh DEVELOPMENT
 seeds. This isolates information transmission from merely replacing
