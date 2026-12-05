@@ -1,0 +1,63 @@
+name: "H95 terminal cut theorem and FOUR FIVE SIX failure atlas"
+on:
+  push:
+    paths:
+      - 'terminal_cut_balance_standard.py'
+      - 'terminal_cut_balance_census.cpp'
+      - 'test_terminal_cut_balance_standard.py'
+      - 'TERMINAL_CUT_BALANCE_STANDARD_THEOREM.md'
+      - '.github/workflows/terminal-cut-balance-standard.yml'
+  workflow_dispatch:
+jobs:
+  exhaustive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: g++ -O3 -std=c++17 -Wall -Wextra terminal_cut_balance_census.cpp -o /tmp/cut_census && /tmp/cut_census
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_terminal_cut_balance_standard
+  four_a:
+    needs: exhaustive
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u terminal_cut_balance_standard.py 4 553400000 3000 --audit 70
+  four_b:
+    needs: exhaustive
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u terminal_cut_balance_standard.py 4 554400000 3000 --audit 70
+  five_a:
+    needs: exhaustive
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u terminal_cut_balance_standard.py 5 553500000 1500 --audit 70
+  five_b:
+    needs: exhaustive
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u terminal_cut_balance_standard.py 5 554500000 1500 --audit 70
+  six_a:
+    needs: exhaustive
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u terminal_cut_balance_standard.py 6 553600000 1500 --audit 70
+  six_b:
+    needs: exhaustive
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u terminal_cut_balance_standard.py 6 554600000 1500 --audit 70
