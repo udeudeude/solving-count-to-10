@@ -276,17 +276,21 @@ def full_cohort(players, start, count, seat=0, round_index=1, audit=10):
     for k in range(count):
         seed = start + k
         physical = deal(players, Random(seed))
+        baseline_prefix = None
         for name, team in arms.items():
             won, trace = play(physical, team, Random(seed + 10_000_000), True, 1)
             wins[name][k] = won
             if k < audit:
                 assert (independent_replay(physical, trace) > 10) == won
             if name == "incumbent":
+                baseline_prefix = trace[:cutoff]
                 continue
+            changed_opening = trace[:cutoff] != baseline_prefix
+            counts[(name, "changed_opening")] += changed_opening
             signal = decode(trace, players, seat, round_index, name.split("_")[0])
             counts[(name, "signals")] += signal is not None
             counts[(name, "one")] += signal == 1
-            if k < audit and len(trace) > cutoff:
+            if (k < audit or changed_opening) and len(trace) > cutoff:
                 rem = [list(hand) for hand in physical]
                 for _, moves, _ in trace[:cutoff]:
                     for p, v in moves:
@@ -309,6 +313,7 @@ def full_cohort(players, start, count, seat=0, round_index=1, audit=10):
               "incumbent", sum(wins["incumbent"]),
               "wins", sum(out), "rescues", r, "regressions", l,
               "delta_pp", round(d, 5), "half95_pp", round(h, 5),
+              "changed_opening", counts[(name, "changed_opening")],
               "signals", counts[(name, "signals")],
               "one", counts[(name, "one")],
               "posterior_supported", counts[(name, "posterior_supported")],
