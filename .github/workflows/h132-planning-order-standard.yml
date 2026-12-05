@@ -1,0 +1,39 @@
+name: "H132 Bayesian imaginary seat-order and sweep experiment"
+on:
+  push:
+    paths:
+      - ".github/workflows/h132-planning-order-standard.yml"
+      - "h132_planning_order_standard.py"
+      - "test_h132_planning_order_standard.py"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_h129_promotion test_h126_h127_promotion test_h132_planning_order_standard
+  physical_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 845400000, count: 450 }
+          - { players: 4, start: 846400000, count: 450 }
+          - { players: 5, start: 845500000, count: 400 }
+          - { players: 5, start: 846500000, count: 400 }
+          - { players: 6, start: 845600000, count: 220 }
+          - { players: 6, start: 846600000, count: 220 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h132_planning_order_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 15
