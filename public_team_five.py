@@ -223,14 +223,14 @@ def cohort(start, count, audit=12):
                     rem[p].remove(v)
             assert all(prior_play_compatible(base, tuple(sorted(rem[p])),
                                               prefix, p) for p in range(5))
-        for name, direction, start in (
+        for name, direction, start_mode in (
                 ("public_forward","forward","shield"),
                 ("public_reverse","reverse","shield"),
                 ("best_shield","best","shield"),
                 ("best_conditioned","best","conditioned")):
             _,mass,(before,after),flips = public_team_plan_five(
-                prefix,direction,3 if direction=="best" else 2,start)
-            gains[(direction,start,"mass_total")] += mass
+                prefix,direction,3 if direction=="best" else 2,start_mode)
+            gains[(direction,start_mode,"mass_total")] += mass
             gains[(direction,start,"weighted_gain")] += after-before
             gains[(direction,start,"flips")] += flips
             for ref in ("conditioned","shield"):
