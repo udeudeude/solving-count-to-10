@@ -1,0 +1,59 @@
+name: FIVE SIX terminal rescue distance exact atlas
+on:
+  push:
+    paths:
+      - '.github/workflows/terminal-regret-geometry.yml'
+      - 'terminal_regret_geometry.py'
+      - 'test_terminal_regret_geometry.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently enumerate one-card game and oracle geometry
+        run: python -m unittest -v test_terminal_regret_geometry test_terminal_ceiling_standard test_game
+  five_atlas_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u terminal_regret_geometry.py 5 498500000 1500 --audit 20
+  five_atlas_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u terminal_regret_geometry.py 5 499500000 1500 --audit 20
+  six_atlas_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u terminal_regret_geometry.py 6 498600000 700 --audit 20
+  six_atlas_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u terminal_regret_geometry.py 6 499600000 700 --audit 20
