@@ -3361,3 +3361,30 @@ FIVE NINE triggered 50 genuine signals; the inference-safe relay had **8** actua
 As a cross-check rather than a FIFTH/SIX distraction, adapted the exact terminal rescue-distance theorem to **FOUR's unequal 8/8/7/7 physical deal**. After six rounds, long seats 0/1 each hold two cards and short seats 2/3 hold exactly one. There are only four long-seat choices, and the minimal number of changed long-seat *values* (zero, one or two) to reach any surviving winning oracle profile is exact. Existing [late_four_oracle_gap.py](late_four_oracle_gap.py) supplies the four-profile oracle; new [four_terminal_rescue_distance.py](four_terminal_rescue_distance.py) counts each current DualLateFour first-seat1 missed oracle victory by necessary seat changes. New [skeptical tests](test_four_terminal_rescue_distance.py) independently verify the original one-card source engine, physical hand geometry and duplicate-value distance, not just an alternate implementation of the same formula.
 
 The [prospective FOUR workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47493968753) freezes two NEW 3,000-deal diagnostic cohorts (500400000 and 501400000), distinct from earlier champion/holdout cohorts. Source-engine verification and both cohort runs had not finished at this handoff. No four-player champion change or numerical claims until results are verified. The FOUR exercise complements the FIVE/SIX 2^n atlas, while the largest discovery budget stays on FIVE/SIX group coordination.
+
+
+### Session 72 independent diagnostic outcomes, FOUR/FIVE completion (2026-12-05 UTC)
+
+**FIVE exact terminal atlas: both independent 1,500-deal jobs PASSED** in [workflow 47493794307](https://github.com/udeudeude/solving-count-to-10/actions/runs/47493794307); the two SIX jobs were still running when recorded. Source-game skeptic prerequisite PASS (20 tests). All counts are physical full-game diagnostics conditioned on the established ConditionedFifth opening, **not** a playable oracle strategy.
+
+| FIVE seed start | Deals | Current wins | Physically salvageable but missed | Minimum 1 changed seat | Minimum 2 | Minimum 3 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 498500000 | 1500 | 573 | 172 | 140 | 30 | 2 |
+| 499500000 | 1500 | 572 | 174 | 139 | 34 | 1 |
+| **Combined** | **3000** | **1145 (38.17%)** | **346 (11.53 points)** | **279 (80.6% of misses)** | **64 (18.5%)** | **3 (0.9%)** |
+
+This is an unexpectedly strong empirical *contradiction* of the motivating H84 speculation that most winnable FIVE misses require multiple simultaneously altered seats. Most are physically solvable by **exactly ONE changed seat**, but current team information may not reliably identify the right seat. Across the 279 one-seat-rescuable failures, the existing fifth specialist was **one** eligible single-seat rescuer in just **71** cases, versus **251** cases admitting some other seat. These categories overlap because more than one seat can sometimes independently rescue a deal. This does NOT imply that an omniscient nominee can be implemented legally or that changing any arbitrarily chosen seat will save it. First diagnostic witness for 1/2/3 necessary flips in cohort A: 498500038/498500009/498500829; cohort B: 499500006/499500003/499500662. Follow-up [public FIVE seat nomination](dynamic_fifth.py) and [prospective development workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47494071107) were created to test a **legal prearranged** way to select the single extra Bayesian responder using attributed opening plays, with explicit fixed-fifth exact-identity checks. Preregistered DEVELOPMENT seeds 502500000 and 503500000, 600 each. Skeptical prerequisite PASSED; no cohort outcome yet.
+
+**FOUR unequal-hand diagnostic completed independently** with [three-job workflow all PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47493968753); 18 skeptical tests PASS. Two disjoint 3,000-deal cohorts with current DualLateFour first1:
+
+| FOUR seed start | Deals | Current wins | Missed physically salvageable | 1 long seat must change | BOTH long seats must change |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 500400000 | 3000 | 2151 | 19 | 14 | 5 |
+| 501400000 | 3000 | 2161 | 10 | 3 | 7 |
+| **Combined** | **6000** | **4312 (71.87%)** | **29 (0.483 points)** | **17** | **12** |
+
+The existing four-player endgame remains near its fixed-opening exact ceiling (4341/6000 = 72.35%). Only 29 of 6000 deals remain terminally salvageable and missed; incremental computation should concentrate on early rounds unless an unusually effective endgame innovation exists. Original four-seat seventh round, short-hand forced cards, and subsequent two-seat final round were independently verified. First one/two-seat rescue-distance seeds A: 500400702/500400106, B: 501400736/501400675.
+
+**SIX adaptive seat cohort A finished, exploratory NOT confirmation:** [development job](https://github.com/udeudeude/solving-count-to-10/actions/runs/47493727673) seed 496600000, n450: shield 108 wins, high spare 104, low spare 109, parity104, target>=5 gate107, target>=7 gate109, collision-max107, collision-min106, singleton-max106. Low vs high 7 rescues/2 regressions, +1.111 +/-1.304 points; severe uncertainty, and the second independent DEVELOPMENT cohort was still running. As predicted algebraically, collision-min and singleton-max results and nomination frequencies are exactly equal. The first high policy appeared four wins below shield in this tiny cohort; this is not a contradiction of the correct conditional *expected* no-regret theorem. Continue measuring outcomes rather than cherry-picking the apparent best branch.
+
+**Pilot judgment:** FOUR champion retained. FIVE champion retained. SIX champion retained. New substantive result is a strongly replicated *structural* refutation of the idea that multi-seat changes are normally needed to exploit FIVE's 11+ point oracle gap. The bottleneck is more plausibly identification of which seat to change under information restrictions. This insight justifies testing public delegation but NOT claiming any playable improvement yet.
