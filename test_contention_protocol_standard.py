@@ -39,10 +39,15 @@ class PublicContentionTests(unittest.TestCase):
         amended=((1,((0,4),(1,4),(2,2),(3,2),(4,3),(5,3)),1),)+hist[1:]
         self.assertEqual(arm((2,4),4,amended,0,Random(0)),4)
     def test_no_intervention_after_public_future_exhaustion(self):
-        hist=list(history(4,5,7))
-        hist[0]=(1,((0,7),(1,7),(2,7),(3,1)),1)
+        # Actual 20-card prefix drawn without replacement (all values <=3
+        # copies): target really reaches 5 and 7 is publicly exhausted.
+        hist=((1,((0,1),(1,9),(2,9),(3,2)),3),
+              (3,((0,5),(1,2),(2,6),(3,4)),3),
+              (3,((0,6),(1,6),(2,7),(3,7)),3),
+              (3,((0,7),(1,8),(2,1),(3,10)),3),
+              (3,((0,4),(1,3),(2,8),(3,2)),5))
         arm=PublicContention(4,Fixed(9),1,1,"assist")
-        self.assertEqual(arm((5,9),5,tuple(hist),0,Random(0)),9)
+        self.assertEqual(arm((5,9),5,hist,0,Random(0)),9)
     def test_incompatible_posterior_fallback_is_counted_not_hidden(self):
         class Reject:
             def __call__(self,hand,target,history,player,rng):
