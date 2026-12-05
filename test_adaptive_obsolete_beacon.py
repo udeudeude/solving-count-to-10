@@ -7,7 +7,8 @@ from game import deal, play, lowest
 from final_round_reservation import independent_replay
 from adaptive_obsolete_beacon import (
     AdaptiveObsoleteBeacon, capacity_cohort, codewords, decode,
-    full_cohort, occupancy_numerator, public_remaining)
+    full_cohort, occupancy_numerator, public_remaining,
+    relay_slot_safe)
 
 
 class AdaptiveObsoleteBeaconTests(unittest.TestCase):
@@ -52,6 +53,26 @@ class AdaptiveObsoleteBeaconTests(unittest.TestCase):
                                  eligible, (mode, hand, chosen, words))
                 if eligible:
                     self.assertEqual(chosen, words[0] if 5 in hand else words[1])
+
+    def test_unequal_four_late_slot_is_suppressed(self):
+        # At r=4 the 8-card sender still has four cards, but a 7-card
+        # opponent would have only two on r=5, possibly both target.
+        # Without this public gate, the supposed collision-free relay
+        # theorem would be false for FOUR STANDARD.
+        self.assertFalse(relay_slot_safe(4, 0, 4))
+        self.assertFalse(relay_slot_safe(4, 1, 4))
+        self.assertTrue(relay_slot_safe(4, 0, 3))
+        self.assertTrue(relay_slot_safe(4, 2, 3))
+        self.assertTrue(relay_slot_safe(5, 0, 2))
+        self.assertFalse(relay_slot_safe(5, 0, 3))
+        self.assertTrue(relay_slot_safe(6, 0, 1))
+        self.assertFalse(relay_slot_safe(6, 0, 2))
+        prior = tuple((1, tuple((p, p+1) for p in range(4)), 1)
+                      for _ in range(4))
+        policy = AdaptiveObsoleteBeacon(lowest, 4, 0, 4, "fixed", True)
+        self.assertEqual(policy((1, 2, 5, 6), 5, prior, 0, Random(0)), 1)
+        fake = prior + ((5, tuple((p, p+1) for p in range(4)), 5),)
+        self.assertIsNone(decode(fake, 4, 0, 4, "fixed"))
 
     def test_public_one_relays_without_opponents_private_hands(self):
         first = (1, ((0, 7), (1, 1), (2, 2), (3, 3), (4, 4)), 5)
