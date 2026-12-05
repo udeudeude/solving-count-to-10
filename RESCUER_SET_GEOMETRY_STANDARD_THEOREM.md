@@ -72,3 +72,19 @@ are a **hypothesis to test next**, not a result.
   rescue opportunities, prioritizing rare *exclusive* rescuers.
   Test against public-history-only incumbents; prohibit access to
   physical oracle labels at decision time.
+
+## Audit interpretation guardrails
+
+An unbiased membership count is still not a *causal* ranking of which
+player should intervene in live play: the full-information oracle assumes
+perfectly coordinated subsequent actions, and there can be several
+independently winning alternatives for the same player. A public strategy
+must infer both whether a local change is beneficial and whether other
+players will follow an opening-conditioned convention. Use these labels
+for exploratory training or upper bounds only; all actual decisions must
+be reproducible from the actor's hand and public, attributable history.
+
+To avoid postselection contamination, the six new H98 cohorts use distinct
+physical seeds from H96 and from each champion's previous confirmation.
+They are DEVELOPMENT diagnostics, **not** new independent victory-rate
+holdouts. Later playable strategies require separate frozen experiments.
