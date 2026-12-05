@@ -1,0 +1,71 @@
+name: "H100/H101 public contention and rescue geometry 4/5/6 STANDARD"
+on:
+  push:
+    paths:
+      - 'contention_opportunity_standard.py'
+      - 'test_contention_opportunity_standard.py'
+      - 'contention_protocol_standard.py'
+      - 'test_contention_protocol_standard.py'
+      - 'immediate_rescue_standard.py'
+      - 'test_immediate_rescue_standard.py'
+      - '.github/workflows/h100-h101-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_contention_opportunity_standard test_contention_protocol_standard test_immediate_rescue_standard
+      - run: python -u contention_opportunity_standard.py
+  four_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u contention_protocol_standard.py 4 801400000 280 --audit 12
+      - run: python -u immediate_rescue_standard.py 4 803400000 220 --audit 12
+  four_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u contention_protocol_standard.py 4 802400000 280 --audit 12
+      - run: python -u immediate_rescue_standard.py 4 804400000 220 --audit 12
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u contention_protocol_standard.py 5 801500000 180 --audit 12
+      - run: python -u immediate_rescue_standard.py 5 803500000 180 --audit 12
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u contention_protocol_standard.py 5 802500000 180 --audit 12
+      - run: python -u immediate_rescue_standard.py 5 804500000 180 --audit 12
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u contention_protocol_standard.py 6 801600000 280 --audit 12
+      - run: python -u immediate_rescue_standard.py 6 803600000 180 --audit 12
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u contention_protocol_standard.py 6 802600000 280 --audit 12
+      - run: python -u immediate_rescue_standard.py 6 804600000 180 --audit 12
