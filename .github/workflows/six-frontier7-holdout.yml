@@ -1,0 +1,39 @@
+name: SIX precommitted frontier-seven independent confirmation
+on:
+  push:
+    paths:
+      - '.github/workflows/six-frontier7-holdout.yml'
+      - 'six_frontier7_holdout.py'
+  workflow_dispatch:
+# Seeds are untouched by all prior training/development/holdout sessions.
+# The challenger was preselected using only 900 separate development deals.
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_dynamic_spare_six test_policy_conditioned_posterior test_game
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u six_frontier7_holdout.py 504600000 4000 --audit 35
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u six_frontier7_holdout.py 505600000 4000 --audit 35
