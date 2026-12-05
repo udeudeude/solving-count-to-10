@@ -1,0 +1,57 @@
+name: "H103 false-positive contention proxy 4/5/6 STANDARD"
+on:
+  push:
+    paths:
+      - 'proxy_contention_standard.py'
+      - 'test_proxy_contention_standard.py'
+      - '.github/workflows/h103-proxy-contention-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest -v test_standard_four_five_six test_rescuer_set_geometry_standard test_proxy_contention_standard
+  four_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u proxy_contention_standard.py 4 823400000 240 --audit 12
+  four_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u proxy_contention_standard.py 4 824400000 240 --audit 12
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u proxy_contention_standard.py 5 823500000 200 --audit 12
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u proxy_contention_standard.py 5 824500000 200 --audit 12
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u proxy_contention_standard.py 6 823600000 200 --audit 12
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u proxy_contention_standard.py 6 824600000 200 --audit 12

@@ -1,0 +1,54 @@
+# H103: Why a seemingly optimal contention rate can be disastrously wrong
+
+2026-12-05. Exact model theorem plus new 4/5/6 STANDARD physical-deal
+research design. H100 was deliberately conditioned on **oracle knowledge
+of who can rescue a physical ending**. Players do not have that knowledge.
+
+Suppose that exactly k contenders are genuinely capable of rescuing the
+opening by taking their one-seat alternate action, but a simple local cue
+(such as "I privately hold the current target") also attracts f additional
+**false-positive** contenders. All k+f independently transmit with
+probability q, and a successful intervention requires exactly ONE true
+contender and ZERO false contenders to transmit. Then:
+
+    P(correct singleton | k,f,q) = k q (1-q)^(k+f-1).
+
+For k>=1, k+f>=1, differentiate:
+    dP/dq = k (1-q)^(k+f-2) [1-(k+f)q].
+
+The unique interior optimum (or endpoint when k+f=1) is
+**q*=1/(k+f)**, *not* 1/k. Thus an oracle-optimal q about 0.55
+from H100 can be entirely wrong when non-rescuing target holders
+are mistakenly admitted to the contention set. For example, with two
+actual rescuers and four false positives, q*=1/6 and
+P(correct singleton)=2*(1/6)*(5/6)^5, approximately 0.134.
+With no false positives, k=2 instead gives q*=1/2 and success 0.5.
+These are exact **model** results, not playable win frequencies.
+
+Important limitations: The *necessary* actual situation also includes
+simultaneous compulsory fallback cards, and multiple attempts might still
+succeed if different needed ranks are presented. Moreover, the H100 policy
+uses a public deterministic SHA-256 hash of public history, not genuinely
+independent private coins conditional on that history. Therefore no exact
+Bernoulli probability is claimed for the real H100 game policy.
+
+[proxy_contention_standard.py](proxy_contention_standard.py) independently
+audits legal actual source-engine champion deals and at the last opening
+constructs the H100-assist local candidate set using ONLY each seat's own
+target card, publicly seen card multiplicity and its incumbent action
+(computed legally). The *outside oracle* alone compares those candidates
+with all full-information H98 single-seat rescue alternatives. Reports true
+and false candidates, completely missed target-proxy rescue opportunities,
+pairwise frequencies of k/f, and idealized Bernoulli expectations.
+
+The only robust way to convert this diagnostic into an improved strategy
+is to identify a better *locally observable* proxy for positive marginal
+winning value; simply reading actual oracle membership would be a hidden
+hand leak. Test on NEW paired physical DEVELOPMENT seeds, freeze independent
+holdouts only after a meaningful win-rate benefit.
+
+Falsifiable hypothesis **H103:** A large fraction of H98 single-seat
+rescue opportunities are either unreachable by the naive target-holding
+proxy or flooded by false-positive candidate seats, explaining why H100's
+full-game win rates may diverge from its seemingly attractive oracle
+contention model. No champion change follows from this theorem.
