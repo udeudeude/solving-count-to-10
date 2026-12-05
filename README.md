@@ -1,3 +1,13 @@
+## H128 FOUR: exact original-deal posterior after six public rounds (2026-12-05)
+
+[H128 theorem and experiment design](H128_FOUR_INITIAL_PRIOR_THEOREM.md) · [public-team strategy source](h128_four_true_prior.py) · [skeptical tests](test_h128_four_true_prior.py) · [two independent DEVELOPMENT cohorts](.github/workflows/h128-four-original.yml).
+
+H126/H127 corrected FIFE/SIX hidden-hand likelihood. H128 now implements the corresponding **8/8/7/7 initial-deal likelihood for FOUR** at its (2,2,1,1) late cutoff and a fully decentralized two-seat contingent team plan. A deliberately misspecified remaining-six-card model serves as a matched ablation. The original-hand exact posterior proves conditional expected-value noninferiority to frozen H110 on eligible six-round public prefixes, **not** pointwise nonregression. Development and independent source validation remain pending; no new champion promotion. Also repaired an H112 historical witness test that had accidentally depended on the mutable current FIVE/SIX champion registry after H126/H127 promotion. Full-suite regression run 47571158449 exposed this test defect (600 passed, one failed). The repair awaits verification.
+
+Current confirmed champions FOUR H110, FIVE H127, SIX H126. Seven independent pilot improvements remain confirmed.
+
+---
+
 ## H126/H127: TWO independent corrected-posterior STANDARD champions confirmed (2026-12-05)
 
 [H123 SIX original-engine verification and two untouched 2,000-deal cohorts PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098): H116 **803/4,000**, original-prior corrected unsignaled planner **865/4,000** (**147 rescues, 85 regressions**); **+1.550 ±0.745 percentage points** (approximate paired 95% halfwidth), exact two-sided paired **p=0.00005648**. Cohorts separately 404→436 and 399→429. The historical misweighted planner achieved 835/4,000.

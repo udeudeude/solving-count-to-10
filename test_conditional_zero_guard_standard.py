@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from policy_conditioned_posterior import PolicyConditionedPosterior
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h116_six, pre_h127_five
 from conditional_zero_guard_standard import ConditionalZeroGuard
 from anonymous_terminal_standard import CUT
 
@@ -74,7 +74,9 @@ class CounterexampleWitnessTests(unittest.TestCase):
         from anonymous_terminal_standard import AnonymousTerminal, anonymous_scores
         for players, seed in ((5, 933500050), (6, 934600050)):
             physical = deal(players, Random(seed))
-            reference = champion_standard(players)
+            # Frozen H112 comparison policies. Updating champion_standard must not
+            # retroactively rewrite historical physical counterexamples.
+            reference = pre_h127_five() if players == 5 else pre_h116_six()
             arms = {
                 "old": reference,
                 "anonymous": AnonymousTerminal(players, reference, "all", 0, True),

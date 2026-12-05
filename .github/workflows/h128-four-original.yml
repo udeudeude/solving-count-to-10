@@ -1,0 +1,31 @@
+name: "H128 FOUR original-deal late posterior audit"
+on:
+  push:
+    paths:
+      - ".github/workflows/h128-four-original.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate core engine, H128 and historical H112 witnesses
+        run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_conditional_zero_guard_standard test_h126_h127_promotion test_h128_four_true_prior
+  develop_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h128_four_true_prior.py 829500000 500 --audit 25
+  develop_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h128_four_true_prior.py 829600000 500 --audit 25
