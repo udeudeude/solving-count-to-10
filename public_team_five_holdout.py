@@ -61,11 +61,17 @@ def cohort(start, count, audit=32):
                         remaining[seat].remove(value)
                 tables,mass,(before,after),flips=public_team_plan_five(
                     tuple(prefix),"best",3,"shield")
-                assert 0<mass<=113400 and after>=before, ("posterior mass",seed)
-                for seat,pair in enumerate(remaining):
-                    private=tuple(sorted(pair))
-                    assert len(pair)==2 and private in tables[seat], ("support",seed,seat)
-                    assert tables[seat][private] in pair, ("private legality",seed,seat)
+                assert after>=before, ("nonmonotone objective",seed)
+                if not tables:
+                    # An already-exhausted target makes victory impossible
+                    # after the fixed prefix; the planner deliberately abstains.
+                    assert mass==0 and before==after==0, ("abstention",seed)
+                else:
+                    assert 0<mass<=113400, ("posterior mass",seed)
+                    for seat,pair in enumerate(remaining):
+                        private=tuple(sorted(pair))
+                        assert len(pair)==2 and private in tables[seat], ("support",seed,seat)
+                        assert tables[seat][private] in pair, ("private legality",seed,seat)
         if alternative and not original:
             witnesses.setdefault("rescue", seed)
         if original and not alternative:
