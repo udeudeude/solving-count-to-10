@@ -1,0 +1,39 @@
+name: Alternative forbidden-nine signal research FIVE SIX
+on:
+  push:
+    paths:
+      - '.github/workflows/nine-forbidden-beacon.yml'
+      - 'nine_forbidden_beacon.py'
+      - 'test_nine_forbidden_beacon.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exhaustive signal certificate and physical inference tests
+        run: python -m unittest -v test_nine_forbidden_beacon test_forbidden_opening_beacon test_game
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u nine_forbidden_beacon.py 5 494500000 750 --audit 35
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u nine_forbidden_beacon.py 6 494600000 500 --audit 35
