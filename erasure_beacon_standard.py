@@ -124,6 +124,11 @@ def cohort(players,start,count,seat=0,round_index=1,marker=6,audit=20):
             stats["both_codewords_in_inventory"]+=1
         if can_signal:
             stats["sent_bits"]+=1
+            # Outside diagnostic only: study whether a proposed private
+            # marker carries actual conditional entropy in signal-capable
+            # hands. None of these other private values reaches a player.
+            for value in range(3,11):
+                stats[f"potential_marker_{value}"]+=int(value in initial)
             expected=int(marker in initial)
             assert message==expected, ("false public signal",players,seed)
             assert published==(1 if expected else 2)
@@ -146,6 +151,11 @@ def cohort(players,start,count,seat=0,round_index=1,marker=6,audit=20):
     print("ERASURE_BEACON",players,start,count,
           "seat",seat,"round",round_index,"marker",marker,
           "metrics",dict(stats),"first",first,flush=True)
+    if stats["sent_bits"]:
+        print("ERASURE_MARKER_SCREEN",players,start,count,
+              "signals",stats["sent_bits"],"marker_presence",
+              {v:stats[f"potential_marker_{v}"] for v in range(3,11)},
+              flush=True)
     return stats
 
 
