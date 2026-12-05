@@ -1,0 +1,49 @@
+name: Sequential two-spare SIX pilot
+on:
+  push:
+    paths:
+      - '.github/workflows/sequential-spare-six.yml'
+  workflow_dispatch:
+
+# Frozen before viewing ANY of these new deal outcomes.
+# Prior high-only discovery and confirmation used disjoint seeds.
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_sequential_spare_six test_conditioned_spare_six test_six_labeled_policy_audit test_game
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u sequential_spare_six.py 444600000 30 --audit 10
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u sequential_spare_six.py 442600000 100 --audit 15
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u sequential_spare_six.py 443600000 100 --audit 15
