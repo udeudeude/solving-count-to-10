@@ -1,0 +1,246 @@
+"""H117: EXACT joint contingent team plan for information-rich SIX histories.
+
+On the fourth round, all six seats reconstruct the same publicly conditioned
+physical-card world list, choose common private-pair -> card tables, and
+coordinate-ascent their EXACT conditional team objective. Unlike the sampled
+H74 planner, no Monte Carlo training or validation is needed when the world
+list fits a PREAGREED computational cap. For larger public belief sets the
+existing SIX protected shield is left entirely unchanged.
+
+All hypothetical assignments are derived ONLY from public attributable
+choices, known deterministic reference policy and physical deck. The actual
+hidden opposing cards never enter a live decision.
+"""
+from collections import Counter
+from dataclasses import dataclass
+from functools import lru_cache
+from math import comb
+from random import Random
+
+from exact_belief import candidate_pairs, prior_play_compatible
+from exact_expectation import win_from_fourth
+from policy_conditioned_posterior import actual_shield
+
+
+@lru_cache(maxsize=64)
+def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward"):
+    """Return (seat-specific public hypothetical-pair tables, mass, statistics).
+
+    statistics=(number of rank worlds, reference winning weighted mass,
+                optimized winning weighted mass, number of table flips).
+    A zero mass means no plan was created (irreversible or over complexity cap).
+    """
+    history=tuple(history)
+    if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
+        raise ValueError("six-player public third-round cut and fixed complexity")
+    if order not in ("forward","reverse","best"):
+        raise ValueError("preagreed ordering only")
+    if order=="best":
+        f=exact_public_team_plan_six(history,cap,passes,"forward")
+        r=exact_public_team_plan_six(history,cap,passes,"reverse")
+        return r if r[2][2]>f[2][2] else f
+    for _before,moves,_after in history:
+        if len(moves)!=6 or tuple(p for p,_v in moves)!=tuple(range(6)):
+            raise ValueError("requires simultaneous attributable one-card plays")
+    target=history[-1][2]
+    used=Counter(v for _before,moves,_after in history for _p,v in moves)
+    remaining=tuple(3-used[v] for v in range(1,11))
+    if min(remaining)<0 or sum(remaining)!=12:
+        raise ValueError("invalid public deck conservation")
+    if target>10 or any(remaining[v-1]==0 for v in range(target,11)):
+        return ((),0,(0,0,0,0))
+    pool=[v for v in range(1,11) for _ in range(remaining[v-1])]
+    pairs=candidate_pairs(pool)
+    reference=actual_shield(6)
+    options=[]
+    for seat in range(6):
+        available=[]
+        for pair in pairs:
+            if not prior_play_compatible(reference,pair,history,seat):
+                continue
+            try:
+                old=reference(pair,target,history,seat,Random(0))
+            except AssertionError as exc:
+                if "actual policy makes observed transcript impossible" in str(exc):
+                    continue
+                raise
+            if old not in pair:
+                raise AssertionError(("not a legal hypothetical action",seat,pair,old))
+            available.append((pair,pair.index(old)))
+        if not available:
+            raise AssertionError(("no locally compatible six-seat pairs",seat))
+        options.append(tuple(available))
+
+    @lru_cache(maxsize=None)
+    def count_worlds(seat,left):
+        if seat==6:return int(not any(left))
+        total=0
+        for pair,_ in options[seat]:
+            x,y=pair[0]-1,pair[1]-1
+            if left[x]<(2 if x==y else 1) or left[y]<1:
+                continue
+            nxt=list(left);nxt[x]-=1;nxt[y]-=1
+            total+=count_worlds(seat+1,tuple(nxt))
+        return total
+    nworld=count_worlds(0,remaining)
+    if nworld==0:
+        raise AssertionError("no globally consistent physical opening")
+    if nworld>cap:
+        return ((),0,(nworld,0,0,0))
+
+    world_indices=[]
+    chosen=[0]*6
+    def visit(seat,left,weight):
+        if seat==6:
+            if any(left):raise AssertionError("world left physical cards unused")
+            world_indices.append((tuple(chosen),weight))
+            return
+        for idx,(pair,_baseline) in enumerate(options[seat]):
+            x,y=pair[0]-1,pair[1]-1
+            if left[x]<(2 if x==y else 1) or left[y]<1:continue
+            ways=comb(left[x],2) if x==y else left[x]*left[y]
+            nxt=list(left);nxt[x]-=1;nxt[y]-=1
+            chosen[seat]=idx
+            visit(seat+1,tuple(nxt),weight*ways)
+    visit(0,remaining,1)
+    if len(world_indices)!=nworld:
+        raise AssertionError(("inconsistent rank-world counts",len(world_indices),nworld))
+    mass=sum(weight for _indices,weight in world_indices)
+    if not 0<mass<=7484400:
+        raise AssertionError(("bad labeled physical world mass",mass))
+
+    tables=[[baseline for _pair,baseline in seat_options]
+            for seat_options in options]
+    @lru_cache(maxsize=100000)
+    def win(actions):
+        counts=[0]*10
+        for value in actions:counts[value-1]+=1
+        return int(win_from_fourth(target,tuple(counts),remaining))
+    def action_tuple(indices):
+        return tuple(options[seat][indices[seat]][0][tables[seat][indices[seat]]]
+                     for seat in range(6))
+    def expected():
+        return sum(weight*win(action_tuple(indices))
+                   for indices,weight in world_indices)
+    original=expected()
+    flips=0
+    seats=tuple(range(6)) if order=="forward" else tuple(range(5,-1,-1))
+    for _pass in range(passes):
+        changed=0
+        for seat in seats:
+            gains=[0]*len(options[seat])
+            for indices,weight in world_indices:
+                idx=indices[seat]
+                pair,_old=options[seat][idx]
+                if pair[0]==pair[1]:
+                    continue
+                actions=list(action_tuple(indices))
+                baseline_score=win(tuple(actions))
+                actions[seat]=pair[1-tables[seat][idx]]
+                gains[idx]+=weight*(win(tuple(actions))-baseline_score)
+            for idx,gain in enumerate(gains):
+                if gain>0:
+                    tables[seat][idx]=1-tables[seat][idx]
+                    changed+=1
+        flips+=changed
+        if not changed:break
+    improved=expected()
+    if improved<original:
+        raise AssertionError(("coordinate ascent score decreased",original,improved))
+    result=tuple({pair:pair[table[idx]]
+                  for idx,(pair,_default) in enumerate(opts)}
+                 for opts,table in zip(options,tables))
+    return result,mass,(nworld,original,improved,flips)
+
+
+@dataclass(frozen=True)
+class ExactPublicTeamSix:
+    cap:int=2000
+    passes:int=2
+    order:str="forward"
+
+    def __post_init__(self):
+        if self.cap not in (100,2000,10000) or self.passes not in (1,2,3) or self.order not in ("forward","reverse","best"):
+            raise ValueError("invalid public SIX planning convention")
+
+    def __call__(self,hand,target,history,player,rng):
+        base=actual_shield(6)(hand,target,history,player,rng)
+        if len(history)!=3 or len(hand)!=2:
+            return base
+        tables,_mass,_stats=exact_public_team_plan_six(
+            tuple(history),self.cap,self.passes,self.order)
+        if not tables:return base
+        pair=tuple(sorted(hand))
+        if pair not in tables[player]:
+            raise AssertionError(("true SIX pair missing from exact public support",
+                                  player,pair))
+        move=tables[player][pair]
+        if move not in hand:raise AssertionError("exact public plan chose absent card")
+        return move
+
+
+def cohort(start,count,audit=8):
+    from game import deal,play
+    from final_round_reservation import independent_replay
+    from last_copy_shield_standard import paired
+    base=actual_shield(6)
+    arms={"champion":base,"exact_2000":ExactPublicTeamSix(2000,2),
+          "exact_10000":ExactPublicTeamSix(10000,2)}
+    out={name:bytearray(count) for name in arms}
+    witnesses={}
+    coverage=Counter()
+    for i in range(count):
+        seed=start+i
+        physical=deal(6,Random(seed))
+        histories={}
+        for name,policy in arms.items():
+            won,history=play(physical,policy,Random(seed+10_000_000),
+                             cards_per_turn=1,trace=True)
+            out[name][i]=won;histories[name]=history
+            if i<audit:
+                assert (independent_replay(physical,history)>10)==won
+                assert all(tuple(p for p,_v in moves)==tuple(range(6))
+                           for _before,moves,_after in history)
+        for name in ("exact_2000","exact_10000"):
+            assert histories[name][:3]==histories["champion"][:3],seed
+            if out[name][i] and not out["champion"][i]:
+                witnesses.setdefault((name,"rescue"),seed)
+            if out["champion"][i] and not out[name][i]:
+                witnesses.setdefault((name,"regression"),seed)
+        if len(histories["champion"])<=3:continue
+        prefix=tuple(histories["champion"][:3])
+        for cap in (2000,10000):
+            tables,mass,stats=exact_public_team_plan_six(prefix,cap,2)
+            if not tables:
+                coverage[(cap,"skipped")]+=1
+                continue
+            coverage[(cap,"planned")]+=1
+            coverage[(cap,"rank_worlds")]+=stats[0]
+            coverage[(cap,"flips")]+=stats[3]
+            assert stats[2]>=stats[1]
+            if i<audit:
+                remaining=[list(h) for h in physical]
+                for _before,moves,_after in prefix:
+                    for p,v in moves:remaining[p].remove(v)
+                for p,hand in enumerate(remaining):
+                    pair=tuple(sorted(hand))
+                    assert pair in tables[p] and tables[p][pair] in pair
+    print("H117_EXACT_SIX",start,count,"wins",
+          {name:sum(results) for name,results in out.items()},
+          "coverage",dict(coverage),
+          "witnesses",{str(k):v for k,v in witnesses.items()},flush=True)
+    for name in ("exact_2000","exact_10000"):
+        r,l,d,h=paired(out[name],out["champion"])
+        print("H117_PAIRED",start,count,name,"rescues",r,
+              "regressions",l,"delta_pp",round(d,6),
+              "half95_pp",round(h,6),flush=True)
+    return out
+
+if __name__=="__main__":
+    import argparse
+    p=argparse.ArgumentParser()
+    p.add_argument("start",type=int)
+    p.add_argument("count",type=int)
+    p.add_argument("--audit",type=int,default=8)
+    a=p.parse_args()
+    cohort(a.start,a.count,a.audit)

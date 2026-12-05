@@ -1,0 +1,30 @@
+name: "H117 exact bounded public SIX contingent plan"
+on:
+  push:
+    paths:
+      - ".github/workflows/h117-exact-public-team-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_exact_public_team_six
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u exact_public_team_six.py 945600000 90 --audit 10
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u exact_public_team_six.py 946600000 90 --audit 10
