@@ -22,20 +22,24 @@ def baseline_standard(players):
     raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
 
 
+def pre_h97_four():
+    """Frozen H92 guarded FOUR control for H95/H96/H97 reproducibility."""
+    from private_monopoly_certificate_standard import PrivateMonopolyShield
+    return PrivateMonopolyShield(4, baseline_standard(4))
+
+
 def champion_standard(players):
-    """Latest independently confirmed STANDARD champion."""
-    base = baseline_standard(players)
+    """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
-        # Local import avoids a cycle: the certificate module uses the
-        # historical baseline_standard for its frozen original experiment.
-        from private_monopoly_certificate_standard import PrivateMonopolyShield
-        return PrivateMonopolyShield(4, base)
-    return base
+        # Local import avoids a cycle: the tax module imports this registry.
+        from frontier_risk_tax_standard import FrontierRiskTax
+        return FrontierRiskTax(4, pre_h97_four(), 1, "obsolete")
+    return baseline_standard(players)
 
 
 CHAMPION_EVIDENCE = {
-    4: ("PrivateMonopolyShield(4, DualLateFour first1)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47509417223"),
+    4: ("FrontierRiskTax gap1 obsolete on guarded DualLateFour",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47525569931"),
     5: ("PublicTeamFive best3/shield",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47504007072"),
     6: ("protected shield",
