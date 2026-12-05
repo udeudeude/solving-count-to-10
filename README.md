@@ -8,6 +8,13 @@ A new *postconfirmation* explanatory experiment, [gain anatomy](five_team_gain_a
 
 **Champion judgment now:** FOUR `DualLateFour` first1; **FIVE `PublicTeamFive("best",3,"shield")`**; SIX protected shield. Allocate future research to FIVE human compression, SIX early preservation and informed endgame delegation, FOUR earlier-round openings. The seven-day pilot has produced a genuine independently replicated FIVE improvement, and remains underway. [Evidence and failure examples](RESEARCH_LOG.md) · [hourly handoff](RECURRING_RESEARCH.md).
 
+### Session 75 follow-through: sparse successful interventions and an exact cross-basin guarantee
+
+[Two independent postconfirmation mechanism-development cohorts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47508648785) completed with **all three jobs passing**. Over 1,200 FIVE STANDARD physical deals, new public-team champion won 466 versus older ConditionedFifth's 462; 21 rescues and 17 regressions (net +0.333 +/-1.007 percentage points, exact paired p=0.627; **NOT** another confirmation). **20/21 rescued games required changing only one actual player's penultimate choice**. Across 1,069 fifth-round opportunities, only 59 had even one actual altered choice, despite the algorithm computing full possible-private-hand tables for all five seats. This is direct evidence for unorthodox H90, sparse actual action correction through comprehensive hypothetical team planning.
+
+New [H91 public seed ensemble](public_seed_ensemble_five.py) and [mathematical proof](PUBLIC_SEED_ENSEMBLE_FIVE_THEOREM.md) select the better of shield- and conditioned-initialized exact public team contingency maps using **only the common four-round history and one identical physical posterior**. This guarantees conditional expected-win noninferiority to **both** the confirmed FIVE public-team champion and older conditioned incumbent, not dealwise or empirically verified superiority. [Skeptical workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47509020063) and two fresh 350-deal developmental cohorts were submitted; no performance claim before completed jobs. Initial skeptic attempts revealed a wrongly escaped test newline and a mistaken expectation that short-handed FOUR seats withdraw a round too early; corrected test-only defects without changing the original game. [Current engine skeptic](test_standard_four_five_six.py). FIVE public-team remains established champion.
+
+
 ---
 
 ## Session 74: Joint public FIVE planner shows exploratory gain; independent test underway (2026-12-05 UTC)
