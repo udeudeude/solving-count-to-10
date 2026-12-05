@@ -1,0 +1,69 @@
+name: Adaptive obsolete alphabet and certified target relay
+on:
+  push:
+    paths:
+      - '.github/workflows/adaptive-obsolete-beacon.yml'
+      - 'adaptive_obsolete_beacon.py'
+      - 'test_adaptive_obsolete_beacon.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent combinatorial counts and source-engine skepticism
+        run: python -m unittest -v test_adaptive_obsolete_beacon test_game
+  four_capacity:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u adaptive_obsolete_beacon.py 4 488400000 2500 --audit 20
+  five_capacity:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u adaptive_obsolete_beacon.py 5 488500000 2000 --audit 20
+  six_capacity:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u adaptive_obsolete_beacon.py 6 488600000 1200 --audit 20
+  five_relay_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u adaptive_obsolete_beacon.py 5 489500000 150 --seat 0 --full --audit 10
+  six_relay_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u adaptive_obsolete_beacon.py 6 489600000 75 --seat 0 --full --audit 10
