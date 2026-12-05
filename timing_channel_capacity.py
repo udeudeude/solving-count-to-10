@@ -13,7 +13,7 @@ from random import Random
 import argparse
 
 from game import deal, play
-from final_round_reservation import independent_replay
+from final_round_reservation import independent_replay, advance
 from last_copy_shield_standard import paired
 from dual_late_four import DualLateFour
 from late_four_specialist import reference_four
@@ -53,7 +53,6 @@ def candidates(initial, trace):
                 obsolete = sorted(v for v in set(hand) if v < target)
                 if len(obsolete) >= 2:
                     potential["any_obsolete_pair_windows"] += 1
-                    potential["any_obsolete_pair_deals_or_seats"] += 0
                     potential["total_unordered_pairs"] += len(obsolete)*(len(obsolete)-1)//2
                     first_examples.setdefault("any_pair", (r, seat, tuple(obsolete), target))
                 if 1 in hand and 2 in hand:
@@ -95,6 +94,39 @@ def swapped_run(initial, reference_policy, site, seed):
     return play(initial,local_swap,Random(seed+10_000_000),True,1)
 
 
+def frozen_action_swap_trace(initial, trace, site):
+    """EXTERNAL mechanical counterfactual with every later action frozen.
+
+    This is not a playable strategy. Physical moves are unchanged in total;
+    moving the two obsolete cards between rounds preserves every target.
+    """
+    r,seat,a,b=site
+    changed=[]
+    target=1
+    for i,(_,moves,_) in enumerate(trace):
+        new=list(moves)
+        for j,(p,v) in enumerate(new):
+            if p==seat and i==r:
+                assert v==a
+                new[j]=(p,b)
+            elif p==seat and i==r+1:
+                assert v==b
+                new[j]=(p,a)
+        before=target
+        target=advance(before,(v for _,v in new))
+        changed.append((before,tuple(new),target))
+        assert changed[-1][2]==trace[i][2], ("obsolete-swap target theorem failed",site,i)
+    assert (independent_replay(initial,changed)>10)==(trace[-1][2]>10)
+    return tuple(changed)
+
+
+def recognized_model_invalidation(exc):
+    """A changed opening need not be supported by an incumbent's posterior."""
+    message=str(exc).lower()
+    return any(x in message for x in (
+        "posterior", "observed transcript impossible", "likelihood",
+        "hypothetical hands", "prior play incompatible"))
+
 def cohort(players,start,count,audit=16):
     if players not in (4,5,6) or count < 1:
         raise ValueError("invalid count or cohort size")
@@ -126,7 +158,18 @@ def cohort(players,start,count,audit=16):
         if eligible:
             windows["deals_with_scheduled_obsolete_pair"]+=1
             site=eligible[0]  # fixed earliest retrospective site, no cherry-picking
-            win2,trace2=swapped_run(initial,policy,site,seed)
+            frozen=frozen_action_swap_trace(initial,trace,site)
+            assert frozen!=trace
+            windows["frozen_action_swaps_verified"]+=1
+            try:
+                win2,trace2=swapped_run(initial,policy,site,seed)
+            except AssertionError as exc:
+                if not recognized_model_invalidation(exc):
+                    raise
+                windows["changed_opening_model_rejected"]+=1
+                first.setdefault("model_rejected",(seed,site,str(exc)[:170]))
+                continue
+            windows["reactive_replays_completed"]+=1
             assert trace2[:site[0]]==trace[:site[0]]
             if k<audit:
                 assert (independent_replay(initial,trace2)>10)==win2
@@ -165,14 +208,14 @@ def cohort(players,start,count,audit=16):
     if paired_base:
         r,l,d,h=paired(paired_swap,paired_base)
         print("RETROSPECTIVE_SWAP",players,start,count,
-              "selected",len(paired_base),"base_wins",sum(paired_base),
+              "completed",len(paired_base),"base_wins",sum(paired_base),
               "swapped_wins",sum(paired_swap),
               "rescues",r,"regressions",l,
-              "delta_pp_among_selected",round(d,6),
-              "half95_pp_among_selected",round(h,6),flush=True)
+              "delta_pp_among_completed_replays",round(d,6),
+              "half95_pp_among_completed_replays",round(h,6),flush=True)
     else:
         print("RETROSPECTIVE_SWAP",players,start,count,
-              "selected",0,"NO_UNCHANGED_MULTISET_TIMING_WINDOW",flush=True)
+              "completed",0,"NO_REACTIVE_COUNTERFACTUAL_COMPLETED",flush=True)
     return stats,windows
 
 
