@@ -28,18 +28,23 @@ def pre_h97_four():
     return PrivateMonopolyShield(4, baseline_standard(4))
 
 
+def pre_h110_four():
+    """Frozen H97 FOUR champion used as H110 independent holdout control."""
+    from frontier_risk_tax_standard import FrontierRiskTax
+    return FrontierRiskTax(4, pre_h97_four(), 1, "obsolete")
+
+
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
-        # Local import avoids a cycle: the tax module imports this registry.
-        from frontier_risk_tax_standard import FrontierRiskTax
-        return FrontierRiskTax(4, pre_h97_four(), 1, "obsolete")
+        from anonymous_terminal_standard import AnonymousTerminal
+        return AnonymousTerminal(4, pre_h110_four(), "all", 0, True)
     return baseline_standard(players)
 
 
 CHAMPION_EVIDENCE = {
-    4: ("FrontierRiskTax gap1 obsolete on guarded DualLateFour",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47525569931"),
+    4: ("H110 zero-support protected FrontierRiskTax (H97)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47541722771"),
     5: ("PublicTeamFive best3/shield",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47504007072"),
     6: ("protected shield",
