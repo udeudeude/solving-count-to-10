@@ -47,3 +47,33 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -u erasure_beacon_standard.py 6 483600000 900 --audit 24
+  five_second_sender:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u erasure_beacon_standard.py 5 483510000 1000 --seat 1 --audit 20
+  six_second_sender:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u erasure_beacon_standard.py 6 483610000 700 --seat 1 --audit 20
+  five_third_round:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u erasure_beacon_standard.py 5 483520000 1000 --round 2 --audit 20
