@@ -1,3 +1,13 @@
+## Session 82 follow-through: Exact public SIX coordination has encouraging, unconfirmed development evidence (2026-12-05 UTC)
+
+**New computational protocol:** [H117 exact bounded public team](exact_public_team_six.py) reconstructs the entire compatible physical-card posterior on publicly low-ambiguity SIX last openings (at most 10,000 rank worlds), then jointly optimizes every seat's possible two-card contingency table by exact weighted coordinate ascent. All seats derive the SAME plan from public attributable plays; no opponents' actual hands, communication, or after-deal discussion. [Proof and hypotheses](H117_EXACT_PUBLIC_TEAM_SIX.md) · [Passing source and mathematical tests](https://github.com/udeudeude/solving-count-to-10/actions/runs/47548300087).
+
+**Two disjoint paired 90-deal exploratory cohorts**, original SIX champion 25+15=**40/180**; bounded exact 10,000-world team **27+16=43/180** (4 rescues, 1 regression; +1.667 percentage points, highly uncertain). Exact 2,000-world team 41/180 (2 rescues, 1 regression). A source-engine regression at seed 946600003 underscores that exact *conditional expectation* superiority does **not** entail pointwise safety. Because this was multiple-candidate development, **there is no new SIX champion yet**.
+
+Before viewing any additional physical deals, froze ONE candidate and launched [two untouched 4,000-deal SIX H118 confirmation cohorts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47548538337), with independent original-source, posterior-mass and actual-hand-support audits. The prerequisite skeptical job **PASSED**. The separate [H116 SIX zero-support 12,000-deal confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47547826808) also has a passing skeptical prerequisite and is running on nonoverlapping seeds. Neither test is a license to tune on its holdouts. Current champions remain FOUR H110, FIVE PublicTeamFive, SIX protected shield until complete independent results.
+
+---
+
 ## Session 82: Policy-conditioned zero support differs from anonymous support; SIX confirmation pending (2026-12-05 UTC)
 
 **NEW exact theorem and real physical witnesses:** A player's incumbent last-opening choice can have **zero winning physical worlds given the true team policy and attributable public opening**, even when the H110 anonymous model assigns the same action positive winning support. Such policy-conditioned zero certificates are pointwise no-regression against the *unchanged deterministic champion*, even when all players independently apply them. [Proof](H112_CONDITIONAL_ZERO_STANDARD_THEOREM.md) · [legal strategy and physical auditors](conditional_zero_guard_standard.py) · [skeptical tests](test_conditional_zero_guard_standard.py).
