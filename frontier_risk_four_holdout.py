@@ -7,14 +7,14 @@ No choice of candidate or parameters is permitted after these results.
 from collections import Counter
 from random import Random
 from game import deal,play
-from standard_champions import champion_standard
+from standard_champions import pre_h97_four
 from frontier_risk_tax_standard import FrontierRiskTax
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
 
 
 def cohort(start,n=4000,audit=60):
-    old=champion_standard(4)
+    old=pre_h97_four()
     new=FrontierRiskTax(4,old,1,"obsolete")
     incumbent,challenger=bytearray(n),bytearray(n)
     different=0
