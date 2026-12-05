@@ -1,3 +1,11 @@
+## H120 result: the public signal activates, but its cost outweighs its benefit (2026-12-05 UTC)
+
+[All H120 skeptical and SIX paired-development jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198). Two independent n300 SIX one-card STANDARD cohorts found 126 games with altered obsolete third-round signals (21%); all actual changed traces were independently replayed. On 600 paired physical deals, the verified H116 champion won **129 (21.50%)**; information signal alone **114 (19.00%)** (8 rescues/23 regressions); signal plus exact public coordination under 2000-world cap **130 (21.67%)** (14/13); under 10000 cap **127 (21.17%)** (15/17); previous H118 **126 (21.00%)** (4/7). No prospective challenger is credibly better, and the single-net-win cap2000 result is not independently persuasive. No promotion.
+
+The [H120 public-code and posterior theorem](H120_SIGNALING_SIX_THEOREM.md) is a genuine method: obsolete-card choice preserves immediate counting progress, encodes a private bit, and supports a correctly conditioned common contingent planner. The experiment demonstrates why **more public information is not automatically better when conveying it consumes a different physical card**. Next separate the value of H116-initialized exact planning from the signal's incremental contribution on new developmental seeds. [Full evidence](RESEARCH_LOG.md) · [next handoff](RECURRING_RESEARCH.md). Confirmed champions still FOUR H110, FIVE PublicTeamFive, SIX H116.
+
+---
+
 ## H120 SIX STANDARD: obsolete-card signaling and a correct common posterior (2026-12-05 UTC)
 
 New [two-stage playable protocol](h120_signal_six.py) and
