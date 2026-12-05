@@ -3829,3 +3829,23 @@ Prior to inspecting ANY H116 seeds, committed [frozen protocol](H116_FROZEN_SIX_
 ### Outcome-based pilot assessment and explicit next experiments
 
 Confirmed, separate untouched prior holdouts still stand: FOUR H92 private-monopoly +0.300 points; FOUR H97 risk tax +0.675 points; FIVE H75 public team +1.475 points; FOUR H110 zero support +0.100 points. SIX still has **no independently confirmed improved champion** as of this handoff. This session adds a completed replicated negative for uncontrolled SIX terminal optimizers and two new properly firewalled tests, NOT an unearned success. Next: collect all H112/H116 job logs and per-cohort outcomes, audit source and support witnesses, independently recompute paired confidence/significance, promote a SIX candidate only after complete untouched tests and sufficient evidence, then investigate early irreversible depletion and a genuinely shared SIX contingent endgame plan if zero events remain too rare.
+
+
+### Session 82 H112 FINAL developmental outcomes: strict-support witnesses without win improvement
+
+[H112 workflow: ALL FIVE jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47547772983), including skeptic/source posterior tests and separate FIVE/SIX paired physical cohorts. Exact logged outcomes:
+
+| Count | Physical seeds | Deals | Current champion wins | Anonymous-zero wins | Conditioned-all wins | Union wins | Conditioned nominated wins |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| FIVE A | 933500000 | 150 | 71 | 71 | 71 | 71 | 71 |
+| FIVE B | 934500000 | 150 | 58 | 58 | 58 | 58 | 58 |
+| SIX A | 933600000 | 220 | 40 | 40 | 40 | 40 | 40 |
+| SIX B | 934600000 | 220 | 44 | 44 | 44 | 44 | 44 |
+
+All five challenger arms (including conditioned seat-zero) show **zero rescued and zero regressed victories** over these 740 source-engine games. The positive mathematical no-regression theorem is independently exercised but no population-rate gain is established.
+
+**Crucial distinct REAL physical certificate witnesses:** In FIVE cohort A, seed **933500050** made a verified one-seat H110 ANONYMOUS zero-support override; the H112 conditioned model did not override because it assigned *both* alternatives zero attainable wins under the reference team policy. The union retained the H110 intervention. In SIX cohort B, seed **934600050** made one H112 CONDITIONAL zero-support override, yet H110 anonymous-score incumbent was **strictly positive** and did not override; the union retained the H112 intervention. In both physical games the altered and original protocols still lost. This independently establishes the two zero tests are not operationally redundant, while correcting any premature expectation that a stronger certificate necessarily yields a new victory. Both physical certificates are preserved in [skeptical source witness tests](test_conditional_zero_guard_standard.py): physical replay, actual-world exact-posterior support, old/action scores and distinct strategy transcripts.
+
+**Research judgment:** For FIVE, H112 300 games with zero rescues offers no reason to spend an untouched confirmation cohort. For SIX, the conditioned model found an additional distinct *hopeless* action but no additional wins across 440 games. The mathematical H112 theorem is proven; strategic benefit remains *unsupported* empirically. H116 frozen SIX H110 confirmation uses disjoint 12,000 deals and remains the correct near-term promotion test. Independently double-check all H116 job statuses and logs before final reporting. The H106 all-seat negative is sharply significant even under paired exact testing (33 rescues / 78 regressions, 111 discordant, exact two-sided p≈2.326267×10⁻⁵). This is not a proxy for calibrated posterior quality.
+
+**H112/H113/H114/H115 ledger resolutions:** H112 strictness TRUE on an original-engine SIX witness; improved victories NOT SEEN. H113 relative FIVE/SIX benefit UNESTABLISHED (one distinct logical activation versus none but very sparse samples). H114 seat nomination no victories and no meaningful computational-benefit evidence yet. H115 union of sound certs remains proven non-regressive, is genuinely nontrivially different from either constituent in observed traces, but has zero observed extra wins. Avoid framing witness diversity as solved coordination.

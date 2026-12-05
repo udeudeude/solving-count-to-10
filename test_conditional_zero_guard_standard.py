@@ -62,5 +62,74 @@ class ConditionalZeroGuardTests(unittest.TestCase):
                     self.assertTrue(0 <= score_b <= mass)
 
 
+class CounterexampleWitnessTests(unittest.TestCase):
+    def test_distinct_physical_five_and_six_certificate_activation(self):
+        """Frozen exploratory seeds: certificates have DIFFERENT support.
+
+        Five: anonymous guard switches although the conditioned guard does not.
+        Six: conditioned guard switches although anonymous guard does not.
+        This demonstrates strict policy-conditioning effects with actual,
+        original-engine physical deals but does NOT establish extra wins.
+        """
+        from anonymous_terminal_standard import AnonymousTerminal, anonymous_scores
+        for players, seed in ((5, 933500050), (6, 934600050)):
+            physical = deal(players, Random(seed))
+            reference = champion_standard(players)
+            arms = {
+                "old": reference,
+                "anonymous": AnonymousTerminal(players, reference, "all", 0, True),
+                "conditional": ConditionalZeroGuard(players, reference),
+                "union": ConditionalZeroGuard(players, reference, "union"),
+            }
+            transcripts = {}
+            outcomes = {}
+            for name, policy in arms.items():
+                won, transcript = play(physical, policy,
+                                       Random(seed + 10_000_000),
+                                       trace=True, cards_per_turn=1)
+                transcripts[name], outcomes[name] = transcript, won
+                self.assertEqual(independent_replay(physical, transcript) > 10, won)
+                self.assertEqual(transcript[:CUT[players]],
+                                 transcripts["old"][:CUT[players]])
+            if players == 5:
+                changed = "anonymous"
+                self.assertEqual(transcripts["conditional"], transcripts["old"])
+            else:
+                changed = "conditional"
+                self.assertEqual(transcripts["anonymous"], transcripts["old"])
+            self.assertNotEqual(transcripts[changed], transcripts["old"])
+            self.assertEqual(transcripts["union"], transcripts[changed])
+            self.assertFalse(outcomes["old"])
+            self.assertFalse(outcomes[changed])
+            left = [list(hand) for hand in physical]
+            prefix = transcripts["old"][:CUT[players]]
+            for _before, moves, _after in prefix:
+                for p, value in moves:
+                    left[p].remove(value)
+            old_moves = dict(transcripts["old"][CUT[players]][1])
+            new_moves = dict(transcripts[changed][CUT[players]][1])
+            diverged = [p for p, v in old_moves.items() if v != new_moves[p]]
+            self.assertEqual(len(diverged), 1)
+            p = diverged[0]
+            old_rank = old_moves[p]
+            new_rank = new_moves[p]
+            post = PolicyConditionedPosterior(
+                players, reference, tuple(left[p]), prefix, p)
+            self.assertTrue(post.supports(left))
+            a, b, _norm = post.scores()
+            values = {left[p][0]: a, left[p][1]: b}
+            anonymous, _ = anonymous_scores(
+                players, tuple(sorted(left[p])), prefix[-1][2], prefix)
+            anonymous = dict(anonymous)
+            if players == 5:
+                self.assertEqual(anonymous[old_rank], 0)
+                self.assertGreater(anonymous[new_rank], 0)
+                self.assertEqual(values[old_rank], 0)
+                self.assertEqual(values[new_rank], 0)
+            else:
+                self.assertEqual(values[old_rank], 0)
+                self.assertGreater(values[new_rank], 0)
+                self.assertGreater(anonymous[old_rank], 0)
+
 if __name__ == "__main__":
     unittest.main()
