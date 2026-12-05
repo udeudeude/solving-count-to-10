@@ -1,3 +1,5 @@
+**Session 72 FOUR supplemental diagnostic (same research hour):** [new unequal-hand rescue-distance scorer](four_terminal_rescue_distance.py), [source-engine tests](test_four_terminal_rescue_distance.py) and [two frozen 3,000-deal FOUR cohorts](https://github.com/udeudeude/solving-count-to-10/actions/runs/47493968753), seeds 500400000 and 501400000. It measures whether the remaining ~0.67-point fixed-opening FOUR oracle gap requires one or both long seats to change after six rounds; short seats are forced. This is a four-profile *offline* oracle only, no new playable policy or champion change. Verify skeptical and cohort outcomes when completed.
+
 ### Session 72 hourly handoff, 2026-12-05 UTC: exact joint rescue distance and publicly nominated SIX specialist
 
 **Evidence first:** reviewed README, previous recurring/log, actual one-card game engine, advanced policies and skeptical tests. FOUR remains DualLateFour first-seat1; FIVE ConditionedFifth; SIX safe shield (high-index spare is a modest uncertain challenger). Do not optimize THREE two-distinct. Last Session 71 FIVE beacon 10,000-game holdout was negative; do not re-use its seeds.
