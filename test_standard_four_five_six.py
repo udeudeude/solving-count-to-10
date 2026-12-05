@@ -58,7 +58,7 @@ class StandardFourFiveSixTests(unittest.TestCase):
             won,history=play(hands,highest,cards_per_turn=1,trace=True)
             if not won:
                 self.assertEqual(len(history),8)
-                self.assertEqual(tuple(p for p,_ in history[6][1]),(0,1))
+                self.assertEqual(tuple(p for p,_ in history[6][1]),(0,1,2,3))
                 self.assertEqual(tuple(p for p,_ in history[7][1]),(0,1))
                 return
         self.fail("no suitable nonwinning four-player sample")

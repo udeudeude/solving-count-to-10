@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m unittest -v test_public_seed_ensemble_five test_public_team_five test_game test_standard_four_five_six test_five_team_gain_anatomy
+      - run: python -m unittest -v test_standard_four_five_six test_public_seed_ensemble_five test_public_team_five test_game test_five_team_gain_anatomy
   cohort_a:
     needs: skeptical
     runs-on: ubuntu-latest
