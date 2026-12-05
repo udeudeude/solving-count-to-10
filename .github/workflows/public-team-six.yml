@@ -1,0 +1,39 @@
+name: Sampled public posterior SIX team development
+on:
+  push:
+    paths:
+      - '.github/workflows/public-team-six.yml'
+      - 'public_team_six.py'
+      - 'test_public_team_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_public_team_six test_policy_conditioned_posterior test_game
+      - run: python -u public_team_six.py 513600200 8 --audit 8
+  development_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_six.py 514600000 100 --audit 20
+  development_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u public_team_six.py 515600000 100 --audit 20
