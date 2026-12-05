@@ -210,7 +210,8 @@ def capacity_cohort(players, start, count, seat=0, round_index=1, audit=16):
                 residual.remove(dict(moves)[seat])
             words = codewords(before, baseline[:round_index],
                               len(residual), mode)
-            possible = (len(residual) >= 4 and old < before
+            possible = (relay_slot_safe(players, seat, round_index)
+                        and len(residual) >= 4 and old < before
                         and words is not None and
                         words[0] in residual and words[1] in residual)
             msg = decode(trace, players, seat, round_index, mode)
