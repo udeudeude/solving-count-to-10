@@ -112,7 +112,7 @@ preregistered untouched independent holdouts.
 * **H78: a cheaper high-number beacon.** Opening 9 instead of 10
   saves a 10 but spends a 9. Could improve complete games, or
   simply exchange one irreplaceable resource for another.
-  Empirical status: prospective development pending.
+  Empirical status: [three independent workflow jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47488572496). On DEVELOPMENT pairs, FIVE n750 incumbent 275 versus NINE raw 266 and owner-safe NINE relay 263; SIX n500 incumbent 94 versus NINE raw 90 and NINE relay 93. FIVE had 50 genuine beacon openings and 8 owner-exempt 1 collisions; SIX had 53 beacons and 24 guaranteed target advances, without increased wins. No larger holdout is warranted on these observations. The independent [400-deal late-absence skeptic](https://github.com/udeudeude/solving-count-to-10/actions/runs/47488676635) showed 3 false late owner-absence assertions in baseline and 7 under NINE, all first after the fourth-round prefix. The old cycle-owner rule does not use these false sets to choose an owner, but future policies must not treat them as sound.
 * **H79: channel reliability is insufficient.** An impossibly
   coded signal may be certain, while an action-based
   *negative inference* makes coordinating the response
