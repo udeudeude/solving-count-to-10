@@ -34,6 +34,16 @@ def start_cards(players, seat):
     raise ValueError("one-card STANDARD only")
 
 
+def relay_slot_safe(players, seat, round_index):
+    """Every other seat must still have >=3 cards on the response round.
+
+    FOUR has unequal hand lengths, so a long seat can otherwise transmit
+    too late for a short seat to be guaranteed a non-target alternative.
+    """
+    return all(start_cards(players, p) - (round_index + 1) >= 3
+               for p in range(players) if p != seat)
+
+
 def public_remaining(history):
     removed = Counter(v for _, moves, _ in history for _, v in moves)
     return {v: 3 - removed[v] for v in range(1, 11)}
@@ -77,7 +87,7 @@ def decode(history, players, seat, round_index, mode):
     if round_index >= len(history):
         return None
     size = start_cards(players, seat) - round_index
-    if size < 4:
+    if size < 4 or not relay_slot_safe(players, seat, round_index):
         return None
     before, moves, _ = history[round_index]
     words = codewords(before, history[:round_index], size, mode)
@@ -127,7 +137,9 @@ class AdaptiveObsoleteBeacon:
             return ordinary
 
         if (player != self.seat or len(history) != self.round_index
-                or len(hand) < 4 or ordinary >= target):
+                or len(hand) < 4 or ordinary >= target
+                or not relay_slot_safe(self.players, self.seat,
+                                       self.round_index)):
             return ordinary
         words = codewords(target, history, len(hand), self.mode)
         if words is None:
