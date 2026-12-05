@@ -1,0 +1,78 @@
+name: "H93 certified recovery fallbacks: FOUR/FIVE/SIX STANDARD"
+on:
+  push:
+    paths:
+      - '.github/workflows/certified-fallback-standard.yml'
+      - 'certified_fallback_search_standard.py'
+      - 'test_certified_fallback_search_standard.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_private_monopoly_certificate_standard test_certified_fallback_search_standard
+  four_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u certified_fallback_search_standard.py 4 531400000 1400 --audit 40
+  four_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u certified_fallback_search_standard.py 4 532400000 1400 --audit 40
+  five_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u certified_fallback_search_standard.py 5 531500000 400 --audit 36
+  five_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u certified_fallback_search_standard.py 5 532500000 400 --audit 36
+  six_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u certified_fallback_search_standard.py 6 531600000 750 --audit 36
+  six_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u certified_fallback_search_standard.py 6 532600000 750 --audit 36
