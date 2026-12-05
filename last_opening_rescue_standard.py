@@ -9,7 +9,7 @@ from random import Random
 import argparse
 
 from game import deal, play
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h97_four
 from final_round_reservation import independent_replay
 from terminal_cut_balance_standard import (
     CUT_ROUNDS, CAPACITIES, advance, state_from_prefix,
@@ -67,7 +67,7 @@ def cohort(players,start,n,audit=24):
     if players not in (4,5,6) or n<2:
         raise ValueError("4/5/6 STANDARD, at least two deals")
     cut=CUT_ROUNDS[players]
-    champion=champion_standard(players)
+    champion=pre_h97_four() if players==4 else champion_standard(players)
     counts,by_cause,first=Counter(),Counter(),{}
     for seed in range(start,start+n):
         hands=deal(players,Random(seed))
