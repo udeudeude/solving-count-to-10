@@ -80,9 +80,9 @@ class AdaptiveObsoleteBeaconTests(unittest.TestCase):
 
     def test_correctly_conditioned_full_game_smoke(self):
         for n, seed in ((5, 487_500_005), (6, 487_600_002)):
-            wins = full_cohort(n, seed, 1, audit=1)
-            self.assertEqual(len(wins["incumbent"]), 1)
-            self.assertEqual(len(wins["maxprob_relay"]), 1)
+            wins = full_cohort(n, seed, 2, audit=2)
+            self.assertEqual(len(wins["incumbent"]), 2)
+            self.assertEqual(len(wins["maxprob_relay"]), 2)
 
 
 if __name__ == "__main__":
