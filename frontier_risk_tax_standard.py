@@ -11,7 +11,7 @@ from random import Random
 import argparse
 
 from game import deal,play
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h97_four
 from terminal_cut_balance_standard import CUT_ROUNDS
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
@@ -66,7 +66,7 @@ class FrontierRiskTax:
 def cohort(players,start,n,audit=12):
     if players not in (4,5,6) or n<2:
         raise ValueError("primary STANDARD 4/5/6 only")
-    base=champion_standard(players)
+    base=pre_h97_four() if players==4 else champion_standard(players)
     candidates={
         "gap0_obsolete":FrontierRiskTax(players,base,0,"obsolete"),
         "gap1_obsolete":FrontierRiskTax(players,base,1,"obsolete"),
