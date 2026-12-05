@@ -2,9 +2,7 @@
 
 > **Prior-work attribution:** The near-future private Hall-blocker theorem was already implemented and tested in [private_blocker_shield_standard.py](private_blocker_shield_standard.py) for FIVE/SIX. This session is **not claiming discovery of a new mathematical certificate**. H92 extends the already-known mechanism to FOUR's uneven hand sizes, composes it with the newly confirmed FIVE team planner and current SIX protected baseline, and independently rechecks first-divergence nonregression for all three. Whether this adaptation produces any new victories is an empirical question. See the original implementation before interpreting results.
 
-**Status: proved first-divergence safety under the game model, conditional on
-the baseline policy being deterministic and legal. Empirical improvement over
-any champion has NOT yet been demonstrated by this theorem.**
+**Status: proved first-divergence safety under the game model, conditional on the baseline policy being deterministic and legal. A previously frozen independent FOUR 8,000-deal holdout subsequently established a statistically significant positive victory-rate improvement. The theorem and the empirical confirmation are distinct results.**
 
 This extends the existing publicly visible distant-last-copy shield with a
 private *temporal Hall obstruction* accessible to every individual player.
@@ -97,3 +95,8 @@ The mathematical nonregression guarantee makes even a rare genuine rescue
 a candidate improvement; however no population-scale effect may be
 inferred until comparative simulations and independent untouched
 confirmation are available.
+
+
+## Post-theorem empirical confirmation and promotion (2026-12-05)
+
+[Previously frozen FOUR independent holdout, all jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47509417223): two disjoint 4,000-physical-deal cohorts yielded unguarded DualLateFour 2,869 / 2,891 wins, guarded 2,881 / 2,903 wins, respectively. Pooled previous 5,760/8,000=72.000%, guarded 5,784/8,000=72.300%; 24 rescues, zero regressions, paired gain +0.300 +/-0.120 percentage points (approximate 95% interval), two-sided exact discordance probability 1.19e-7. Original-engine replay and first-divergence certificate audits passed. No holdout tuning. Thus `PrivateMonopolyShield(4,DualLateFour(reference_four(),1))` is the promoted FOUR computational STANDARD champion. [Registry](standard_champions.py) distinguishes it from the unprotected frozen historical reference. FIVE/SIX exploratory 600-deal H92 cohorts showed no additional victories, so the guarded variants are not promoted for those player counts. The mechanism itself predates H92; novelty here is the current-FOUR adaptation and independent gain.
