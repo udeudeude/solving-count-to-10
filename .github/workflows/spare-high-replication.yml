@@ -1,0 +1,42 @@
+name: Prospective large SIX spare specialist replication
+on:
+  push:
+    paths:
+      - '.github/workflows/spare-high-replication.yml'
+  workflow_dispatch:
+
+# The higher-index spare role is frozen from exploratory cohorts 436600000
+# and 437600000. These wholly disjoint seed blocks are the confirmation.
+# Do not adapt code, samples, role rule or controls after inspecting outcomes.
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_conditioned_spare_six test_six_labeled_policy_audit test_policy_conditioned_posterior test_posterior_focal_likelihood test_game
+
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u spare_high_replication.py 440600000 5000 --audit 75
+
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u spare_high_replication.py 441600000 5000 --audit 75
