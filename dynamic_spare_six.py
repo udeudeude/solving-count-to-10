@@ -97,7 +97,7 @@ def cohort(start, count, audit=18):
             wins[name][i] = won
             traces[name] = trace
             if i < audit:
-                assert independent_replay(initial,trace)>10 == bool(won), (
+                assert (independent_replay(initial,trace)>10) == bool(won), (
                     "independent counting replay",name,seed)
                 assert all(tuple(p for p,_ in moves) == tuple(range(6))
                            for _,moves,_ in trace), (name,seed)
