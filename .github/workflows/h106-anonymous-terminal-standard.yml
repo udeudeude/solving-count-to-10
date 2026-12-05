@@ -1,0 +1,60 @@
+name: "H106 anonymous terminal posterior 4/5/6 STANDARD"
+on:
+  push:
+    paths:
+      - 'anonymous_terminal_standard.py'
+      - 'test_anonymous_terminal_standard.py'
+      - '.github/workflows/h106-anonymous-terminal-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_anonymous_terminal_standard
+  four_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u anonymous_terminal_standard.py 4 911400000 750 --audit 16
+  four_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u anonymous_terminal_standard.py 4 912400000 750 --audit 16
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u anonymous_terminal_standard.py 5 911500000 350 --audit 16
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u anonymous_terminal_standard.py 5 912500000 350 --audit 16
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u anonymous_terminal_standard.py 6 911600000 750 --audit 16
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u anonymous_terminal_standard.py 6 912600000 750 --audit 16
