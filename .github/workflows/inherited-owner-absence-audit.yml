@@ -1,0 +1,17 @@
+name: Physical skeptic inherited five-player absence claims
+on:
+  push:
+    paths:
+      - '.github/workflows/inherited-owner-absence-audit.yml'
+      - 'inherited_owner_absence_audit.py'
+  workflow_dispatch:
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u inherited_owner_absence_audit.py 494100000 400
