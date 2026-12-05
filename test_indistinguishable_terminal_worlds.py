@@ -10,6 +10,7 @@ from terminal_ceiling_standard import winning_terminal_profiles
 from indistinguishable_terminal_worlds import (
     WITNESSES, common_public_prefix, physical_initial_hands,
     terminal_winners, certified_conflict, conditional_focal_ceiling,
+    one_bit_signaling_policy,
 )
 
 
@@ -81,6 +82,38 @@ class IndistinguishableWorlds(unittest.TestCase):
                                    ("only_0", "only_1", "both")), values[4])
             self.assertEqual(oracle-capped,
                              min(stats["only_0"], stats["only_1"]))
+
+
+    def test_preagreed_public_timing_beacon_resolves_both_worlds(self):
+        for n in (5, 6):
+            cutoff = 30 // n - 2
+            policy = one_bit_signaling_policy(n)
+            records = []
+            for world in WITNESSES[n]:
+                initial = physical_initial_hands(n, world)
+                won, trace = play(initial, policy, Random(314), True, 1)
+                self.assertEqual(independent_replay(initial, trace), 11)
+                self.assertTrue(won)
+                self.assertEqual(trace[cutoff-1][2], 3)
+                records.append(trace)
+            # Private marker produces a public attributable timing signal.
+            self.assertNotEqual(dict(records[0][1][1])[1],
+                                dict(records[1][1][1])[1])
+            # Both still spend the IDENTICAL physical multiset before endgame.
+            self.assertEqual(Counter(v for _, moves, _ in records[0][:cutoff]
+                                     for _, v in moves),
+                             Counter(v for _, moves, _ in records[1][:cutoff]
+                                     for _, v in moves))
+            # Exactly two earlier seat-1 timestamps differ, not extra plays.
+            for r in range(cutoff):
+                for seat in range(n):
+                    if seat == 1 and r in (1, 2):
+                        continue
+                    self.assertEqual(dict(records[0][r][1])[seat],
+                                     dict(records[1][r][1])[seat])
+            self.assertEqual(
+                [dict(records[0][r][1])[1] for r in (1,2)],
+                [dict(records[1][r][1])[1] for r in (2,1)])
 
     def test_opposite_choices_impossible_to_unify(self):
         for n in (5, 6):

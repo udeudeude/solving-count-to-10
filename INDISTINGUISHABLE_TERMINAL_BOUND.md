@@ -49,3 +49,39 @@ The rest are physically unsalvageable. These are **exact condition-specific coun
 **Proved:** More computing or a stronger posterior cannot, by itself, turn indistinguishable worlds into distinguishable worlds; even permitting four or five other players to cheat with full information leaves a strict gap. **Proved:** a shared public random coin uncorrelated with private cards cannot eliminate the gap. **Hypothesis for future testing:** Prearranged earlier *costly, attributable* action codes might reveal enough distinguishing information to overcome some terminal conflict at the cost of consuming useful cards. Test their *net* effect on untouched full-game physical deals separately for FOUR/FIVE/SIX. Earlier simple temporal-cut protocols were empirically negative; do not recycle them under a new name.
 
 **Boundary:** This argument does not prove the present FIVE/SIX champions are optimal or establish the global gap relative to their fixed-prefix full-information oracle. It demonstrates a genuine **information-theoretic obstruction** and supplies a testable way to upper-bound any chosen public belief state, distinct from the earlier omniscient-only ceiling.
+
+## A constructive one-bit timing code resolves BOTH counterexample worlds
+
+The obstruction depends on the **same** public prefix. The source-engine-tested
+[legal one-bit timing policy](indistinguishable_terminal_worlds.py)
+demonstrates exactly how changing the public prefix can defeat that obstruction.
+
+Before the deal, every seat agrees that seat 1 may reverse the timing of its
+scheduled second- and third-round cards, based only on **its own current
+hand**. In FIVE its private marker is holding 5, and it swaps **1 and 6**;
+in SIX its marker is holding 6, and it swaps **1 and 8**. The second-round
+attributed public play broadcasts the bit. All players then use a
+previously agreed, publicly selected terminal action codeword.
+
+- FIVE world A reveals the penultimate `(8,5,6,3,4)`; world B reveals
+  `(5,8,6,3,4)`. Both count through 10, and the two worlds spend exactly
+  the same earlier card multiset.
+- SIX world A reveals `(7,6,3,7,5,4)`; world B reveals
+  `(4,3,7,5,8,6)`. Both count through 10.
+- The single simultaneous play per seat per round, identical total cards
+  spent before the endgame, and no after-deal speech are preserved.
+  The swap happens after the target already became 3, so neither timing
+  change alters counting progress in these two examples.
+
+**Proved and original-engine replayed**: A single bit transmitted by
+**when** an otherwise expendable public card is played can coordinate
+victories that are impossible under an unchanged public history. This
+constructive mechanism does **not** imply that the highly contrived
+witness-specific protocol beats actual champions on random deals; a
+generalized timing code might incur substantial opportunity costs and
+must be tested on paired untouched physical deals.
+
+Independent literal physical-copy enumeration, not relying on the
+weighted recursion or its terminal scoring routine, reproduces ALL
+four census categories exactly for FIVE and SIX:
+[independent_labeled_census.py](independent_labeled_census.py).

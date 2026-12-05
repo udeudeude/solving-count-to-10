@@ -157,6 +157,50 @@ def conditional_focal_ceiling(players):
     return dict(stats), total, oracle, capped, gap
 
 
+
+# Mechanism-only, pre-agreed LEGAL signal. No actual opponent private hand enters.
+# The same previously scheduled public cards are spent, just in a different
+# order, providing a one-bit timestamp code before terminal decisions.
+SIGNAL_TERMINAL_VALUES = {
+    5: ((8, 5, 6, 3, 4), (5, 8, 6, 3, 4)),
+    6: ((7, 6, 3, 7, 5, 4), (4, 3, 7, 5, 8, 6)),
+}
+
+
+def one_bit_signaling_policy(players):
+    """A private local marker reorders seat 1's two scheduled public plays.
+
+    In witness A seat 1 has marker 5 (FIVE) or 6 (SIX); it swaps its
+    otherwise unnecessary second- and third-round cards. Every other
+    player reads that attributed public second-round choice and uses
+    a pre-agreed terminal codeword, selecting from ONLY its own hand.
+    The fallback is legal on arbitrary deals, but the strategy is only
+    established to win the two specific witness worlds, not general games.
+    """
+    prefix = common_public_prefix(players)
+    marker = {5: 5, 6: 6}[players]
+    at_second = dict(prefix[1][1])[1]
+    at_third = dict(prefix[2][1])[1]
+    cutoff = len(prefix)
+
+    def choose(hand, target, history, player, rng):
+        rnd = len(history)
+        if rnd < cutoff:
+            desired = dict(prefix[rnd][1])[player]
+            if player == 1 and rnd == 1 and marker in hand:
+                desired = at_third
+            elif player == 1 and rnd == 2:
+                swapped = dict(history[1][1])[1] == at_third
+                desired = at_second if swapped else at_third
+        elif rnd == cutoff:
+            mode = 0 if dict(history[1][1])[1] == at_third else 1
+            desired = SIGNAL_TERMINAL_VALUES[players][mode][player]
+        else:
+            desired = hand[0]
+        return desired if desired in hand else min(hand)
+
+    return choose
+
 if __name__ == "__main__":
     for count in (5, 6):
         public, winners, required = certified_conflict(count)

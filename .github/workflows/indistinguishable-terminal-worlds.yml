@@ -17,3 +17,5 @@ jobs:
         run: python -m unittest -v test_indistinguishable_terminal_worlds test_terminal_ceiling_standard test_terminal_cut_logic_standard test_game
       - name: Exact labeled-card conditional information ceilings
         run: python -u indistinguishable_terminal_worlds.py
+      - name: Independent literal physical-copy enumeration
+        run: python -u independent_labeled_census.py
