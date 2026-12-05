@@ -1,0 +1,17 @@
+name: "H94 constructive FOUR physical rescue skeptical replay"
+on:
+  push:
+    paths:
+      - '.github/workflows/pigeonhole-constructive-witness.yml'
+      - 'test_pigeonhole_constructive_witness.py'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_pigeonhole_constructive_witness test_pigeonhole_crowding_standard
