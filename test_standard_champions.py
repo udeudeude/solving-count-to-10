@@ -5,9 +5,10 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, champion_standard, CHAMPION_EVIDENCE)
+    baseline_standard, pre_h97_four, champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
+from frontier_risk_tax_standard import FrontierRiskTax
 from public_team_five import PublicTeamFive
 from policy_conditioned_posterior import actual_shield
 
@@ -21,10 +22,14 @@ class ChampionRegistryTests(unittest.TestCase):
         six = champion_standard(6)
         self.assertIsInstance(old, DualLateFour)
         self.assertEqual(old.first_seat, 1)
-        self.assertIsInstance(four, PrivateMonopolyShield)
-        self.assertEqual(four.players, 4)
-        self.assertIsInstance(four.reference, DualLateFour)
-        self.assertEqual(four.reference.first_seat, 1)
+        self.assertIsInstance(four, FrontierRiskTax)
+        self.assertEqual((four.players, four.gap, four.preference),
+                         (4, 1, "obsolete"))
+        self.assertIsInstance(four.base, PrivateMonopolyShield)
+        self.assertEqual(four.base.players, 4)
+        self.assertIsInstance(four.base.reference, DualLateFour)
+        self.assertEqual(four.base.reference.first_seat, 1)
+        self.assertIsInstance(pre_h97_four(), PrivateMonopolyShield)
         self.assertEqual(five, PublicTeamFive("best", 3, "shield"))
         self.assertEqual(type(six), type(actual_shield(6)))
         for n in (3, 7):
@@ -53,12 +58,32 @@ class ChampionRegistryTests(unittest.TestCase):
             physical = deal(4, Random(seed))
             old, t_old = play(physical, baseline_standard(4),
                               Random(seed+10_000_000), trace=True)
-            new, t_new = play(physical, champion_standard(4),
+            new, t_new = play(physical, pre_h97_four(),
                               Random(seed+10_000_000), trace=True)
             self.assertFalse(old, seed)
             self.assertTrue(new, seed)
             self.assertEqual(independent_replay(physical, t_old)>10, old)
             self.assertEqual(independent_replay(physical, t_new)>10, new)
+
+    def test_confirmed_h97_four_rescue_and_regression_witnesses(self):
+        # Two previously untouched 4,000-deal cohorts. The empirical
+        # improvement is population-level; regression witnesses are real.
+        control, promoted = pre_h97_four(), champion_standard(4)
+        for seed, expected_control, expected_promoted in (
+            (633400047,False,True),
+            (634400044,False,True),
+            (633400066,True,False),
+            (634400143,True,False),
+        ):
+            hands=deal(4,Random(seed))
+            old,old_trace=play(hands,control,Random(seed+10_000_000),
+                               trace=True,cards_per_turn=1)
+            new,new_trace=play(hands,promoted,Random(seed+10_000_000),
+                               trace=True,cards_per_turn=1)
+            self.assertEqual((old,new),(expected_control,expected_promoted),seed)
+            self.assertEqual(old_trace[:5],new_trace[:5])
+            self.assertEqual(independent_replay(hands,old_trace)>10,old)
+            self.assertEqual(independent_replay(hands,new_trace)>10,new)
 
 
 if __name__=="__main__":
