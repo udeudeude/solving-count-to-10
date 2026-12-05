@@ -20,6 +20,10 @@ def sample_state():
                        trace=True,cards_per_turn=1)
         if len(trace)<=4:continue
         prefix=trace[:4]
+        shown=Counter(v for _,moves,_ in prefix for _,v in moves)
+        target=prefix[-1][2]
+        if any(shown[v]==3 for v in range(target,11)):
+            continue
         remaining=[list(hand) for hand in physical]
         for _before,moves,_after in prefix:
             for seat,value in moves:remaining[seat].remove(value)
