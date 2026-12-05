@@ -54,6 +54,20 @@ class SequentialSpareTests(unittest.TestCase):
             score={pair[0]:a,pair[1]:b}
             self.assertGreaterEqual(score[new],score[old])
 
+    def test_literal_labeled_card_enumeration_for_modified_teammate(self):
+        """A separate physical-card enumerator agrees after high-seat changes."""
+        from six_labeled_policy_audit import literal_six_policy_scores
+        state=prefix_for_seed(431600058)
+        self.assertIsNotNone(state)
+        _,history,rem=state
+        seat=spare_seats(history)[0]
+        pair=tuple(rem[seat])
+        reference=CachedHighSix(actual_shield(6))
+        exact=PolicyConditionedPosterior(6,reference,pair,history,seat)
+        self.assertTrue(exact.supports(rem))
+        self.assertEqual(exact.scores(),
+                         literal_six_policy_scores(reference,pair,history,seat))
+
     def test_public_role_selection_independent_of_private_hand(self):
         state=prefix_for_seed(431600058)
         self.assertIsNotNone(state)
