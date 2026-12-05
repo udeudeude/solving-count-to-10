@@ -5,10 +5,11 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, champion_standard, CHAMPION_EVIDENCE)
+    baseline_standard, pre_h97_four, pre_h110_four, champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
 from frontier_risk_tax_standard import FrontierRiskTax
+from anonymous_terminal_standard import AnonymousTerminal
 from public_team_five import PublicTeamFive
 from policy_conditioned_posterior import actual_shield
 
@@ -22,13 +23,17 @@ class ChampionRegistryTests(unittest.TestCase):
         six = champion_standard(6)
         self.assertIsInstance(old, DualLateFour)
         self.assertEqual(old.first_seat, 1)
-        self.assertIsInstance(four, FrontierRiskTax)
-        self.assertEqual((four.players, four.gap, four.preference),
-                         (4, 1, "obsolete"))
-        self.assertIsInstance(four.base, PrivateMonopolyShield)
-        self.assertEqual(four.base.players, 4)
-        self.assertIsInstance(four.base.reference, DualLateFour)
-        self.assertEqual(four.base.reference.first_seat, 1)
+        self.assertIsInstance(four, AnonymousTerminal)
+        self.assertEqual((four.players, four.seat_mode, four.threshold_percent,
+                          four.zero_only), (4, "all", 0, True))
+        self.assertIsInstance(four.reference, FrontierRiskTax)
+        self.assertEqual((four.reference.players, four.reference.gap,
+                          four.reference.preference), (4, 1, "obsolete"))
+        self.assertIsInstance(four.reference.base, PrivateMonopolyShield)
+        self.assertEqual(four.reference.base.players, 4)
+        self.assertIsInstance(four.reference.base.reference, DualLateFour)
+        self.assertEqual(four.reference.base.reference.first_seat, 1)
+        self.assertEqual(pre_h110_four(), four.reference)
         self.assertIsInstance(pre_h97_four(), PrivateMonopolyShield)
         self.assertEqual(five, PublicTeamFive("best", 3, "shield"))
         self.assertEqual(type(six), type(actual_shield(6)))
@@ -68,7 +73,7 @@ class ChampionRegistryTests(unittest.TestCase):
     def test_confirmed_h97_four_rescue_and_regression_witnesses(self):
         # Two previously untouched 4,000-deal cohorts. The empirical
         # improvement is population-level; regression witnesses are real.
-        control, promoted = pre_h97_four(), champion_standard(4)
+        control, promoted = pre_h97_four(), pre_h110_four()
         for seed, expected_control, expected_promoted in (
             (633400047,False,True),
             (634400044,False,True),
@@ -84,6 +89,39 @@ class ChampionRegistryTests(unittest.TestCase):
             self.assertEqual(old_trace[:5],new_trace[:5])
             self.assertEqual(independent_replay(hands,old_trace)>10,old)
             self.assertEqual(independent_replay(hands,new_trace)>10,new)
+
+
+    def test_confirmed_h110_four_new_rescues_and_pointwise_certificate(self):
+        # Independent frozen physical holdouts, not the development seeds.
+        from anonymous_terminal_standard import anonymous_scores
+        from zero_certificate_standard import physical_fixed_action_impossible
+        control, promoted = pre_h110_four(), champion_standard(4)
+        for seed in (921401204, 922400401):
+            physical = deal(4, Random(seed))
+            old,old_trace = play(physical, control, Random(seed+10_000_000),
+                                  cards_per_turn=1, trace=True)
+            new,new_trace = play(physical, promoted, Random(seed+10_000_000),
+                                  cards_per_turn=1, trace=True)
+            self.assertFalse(old,seed)
+            self.assertTrue(new,seed)
+            self.assertEqual(old_trace[:6],new_trace[:6])
+            self.assertEqual(independent_replay(physical,new_trace)>10,new)
+            residual = [list(h) for h in physical]
+            for _t,moves,_a in old_trace[:6]:
+                for p,v in moves:
+                    residual[p].remove(v)
+            old_actions=dict(old_trace[6][1]);new_actions=dict(new_trace[6][1])
+            changes=0
+            for p,value in old_actions.items():
+                if new_actions[p]==value:
+                    continue
+                score,norm=anonymous_scores(4,tuple(sorted(residual[p])),
+                                              old_trace[6][0],old_trace[:6])
+                self.assertEqual(dict(score)[value],0)
+                self.assertTrue(physical_fixed_action_impossible(
+                    physical, old_trace[:6], p, value))
+                changes+=1
+            self.assertGreater(changes,0)
 
 
 if __name__=="__main__":
