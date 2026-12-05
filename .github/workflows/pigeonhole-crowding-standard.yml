@@ -1,0 +1,59 @@
+name: "H94 pigeonhole collision certificates: FOUR/FIVE/SIX STANDARD"
+on:
+  push:
+    paths:
+      - '.github/workflows/pigeonhole-crowding-standard.yml'
+      - 'pigeonhole_crowding_standard.py'
+      - 'test_pigeonhole_crowding_standard.py'
+      - 'PIGEONHOLE_CROWDING_STANDARD_THEOREM.md'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_pigeonhole_crowding_standard
+  four_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u pigeonhole_crowding_standard.py 4 541400000 2500 --audit 50
+  four_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u pigeonhole_crowding_standard.py 4 542400000 2500 --audit 50
+  five:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u pigeonhole_crowding_standard.py 5 541500000 750 --audit 48
+  six:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u pigeonhole_crowding_standard.py 6 541600000 750 --audit 48
