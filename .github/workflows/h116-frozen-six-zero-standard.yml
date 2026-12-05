@@ -1,0 +1,30 @@
+name: "H116 frozen SIX zero-support independent confirmation"
+on:
+  push:
+    paths:
+      - ".github/workflows/h116-frozen-six-zero-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_anonymous_terminal_standard test_zero_certificate_standard
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u zero_certificate_standard.py 6 955600000 6000 --audit 64
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u zero_certificate_standard.py 6 956600000 6000 --audit 64
