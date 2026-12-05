@@ -1,3 +1,15 @@
+## H120 new experiment and handoff (2026-12-05 UTC)
+
+**FIRST NEXT ACTION:** Check [H120 SIX signal + exact-team workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198), including skeptical test and BOTH disjoint 300-deal cohort logs. All work is for SIX one-card STANDARD, while skeptical prerequisite covers FOUR/FIVE/SIX. The current independently confirmed champions remain FOUR H110, FIVE PublicTeamFive, SIX H116. Do not promote on developmental comparisons or use H118 previously viewed holdout seeds for selection.
+
+**New H120 research:** a playable two-stage decentralized communication protocol [source](h120_signal_six.py) with a reconditioned joint [exact planner](exact_public_team_six.py) and [mathematical proof/ledger](H120_SIGNALING_SIX_THEOREM.md). On SIX's third round a player can use a guaranteed-obsolete alternative card to publicly signal whether its private hand contains the target or successor. This retains immediate progress but spends a potentially different physical card. Fourth-round common exact team planning reconstructs worlds under the new signaling opening and starts from confirmed H116 actions. The previous H118 planner's likelihood must NOT be applied to H120-changed public transcripts.
+
+**Frozen development seeds:** 973600000..973600299 and 974600000..974600299, comparing H116, H118, signal-only, signal+exact2000, signal+exact10000. Code tests [test_h120_signal_six.py](test_h120_signal_six.py) audit private boundaries, exact-posterior true-world support, original-source one-card replay, THIRD-round target invariance, and posterior team-score monotonicity. If no signal activations or no wins, record that negative result and redirect effort. A worthwhile skeptical **next ablation** if any promise is seen: compare H116-initialized exact planning with versus without signaling on *new* disjoint seeds, so gains are not falsely credited to information when they come from changing H118's baseline.
+
+**Unorthodox ledger:** H120A the otherwise wasted old card as a prearranged communication symbol; H120B more public information can hurt because the message consumes a different card; H120C computational-cap feasibility may react unpredictably to a changed public transcript. These are hypotheses, not new population evidence. Five previous independently confirmed improvements remain the seven-day pilot's actual validated outputs (H92/H75/H97/H110/H116), not a solved strategy. FOUR/FIVE standards stay primary alongside SIX; 3-player two-card remains secondary and untouched.
+
+---
+
 ## H119 follow-through: certified exact-team veto failed to activate (2026-12-05 UTC)
 
 [All three H119 source and experimental jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47553696719):
