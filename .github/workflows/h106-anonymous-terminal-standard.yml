@@ -1,10 +1,5 @@
 name: "H106 anonymous terminal posterior 4/5/6 STANDARD"
 on:
-  push:
-    paths:
-      - 'anonymous_terminal_standard.py'
-      - 'test_anonymous_terminal_standard.py'
-      - '.github/workflows/h106-anonymous-terminal-standard.yml'
   workflow_dispatch:
 jobs:
   skeptic:
