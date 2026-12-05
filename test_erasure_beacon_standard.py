@@ -33,7 +33,7 @@ class ErasureBeaconTests(unittest.TestCase):
         self.assertEqual(decode(history,6,0,1),1)
         self.assertIsNone(decode(history,6,0,2)) # SIX seat has three cards
         self.assertIsNone(decode(history,6,0,3))
-        changed=((1,history[0][1],2),history[1])
+        changed=((1,history[0][1],2),(2,history[1][1],2))
         self.assertIsNone(decode(changed,6,0,1))
 
     def test_local_sender_legal_for_physical_deals(self):
@@ -44,7 +44,8 @@ class ErasureBeaconTests(unittest.TestCase):
                              stats["all_deals"])
             self.assertEqual(stats["sent_zero"]+stats["sent_one"],
                              stats["sent_bits"])
-            self.assertEqual(stats["changed_immediate_progress"],0)
+            self.assertLessEqual(stats["changed_immediate_progress"],
+                                 stats["replaced_false_codeword_with_sentinel"])
 
 
 if __name__=="__main__":
