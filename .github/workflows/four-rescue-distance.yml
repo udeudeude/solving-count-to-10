@@ -1,0 +1,38 @@
+name: FOUR unequal-hand terminal rescue distance
+on:
+  push:
+    paths:
+      - '.github/workflows/four-rescue-distance.yml'
+      - 'four_terminal_rescue_distance.py'
+      - 'test_four_terminal_rescue_distance.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_four_terminal_rescue_distance test_late_four_oracle_gap test_game
+  four_atlas_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u four_terminal_rescue_distance.py 500400000 3000 --audit 24
+  four_atlas_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u four_terminal_rescue_distance.py 501400000 3000 --audit 24
