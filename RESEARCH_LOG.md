@@ -4023,3 +4023,53 @@ variant untouched this cycle.
 [Workflow commit](https://github.com/udeudeude/solving-count-to-10/commit/9fd3f9f1e97d5c523cfa328503ab230dcf653e7d) |
 [Run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198)
 
+
+
+## H120 FOLLOW-THROUGH (2026-12-05 UTC): signaling does not improve SIX in exploratory replication
+
+[H120 all THREE jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198).
+31 source/one-card/champion and new skeptical tests passed; TWO disjoint
+300-deal SIX cohorts finished with source replay on every altered trace.
+H120 changes a third-round obsolete-card choice on 59 and 67 deals
+(126/600=21.0% total), altering 78 and 82 seat actions (160 total).
+The prearranged binary disclosure channel is real, not merely theoretical.
+
+Paired, original physical deals, with TWO independent cohort wins and totals:
+* H116 confirmed champion: 75 + 54 = **129/600 (21.50%)**
+* H118 old-opening exact team: 73 + 53 = **126/600 (21.00%)**
+  versus H116, pooled 4 rescues / 7 regressions, -0.500 points.
+* H120 signaled opening alone: 66 + 48 = **114/600 (19.00%)**
+  versus H116, 8 rescues / 23 regressions, **-2.500 points**
+  (paired approximate 95% interval [-4.31,-0.69] points,
+  unadjusted exact paired sign p=0.01067). This is DEVELOPMENT across
+  multiple candidates, not a confirmatory population-harm theorem.
+* H120 signal + 2,000-world exact team: 77 + 53 = **130/600 (21.67%)**
+  versus H116, 14 rescues / 13 regressions, +0.167 points
+  (approximate 95% interval [-1.53,+1.86], exact paired sign p=1).
+* H120 signal + 10,000-world exact team: 75 + 52 = **127/600 (21.17%)**
+  versus H116, 15 rescues / 17 regressions, -0.333 points
+  (approximate 95% interval [-2.18,+1.51], sign p=0.860).
+
+Neither exploratory cohort supports a credible new SIX champion.
+The source-audited rescue/regression witnesses include:
+signal-alone rescue 973600061, regression 973600002;
+signal+2000 rescue 973600024, regression 973600158;
+signal+10000 rescue 973600024, regression 973600043.
+The result falsifies the naive prediction that additional public
+information is sufficient by itself. The expensive signal changes
+which physical cards survive, so ordinary cost-free information
+monotonicity cannot prove a benefit. Conditional exact-team
+optimization remains mathematically sound on the altered opening.
+
+**Research direction and scientific caution:** The 2000-world variant
+was the only arm with a positive pooled point estimate, but it won
+just ONE net additional game and lost nine relative to H116 in cohort
+B (8 rescues, 9 regressions). Do NOT select it as a new champion.
+A next clean ablation is H116-initialized exact planning WITHOUT the
+third-round signal versus WITH signaling, on separate fresh DEVELOPMENT
+seeds. This isolates information transmission from merely replacing
+H118's old baseline with H116. Also examine changed-deal survival
+and exact-world posterior cardinality. Abandon the obsolete-card
+code unless rigorous mechanism evidence overturns its observed cost.
+No THREE two-card research or champion change here.
+
