@@ -1,3 +1,11 @@
+## H130: Counterfactual whole-team public safety certificate (FOUR STANDARD)
+
+[New proof](H130_PUBLIC_TEAM_CERTIFICATE.md) · [playable public-only protocol](h130_public_safety_four.py) · [independent exhaustive source-engine checks](test_h130_public_safety_four.py) · [two disjoint n400 developmental cohorts](.github/workflows/h130-public-safety-four.yml).
+
+A new adversarial twist: rather than accepting a higher-expectation H128 team plan, **publicly veto it whenever even one physically compatible H110-winning original deal would lose with that plan**. The entire team calculates the same public veto, then every real seat acts from only its own private hand. Exact public-support completeness proves no individual H110 victory can be lost if the source-engine terminal oracle agrees with the original rules. This is a mathematical pointwise nonregression theorem; it does NOT imply that the veto retains H128's independently confirmed extra wins. Newly written original-source exhaustive tests and 2×400 development evaluations await the verification workflow, no promotion or benefit assumed. The confirmed champions remain FOUR H129, FIVE H127, SIX H126.
+
+---
+
 ## H129: New FOUR STANDARD champion independently confirmed (2026-12-05)
 
 [**Both untouched independent n4,000 cohorts and skeptical prerequisites PASSED**](https://github.com/udeudeude/solving-count-to-10/actions/runs/47577426468). Corrected original-deal **two-seat FOUR public team** beat frozen H110 **5,896 versus 5,860 victories in 8,000 original physical deals**, **46 rescues/10 regressions**. FOUR win rate **73.70%** versus **73.25%**, +**0.450 ±0.183 percentage points** (approximate paired 95% halfwidth), exact two-sided paired **p=0.00000124545**. Both fully independent cohorts improved: 2929→2945 (+16) and 2931→2951 (+20). Independent source-engine replay verified all changed physical games, all same six-round openings, hand-private legal cards and correct original 8/8/7/7 deals. Actual newly saved rescue/regression witnesses: A 830400179/830400178, B 831400077/831400786.

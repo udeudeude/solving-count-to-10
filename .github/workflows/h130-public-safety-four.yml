@@ -1,0 +1,30 @@
+name: "H130 adversarial FOUR whole-team certificate"
+on:
+  push:
+    paths:
+      - ".github/workflows/h130-public-safety-four.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h128_four_true_prior test_h129_holdout_four test_h130_public_safety_four
+  development_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h130_public_safety_four.py 833400000 400 --audit 20
+  development_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h130_public_safety_four.py 834400000 400 --audit 20
