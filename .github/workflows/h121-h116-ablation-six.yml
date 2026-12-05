@@ -1,0 +1,30 @@
+name: "H121 SIX matched baseline signal ablation"
+on:
+  push:
+    paths:
+      - ".github/workflows/h121-h116-ablation-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_exact_public_team_six test_h120_signal_six test_h121_h116_ablation_six
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h121_h116_ablation_six.py 981600000 300 --audit 24
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h121_h116_ablation_six.py 982600000 300 --audit 24

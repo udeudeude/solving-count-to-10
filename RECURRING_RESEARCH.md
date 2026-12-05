@@ -1276,3 +1276,41 @@ Two independently seeded 90-deal SIX DEVELOPMENT cohorts: champion 25+15=40/180;
 **H116 separately:** [SIX anonymous H110 zero-support 12,000-deal frozen confirmation](https://github.com/udeudeude/solving-count-to-10/actions/runs/47547826808) on disjoint 955/956 seeds; source skeptic PASS, two 6,000-deal cohorts running. Whichever finishes first, retain strict disjoint holdout comparisons and frozen controls. If H116 guard promotes, do not silently say H118 was compared to the guarded champion; H118 explicitly tests the older shield and selection between two confirmed candidates may require further clean independent head-to-head.
 
 Next immediate action: inspect H116 and H118 final status and job logs; append actual evidence to README/RESEARCH_LOG/this handoff, promote only on complete unbiased grounds, add frozen physical regression/rescue witness tests, and if no SIX advance, pursue a new full-horizon exact coordination protocol rather than more zero-only microshields. User priority remains FOUR/FIVE/SIX STANDARD; three-player two-distinct-card is only a secondary reference.
+
+
+## H121 preregistered matched-baseline SIX ablation (2026-12-05)
+
+Read startup documentation, source engine, champion registry, H117 exact
+planner, H120 signal and skeptical tests. Independent original engine rules
+remain physical triple copies, one simultaneous attributable rank per active
+player, FOUR unequal 8/8/7/7 hands, no postdeal consultation or hand reveal.
+Current proven champions unchanged: FOUR H110, FIVE PublicTeamFive, SIX
+H116. This cycle's new optimization is exclusively SIX STANDARD.
+
+H120's no-signal comparison was H118 initialized from the OLD shield;
+its signaled candidate was initialized from NEW H116. Therefore
+interpreting their difference as the causal value of communication
+would be confounded. New [H121 hypothesis, proof and frozen experiment]
+(H121_H116_ABLATION_SIX.md) removes that mismatch.
+[H121 source](h121_h116_ablation_six.py) adds unsignaled
+H116-initialized exact team plans at cap2k and cap10k, matched against
+H120 signaled-H116 exact plans with the SAME caps. The exact public
+planner now accepts a separate "h116" reference identity, ensuring
+both posterior and fourth-round contingent table initialize from
+H116 rather than the older shield. Coordinate ascent gives conditional
+expected-mass nondecrease, NOT individual-deal nonregression.
+Signal changed third-round obsolete choices may cost actual cards.
+
+Frozen new DEVELOPMENT six-player physical seeds
+981600000..981600299 and 982600000..982600299 (two disjoint n300),
+six arms including champion, two no-signal plans, signal only, two
+signaled plans. [Skeptical tests](test_h121_h116_ablation_six.py)
+check one-card/source replay, public-history compatibility, exact
+mass monotonicity, and matched prefixes. [Workflow]
+(.github/workflows/h121-h116-ablation-six.yml) starts on its own
+path change. No wins, failures or CI status should be inferred before
+actual job output is reviewed. Do not use these same seeds later as
+independent holdouts. H121A/B/C unorthodox hypotheses ledger in spec.
+If matched signal proves nonbeneficial, stop tuning it and redirect
+toward public-prescription design for earlier rounds; a single positive
+development point estimate is not champion evidence.

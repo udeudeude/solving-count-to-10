@@ -1,3 +1,9 @@
+## H121 SIX matched-baseline signaling ablation (2026-12-05)
+
+The [new H121 experiment](H121_H116_ABLATION_SIX.md) isolates the incremental effect of H120's costly obsolete-card communication from exact team planning: **both** signaled and unsignaled planners now initialize from the confirmed H116 SIX champion at equal public complexity limits. Two independent new 300-deal SIX STANDARD development cohorts, skeptical source tests and strict matched physical pairing are specified in [the workflow](.github/workflows/h121-h116-ablation-six.yml). Results remain exploratory pending completed jobs; no new champion is claimed. See [research log](RESEARCH_LOG.md).
+
+---
+
 ## H120 result: the public signal activates, but its cost outweighs its benefit (2026-12-05 UTC)
 
 [All H120 skeptical and SIX paired-development jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198). Two independent n300 SIX one-card STANDARD cohorts found 126 games with altered obsolete third-round signals (21%); all actual changed traces were independently replayed. On 600 paired physical deals, the verified H116 champion won **129 (21.50%)**; information signal alone **114 (19.00%)** (8 rescues/23 regressions); signal plus exact public coordination under 2000-world cap **130 (21.67%)** (14/13); under 10000 cap **127 (21.17%)** (15/17); previous H118 **126 (21.00%)** (4/7). No prospective challenger is credibly better, and the single-net-win cap2000 result is not independently persuasive. No promotion.
