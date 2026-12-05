@@ -61,6 +61,29 @@ remaining pair using the same public table. Unequal deal sizes do not arise
 in FIVE's 6/6/6/6/6 allocation; FOUR's 8/8/7/7 situation is deliberately
 not passed to this implementation.
 
+
+### Stronger champion-initialized corollary
+
+The previously independently supported `ConditionedFifth` strategy has the
+**same first four rounds** as the protected shield. Therefore the public
+posterior and all of its physical weights remain identical. Initialize every
+hypothetical seat/pair table entry to `ConditionedFifth`'s own deterministic
+terminal response, not merely the shield response, and apply the same serial
+coordinate improvements. The resulting complete public plan has
+**conditional expected win probability at least as large as ConditionedFifth**
+for every attainable four-round history. This is stronger than the initial
+shield-only theorem, but remains an *expectation* guarantee and may lose a
+particular physical deal that ConditionedFifth would win.
+
+For each public history independently compute three-pass forward and reverse
+seat-order plans. Publishing the plan with the **higher exact weighted score**
+(and taking forward in a tie) is another legal public optimization: the
+choice is based entirely on the shared posterior, not the actual private deal.
+It cannot decrease conditional expectation relative to either individually
+optimized three-pass order. Finite coordinate ascent need not find the global
+optimum, and these theoretical inequalities do not establish a detectable
+population gain without sufficiently large independently frozen comparisons.
+
 ### Skeptical hazards
 
 1. Do not build the posterior using the obsolete unprotected opening policy;
