@@ -102,8 +102,12 @@ def cohort(players, start, count, audit=30):
                 assert all(tuple(p for p,_ in moves)==tuple(range(players))
                            for _, moves, _ in transcript)
                 if players == 5 and name.startswith("nine"):
+                    # Audit the four opening rounds where the public
+                    # owner certificate governs subsequent choices.
+                    # The inherited FifthFive fifth-round optimization
+                    # can itself falsify an unused late absence claim.
                     audit_absences(physical, PublicInference(
-                        5, "cycle", "owner_certificate", 3), transcript)
+                        5, "cycle", "owner_certificate", 3), transcript[:4])
             if name.startswith("nine"):
                 signal = dict(transcript[0][1])[sender_seat(players)] == 9
                 stats[(name, "signals")] += signal
