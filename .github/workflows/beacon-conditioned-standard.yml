@@ -1,0 +1,39 @@
+name: FIVE SIX policy conditioned one-bit erasure beacon
+on:
+  push:
+    paths:
+      - '.github/workflows/beacon-conditioned-standard.yml'
+      - 'beacon_conditioned_standard.py'
+      - 'test_beacon_conditioned_standard.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Physical replay and correctly conditioned opening likelihood
+        run: python -m unittest -v test_beacon_conditioned_standard test_erasure_beacon_standard test_policy_conditioned_posterior test_game
+  five_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_conditioned_standard.py 5 484500000 100 --seat 1 --marker 7 --audit 20
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u beacon_conditioned_standard.py 6 484600000 45 --seat 0 --marker 7 --audit 10
