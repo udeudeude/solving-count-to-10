@@ -1,3 +1,9 @@
+## H123: Independent SIX posterior-planner confirmation frozen
+
+Following [replicated 600-deal H121 development](https://github.com/udeudeude/solving-count-to-10/actions/runs/47565247082), the historical H116-initialized no-signal public team won **143/600** against H116's **129/600**; it remained a model-misspecified exploratory candidate. [H123](H123_FROZEN_SIX_POSTERIOR_HOLDOUT.md) now prospectively compares H116, the frozen legacy 10,000-world strategy, and the mathematically corrected original-deal version on two untouched independent 2,000-deal SIX STANDARD cohorts. [Original-source audited workflow](.github/workflows/h123-independent-posterior-six.yml). No promotion until completed holdout evidence.
+
+---
+
 ## H122: Correcting the exact SIX physical posterior (2026-12-05)
 
 An [independently exhaustive counterexample](H122_PHYSICAL_POSTERIOR_SIX.md) revealed a probability error in the H117/H118/H120 legacy public-team planner: allocating remaining cards uniformly does **not** give the correct hidden-hand posterior after rank-dependent public choices. The original 30-card initial-deal multiplicity has now been implemented separately, preserving all frozen legacy controls. [Corrected strategies](h122_physical_posterior_six.py) and [skeptical tests](test_h122_physical_posterior_six.py) are committed with [two new developmental SIX cohorts](.github/workflows/h122-corrected-physical-six.yml). Older real-game results remain valid as measured, but their purported exact conditional likelihood was not. No new champion is claimed pending original-source verification.

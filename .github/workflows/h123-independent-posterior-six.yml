@@ -1,0 +1,30 @@
+name: "H123 SIX independent posterior-planner holdout"
+on:
+  push:
+    paths:
+      - ".github/workflows/h123-independent-posterior-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_exact_public_team_six test_h120_signal_six test_h122_physical_posterior_six test_h123_holdout_six
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h123_holdout_six.py 990600000 2000 --audit 48
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h123_holdout_six.py 991600000 2000 --audit 48

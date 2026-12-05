@@ -4177,3 +4177,45 @@ development can still be described accurately as historical empirical
 comparisons, but NOT as exact-posterior population improvements.
 H122 correct initial-weight experiments remain independently running
 at this handoff and must not be confused with H121.
+
+
+## H121 complete legacy-weight exploratory outcomes and H123 prospective holdout
+
+[H121 TWO paired development cohorts and skeptical tests PASS]
+(https://github.com/udeudeude/solving-count-to-10/actions/runs/47565247082).
+Each had 300 previously unused SIX original physical deals.
+Absolute wins, A/B:
+H116 68/61 = **129/600**;
+H121 no-signal cap2000 71/65 = **136/600**;
+H121 no-signal cap10000 75/68 = **143/600**;
+H120 signal alone 62/58 = **120/600**;
+signal+old-weight team cap2000 67/63 = **130/600**;
+signal+old-weight team cap10000 75/65 = **140/600**.
+Compared to H116, no-signal cap10k had 9/7 rescues in A/B,
+2/0 regressions, **16 rescues / 2 regressions pooled**,
++14/600=**+2.3333 percentage points**, nominal two-sided exact
+paired p~0.001312. Cap2k had +7 victories with no regressions.
+Signal-only lost net nine games. Matched signaled versus unsignaled
+no-signal cap10k lost 0 in A, 3 in B (pooled -3 games).
+H121's source logs printed percentage-point differences inflated by
+100 due to a reporting-only bug; the code was fixed afterward, and
+the above counts and CORRECT percentages supersede that text.
+H121 true posterior was identified as MISWEIGHTED by the independent
+H122 combinatorial counterexample *before H121 outcomes were read*.
+No H121 champion promotion or proof of true expectation.
+
+**Frozen independent confirmation BEFORE examining H122 new development
+results:** [H123 prospective protocol](H123_FROZEN_SIX_POSTERIOR_HOLDOUT.md),
+[source auditor](h123_holdout_six.py), [skeptic tests]
+(test_h123_holdout_six.py), [workflow]
+(.github/workflows/h123-independent-posterior-six.yml).
+Two disjoint ORIGINAL SIX physical n2000 cohorts:
+990600000..990601999 and 991600000..991601999. Exactly THREE
+precommitted arms: current H116, H121 legacy no-signal cap10k,
+H122 corrected original-deal no-signal cap10k, all two forward passes.
+The two challengers differ ONLY in world weights and both use H116
+initial prescriptions. No seed tuning and no early champion promotion.
+Independent full original-source replay of changed outcomes and
+actual-pair posterior support are mandatory. The mathematical H122
+expected-population superiority of corrected vs H116 does NOT imply
+a difference on each physical game. Await complete jobs for evidence.
