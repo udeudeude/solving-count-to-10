@@ -19,7 +19,7 @@ from policy_conditioned_posterior import actual_shield
 
 def physical_weight(hand):
     counts=Counter(hand)
-    if max(counts.values())>3:
+    if counts and max(counts.values())>3:
         return 0
     weight=1
     for k in counts.values():
