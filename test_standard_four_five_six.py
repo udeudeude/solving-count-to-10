@@ -48,7 +48,8 @@ class StandardFourFiveSixTests(unittest.TestCase):
                 self.assertEqual(won,count>10)
                 if not won:
                     self.assertEqual(len(history),max(len(h) for h in hands))
-                    self.assertTrue(all(not any(qty > 0 for qty in c.values())\n                                        for c in original))
+                    self.assertTrue(all(not any(qty > 0 for qty in c.values())
+                                        for c in original))
     def test_four_player_short_hands_go_inactive_without_redeal(self):
         # Highest-first is a useful high-stall control; choose a verified
         # nonwinning physical deal instead of assuming one seed is a loss.
