@@ -1,0 +1,38 @@
+name: Enumerate forbidden advanced opening actions FIVE SIX
+on:
+  push:
+    paths:
+      - '.github/workflows/forbidden-opening-census.yml'
+      - 'forbidden_opening_census.py'
+      - 'test_forbidden_opening_census.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_forbidden_opening_census test_game
+  five_exact:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u forbidden_opening_census.py 5
+  six_exact:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u forbidden_opening_census.py 6
