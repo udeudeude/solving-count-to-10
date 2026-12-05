@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, pre_h110_four, pre_h116_six, pre_h126_six, pre_h127_five,
+    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five,
     champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
@@ -15,6 +15,7 @@ from public_team_five import PublicTeamFive
 from policy_conditioned_posterior import actual_shield
 from h122_physical_posterior_six import CorrectedTeamSix
 from h124_correct_five import CorrectedChampionFive
+from h128_four_true_prior import CorrectedFourTeam
 
 
 class ChampionRegistryTests(unittest.TestCase):
@@ -22,21 +23,23 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(set(CHAMPION_EVIDENCE), {4, 5, 6})
         four = champion_standard(4)
         old = baseline_standard(4)
+        h110 = pre_h129_four()
         five = champion_standard(5)
         six = champion_standard(6)
         self.assertIsInstance(old, DualLateFour)
         self.assertEqual(old.first_seat, 1)
-        self.assertIsInstance(four, AnonymousTerminal)
-        self.assertEqual((four.players, four.seat_mode, four.threshold_percent,
-                          four.zero_only), (4, "all", 0, True))
-        self.assertIsInstance(four.reference, FrontierRiskTax)
-        self.assertEqual((four.reference.players, four.reference.gap,
-                          four.reference.preference), (4, 1, "obsolete"))
-        self.assertIsInstance(four.reference.base, PrivateMonopolyShield)
-        self.assertEqual(four.reference.base.players, 4)
-        self.assertIsInstance(four.reference.base.reference, DualLateFour)
-        self.assertEqual(four.reference.base.reference.first_seat, 1)
-        self.assertEqual(pre_h110_four(), four.reference)
+        self.assertEqual(four, CorrectedFourTeam(2, "initial"))
+        self.assertIsInstance(h110, AnonymousTerminal)
+        self.assertEqual((h110.players, h110.seat_mode, h110.threshold_percent,
+                          h110.zero_only), (4, "all", 0, True))
+        self.assertIsInstance(h110.reference, FrontierRiskTax)
+        self.assertEqual((h110.reference.players, h110.reference.gap,
+                          h110.reference.preference), (4, 1, "obsolete"))
+        self.assertIsInstance(h110.reference.base, PrivateMonopolyShield)
+        self.assertEqual(h110.reference.base.players, 4)
+        self.assertIsInstance(h110.reference.base.reference, DualLateFour)
+        self.assertEqual(h110.reference.base.reference.first_seat, 1)
+        self.assertEqual(pre_h110_four(), h110.reference)
         self.assertIsInstance(pre_h97_four(), PrivateMonopolyShield)
         self.assertEqual(pre_h127_five(), PublicTeamFive("best", 3, "shield"))
         self.assertEqual(five, CorrectedChampionFive(2))
@@ -106,7 +109,7 @@ class ChampionRegistryTests(unittest.TestCase):
         # Independent frozen physical holdouts, not the development seeds.
         from anonymous_terminal_standard import anonymous_scores
         from zero_certificate_standard import physical_fixed_action_impossible
-        control, promoted = pre_h110_four(), champion_standard(4)
+        control, promoted = pre_h110_four(), pre_h129_four()
         for seed in (921401204, 922400401):
             physical = deal(4, Random(seed))
             old,old_trace = play(physical, control, Random(seed+10_000_000),

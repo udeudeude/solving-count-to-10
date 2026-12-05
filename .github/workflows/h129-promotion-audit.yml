@@ -1,0 +1,16 @@
+name: "H129 promoted FOUR champion regression audit"
+on:
+  push:
+    paths:
+      - ".github/workflows/h129-promotion-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_conditional_zero_guard_standard test_h126_h127_promotion test_h128_four_true_prior test_h129_holdout_four test_h129_promotion

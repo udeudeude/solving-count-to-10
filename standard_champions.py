@@ -50,11 +50,17 @@ def pre_h127_five():
     return baseline_standard(5)
 
 
+def pre_h129_four():
+    """Frozen H110 FOUR champion; original H128/H129 source reference."""
+    from anonymous_terminal_standard import AnonymousTerminal
+    return AnonymousTerminal(4, pre_h110_four(), "all", 0, True)
+
+
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
-        from anonymous_terminal_standard import AnonymousTerminal
-        return AnonymousTerminal(4, pre_h110_four(), "all", 0, True)
+        from h128_four_true_prior import CorrectedFourTeam
+        return CorrectedFourTeam(2, "initial")
     if players == 5:
         from h124_correct_five import CorrectedChampionFive
         return CorrectedChampionFive(2)
@@ -65,8 +71,8 @@ def champion_standard(players):
 
 
 CHAMPION_EVIDENCE = {
-    4: ("H110 zero-support protected FrontierRiskTax (H97)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47541722771"),
+    4: ("H129 corrected original-deal public team FOUR (2 x 4000)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47577426468"),
     5: ("H127 corrected original-deal posterior PublicTeamFive (2 x 3000)",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47566437045"),
     6: ("H126 corrected original-deal posterior team SIX (2 x 2000)",

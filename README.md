@@ -1,3 +1,11 @@
+## H129: New FOUR STANDARD champion independently confirmed (2026-12-05)
+
+[**Both untouched independent n4,000 cohorts and skeptical prerequisites PASSED**](https://github.com/udeudeude/solving-count-to-10/actions/runs/47577426468). Corrected original-deal **two-seat FOUR public team** beat frozen H110 **5,896 versus 5,860 victories in 8,000 original physical deals**, **46 rescues/10 regressions**. FOUR win rate **73.70%** versus **73.25%**, +**0.450 ±0.183 percentage points** (approximate paired 95% halfwidth), exact two-sided paired **p=0.00000124545**. Both fully independent cohorts improved: 2929→2945 (+16) and 2931→2951 (+20). Independent source-engine replay verified all changed physical games, all same six-round openings, hand-private legal cards and correct original 8/8/7/7 deals. Actual newly saved rescue/regression witnesses: A 830400179/830400178, B 831400077/831400786.
+
+**PROMOTED:** FOUR `CorrectedFourTeam(2,"initial")`, with old H110 frozen explicitly as `pre_h129_four()`. FIVE remains H127, SIX H126. The [H128 true-prior theorem](H128_FOUR_INITIAL_PRIOR_THEOREM.md) proves exact conditional expected-value noninferiority, **not pointwise safety** (the ten regressions are genuine). [Full prospective design](H129_FROZEN_FOUR_HOLDOUT.md) and [original physical auditor](h129_holdout_four.py). Dedicated post-promotion tests, plus the complete source suite, must run independently before claiming green status. Seven-day pilot now **eight** independently confirmed incremental gains.
+
+---
+
 ## H129: FOUR STANDARD corrected-posterior challenger enters untouched holdout (2026-12-05)
 
 [H128 independently verified development](https://github.com/udeudeude/solving-count-to-10/actions/runs/47577158122): two 500-deal, physically paired FOUR cohorts each yielded **6 extra wins and zero regressions** over H110. Pooled H110 721/1,000 versus true-original-deal late team **733/1,000**. Original-deal exact conditional winning-mass calculations independently estimated +1.1131 and +0.8604 percentage points; observed +1.20 is exploratory, not an independent championship claim. The misspecified residual-only control won 730/1,000. All 34 skeptical source tests and both cohorts passed. [H128 theorem](H128_FOUR_INITIAL_PRIOR_THEOREM.md).
