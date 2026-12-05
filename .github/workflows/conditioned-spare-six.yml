@@ -1,0 +1,51 @@
+name: Conditioned spare SIX specialist prospective tests
+on:
+  push:
+    paths:
+      - '.github/workflows/conditioned-spare-six.yml'
+  workflow_dispatch:
+
+# Separate untouched seeds. No retrospective policy or seed tuning.
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_conditioned_spare_six test_policy_conditioned_posterior test_posterior_focal_likelihood test_game
+
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u conditioned_spare_six.py 435600000 80 --audit 12
+
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u conditioned_spare_six.py 436600000 300 --audit 30
+
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u conditioned_spare_six.py 437600000 300 --audit 30
