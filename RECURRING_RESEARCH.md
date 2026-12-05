@@ -1,3 +1,10 @@
+### Session 77 follow-through: H95 constructive FOUR witness PASS; FIVE 1,500-case first atlas sample
+
+[Original source-engine H95 FOUR live witness workflow 47519777033](https://github.com/udeudeude/solving-count-to-10/actions/runs/47519777033) **PASS**. Confirmed a physical 30-card 8/8/7/7 deal with target8 and (c8,c9,c10)=(2,2,2), every required value survives but four mandatory penultimate plays plus two final plays cannot succeed, even with omniscient action assignment.
+
+[H95 first FIVE atlas cohort 553500000 n1500](https://github.com/udeudeude/solving-count-to-10/actions/runs/47519475462) **PASS**. Champion 596 wins. Of 904 losses, 756 (83.6%) publicly exhausted a necessary future value, just 5 (0.55%) failed solely due to private physical ownership despite live values, and 143 (15.8%) remained omniscient-physically recoverable but decentralized coordination failed. FIRST sample only, not new confirmation or champion; second FIVE and two SIX n1500 still in progress. The surprising inference is that nonexhausted FIVE terminal losses are overwhelmingly a *coordination* rather than capacity/ownership problem. SIX's unknown distribution will determine whether to target early resource protection or better joint terminal information. Check pending cohorts before prioritizing new experiments.
+
+---
 ### Session 77 verified H95 handoff: no anonymous terminal capacity obstruction in FIVE/SIX, rare FOUR exception
 
 **H94 negative all-count verification COMPLETE:** [workflow 47514912569](https://github.com/udeudeude/solving-count-to-10/actions/runs/47514912569), all 5 jobs PASS; FOUR 5,000, FIVE 750, SIX 750 advanced-champion paired deals; zero certificate activations or incremental rescues. Keep the mathematical result but stop prioritizing rare late safeguards.
