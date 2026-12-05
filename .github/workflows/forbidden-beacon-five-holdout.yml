@@ -1,0 +1,38 @@
+name: FIVE forbidden-opening one-sided signal independent confirmation
+on:
+  push:
+    paths:
+      - '.github/workflows/forbidden-beacon-five-holdout.yml'
+      - 'forbidden_beacon_five_holdout.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reject spontaneous codewords, replay original engine, verify one-card privacy
+        run: python -m unittest -v test_forbidden_opening_beacon test_forbidden_opening_census test_game
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u forbidden_beacon_five_holdout.py 492500000 5000 --audit 40
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u forbidden_beacon_five_holdout.py 493500000 5000 --audit 40
