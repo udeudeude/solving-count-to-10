@@ -6,7 +6,7 @@ from game import deal,play
 from final_round_reservation import independent_replay
 from private_monopoly_certificate_standard import (
     certificate,active_count,PrivateMonopolyShield,cohort)
-from standard_champions import champion_standard
+from standard_champions import baseline_standard
 
 
 class PrivateMonopolyCertificateTests(unittest.TestCase):
@@ -37,7 +37,7 @@ class PrivateMonopolyCertificateTests(unittest.TestCase):
                          [6]*5)
     def test_original_source_replay_all_primary_counts(self):
         for players in (4,5,6):
-            old=champion_standard(players)
+            old=baseline_standard(players)
             guard=PrivateMonopolyShield(players,old)
             for offset in range(8):
                 seed=524500000+players*10000+offset
