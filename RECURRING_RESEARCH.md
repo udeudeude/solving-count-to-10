@@ -1363,3 +1363,28 @@ NO results or passing jobs may be assumed before logs complete.
 No new champion promotion and THREE two-card remains secondary.
 H121 old-weight cohorts 981/982 run independently as diagnostics,
 not corrected confirmation.
+
+
+### H122 independent triple-copy replication and reporting audit (2026-12-05)
+
+A second brute-force verifier enumerates all 9!=362,880 labeled physical
+permutations of three copies of each rank 1,2,3 into three three-card hands.
+Conditional on publicly attributable smallest-card plays (1,1,2), two
+residual rank worlds have ACTUAL frequencies 11,664 and 5,832, versus
+the old residual-only likelihood's equal weights 6 and 6. Correct
+initial-deal world weights 54 and 27 reproduce the frequencies after
+the constant (3!)^3 hand-order factor. This removes the possibility
+that the previously discovered two-copy counterexample was peculiar
+to not having the game's triple-rank multiplicity. Exact derivation
+applies equally to FOUR's 8/8/7/7 and FIVE's equal hands.
+[Source skeptical test](test_h122_physical_posterior_six.py).
+
+Separate H121 DEVELOPMENT runner source audit found a REPORTING-ONLY
+unit bug: the shared paired-analysis helper already returns percentage
+points, so printing 100*delta inflated displayed differences 100-fold.
+The code now prints the correct percentage-point scale. Original win,
+rescue and regression counts are unaffected. H121 old-residual-weight
+development can still be described accurately as historical empirical
+comparisons, but NOT as exact-posterior population improvements.
+H122 correct initial-weight experiments remain independently running
+at this handoff and must not be confused with H121.

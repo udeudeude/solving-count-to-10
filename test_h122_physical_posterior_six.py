@@ -44,6 +44,38 @@ class H122PhysicalPriorTests(unittest.TestCase):
                 denominator*=factorial(counts[3])
             self.assertEqual(numerator//denominator*8,expected)
 
+    def test_triple_copy_original_deal_and_unequal_conditional_weights(self):
+        # A second independent counterexample with the game's actual THREE
+        # copies per rank, not the two-copy miniature above. Each of three
+        # seats starts with three cards and publicly reveals its minimum.
+        # Under public moves (1,1,2), two residual worlds have identical
+        # legacy hypergeometric weight 6 but true physical probabilities 2:1.
+        values = (1,1,1,2,2,2,3,3,3)
+        world_counts = Counter()
+        for perm in permutations(range(9)):
+            hands = [tuple(sorted(values[perm[3*s+j]] for j in range(3)))
+                     for s in range(3)]
+            if tuple(h[0] for h in hands) != (1,1,2):
+                continue
+            world_counts[tuple(h[1:] for h in hands)] += 1
+        a = ((1,2),(2,3),(3,3))
+        b = ((1,2),(3,3),(2,3))
+        self.assertEqual(world_counts[a], 11664)
+        self.assertEqual(world_counts[b], 5832)
+        self.assertEqual(world_counts[a], 2*world_counts[b])
+        def initial_multiplier(residual):
+            original = [(played,)+tuple(hand) for played,hand
+                        in zip((1,1,2), residual)]
+            d = 1
+            for hand in original:
+                counts = Counter(hand)
+                d *= factorial(counts[1])*factorial(counts[2])*factorial(counts[3])
+            return factorial(3)**3//d
+        self.assertEqual(initial_multiplier(a), 54)
+        self.assertEqual(initial_multiplier(b), 27)
+        self.assertEqual(world_counts[a], initial_multiplier(a)*factorial(3)**3)
+        self.assertEqual(world_counts[b], initial_multiplier(b)*factorial(3)**3)
+
     def test_corrected_support_and_monotone_exact_mass(self):
         for seed in (945600022,946600006,973600024):
             physical=deal(6,Random(seed))

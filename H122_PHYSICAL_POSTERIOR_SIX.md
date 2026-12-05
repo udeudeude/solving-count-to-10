@@ -37,6 +37,29 @@ The test exhaustively reproduces the permutation counts and the
 initial-allocation factorial calculation. This counterexample is
 independent of the six-player strategy implementation.
 
+
+### Independent replication using exactly three copies per rank
+
+The same bias occurs with triple-copy ranks, so it is not an artifact
+of the two-copy miniature. Exhaustively enumerate all 9!=362,880
+labeled-card permutations of ranks (1,1,1,2,2,2,3,3,3)
+dealt into three seats of three. Each reveals its minimum.
+Conditioning on attributable plays (1,1,2), the residual world
+((1,2),(2,3),(3,3)) occurs **11,664** times while
+((1,2),(3,3),(2,3)) occurs **5,832** times. Legacy residual
+weights are **6 and 6**, incorrectly making these worlds equiprobable.
+Correct original-multiset factors are **54 and 27**, multiplied by
+the constant hand-order factor (3!)^3=216. The corresponding source
+test enumerates all 362,880 physical permutations independently.
+
+**Generalization to FOUR and FIVE:** For any fixed initial seat sizes,
+including FOUR's unequal 8/8/7/7, the original rank-world likelihood is
+proportional to product_rank (rank multiplicity)! divided by the
+factorial of each seat's ORIGINAL count of that rank. Hand-order factors
+product_seat (initial hand size)! cancel in posterior ratios. Therefore
+the same selection-bias audit applies to FIVE as well; this does not
+by itself establish that their champion decisions are incorrect.
+
 ## Correct physical likelihood
 
 Let \`p[s,v]\` be the number of rank-v cards publicly played by seat s

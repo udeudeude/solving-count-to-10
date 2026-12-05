@@ -170,8 +170,8 @@ def cohort(start, count, audit=20):
             continue
         r, l, delta, half95 = paired(outcome[name], outcome["h116"])
         print("H121_PAIRED", start, name, "vs_h116", r, l,
-              "delta_pp", round(100*delta, 6),
-              "half95_pp", round(100*half95, 6), flush=True)
+              "delta_pp", round(delta, 6),
+              "half95_pp", round(half95, 6), flush=True)
     for cap in (2000, 10000):
         a, b = "signaled_"+str(cap), "unsignaled_"+str(cap)
         r, l, delta, half95 = paired(outcome[a], outcome[b])

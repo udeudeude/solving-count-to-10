@@ -98,3 +98,14 @@ different earlier-round prescriptions or rigorous capacity bounds.
 Only FOUR/FIVE/SIX one-card source/champion tests are prerequisites.
 All new optimization and simulation is on SIX STANDARD. THREE
 two-card is intentionally outside the optimization objective.
+
+## Methodological correction before promotion
+
+The H121 development policies retained H117/H120's historically frozen
+**residual-deck** weighting, which an independent triple-copy rank
+enumeration has now shown is NOT exact physical posterior weighting
+following policy-dependent public actions. H121 remains a valid pairwise
+physical *strategy comparison* and preserves frozen reproducibility, but
+its earlier physical-exact conditional-expectation theorem and any
+population nonregression inference must be withdrawn. H122 separately
+corrects the original-deal weighting using NEW development seeds.
