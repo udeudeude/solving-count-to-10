@@ -1,0 +1,41 @@
+name: Public anti-information spare nomination SIX STANDARD
+on:
+  push:
+    paths:
+      - '.github/workflows/dynamic-spare-six.yml'
+      - 'dynamic_spare_six.py'
+      - 'test_dynamic_spare_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Source engine and independent conditioned-world checks FOUR FIVE SIX
+        run: python -m unittest -v test_dynamic_spare_six test_conditioned_spare_six test_policy_conditioned_posterior test_game
+  six_development_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired prospective DEVELOPMENT cohort A, all predeclared modes
+        run: python -u dynamic_spare_six.py 496600000 450 --audit 24
+  six_development_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Disjoint paired DEVELOPMENT cohort B, not promotion holdout
+        run: python -u dynamic_spare_six.py 497600000 450 --audit 24
