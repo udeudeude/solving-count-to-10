@@ -1,0 +1,38 @@
+name: FIVE public-team gain anatomy (post-confirmation development)
+on:
+  push:
+    paths:
+      - '.github/workflows/five-team-gain-anatomy.yml'
+      - 'five_team_gain_anatomy.py'
+      - 'test_five_team_gain_anatomy.py'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_public_team_five test_five_team_gain_anatomy
+  cohort_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u five_team_gain_anatomy.py 517500000 600 --audit 40
+  cohort_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u five_team_gain_anatomy.py 518500000 600 --audit 40
