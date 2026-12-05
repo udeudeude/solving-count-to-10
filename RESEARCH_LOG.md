@@ -3972,3 +3972,54 @@ large holdouts are not mixed with these exploratory 500 physical deals.
 Current champion is H116 SIX; H119 unpromoted. H119 skeptical
 certificate tests PASS; full-suite post-promotion check was running
 at this recorded handoff.
+
+## 2026-12-05 H120: SIX STANDARD public signaling with correct posterior
+
+Read README, recurring handoff, research log, one-card game engine and tests,
+FOUR/FIVE/SIX champion registry, H116/H118/H119 experiments and source.
+Original engine preserves the physical triple-copy deck, one simultaneous
+attributable card per active seat, private hand boundaries, and FOUR's 8/8/7/7
+unequal hands. Existing rotating-ownership and private-monopoly safeguards
+remain intact; no promotion from this exploratory cycle.
+
+**New playable protocol and mathematical claims:**
+[H120_SIGNALING_SIX_THEOREM.md](H120_SIGNALING_SIX_THEOREM.md),
+[h120_signal_six.py](h120_signal_six.py).
+On SIX's third round a seat may use an otherwise obsolete-card choice
+to encode the private presence of the target or its successor, provided
+the confirmed H116 champion would also spend an obsolete rank and
+two distinct obsolete choices exist. Such a substitution cannot
+change the immediate round's counting progress, but does consume a
+different physical card and may improve or worsen long-run success.
+
+A common exact fourth-round team planner then reconstructs hypothetical
+worlds conditioned on the *new* signaling opening, not H118's old
+opening. Publicly weighted coordinate ascent is conditionally monotonic
+relative to H116 on eligible signaled histories; it does not guarantee
+greater wins against unchanged-opening H116 over full physical deals.
+All live choices are own-hand and public-history only.
+
+**Development experiment, frozen before observing outcomes:**
+Two disjoint SIX paired cohorts, 973600000..973600299 and
+974600000..974600299 (300 deals each), comparing H116, H118,
+signal-only, signal+exact2000 and signal+exact10000.
+[Executable verification and experiment](.github/workflows/h120-signal-six.yml),
+[test source](test_h120_signal_six.py). Replays changed transcripts and
+independently checks true-world posterior compatibility. Four/five one-card
+source tests run as skeptical prerequisites. NO new champion yet;
+fresh holdouts must be frozen separately after a genuinely positive
+development result.
+
+**Unorthodox hypotheses ledger:** H120A redundant obsolete cards as
+predeal public signaling alphabet; H120B more information can be worse
+because a card is irreversibly consumed; H120C public exactness caps may
+change whether information helps. These are conjectures, not proven
+win-rate effects. The seven-day pilot continues to be judged by five
+independently confirmed earlier champion advances (H92, H75, H97,
+H110, H116), not by code or workflow count. Three-player two-card
+variant untouched this cycle.
+
+[Source commit](https://github.com/udeudeude/solving-count-to-10/commit/8bcf3be9b4528daf9d7c909438fc98acb348b199) |
+[Workflow commit](https://github.com/udeudeude/solving-count-to-10/commit/9fd3f9f1e97d5c523cfa328503ab230dcf653e7d) |
+[Run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47559735198)
+
