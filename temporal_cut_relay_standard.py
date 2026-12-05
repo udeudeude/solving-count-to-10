@@ -19,7 +19,12 @@ from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
 from policy_conditioned_posterior import actual_shield,ConditionedFifth
 from conditioned_spare_six import ConditionedSpareSix
-from terminal_ceiling_standard import opening_length
+def opening_length(players):
+    # Deliberately defined in the playable module: no dependency on
+    # the omniscient diagnostic's residual-hand reconstruction.
+    if players not in (5,6):
+        raise ValueError('FIVE/SIX STANDARD only')
+    return 30//players - 2
 
 
 @dataclass(frozen=True)
