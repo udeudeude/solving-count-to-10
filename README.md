@@ -1,3 +1,17 @@
+## Session 67: Exact FIVE/SIX terminal ceilings expose large unsolved coordination gaps (2026-12-04/05)
+
+**Independent [source-engine 4-cohort study PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47466782917).** After four FIVE rounds or three SIX rounds, every seat holds exactly two cards, so an *unplayable full-information* auditor can exhaust all **32/64** paired simultaneous actions, plus forced final cards. It identifies physically possible endings squandered by our current playable private-information protocols, without leaking opponent hands to any strategy. [Mathematical proof](TERMINAL_CEILING_STANDARD_THEOREM.md) · [code](terminal_ceiling_standard.py) · [independent physical audits](test_terminal_ceiling_standard.py).
+
+| STANDARD | Current legal policy on same physical deals | Exact full-information ceiling after SAME opening | Additional physically possible late wins |
+| --- | ---: | ---: | ---: |
+| FOUR n10,000 | dual1 72.21% | 72.88% | **0.67 +/-0.16 points** |
+| FIVE n6,000 | ConditionedFifth 37.27% | 48.97% | **11.70 +/-0.81 points** |
+| SIX n2,400 | high-index spare 20.50% | 40.25% | **19.75 +/-1.59 points** |
+
+**Research implication:** FOUR's current terminal policy is close to the fixed-prefix limit: improve the opening. FIVE/SIX have large unresolved late coordination gaps despite many successful possible joint assignments: investigate prearranged decentralized matching and correct-policy-conditioned public information. The full-information oracle is **NOT a legal game strategy or global upper bound across altered openings**. A mathematically exact [temporal-cut constraint equivalence](TERMINAL_CEILING_STANDARD_THEOREM.md) was independently verified ([21 tests PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47467226443)), but the direct playable cut-only hypothesis **failed** [FIVE/SIX development experiments](https://github.com/udeudeude/solving-count-to-10/actions/runs/47467514050): all tested cut modes underperformed their advanced shields. No champion changes. The original frozen terminal job's paired delta/half-width display accidentally multiplied percentage points by 100; the corrected figures above, raw wins and independent bounds are documented in [RESEARCH_LOG.md](RESEARCH_LOG.md), with [print-only fix](https://github.com/udeudeude/solving-count-to-10/commit/d09427ca64892b40edfd0b0c94dc2f9d16e9c760).
+
+---
+
 ## Session 66: A new independently replicated FOUR STANDARD champion (2026-12-04/05)
 
 **New approach: exploit the 8/8/7/7 uneven deal.** After six rounds, each short-hand seat has exactly one forced card, while each long-hand seat has two. For a long-hand chooser, there are only **12 possible labeled allocations** of the four unseen physical cards. This permits an **exact, legal two-round posterior**, conditioned on every player's attributable public action, without showing any private opponents' cards or discussing strategy after dealing. [Mathematics](LATE_FOUR_POSTERIOR_THEOREM.md), [single-specialist implementation](late_four_specialist.py).
