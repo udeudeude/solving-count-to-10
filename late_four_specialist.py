@@ -50,7 +50,15 @@ def score_late_four(reference, own, history, me):
                 continue
             if not prior_play_compatible(reference,(short3,),history,3):
                 continue
-            othermove=reference(otherpair,target,history,other,Random(0))
+            try:
+                othermove=reference(otherpair,target,history,other,Random(0))
+            except AssertionError as exc:
+                # A nested hypothetical first expert might have zero global
+                # physical support even if this local pair passes replay.
+                # Such an assignment contributes zero outer posterior mass.
+                if "true four-player posterior impossible" in str(exc):
+                    continue
+                raise
             if othermove not in otherpair:
                 raise AssertionError("imaginary long teammate played absent card")
             last_other=list(otherpair)
