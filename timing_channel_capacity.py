@@ -141,6 +141,8 @@ def cohort(players,start,count,audit=16):
         seed=start+k
         initial=deal(players,Random(seed))
         original,trace=play(initial,policy,Random(seed+10_000_000),True,1)
+        if original:
+            stats["baseline_wins"]+=1
         if k<audit:
             assert (independent_replay(initial,trace)>10)==original
             assert sorted(map(len,initial)) == (
@@ -198,8 +200,6 @@ def cohort(players,start,count,audit=16):
                 first.setdefault("rescue",(seed,site))
             if original and not win2:
                 first.setdefault("regression",(seed,site))
-        if original:
-            stats["baseline_wins"]+=1
     print("TIMING_CAPACITY",players,start,count,
           "reference",type(policy).__name__,
           "baseline_wins",stats["baseline_wins"],
