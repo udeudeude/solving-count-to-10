@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - '.github/workflows/timing-channel-capacity.yml'
+      - 'timing_channel_capacity.py'
+      - 'test_timing_channel_capacity.py'
   workflow_dispatch:
 jobs:
   skeptical:
