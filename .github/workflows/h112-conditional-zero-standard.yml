@@ -1,0 +1,44 @@
+name: "H112 conditioned zero-support 5/6 STANDARD development"
+on:
+  push:
+    paths:
+      - ".github/workflows/h112-conditional-zero-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_conditional_zero_guard_standard
+  six_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u conditional_zero_guard_standard.py 6 933600000 220 --audit 10
+  six_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u conditional_zero_guard_standard.py 6 934600000 220 --audit 10
+  five_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u conditional_zero_guard_standard.py 5 933500000 150 --audit 10
+  five_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u conditional_zero_guard_standard.py 5 934500000 150 --audit 10
