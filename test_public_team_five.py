@@ -53,6 +53,23 @@ class PublicTeamFiveTests(unittest.TestCase):
             self.assertEqual(m1,mass)
             self.assertGreaterEqual(after,score1)
 
+    def test_public_best_order_conditioned_start_is_exactly_noninferior(self):
+        physical,h,remaining,_seed=sample_state()
+        forward=public_team_plan_five(h,"forward",3,"conditioned")
+        reverse=public_team_plan_five(h,"reverse",3,"conditioned")
+        chosen=public_team_plan_five(h,"best",3,"conditioned")
+        self.assertEqual(chosen[1],forward[1])
+        self.assertEqual(chosen[1],reverse[1])
+        self.assertEqual(chosen[2][0],forward[2][0])
+        self.assertEqual(chosen[2][0],reverse[2][0])
+        self.assertGreaterEqual(chosen[2][1],forward[2][1])
+        self.assertGreaterEqual(chosen[2][1],reverse[2][1])
+        self.assertGreaterEqual(chosen[2][1],chosen[2][0])
+        shorter=public_team_plan_five(h,"best",2,"conditioned")
+        self.assertGreaterEqual(chosen[2][1],shorter[2][1])
+        self.assertIn(chosen[0][0][tuple(sorted(remaining[0]))],
+                      remaining[0])
+
     def test_original_game_replay_frozen_prefix_and_private_legality(self):
         reference=actual_shield(5)
         for seed in (506501002,506501003,506501005,506501009):
