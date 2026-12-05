@@ -1,3 +1,21 @@
+## H132: SIX computational seat order changes plans, but not yet wins (2026-12-05)
+
+[All seven dedicated skeptical and paired-development jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47582419740). **No champion change.** Prespecified new DEVELOPMENT comparisons of 2-pass true-physical Bayesian terminal team plans against extra third sweeps (FOUR, FIVE) or the publicly better forward/reverse 3-pass table (SIX):
+
+| STANDARD | Deals | Confirmed champion | New experimental plan | Physical rescues / regressions |
+| --- | ---: | ---: | ---: | ---: |
+| FOUR | 900 | 649 | 649 | 0 / 0 |
+| FIVE | 800 | 315 | 315 | 0 / 0 |
+| SIX | 440 | **112** | **107** | 2 / 7 |
+
+Mathematical exact initial-deal-weighted conditional expected improvements were zero for FOUR, about **+0.0234 percentage points** for FIVE and **+0.1360 points** for SIX on sampled public prefixes, despite the SIX observed net five-game loss. Both SIX physical cohorts favored incumbent. It is **not** a contradiction: conditional expected superiority need not preserve individual successes. The novel verified mechanism is that **imaginary optimization seat order matters even though actual play remains simultaneous**, but its physical benefits are too small to claim. [Detailed audited results and unorthodox next conjecture](H132_COMPLETED_RESULTS.md) · [H132 formal argument](H132_PLANNING_ORDER_STANDARD_THEOREM.md) · [handoff](RECURRING_RESEARCH.md).
+
+**H131 follow-through:** [26 skeptical tests and both FOUR n400 development cohorts passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47578116381); H131's public-safe subteam had exactly **572/800** wins, tying H130's safe veto rather than adding actual wins. H110 baseline **570/800**; unrestricted H128 **575/800**. One fully safe partial public plan was synthesized, but it did not rescue a sampled physical loss. H131 is not promoted.
+
+**Champions remain:** FOUR H129, FIVE H127, SIX H126. Pilot still eight independent confirmed improvements, not a game solution. Complete repository suite after H132 commits still running at evidence publication; all H132 dedicated tests and experiments passed.
+
+---
+
 ## H131: Exact pointwise-safe subset synthesis experiment (FOUR STANDARD)
 
 [New formal-methods theorem](H131_SAFE_SUBTEAM_FOUR_THEOREM.md) · [source implementation](h131_safe_subteam_four.py) · [skeptical tests](test_h131_safe_subteam_four.py) · [two independently seeded development blocks](.github/workflows/h131-subteam-four.yml).
