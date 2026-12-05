@@ -95,3 +95,28 @@ quantified before building further protocols.
 All scripts preserve 4/5/6 one-card rounds, unequal FOUR 8/8/7/7 hands,
 attributable simultaneous choices, no conversation or revelation after deal,
 and distinguish omniscient **auditors** from legal own-hand **policies**.
+
+
+## Final empirical results, 2026-12-05
+
+**ALL SEVEN research verification and cohort jobs PASS:** [H100/H101 workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47536207152). Each count has two independent DEVELOPMENT seed cohorts, one card per active seat, physically replayed source deals. The champion and six public-hash action variants on the *same* paired deals yielded:
+
+| STANDARD | Deals | Champion | Assist half | Assist 1/n | Defer half | Defer 1/n | Both half | Both 1/n |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| FOUR | 560 | **418** | 382 | 398 | 387 | 372 | 379 | 383 |
+| FIVE | 360 | **135** | 109 | 130 | 107 | 88 | 104 | 91 |
+| SIX | 560 | **115** | 100 | 110 | 94 | 77 | 94 | 79 |
+
+No alternative beat the incumbent. More aggressive q=1/2 assist had net pooled paired deltas FOUR -36/560 (-6.43 percentage points, 7 rescues and 43 regressions), FIVE -26/360 (-7.22 points, 11/37), SIX -15/560 (-2.68 points, 12/27). These are exploratory development samples, not confirmation holdouts. FIVE altered public histories often made old posterior models incompatible; fallbacks explicitly counted, so never imply correct Bayesian conditioning for H100 continuations.
+
+**H101 independent offline exact physical witness atlas:**
+
+| STANDARD | Deals | Defeats with 1-seat repair under omniscient continuation | Some immediate-win repair | Delayed-only |
+|---|---:|---:|---:|---:|
+| FOUR | 440 | 30 | **18 (60.0%)** | 12 |
+| FIVE | 360 | 57 | **8 (14.0%)** | 49 |
+| SIX | 360 | 68 | **1 (1.5%)** | 67 |
+
+The H98 rescuer set is generally **NOT** an already-winning unilateral action. Most FIVE and virtually all SIX repairs require later omniscient teamwork. This is not a legal game policy and does not reveal hidden hands during actual play.
+
+**Conclusion:** q≈0.55 was the mathematical optimum ONLY under counterfactual full-information identification of true rescuers. The real public-hash policy usually harmed victories and cannot use oracle membership. H103's separate physically legal audit quantifies how rarely the own-target proxy identifies the actual required alternate rank. See [H103 theorem and empirical results](FALSE_POSITIVE_CONTENTION_STANDARD_THEOREM.md) and [full Session80 log](RESEARCH_LOG.md). Hypotheses H104/H105 should select non-target replacement ranks with **policy-conditioned full-game continuation** optimization, not more one-round target-only contention. No champion promotion.

@@ -3694,3 +3694,53 @@ Read the current README, recurring handoff, main research log, engine, frozen ch
 **Skeptical check actually found a test problem:** First GitHub Actions skeptic run [47536144852](https://github.com/udeudeude/solving-count-to-10/actions/runs/47536144852) failed because synthetic test repeated rank 7 more than its three physical copies; H100 correctly checked seen[7]==3, not >=3 for impossible overdeals. Replaced the fixture with a genuinely physical 20-card, five-round public transcript, with cumulative target 5 and exactly three 7s; this is a **test-only** correction, not a silent change to H100 policy. New run [47536207152](https://github.com/udeudeude/solving-count-to-10/actions/runs/47536207152) is the one to inspect. Previous core tests in the failed run were all PASS before that one false fixture assertion.
 
 **Protocol status:** NO champion change before actual paired results and independent holdouts. FOUR FrontierRiskTax; FIVE PublicTeamFive; SIX protected shield. All work this run directly addresses user-priority primary STANDARD variants; THREE two-card was untouched. The seven-day pilot has two independently verified FOUR improvements and one FIVE improvement, no SIX promotion. Continue pursuing SIX early exhaustion and FIVE posterior-consistent team plans if the collision hypothesis fails. See [H100_H101_STANDARD_RESEARCH.md](H100_H101_STANDARD_RESEARCH.md).
+
+
+## Session 80 final results, 2026-12-05: H100/H101/H103 all independent workflows PASS
+
+Both independently seeded six-cohort research workflows finished **all seven jobs PASS**, including original single-card engine and own-hand/public-history skepticism: [H100/H101 verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47536207152) and [H103 verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47536441979). These are **development cohorts** and offline audits, **NOT untouched holdout confirmations**.
+
+### H100 actual playable public-hash contention: all six challengers lose
+
+| STANDARD | Paired deals | Champion wins | Assist q=1/2 | Assist q=1/n | Defer q=1/2 | Defer q=1/n | Both q=1/2 | Both q=1/n |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| FOUR | 560 | **418** | 382 | 398 | 387 | 372 | 379 | 383 |
+| FIVE | 360 | **135** | 109 | 130 | 107 | 88 | 104 | 91 |
+| SIX | 560 | **115** | 100 | 110 | 94 | 77 | 94 | 79 |
+
+Each variant has TWO separate physical-deal development cohorts; all arms played exactly the same deal within each cohort. Even the *best* H100 arm in each count underperforms the current champion (FOUR 398 vs 418; FIVE 130 vs 135; SIX 110 vs 115). No candidate merits promotion or untouched expensive holdouts.
+
+For the more aggressive assist at q=1/2, pooled paired rescue/regression witnesses:
+FOUR **7/43** (+7 formerly losing wins; -43 formerly winning games), net **-6.43 percentage points**; FIVE **11/37**, net **-7.22**; SIX **12/27**, net **-2.68**. Differences are in *percentage points of overall physical games*, not relative percentages of oracle-rescuable endings. FIVE's modified openings generated significant uncalibrated downstream Bayesian fallback usage; the code counts it explicitly, and these arms cannot be presented as exact posterior policies. Previous H100 oracle-Bernoulli 0.48 opportunity numbers do **not** predict actual victory rates.
+
+### H101, separate exact offline last-opening witness audit
+
+| STANDARD | Source deals | Defeats repairable by 1 opening seat and omniscient continuation | Any repair wins **immediately** | Require later omniscient continuation |
+|---|---:|---:|---:|---:|
+| FOUR | 440 | 30 | **18 (60.0%)** | 12 |
+| FIVE | 360 | 57 | **8 (14.0%)** | 49 |
+| SIX | 360 | 68 | **1 (1.5%)** | 67 |
+
+The distinction is structural. The H98 phrase "one-seat rescue" meant that changing a single opening action permits an **omniscient subsequent continuation**, not that one seat can personally win that opening or automatically coordinate the later ending. Among this independently drawn H101 sample, only **1/68** six-player one-seat rescues wins immediately. Therefore a one-round slotted contention protocol that ignores future team plans attacks the wrong causal bottleneck for SIX. H101 uses complete hands **after** running legal games as an external mathematical auditor, never in any live action selection. Immediate-win opportunities must have target >= 7/6/5 at the last opening in FOUR/FIVE/SIX respectively.
+
+### H103, separate unbiased physical audit: the target card is mostly the wrong intervention
+
+H100 "assist" allows only a player holding *the current target* to override its incumbent decision with that number. The independent H103 source auditor checks all fully physical H98 one-seat rescue alternatives, and asks whether **any** H100-style target candidate could actually rescue the ending:
+
+| STANDARD | Source deals | One-seat rescuable defeats | At least one correct target-assist candidate | **No correct target-assist candidate** |
+|---|---:|---:|---:|---:|
+| FOUR | 480 | 31 | 4 (12.9%) | **27 (87.1%)** |
+| FIVE | 400 | 70 | 22 (31.4%) | **48 (68.6%)** |
+| SIX | 400 | 71 | 15 (21.1%) | **56 (78.9%)** |
+
+False-positive target-assist candidates also occur: FOUR 4, FIVE 24, SIX 24 in the pooled audits; genuinely useful target-assist candidates FOUR 8, FIVE 31, SIX 25. These are **candidate-seat** counts, unlike the deal-level counts in the table. A single deal can contain both true and false candidates. Most missed opportunities require changing another rank, or are impossible for the narrow H100 trigger. Some opportunities permit changing multiple distinct ranks. Thus the mathematical H103 false-positive theorem is correct, but these data emphasize **low coverage of genuine rescues, as well as spurious intervention**, rather than proving false-positive collisions alone caused the full-game losses.
+
+### Evidence categories, lessons and next direction
+
+**PROOF:** The Bernoulli model's unique optimal mixture rates (FOUR .531182, FIVE .568050, SIX .549424) are exact *conditionally on ideal oracle eligibility*; with false positive contenders, the model's optimum depends on the *total* contenders 1/(k+f). Neither model conveys hidden real oracle eligibility to a player. The H101 immediate-win capacity threshold is a necessary bound.
+
+**EMPIRICAL:** All H100 contenders performed worse in these fresh, paired DEVELOPMENT cohorts; H101 and H103 independent cohorts sharply distinguish actionable immediate wins, future planning dependence, false candidate selection, and rank coverage. None of these offline metrics is an achievable strategy winning rate.
+
+**HYPOTHESES H104/H105:** Identify whether **non-target** rank interventions can be selected from own hand and public attributable history using the *correct policy-conditioned marginal posterior*, then optimize the all-seat contingent continuation jointly. For SIX, test counterintuitive policy of spending current target locally but conserving a different rank whose future missing copy would trigger collision, guided by posterior expected **full-game** win rather than one-step count. Avoid uncalibrated fallback after changed openings and no oracle membership in playable policy.
+
+**Champion status unchanged:** FOUR FrontierRiskTax H97, FIVE PublicTeamFive H75, SIX protected shield. The seven-day pilot is judged by prior independently confirmed FOUR and FIVE gains plus these rigorous negatives, not experimental volume. No THREE two-card work this cycle, 100% focus on 4/5/6 STANDARD.

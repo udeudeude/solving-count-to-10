@@ -52,3 +52,18 @@ rescue opportunities are either unreachable by the naive target-holding
 proxy or flooded by false-positive candidate seats, explaining why H100's
 full-game win rates may diverge from its seemingly attractive oracle
 contention model. No champion change follows from this theorem.
+
+
+## Independent exact physical results, 2026-12-05
+
+[All seven H103 verification and development jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47536441979). Each PRIMARY count used two distinct and untouched-for-this-experiment physical **development** cohorts, evaluating only after a legal champion game:
+
+| STANDARD | Sampled source deals | All one-seat omniscient rescue defeats | Some *correct* own-target assist | None |
+|---|---:|---:|---:|---:|
+| FOUR | 480 | 31 | 4 | **27 (87.1%)** |
+| FIVE | 400 | 70 | 22 | **48 (68.6%)** |
+| SIX | 400 | 71 | 15 | **56 (78.9%)** |
+
+Real contenders play only from their own hand, but the *outside auditor* labels correctness by full information. This is NOT a live hand leak. Distinct candidate-seat counts (not deals) were: useful target-assist FOUR8, FIVE31, SIX25; false-positive target-assist FOUR4, FIVE24, SIX24. In some cases both helpful and unhelpful target-holders coexist; in most rescues not one target-assist succeeds. Thus the main identified inadequacy of this simplistic H100 strategy is failing to select the *right rank* for the altered opening, not just an excessive attempt probability.
+
+The model theorem's q*=1/(k+f) remains correct in its explicitly unrealistic independent-Bernoulli, exact-one-true-attempt framework. These observed proxy counts are NOT probabilities of actual H100 victories. Full paired **playable** H100 development on disjoint seeds found every public-hash assist/defer/both arm below the appropriate champion. No champion changes; focus next on legitimate all-rank posterior-conditioned actions and coordinated remaining-round plans.
