@@ -3791,3 +3791,41 @@ Improvement **+0.100 percentage points**, approximate 95% paired interval **+0.0
 The unguarded policy's costly regressions and H110's certified safe but rare improvements show why the zero-support distinction matters. FOUR zero-only H106 rescue seeds 911400502 and 912400724 were further independently brute enumerated, prior to holdout confirmation. Other H106 exploratory variants: pooled FOUR seat-zero 1,061, nominee 1,061, gate10 1,048; FIVE seat-zero 257, nominee257, gate10 254. All underperformed the corresponding champion except FOUR zero-only. TWO SIX H106 jobs remained running when this follow-through was written; retrieve those and add evidence before final pilot assessment, never invent results.
 
 **Remaining research priority:** SIX's sizeable terminal full-information ceiling gap and delayed-only one-seat rescues demand policy-conditioned all-seat continuation, not random target contention. H110/H111 ledger tests whether full-support zero certificates can improve SIX/FIVE as pointwise shields, but their explored development samples have no positive evidence yet. The strongest actual pilot outcome so far is three independently established FOUR advances (H92/H97/H110) plus independently confirmed FIVE team-wide contingent optimization. No solved perfect protocol is claimed.
+
+
+## Session 82 (2026-12-05 UTC): SIX H106 settled; H112 exact conditioned zero theorem, H116 frozen confirmation
+
+At the outset read README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md, game.py, standard_champions.py, existing engine and champion source tests; verified the original one-card source engine's 30-card/three-copy deck and compulsory one attributable simultaneous card per active seat, including FOUR's 8/8/7/7 unequal hands. Work stayed **100% in the primary FOUR/FIVE/SIX STANDARD family**, with research experiments concentrated on FIVE/SIX this cycle because SIX remains unimproved. THREE two-card was not optimized. Baselines and historical H92/H97/H110 controls remain independently reproducible.
+
+### Previously pending H106 SIX DEVELOPMENT now completed
+
+[All seven H106 jobs passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47541519294), including TWO disjoint SIX 750-deal original-engine cohorts. Verified decoded job outputs directly, not presumed from pending notices:
+
+| SIX STANDARD arm | Cohort A wins/750 | Cohort B wins/750 | Pooled wins/1,500 | Rescues/regressions versus shield |
+| --- | ---: | ---: | ---: | ---: |
+| Incumbent protected shield | 155 | 150 | **305** | reference |
+| Unprotected anonymous all-seat | 126 | 134 | 260 | 33 / 78 |
+| Anonymous seat-zero | 145 | 136 | 281 | 6 / 30 |
+| Anonymous public nominee | 143 | 144 | 287 | 6 / 24 |
+| Anonymous 10% threshold | 147 | 142 | 289 | 10 / 26 |
+| **Anonymous zero-support only** | 155 | 151 | **306** | **1 / 0** |
+
+Anonymous all-seat is a **3.000 percentage-point actual regression**: 260/1500 versus 305/1500. The small zero-only lift is +0.0667 points, based on exactly one rescued game in cohort B, physical seed **912600087**. This is exploratory, with zero regressions already guaranteed by H110's theorem; **NOT independent confirmation** and **NOT a new SIX champion**. One zero-certificate activation also occurred in cohort A without changing outcome. The unprotected model's supposedly intelligent ranking is actively harmful in each SIX cohort, replicating FOUR/FIVE negatives. The fact that the misspecified model's exact zeros remain safe, despite its poor predictive calibration, motivates the distinct theoretical track.
+
+### H112: exact conditional-support zero theorem and legal strategies
+
+[Proof and H112–H115 unorthodox hypotheses](H112_CONDITIONAL_ZERO_STANDARD_THEOREM.md) · [implementation and original-source cohort harness](conditional_zero_guard_standard.py) · [new skepticism tests](test_conditional_zero_guard_standard.py) · [prospective DEVELOPMENT workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47547772983).
+
+**PROOF (under explicit deterministic reference and truthful support assumptions):** An incumbent penultimate action with exactly zero possible victories over all prior-public-play-consistent physical hypothetical deals, holding all *other* seats to their true unchanged champion choices, cannot belong to a real winning champion deal. The true complete hidden assignment has strictly positive exact posterior weight; if the champion won it would contribute at least one to every actual seat's incumbent numerator. Hence simultaneous last-opening substitutions conditioned on original-score zero are **pointwise non-regressive**. This proof differs from H110's anonymous adversarial zero: conditioned zero does NOT rule out success under another hypothetical opponent protocol. A union of the conditioned and anonymous certificates is also first-divergence safe. No actual unplayed opponent card is passed to a LIVE decision; real hidden assignments are accessed only by independent auditors.
+
+**HYPOTHESES:** H112 policy-conditioned support shrinks zero sets and might safely open additional interventions even where H110 anonymous support is nonzero. H113 SIX's attributed actions may give more usable logical negatives than FIVE despite larger raw latent-space cardinality. H114 nominate one seat for computational savings. H115 union of two sound zero certificates may produce complementary physical rescues. The source checks include posterior inclusion of the actual deal at changed moves, unchanged public openings, compulsory one-card moves, independent physical replay, and direct assertion of no regression.
+
+**EMPIRICAL STATUS at writing:** H112 skeptical source/test gate already completed PASS. Two paired 220-deal SIX and two paired 150-deal FIVE DEVELOPMENT jobs have started and were not yet interpreted. DO NOT promote a candidate from developmental results alone. Keep counterintuitive hypotheses ledger updated with tested outcomes, including negative results.
+
+### H116: fully frozen SIX anonymous-zero independent confirmation
+
+Prior to inspecting ANY H116 seeds, committed [frozen protocol](H116_FROZEN_SIX_ZERO_HOLDOUT.md) and [source-engine verification workflow](.github/workflows/h116-frozen-six-zero-standard.yml). Two untouched **6,000-deal** cohorts, seeds 955600000 and 956600000, compare established SIX shield against its H110 anonymous-zero-only guard on exactly the same deals. Skeptical prerequisites and physically exhaustive fixed-action impossibility audits accompany every changed game. [Independent H116 run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47547826808) was queued at this first handoff. It is independent of H112, which must never be tuned on these confirmation seeds. If it produces replicable rescues and no regressions, evaluate specific paired evidence before promoting SIX. If none, keep the incumbent, preserving the negative result.
+
+### Outcome-based pilot assessment and explicit next experiments
+
+Confirmed, separate untouched prior holdouts still stand: FOUR H92 private-monopoly +0.300 points; FOUR H97 risk tax +0.675 points; FIVE H75 public team +1.475 points; FOUR H110 zero support +0.100 points. SIX still has **no independently confirmed improved champion** as of this handoff. This session adds a completed replicated negative for uncontrolled SIX terminal optimizers and two new properly firewalled tests, NOT an unearned success. Next: collect all H112/H116 job logs and per-cohort outcomes, audit source and support witnesses, independently recompute paired confidence/significance, promote a SIX candidate only after complete untouched tests and sufficient evidence, then investigate early irreversible depletion and a genuinely shared SIX contingent endgame plan if zero events remain too rare.
