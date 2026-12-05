@@ -1,0 +1,36 @@
+name: "Frozen FOUR private-monopoly champion holdout (2 x 4000)"
+on:
+  push:
+    paths:
+      - '.github/workflows/private-monopoly-four-holdout.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_private_monopoly_certificate_standard
+  holdout_a:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_monopoly_certificate_standard.py 4 526400000 4000 --audit 64
+  holdout_b:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u private_monopoly_certificate_standard.py 4 527400000 4000 --audit 64
