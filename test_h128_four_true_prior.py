@@ -5,7 +5,7 @@ from random import Random
 
 from game import deal, play
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard
+from h128_four_true_prior import frozen_h110_four
 from h128_four_true_prior import (
     CorrectedFourTeam, advance, compatible, plan, subtract, weight_of_world,
 )
@@ -14,7 +14,7 @@ from h128_four_true_prior import (
 class H128FourOriginalPriorTests(unittest.TestCase):
     def test_initial_deal_likelihood_matches_independent_multinomial(self):
         from math import factorial
-        reference = champion_standard(4)
+        reference = frozen_h110_four()
         for seed in range(829430000, 829430020):
             original = deal(4, Random(seed))
             _won, transcript = play(original, reference, trace=True,
@@ -47,7 +47,7 @@ class H128FourOriginalPriorTests(unittest.TestCase):
         self.assertEqual(advance(1, (1, 1, 2, 3)), 1)
 
     def test_original_physical_deals_are_supported_and_expected_gain_nonnegative(self):
-        reference = champion_standard(4)
+        reference = frozen_h110_four()
         new = CorrectedFourTeam(2)
         count = 0
         for seed in range(829400000, 829400030):
@@ -89,7 +89,7 @@ class H128FourOriginalPriorTests(unittest.TestCase):
         self.assertGreater(count, 0)
 
     def test_public_plan_private_lookup_and_nondisclosure(self):
-        reference = champion_standard(4)
+        reference = frozen_h110_four()
         checked = 0
         for seed in range(829410000, 829410012):
             physical = deal(4, Random(seed))

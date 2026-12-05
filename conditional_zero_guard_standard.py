@@ -16,7 +16,7 @@ from random import Random
 
 from anonymous_terminal_standard import CUT, AnonymousTerminal, anonymous_scores
 from policy_conditioned_posterior import PolicyConditionedPosterior
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h127_five, pre_h116_six
 from game import deal, play
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
@@ -72,7 +72,8 @@ def cohort(players, start, count, audit=8):
     """Paired ORIGINAL-source physical-deal DEVELOPMENT, never holdout selection."""
     if players not in (5, 6) or count < 2:
         raise ValueError("FIVE/SIX only")
-    incumbent = champion_standard(players)
+    # H112 experimental reference is historical, not the mutable registry.
+    incumbent = pre_h127_five() if players == 5 else pre_h116_six()
     arms = {
         "champion": incumbent,
         "anonymous_zero": AnonymousTerminal(players, incumbent, "all", 0, True),

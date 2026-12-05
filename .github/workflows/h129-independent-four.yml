@@ -1,0 +1,30 @@
+name: "H129 frozen independent FOUR true-prior holdout"
+on:
+  push:
+    paths:
+      - ".github/workflows/h129-independent-four.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_conditional_zero_guard_standard test_h128_four_true_prior test_h129_holdout_four
+  four_a:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h129_holdout_four.py 830400000 4000 --audit 60
+  four_b:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u h129_holdout_four.py 831400000 4000 --audit 60

@@ -18,7 +18,13 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h110_four
+from anonymous_terminal_standard import AnonymousTerminal
+
+
+def frozen_h110_four():
+    """Immutable H110 reference even if the live FOUR champion is promoted."""
+    return AnonymousTerminal(4, pre_h110_four(), "all", 0, True)
 
 
 def advance(target, values):
@@ -93,7 +99,7 @@ def plan(prefix, passes=2, weighting="initial"):
     remaining = tuple(3 - history_counts[v] for v in range(1, 11))
     if min(remaining) < 0 or sum(remaining) != 6:
         raise ValueError("not a legal SIX-card residual pool")
-    reference = champion_standard(4)
+    reference = frozen_h110_four()
     pairs = tuple(h for h in combinations_with_replacement(range(1, 11), 2)
                   if subtract(remaining, h) is not None)
     singles = tuple((v,) for v in range(1, 11) if remaining[v - 1])
@@ -177,7 +183,7 @@ class CorrectedFourTeam:
             raise ValueError("unsupported FOUR experimental configuration")
 
     def __call__(self, hand, target, history, player, rng):
-        baseline = champion_standard(4)
+        baseline = frozen_h110_four()
         old = baseline(hand, target, history, player, rng)
         if len(history) != 6 or player not in (0, 1) or len(hand) != 2:
             return old
@@ -187,7 +193,7 @@ class CorrectedFourTeam:
 
 def cohort(start, n, audit=20):
     """New DEVELOPMENT seeds only. No claim of independent confirmation."""
-    arms = {"champion": champion_standard(4),
+    arms = {"champion": frozen_h110_four(),
             "true_one_pass": CorrectedFourTeam(1),
             "true_two_pass": CorrectedFourTeam(2),
             "residual_two_pass": CorrectedFourTeam(2, "residual")}

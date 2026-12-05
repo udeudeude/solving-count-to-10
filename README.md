@@ -1,8 +1,18 @@
+## H129: FOUR STANDARD corrected-posterior challenger enters untouched holdout (2026-12-05)
+
+[H128 independently verified development](https://github.com/udeudeude/solving-count-to-10/actions/runs/47577158122): two 500-deal, physically paired FOUR cohorts each yielded **6 extra wins and zero regressions** over H110. Pooled H110 721/1,000 versus true-original-deal late team **733/1,000**. Original-deal exact conditional winning-mass calculations independently estimated +1.1131 and +0.8604 percentage points; observed +1.20 is exploratory, not an independent championship claim. The misspecified residual-only control won 730/1,000. All 34 skeptical source tests and both cohorts passed. [H128 theorem](H128_FOUR_INITIAL_PRIOR_THEOREM.md).
+
+**H129 frozen untouched comparison:** [H129 precommitted design](H129_FROZEN_FOUR_HOLDOUT.md), [exact source auditor](h129_holdout_four.py) and [two new independent 4,000-deal cohorts](.github/workflows/h129-independent-four.yml). Frozen H110 versus H128 two-pass corrected public-team only. Neither holdout was used for selection. All current champions remain **FOUR H110, FIVE H127, SIX H126** until verified evidence justifies promotion.
+
+**Independent error correction:** Previous full-suite test run [47571158449](https://github.com/udeudeude/solving-count-to-10/actions/runs/47571158449) failed one historical H112 witness due to a mutable champion reference; H128's 34 skeptical tests passed after pinning it to the earlier policy. The complete 601-test run on the H128 commit remains separately in progress at this research handoff.
+
+---
+
 ## H128 FOUR: exact original-deal posterior after six public rounds (2026-12-05)
 
 [H128 theorem and experiment design](H128_FOUR_INITIAL_PRIOR_THEOREM.md) · [public-team strategy source](h128_four_true_prior.py) · [skeptical tests](test_h128_four_true_prior.py) · [two independent DEVELOPMENT cohorts](.github/workflows/h128-four-original.yml).
 
-H126/H127 corrected FIFE/SIX hidden-hand likelihood. H128 now implements the corresponding **8/8/7/7 initial-deal likelihood for FOUR** at its (2,2,1,1) late cutoff and a fully decentralized two-seat contingent team plan. A deliberately misspecified remaining-six-card model serves as a matched ablation. The original-hand exact posterior proves conditional expected-value noninferiority to frozen H110 on eligible six-round public prefixes, **not** pointwise nonregression. Development and independent source validation remain pending; no new champion promotion. Also repaired an H112 historical witness test that had accidentally depended on the mutable current FIVE/SIX champion registry after H126/H127 promotion. Full-suite regression run 47571158449 exposed this test defect (600 passed, one failed). The repair awaits verification.
+H126/H127 corrected FIVE/SIX hidden-hand likelihood. H128 now implements the corresponding **8/8/7/7 initial-deal likelihood for FOUR** at its (2,2,1,1) late cutoff and a fully decentralized two-seat contingent team plan. A deliberately misspecified remaining-six-card model serves as a matched ablation. The original-hand exact posterior proves conditional expected-value noninferiority to frozen H110 on eligible six-round public prefixes, **not** pointwise nonregression. Development and independent source validation remain pending; no new champion promotion. Also repaired an H112 historical witness test that had accidentally depended on the mutable current FIVE/SIX champion registry after H126/H127 promotion. Full-suite regression run 47571158449 exposed this test defect (600 passed, one failed). The repair awaits verification.
 
 Current confirmed champions FOUR H110, FIVE H127, SIX H126. Seven independent pilot improvements remain confirmed.
 
