@@ -14,7 +14,7 @@ from h164_payoff_information_six import (
 
 class H164SkepticalTests(unittest.TestCase):
     def test_exact_synthetic_opposing_world_disagreement(self):
-        tables = ({(1,2):1, (4,5):5},)
+        tables = ({(1,2):1, (4,5):4},)
         example = {(0,(1,2)): (5,3), (0,(4,5)): (7,0)}
         z = ambiguity_totals(example, tables)
         self.assertEqual(z["pivotal"], 15)
@@ -22,7 +22,7 @@ class H164SkepticalTests(unittest.TestCase):
         self.assertEqual(z["regret"], 0)
         self.assertEqual(z["conflict_pivotal"], 8)
         self.assertEqual(z["conflicting_types"], 1)
-        opposite = ({(1,2):2, (4,5):4},)
+        opposite = ({(1,2):2, (4,5):5},)
         q = ambiguity_totals(example, opposite)
         self.assertEqual(q["tax"], 3)
         self.assertEqual(q["regret"], 2+7)
