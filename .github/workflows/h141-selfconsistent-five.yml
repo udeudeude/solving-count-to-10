@@ -1,0 +1,35 @@
+name: "H141 altered FIVE exact physical posterior"
+on:
+  push:
+    paths:
+      - ".github/workflows/h141-selfconsistent-five.yml"
+      - "h141_selfconsistent_five.py"
+      - "test_h141_selfconsistent_five.py"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h139_coherent_collision_standard test_h141_selfconsistent_five
+  development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 899500000, count: 200 }
+          - { start: 900500000, count: 200 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h141_selfconsistent_five.py ${{ matrix.start }} ${{ matrix.count }} --audit 5
