@@ -33,16 +33,21 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate"):
+    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate"):
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
     if starts not in ("baseline", "portfolio"):
         raise ValueError("preagreed public plan starting codebooks only")
-    if order=="best":
-        f=exact_public_team_plan_six(history,cap,passes,"forward",reference_id,weighting,starts)
-        r=exact_public_team_plan_six(history,cap,passes,"reverse",reference_id,weighting,starts)
-        return r if r[2][2]>f[2][2] else f
+    if order in ("best","best_four"):
+        # Preserve H196's forward-first tie convention exactly. Additional
+        # candidate orders are PUBLIC deterministic hypothetical optimizers.
+        choices=("forward","reverse") if order=="best" else (
+            "forward","reverse","even_odd","outside_in")
+        results=[exact_public_team_plan_six(
+            history,cap,passes,direction,reference_id,weighting,starts)
+                 for direction in choices]
+        return max(results,key=lambda item:item[2][2])
     for _before,moves,_after in history:
         if len(moves)!=6 or tuple(p for p,_v in moves)!=tuple(range(6)):
             raise ValueError("requires simultaneous attributable one-card plays")
@@ -217,7 +222,12 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     best_score=-1
     best_tables=None
     best_flips=0
-    seats=tuple(range(6)) if order=="forward" else tuple(range(5,-1,-1))
+    seats={
+        "forward":(0,1,2,3,4,5),
+        "reverse":(5,4,3,2,1,0),
+        "even_odd":(0,2,4,1,3,5),
+        "outside_in":(0,5,1,4,2,3),
+    }[order]
     # Deterministic ordering and strict objective comparisons make ties
     # prefer the historical champion, which is always candidate number one.
     kinds=("baseline",) if starts=="baseline" else (

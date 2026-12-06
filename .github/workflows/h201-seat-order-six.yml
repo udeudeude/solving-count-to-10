@@ -1,0 +1,36 @@
+name: H201 SIX four-order public Bayesian coordination
+on:
+  push:
+    paths:
+      - 'h201_seat_order_six.py'
+      - 'test_h201_seat_order_six.py'
+      - '.github/workflows/h201-seat-order-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h201_seat_order_six
+  cohort_A:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h201_seat_order_six.py 1080600000 400
+  cohort_B:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h201_seat_order_six.py 1081600000 400
