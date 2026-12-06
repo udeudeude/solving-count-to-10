@@ -261,8 +261,8 @@ def cohort(start, count, audit=8):
         z = inspect_deal(seed, i<audit)
         for name in NAMES:
             for metric in ("win", "feasible", "dead"):
-                totals[name+"_"+metric] += int(z[name][metric])
-            totals[name+"_"+z[name]["status"]] += 1
+                totals[name+"_"+("public_dead" if metric == "dead" else metric)] += int(z[name][metric])
+            totals[name+"_status_"+z[name]["status"]] += 1
             if z[name]["status"] == "measured":
                 totals[name+"_tax_pp_sum"] += z[name]["tax_pp"]
                 totals[name+"_regret_pp_sum"] += z[name]["regret_pp"]
@@ -287,6 +287,10 @@ def cohort(start, count, audit=8):
             print("H164_PROGRESS", start, i+1,
                   "wins", totals["H126_win"], totals["H155_win"],
                   "tax_pairs", len(deltas["both_feasible_tax_pp"]), flush=True)
+    for name in NAMES:
+        assert sum(totals[name+"_status_"+status]
+                   for status in ("won", "dead", "over_cap", "measured")) == count
+        assert totals[name+"_public_dead"] == totals[name+"_status_dead"]
     result = {k: paired_summary(v) for k,v in deltas.items()}
     print("H164_PAYOFF_INFORMATION", start, count,
           "totals", dict(totals), "paired", result,
