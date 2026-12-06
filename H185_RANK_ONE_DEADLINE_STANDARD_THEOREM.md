@@ -1,0 +1,17 @@
+# H185: rank one has an absolute deadline under rotating charter (2026-12-06)
+
+**Exact theorem for H183 `rotating_certificate`, one-card STANDARD.** In any legal 30-card physical deal, rank one becomes uniquely played and the count advances beyond one by **round 4 for FOUR, round 3 for FIVE, and round 4 for SIX**. The following distribution of the *first* successful rank-one round is exact over all 4,060 equiprobable placements of three rank-one cards:
+
+| Player count | Round 1 | Round 2 | Round 3 | Round 4 | Guaranteed by |
+| --- | ---: | ---: | ---: | ---: | --- |
+| FOUR | 2,520 | 1,176 | 329 | 35 | Round 4 |
+| FIVE | 2,416 | 1,228 | 416 | 0 | Round 3 |
+| SIX | 2,320 | 1,270 | 370 | 100 | Round 4 |
+
+In SIX, **3,960/4,060 = 97.54%** of deals claim rank one uniquely within the three-round opening, but 100/4,060 = 2.46% need the fourth round; FIVE reaches rank two within its four-round opening in every legal deal. These claims concern solely advancing past rank one, **not** reaching rank eleven or team victory.
+
+**Proof.** Each turn with target one assigns a single designated charter seat (FOUR) or a pair of seats (FIVE/SIX). Noncharter rank-one holders refuse to spend their copies, using other ranks as collateral. If exactly one charter holder has rank one, it plays one uniquely, establishing the conclusion. If two distinct charter holders have rank one, exactly two of the deck's three rank-one copies collide and are discarded. In the next round, the holder of the sole remaining rank-one copy can privately certify it from the public count of two spent rank ones; the H183 certificate forces an uncontested claim. Otherwise no charter group has yet held rank one, so subsequent rotating charters cover previously undesignated seats. FOUR covers all four seats by round four, FIVE all five by round three, and SIX all six by round three. The only possible additional SIX turn is when its third charter encounters two claimants and they collide, leaving the last-copy certificate for round four. SIX's three-round cutoff fallback chooses the minimum card, so the sole remaining one is still selected on round four. No seat exhausts all non-one collateral before its required charter turn because a hand has at least 5 cards and at most three rank ones. This applies to all physical hand assignments and requires no other player's private cards in decision making.
+
+The exact distribution is obtained by enumerating each of the C(30,3)=4,060 triples of initial rank-one card positions, using owner capacities (8,8,7,7), (6×5), (5×6) and the proven rank-one state transition. Independently test equivalence against full `game.play` for separately seeded legal physical deals across all three counts. The theorem is a bounded-time *subproblem* result; it does not improve the H154/H156/H126 decentralized win champions.
+
+**Research implication and wild hypothesis:** optimizing the chance of immediate rank-one success can be misleading. For SIX H183 improved first-round singleton occurrence by 234/2000 but increased physical opening feasibility only 25/2000. A protocol that `solves` rank one in a bounded number of rounds may irreversibly ruin access to ranks 2–10. A future protocol should optimize the **remaining rank succession time and card survival jointly**, not continue maximizing the rank-one singleton objective. This is an exact structural result plus a testable research hypothesis, not a causal explanation of H183.

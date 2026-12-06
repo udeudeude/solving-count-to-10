@@ -1,3 +1,9 @@
+## H185 exact rank-one deadline theorem (2026-12-06)
+
+[New theorem](H185_RANK_ONE_DEADLINE_STANDARD_THEOREM.md), [reproducible 4,060-placement enumerator](h185_rank_one_deadline_standard.py), [independent original-game tests](test_h185_rank_one_deadline_standard.py): the H183 rotating public last-copy charter guarantees progress past rank one by round **4 FOUR, 3 FIVE, 4 SIX** in *every* legal standard deal. Exact first-progress round counts out of 4060: FOUR 2520/1176/329/35, FIVE 2416/1228/416, SIX 2320/1270/370/100. This is an exact narrow subproblem theorem, **not proof of victory**. After H183 first-round SIX singleton gain +234/2000 yielded only +25 physically feasible openings, further rank-one-only optimization is an unattractive primary objective. H184 correctly conditioned actual-game SIX comparison remains independently pending. Champions unchanged FOUR H154/FIVE H156/SIX H126.
+
+---
+
 ## H183 verified; H184 coherent SIX actual-victory trial underway (2026-12-06)
 
 **H183 7/7 jobs PASS:** [full results](H183_COMPLETED_RESULTS.md), [Actions](https://github.com/udeudeude/solving-count-to-10/actions/runs/47685313403). Exact restricted rank-one charter theorem remains valid: optimal designated-set singleton probabilities FOUR 62.07%, FIVE 59.51%, SIX 57.14%. In 2x1000 independently seeded **physical** STANDARD deals per count, best rotating+public-last-copy charter physically feasible FOUR **1494 vs champion 1549** (harmful), FIVE **1160 vs 1145** (+15, weak), SIX **835 vs 810** (+25, 261 rescues/236 losses, unadjusted paired p≈0.2817). SIX first-round singleton **886→1120**, a much larger rise than feasible openings. Pure rotation without last-copy certificate harmed FIVE and SIX; public monopoly certificate is a meaningful new ingredient. These are exploratory omniscient ceilings, NOT actual wins; no promotion.
