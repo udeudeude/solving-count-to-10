@@ -2,7 +2,7 @@
 
 **Complete, verified from [three successful GitHub Actions jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/47673294449).** H178 was preregistered before opening these seeds (see [H177/H178 frozen design](H177_H178_FROZEN_PROTOCOL.md)). The comparison is a complete **original-engine, one-card, publicly attributed SIX-player game**, using the entire newly conditioned H176 Bayesian terminal protocol; no opponent hidden hands given to acting players, no new after-deal communications.
 
-| Untouched physical deal range (4,000 each) | H126 real wins | H176 conditioned real wins | H176 with unconditioned/min terminal | Opening feasible H126/H176 | Matched rescues/regressions | Two-sided exact paired p |
+| Untouched physical deal range (4,000 each) | H126 real wins | H176 conditioned real wins | H176 opening-only reference, no corrected posterior | Opening feasible H126/H176 | Matched rescues/regressions | Two-sided exact paired p |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 983600000–983603999 | 871 | 871 | 757 | 1569 / 1575 | 56 / 56 | 1.0000 |
 | 984600000–984603999 | 904 | 927 | 786 | 1636 / 1654 | 70 / 47 | 0.04150 |
