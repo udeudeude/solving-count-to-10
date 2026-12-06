@@ -1,0 +1,36 @@
+name: "H163 SIX exact physical posterior entropy"
+on:
+  push:
+    paths:
+      - "h163_public_entropy_six.py"
+      - "test_h163_public_entropy_six.py"
+      - "H163_SIX_PUBLIC_INFORMATION_PROTOCOL.md"
+      - ".github/workflows/h163-six-public-entropy.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h163_public_entropy_six
+  paired_physical:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 953600000, count: 160}
+          - {start: 954600000, count: 160}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h163_public_entropy_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 8
