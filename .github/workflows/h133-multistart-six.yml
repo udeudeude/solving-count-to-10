@@ -1,0 +1,36 @@
+name: "H133 multistart common-plan six standard"
+on:
+  push:
+    paths:
+      - ".github/workflows/h133-multistart-six.yml"
+      - "h133_multistart_six.py"
+      - "test_h133_multistart_six.py"
+      - "exact_public_team_six.py"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_h126_h127_promotion test_h133_multistart_six
+  six_development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 847600000, count: 180 }
+          - { start: 848600000, count: 180 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h133_multistart_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 12
