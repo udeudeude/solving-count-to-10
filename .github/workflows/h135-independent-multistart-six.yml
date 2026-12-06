@@ -1,0 +1,33 @@
+name: "H135 frozen independent multistart SIX holdout"
+on:
+  push:
+    paths:
+      - ".github/workflows/h135-independent-multistart-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_standard_champions test_h126_h127_promotion test_h133_multistart_six test_h134_prefix_ceiling_standard
+  independent_holdout:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 862600000, count: 5000 }
+          - { start: 863600000, count: 5000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h133_multistart_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 25
