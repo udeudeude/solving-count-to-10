@@ -15,7 +15,7 @@ from final_round_reservation import independent_replay
 from game import deal, play
 from h194_public_portfolio_six import H194PortfolioSix
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 
 
 @dataclass(frozen=True)
@@ -28,7 +28,7 @@ class H196BidirectionalSix:
             raise ValueError("H196 frozen original-physical 10000, 2 passes")
 
     def __call__(self, hand, target, history, seat, rng):
-        reference = champion_standard(6)
+        reference = pre_h191_standard(6)
         if len(history) != 3 or len(hand) != 2:
             return reference(hand, target, history, seat, rng)
         tables, mass, stats = exact_public_team_plan_six(
