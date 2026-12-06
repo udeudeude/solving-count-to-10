@@ -33,7 +33,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare"):
+    if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate"):
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
@@ -72,6 +72,10 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         # own-hand hash thinning rule, including counterfactual first moves.
         from h181_champion_anchored_thinning_standard import ChampionAnchoredThinning
         reference=ChampionAnchoredThinning(6,"thin20_spare")
+    elif reference_id == "h183_rotating_certificate":
+        # H184: infer under the full charter, its rotation and certificate.
+        from h183_role_charter_standard import RoleCharter
+        reference=RoleCharter(6,"rotating_certificate")
     elif reference_id == "h116":
         # H116 has the same first three rounds as the old shield, but
         # a different fourth-round prescription in certified-zero states.

@@ -1,3 +1,11 @@
+## H183 verified; H184 coherent SIX actual-victory trial underway (2026-12-06)
+
+**H183 7/7 jobs PASS:** [full results](H183_COMPLETED_RESULTS.md), [Actions](https://github.com/udeudeude/solving-count-to-10/actions/runs/47685313403). Exact restricted rank-one charter theorem remains valid: optimal designated-set singleton probabilities FOUR 62.07%, FIVE 59.51%, SIX 57.14%. In 2x1000 independently seeded **physical** STANDARD deals per count, best rotating+public-last-copy charter physically feasible FOUR **1494 vs champion 1549** (harmful), FIVE **1160 vs 1145** (+15, weak), SIX **835 vs 810** (+25, 261 rescues/236 losses, unadjusted paired p≈0.2817). SIX first-round singleton **886→1120**, a much larger rise than feasible openings. Pure rotation without last-copy certificate harmed FIVE and SIX; public monopoly certificate is a meaningful new ingredient. These are exploratory omniscient ceilings, NOT actual wins; no promotion.
+
+**H184 registered before result:** [frozen protocol](H184_COHERENT_CHARTER_PROTOCOL.md), [source](h184_coherent_charter_six.py), [tests](test_h184_coherent_charter_six.py), [workflow](.github/workflows/h184-coherent-charter-six.yml). Restore the exact original-physical posterior for the entire SIX rotating+certificate opening; two new 600-deal complete-game developmental comparisons vs H126, with direct feasible-vs-unconverted accounting. Require actual game wins and independent future holdouts before any promotion. Zero THREE research. Champions FOUR H154 / FIVE H156 / SIX H126, eleven historically confirmed independent improvements.
+
+---
+
 ## H182 COMPLETE; H183 global rank-one charter theorem and STANDARD experiment (2026-12-06)
 
 **H182 completed 3/3 jobs:** [results](H182_COMPLETED_RESULTS.md), [Actions](https://github.com/udeudeude/solving-count-to-10/actions/runs/47678836376). Two genuinely new 300-deal SIX actual-game cohorts: H126 champion **135/600**; H181 thin opening plus correctly conditioned Bayesian endgame **127/600**; same opening with naive safe terminal **36/600**. Coherent vs H126 paired rescues 54/regressions 62 (−1.333 percentage points; exact paired p=0.515913); H126 vs thin physical after-opening feasible 250/246. No champion change. Correct posterior recovered 91 actual wins relative to naive terminal but did not beat H126.
