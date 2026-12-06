@@ -1,3 +1,13 @@
+## 2026-12-06: H194 independent SIX replication complete; H196 new Bayesian direction experiment registered
+
+[H194 complete original-game result](H194_COMPLETED_RESULTS.md), [three passing jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/47697458218): **SIX H126 champion 183 vs historical H133/H194 five-start portfolio 177 actual victories, across two 400-deal independent cohorts** (A H126 96 vs H194 101; B H126 87 vs H194 76); rescues 27 / losses 33, paired two-sided exact p≈0.519, **no promotion**. H194's algorithm duplicates H133, disclosed before outcomes. The portfolio strictly improved its exact correct-posterior conditional score in 151/242 eligible public states, but a nonnegative conditional score difference is not a guarantee of wins in a finite set of real deals.
+
+[H196 prospective protocol](H196_BIDIRECTIONAL_SIX_PROTOCOL.md), [source](h196_bidirectional_six.py), [skeptic](test_h196_bidirectional_six.py), [new experiment](.github/workflows/h196-bidirectional-six.yml) now tests *both* forward and reverse player optimization orders with FIVE nonlocal public initial codebooks, choosing the stronger whole-team plan under the original physical posterior. This contains the H126 and H133/H194 exact conditional objectives but actual victories remain to be measured. Frozen two new independent n400 original SIX complete-game cohorts; no outcomes or passing jobs presumed at registration. Game-engine original one-card FOUR/FIVE/SIX invariants independently retained, including 8/8/7/7 FOUR hands; no THREE computation this cycle.
+
+**Champions unchanged FOUR H189, FIVE H188, SIX H126; thirteen historical independently confirmed wins improvements.** Mainline all-tests at pre-H196 commit [passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47697844277).
+
+---
+
 ## 2026-12-06: TWO NEW INDEPENDENTLY CONFIRMED STANDARD CHAMPIONS
 
 **H190 success, all five jobs PASS** [complete 16,000-deal paired original-engine results](H190_COMPLETED_RESULTS.md), [Actions](https://github.com/udeudeude/solving-count-to-10/actions/runs/47686800929). Precommitted original-game promotion rule fulfilled for BOTH priority counts after two separately favorable untouched 4,000-game blocks each, exact pooled two-sided paired p<0.005 per count, guarding two comparisons:
