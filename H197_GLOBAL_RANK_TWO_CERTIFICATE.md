@@ -10,7 +10,7 @@ For initial 30-card STANDARD physical deals, ranks 1 and 2 have three copies eac
 | FIVE, capacities 6 each | 1,225 | 40 | 540 | **8,295,300** | **69.8522%** |
 | SIX, capacities 5 each | 3,130 | 48 | 898 | **7,488,000** | **63.0542%** |
 
-All three optimum masses **equal the preexisting H186 simple own-one-count charter**, even when every player may coordinate an arbitrary nonlinear table based on their private rank-two count. Initial independent local solves on Python with SciPy 1.17.0 reported **0 solver mixed-integer optimality gap**, equal primal and dual masses, and independent integer world-enumeration matches in every count. GitHub independent skepticism and all three solver job outputs must be inspected before calling remote verification passed.
+All three optimum masses **equal the preexisting H186 simple own-one-count charter**, even when every player may coordinate an arbitrary nonlinear table based on their private rank-two count. Initial independent local solves on Python with SciPy 1.17.0 reported **0 solver mixed-integer optimality gap**, equal primal and dual masses, and independent integer world-enumeration matches in every count. Independent GitHub **all four jobs PASS** [completed run](https://github.com/udeudeude/solving-count-to-10/actions/runs/47703663792), including 3 original-engine skeptical tests plus all three count-specific globally optimal mixed-integer solves. One earlier test-only legal fallback error was transparently corrected in commit [2e682aac](https://github.com/udeudeude/solving-count-to-10/commit/2e682aac07a3d32d165553279d5e7687370d49ed); the exact objective, solver code and physical first-round decision bits did not change. Direct independent score, dual bound, binary integrality, original game replay all verified.
 
 ## Scope and rigor
 
@@ -25,3 +25,8 @@ This objective only asks whether **exactly one rank-one card is played in the FI
 - **H197-C, open:** complex private correlating codes may help ACTUAL SIX complete-game wins by signaling information or preserving crucial ranks, even though no such codes improve rank-one singleton chance. Optimize actual terminal conversion, not this surrogate.
 
 Reproduce: `python -m pip install numpy==2.3.5 scipy==1.17.0`; `python -m unittest -v test_h197_global_rank_two`; `python h197_global_rank_two.py 4`, similarly 5 and 6. [Source](h197_global_rank_two.py), [skeptic](test_h197_global_rank_two.py), [dedicated workflow](.github/workflows/h197-global-rank-two.yml). An independent fresh SIX actual-game experiment H196 remains separately underway, and no new champion promotion is implied.
+
+
+## Completed independent verification (2026-12-06)
+
+[H197 all four passing GitHub jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/47703663792): FOUR 400 classes/292 model variables/860 constraints, FIVE 1225/540/1700, SIX 3130/898/2950. Each objective matched H186 with solver primal and dual equal to integer score and zero reported mixed-integer gap. Source tests verify polynomial expansion across independent original-deal enumerator, binary global solutions, one-card game replay and FOUR unequal hands. The first source test failed due a late-hand fallback error when only a rank-one card remains; corrected the skeptical test legal fallback without changing first-round actions or underlying theorem. Full separate all-repository suite is not part of this four-job focused verification.
