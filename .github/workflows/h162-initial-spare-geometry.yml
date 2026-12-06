@@ -1,0 +1,20 @@
+name: "H162 exact initial private-collateral geometry"
+on:
+  push:
+    paths:
+      - "h162_initial_spare_geometry.py"
+      - "test_h162_initial_spare_geometry.py"
+      - ".github/workflows/h162-initial-spare-geometry.yml"
+  workflow_dispatch:
+jobs:
+  independently_verified:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h162_initial_spare_geometry
+      - run: python h162_initial_spare_geometry.py
