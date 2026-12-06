@@ -1,0 +1,35 @@
+name: "H154 true-deal Bayesian FOUR duplicate-backed triple sponsor"
+on:
+  push:
+    paths:
+      - "h154_reserve_four.py"
+      - "test_h154_reserve_four.py"
+      - ".github/workflows/h154-reserve-four.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h154_reserve_four
+  paired_development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 933400000, count: 500}
+          - {start: 934400000, count: 500}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h154_reserve_four.py ${{ matrix.start }} ${{ matrix.count }} --audit 10

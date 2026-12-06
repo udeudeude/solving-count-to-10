@@ -1,0 +1,35 @@
+name: "H155 true-deal Bayesian SIX duplicate-backed sponsor"
+on:
+  push:
+    paths:
+      - "h155_reserve_six.py"
+      - "test_h155_reserve_six.py"
+      - ".github/workflows/h155-reserve-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h155_reserve_six
+  paired_development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 936600000, count: 140}
+          - {start: 937600000, count: 140}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h155_reserve_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 8
