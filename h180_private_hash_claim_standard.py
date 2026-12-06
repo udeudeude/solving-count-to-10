@@ -86,15 +86,12 @@ def cohort(players,start,n,audit=4):
                 # No illegal opponent-private leak; independently replay ALL
                 # source game actions even though terminal uses MIN as a safe
                 # common reference for changed openings, not old H126 Bayes.
-                live=opener if name!="champion" else HashClaimOpening(players,"optimal_spare")
+                live=opener
                 won,trace=play(hands,live,Random(seed+10000000),
                                trace=True,cards_per_turn=1)
-                if name!="champion":
-                    assert trace[:len(state[1])]==state[1]
+                assert trace[:len(state[1])]==state[1]
                 assert (independent_replay(hands,trace)>10)==won
-                assert not won or omniscient_two_rounds(
-                    opening_only(hands,players,live)[0],
-                    opening_only(hands,players,live)[2])
+                assert not won or possible
                 assert all(tuple(seat for seat,_ in moves)==tuple(
                     p for p,h in enumerate(hands) if len(h)>j)
                     for j,(_before,moves,_after) in enumerate(trace))
