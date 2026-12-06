@@ -1,0 +1,40 @@
+name: H175 FOUR FIVE SIX champion conversion decomposition
+on:
+  push:
+    paths:
+      - "h175_champion_conversion_standard.py"
+      - "test_h175_champion_conversion_standard.py"
+      - "H175_STANDARD_CONVERSION_MECHANISM_PROTOCOL.md"
+      - ".github/workflows/h175-standard-conversion.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h175_champion_conversion_standard.py test_h175_champion_conversion_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h175_champion_conversion_standard test_standard_champions
+  physical:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 979400000, count: 400}
+          - {players: 4, start: 980400000, count: 400}
+          - {players: 5, start: 979500000, count: 400}
+          - {players: 5, start: 980500000, count: 400}
+          - {players: 6, start: 979600000, count: 400}
+          - {players: 6, start: 980600000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h175_champion_conversion_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 6
