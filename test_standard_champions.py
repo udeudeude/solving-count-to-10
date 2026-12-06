@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five, pre_h154_four, pre_h156_five, pre_h160_standard,
+    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five, pre_h154_four, pre_h156_five, pre_h160_standard, pre_h191_standard,
     champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
@@ -19,6 +19,8 @@ from h141_selfconsistent_five import H141TrueOpeningFive
 from h128_four_true_prior import CorrectedFourTeam
 from h154_reserve_four import H154ReserveFour
 from h156_reserve_five import H156ReserveFive
+from h189_count_four import H189CountFour
+from h188_count_five import H188CountFive
 
 
 class ChampionRegistryTests(unittest.TestCase):
@@ -32,7 +34,8 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertIsInstance(old, DualLateFour)
         self.assertEqual(old.first_seat, 1)
         self.assertEqual(pre_h154_four(), CorrectedFourTeam(2, "initial"))
-        self.assertEqual(four, H154ReserveFour("reserve_triple_near", 2))
+        self.assertEqual(four, H189CountFour("count_rotate_certificate", 2))
+        self.assertEqual(pre_h191_standard(4), H154ReserveFour("reserve_triple_near", 2))
         self.assertIsInstance(h110, AnonymousTerminal)
         self.assertEqual((h110.players, h110.seat_mode, h110.threshold_percent,
                           h110.zero_only), (4, "all", 0, True))
@@ -48,8 +51,10 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(pre_h127_five(), PublicTeamFive("best", 3, "shield"))
         self.assertEqual(pre_h141_five(), CorrectedChampionFive(2))
         self.assertEqual(pre_h156_five(), H141TrueOpeningFive("last",5000,2))
-        self.assertEqual(five, H156ReserveFive("reserve_pair_crowded",5000,2))
+        self.assertEqual(five, H188CountFive("count_rotate_certificate",5000,2))
+        self.assertEqual(pre_h191_standard(5), H156ReserveFive("reserve_pair_crowded",5000,2))
         self.assertEqual(six, CorrectedTeamSix(10000, False, 2))
+        self.assertEqual(pre_h191_standard(6), six)
         self.assertEqual(pre_h160_standard(4),pre_h154_four())
         self.assertEqual(pre_h160_standard(5),pre_h156_five())
         self.assertEqual(pre_h160_standard(6),CorrectedTeamSix(10000,False,2))
