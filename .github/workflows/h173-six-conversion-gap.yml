@@ -1,0 +1,34 @@
+name: H173 SIX matched opening-conversion diagnosis
+on:
+  push:
+    paths:
+      - "h173_six_conversion_gap.py"
+      - "test_h173_six_conversion_gap.py"
+      - "H173_SIX_CONVERSION_PROTOCOL.md"
+      - ".github/workflows/h173-six-conversion-gap.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h173_six_conversion_gap
+  diagnosis:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 975600000, count: 600}
+          - {start: 976600000, count: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h173_six_conversion_gap.py ${{ matrix.start }} ${{ matrix.count }} --audit 6
