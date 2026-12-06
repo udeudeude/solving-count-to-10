@@ -15,7 +15,7 @@ from final_round_reservation import independent_replay
 from game import deal, play
 from h194_public_portfolio_six import H194PortfolioSix
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard, pre_h191_standard
+from standard_champions import pre_h191_standard
 
 
 @dataclass(frozen=True)
@@ -58,7 +58,7 @@ def exact_paired_p(rescues, losses):
 def cohort(start, count, audit=8):
     if count < 2 or not 0 <= audit <= count:
         raise ValueError("at least two physically paired games; valid audit")
-    policies = {"h126": champion_standard(6),
+    policies = {"h126": pre_h191_standard(6),
                 "h194": H194PortfolioSix(),
                 "h196": H196BidirectionalSix()}
     outcomes = {key: bytearray(count) for key in policies}
