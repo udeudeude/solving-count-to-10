@@ -1,0 +1,16 @@
+# H145: FIVE world-cap causal bottleneck, exploratory protocol
+
+Frozen before H145 results, 2026-12-06 UTC. H142 independently promoted FIVE H141 LAST opening + self-consistent initial physical posterior, capped at 5,000 public compatible rank-worlds. In H141 development, 148 of 400 altered-LAST prefixes exceeded the 5,000-world cap and publicly fell back to anonymous play. This motivates studying a computational bottleneck separately from opening policy.
+
+**Hypothesis H145a:** increasing this PUBLIC cap to 10,000 admits new original-deal-weighted team plans and can create positive exact conditional expected mass on newly eligible prefixes without changing a single opening card. Hypothesis H145b (counterintuitive, not yet tested): stronger mathematical planning may lose MORE particular deals than the current champion even as its exact conditional expectation rises, illustrating selection-induced discordant outcomes. Hypothesis H145c: reducing the cap to 1,000 should lower conditional expected success for newly excluded prefixes but could improve observed small-sample outcomes, a diagnostic against overinterpreting physical wins as exact dominance.
+
+FROZEN DEVELOPMENT arms, identical original one-card FIVE physical deals, identical LAST four-round opening and identical exact original-deal posterior on eligible prefixes:
+- H141 current independently confirmed champion = H141TrueOpeningFive("last",5000,2).
+- H145 extended computation = H141TrueOpeningFive("last",10000,2).
+- H145 deliberately restricted control = H141TrueOpeningFive("last",1000,2).
+
+Two fresh disjoint DEVELOPMENT cohorts, 906500000..906500159 and 907500000..907500159, n160 each, independent original uniform physical-deck shuffles; no seed reuses H142 untouched holds or H141 development. Same random seed+10,000,000 used within each matched policy pair. Audit all changed game traces using independent original-source replay; verify each round's five distinct player attributions and one valid card per active player. Exact same four-round public prefix is required for every arm. A cap extension MUST NOT change plays outside the newly eligible 5,001..10,000-world prefixes. Log public prefix strata, exact conditional expected weighted-mass changes in newly covered cases, count of observed win rescues and regressions by arm, two-sided exact paired discordance and approximate uncertainty. No THREE two-card work, all primary STANDARD FIVE.
+
+**Decision rule:** these n320 comparisons are exploratory; even if positive they are not independent confirmation. Do not retune on any existing H142 holdout, and do not replace H141 without a separately frozen untouched paired comparison of multiple thousands of deals after skeptical source tests pass. If effects are zero, treat that as valuable structural evidence regarding computational effort and planning saturation, and prioritize SIX opening information design instead.
+
+[Implementation](h145_world_cap_five.py) · [skeptic tests](test_h145_world_cap_five.py) · [two-cohort workflow](.github/workflows/h145-world-cap-five.yml). No outcome or successful test is asserted until Actions completes. H144 confirmed champions FOUR H129 / FIVE H141 / SIX H126 and nine independent pilot improvements.
