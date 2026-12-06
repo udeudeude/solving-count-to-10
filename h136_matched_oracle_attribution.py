@@ -6,7 +6,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from h134_prefix_ceiling_standard import CUT, common_prefix, omniscient_two_rounds, missing_rank_certificate
-from standard_champions import champion_standard, pre_h141_five
+from standard_champions import champion_standard, pre_h141_five, pre_h154_four
 
 def first_public_dead_rank(history):
     """Earliest public round exhausting an unpassed rank (round, rank)."""
@@ -21,7 +21,8 @@ def first_public_dead_rank(history):
 
 def inspect_deal(players, seed, audit=False):
     hands = deal(players, Random(seed))
-    won, trace = play(hands, (pre_h141_five() if players==5 else champion_standard(players)),
+    won, trace = play(hands, (pre_h141_five() if players==5 else
+                             pre_h154_four() if players==4 else champion_standard(6)),
                       Random(seed+10000000), cards_per_turn=1, trace=True)
     target, prefix, residual = common_prefix(hands, players, seed)
     assert trace[:len(prefix)] == prefix, ("opening mismatch", players, seed)

@@ -1,0 +1,36 @@
+name: "H161 SIX changed-opening oracle versus legal conversion"
+on:
+  push:
+    paths:
+      - "h161_six_feasibility_attribution.py"
+      - "test_h161_six_feasibility_attribution.py"
+      - "H161_SIX_FEASIBILITY_DECOMPOSITION_PROTOCOL.md"
+      - ".github/workflows/h161-six-feasibility-decomposition.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h161_six_feasibility_attribution
+  physical:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 951600000, count: 400}
+          - {start: 952600000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h161_six_feasibility_attribution.py ${{ matrix.start }} ${{ matrix.count }} --audit 24
