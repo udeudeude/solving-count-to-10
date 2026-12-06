@@ -35,7 +35,7 @@ First qualifying witnesses: 953600005 and 954600003 with lower H155 private entr
 
 ## What follows (and what does not)
 
-**Falsified as a simple explanation:** H155 does NOT generally leave SIX seats with more uncertainty on the jointly measurable, viable positions. It tends to reveal MORE information, despite its prior [H158 independent holdout](H160_H157_H158_H159_CONFIRMED.md) finding 873 actual wins vs H126's 904 in 4,000 physical deals (p=0.2855), and [H161](H161_COMPLETED_RESULTS.md) observing more physically viable openings but fewer real wins. Better information can be accompanied by worse card-rank geometry or inferior final-round conditional plans.
+**Falsified as a simple explanation:** H155 does NOT generally leave SIX seats with more uncertainty on the jointly measurable, viable positions. It instead leaves less private conditional uncertainty on these selected states, whether through informative choices or different residual rank geometry, despite its prior [H158 independent holdout](H160_H157_H158_H159_CONFIRMED.md) finding 873 actual wins vs H126's 904 in 4,000 physical deals (p=0.2855), and [H161](H161_COMPLETED_RESULTS.md) observing more physically viable openings but fewer real wins. Better information can be accompanied by worse card-rank geometry or inferior final-round conditional plans.
 
 **Not proved:** information is the causal reason for any win/loss, or H155 wins fewer games in this small cohort. The posterior comparison is observational and excludes publicly fatal/over-cap situations; each strategy induces a different residual physical deck and different history. Shannon entropy alone does not determine win probability.
 
