@@ -1,3 +1,15 @@
+## 2026-12-06 Session 11: H155 SIX and H156 FIVE development verified, untouched H158/H159 frozen
+
+[All H155 SIX jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618308446), independently seeded n140+140: H126 won 58/280, H155 crowding-reserve + correct changed-opening original-deal posterior won 70/280 (+12, rescues 31, regressions 19), triple-reserve 67/280 (+9); cohort crowding H126 34->39 and 24->31. Exploratory only.
+
+[All H156 FIVE jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618407100) after repairing a stale renamed import. Two independent n200 development cohorts H141 173/400 vs H156 crowded reserve + exact changed-opening Bayesian team 182/400 (+9, rescued 29 vs regressed 20). Both individually positive (84->90, 89->92). Same new opening anonymous solver 116/400; correcting posterior rescued +66 net vs anonymous. These modest challenger-over-champion DEVELOPMENT improvements not independent promotions.
+
+**H158 SIX and H159 FIVE mutually disjoint prospective original physical championship experiments FROZEN before any outcomes**: [protocol](H158_H159_FROZEN_HOLDOUTS.md), [source](h158_h159_independent.py), [skeptic tests](test_h158_h159_independent.py), [workflow](.github/workflows/h158-h159-holdouts.yml). Two untouched n2000 blocks per count. SIX challenger H155 crowded 10k cap 2 passes, FIVE challenger H156 crowded 5k cap 2 passes; separate exact paired p<.01, positive cohort conditions. No use of prior holdouts to tune and no promotion until jobs all pass with independent original-game replay.
+
+No changes to FOUR H129, FIVE H141, SIX H126 confirmed until H157/H158/H159 independent holdout outcomes.
+
+---
+
 ## 2026-12-06 session 11: H154 complete-game +3.40 point FOUR development, H157 holdout frozen
 
 [H154 3 independent source development jobs all PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618308456). Two distinct n500 complete original-engine FOUR deals: H129 375+358=733, H154 modified duplicate-backed triple-sponsor opening with correct original-deal Bayesian terminal 385+382=767 (+34/1000 = +3.40 points). 53 rescued defeats, 19 sacrificed previous wins; both cohorts favorable. Same altered opening with anonymous final 377+373=750; correcting posterior contributed +17 net victories. Exploratory candidate chosen using earlier development, not a new champion.

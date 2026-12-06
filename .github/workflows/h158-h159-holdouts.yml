@@ -1,0 +1,37 @@
+name: "H158 H159 independent FIVE SIX reserve confirmations"
+on:
+  push:
+    paths:
+      - "h158_h159_independent.py"
+      - "test_h158_h159_independent.py"
+      - ".github/workflows/h158-h159-holdouts.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h155_reserve_six test_h156_reserve_five test_h158_h159_independent
+  independent:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 5, start: 946500000, count: 2000}
+          - {players: 5, start: 947500000, count: 2000}
+          - {players: 6, start: 946600000, count: 2000}
+          - {players: 6, start: 947600000, count: 2000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h158_h159_independent.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 50
