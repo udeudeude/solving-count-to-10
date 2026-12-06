@@ -4566,3 +4566,39 @@ omniscient upper bound, separating unrecoverable from recoverable
 defeats. Investigate PUBLIC early SIX/FIVE exhausted-rank prevention
 without peeking at actual unseen cards. Keep H129/H127/H126 as
 champions until independent challenge passes.
+
+### H133 completed developmental replication and H135 frozen confirmation (later 2026-12-06 UTC)
+
+[All three H133 dedicated jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587316439).
+H133 848600000 n180 separately reproduced a positive trend: frozen H126
+45 victories versus new public multistart **47**, 8 rescues/
+6 regressions, 35 strict true-original-posterior expected improvements
+among 57 planned public histories, conditional expected gain
+**+0.680115 percentage points**, actual +1.111 ±4.082 points.
+First source-replayed rescue 848600009, regression 848600007.
+Combined independent *development* cohorts 847600000 and 848600000:
+H126 **86/360**, H133 **91/360**, 14 rescues/9 regressions,
+net **+5**, empirical difference +**1.388889** percentage points,
+approximate 95% paired interval **[-1.222,+4.000] points**,
+exact paired two-sided discordance p=**0.4048728943**.
+This is NOT independent winning-rate confirmation. True
+original-deal conditional expected gain across sampled prefixes
+averages **+0.6454465 points**, positive in both development cohorts;
+63 strictly improved planned public histories (28+35) and
+57 distinct complete changed physical traces, all original-source
+replayed. [Audited H133 results](H133_COMPLETED_RESULTS.md).
+
+**Frozen H135 before examining holdout:** [formal holdout design](H135_FROZEN_SIX_HOLDOUT.md)
+committed first, then [new reproducible workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587714005)
+launched two independent untouched **5,000-deal SIX** original-shuffle
+physical cohorts, seeds **862600000** and **863600000**.
+Exactly H126 vs `H133MultiStartSix(10000,2)`; original
+source parity, 30 skeptical/source tests and all changed physical
+traces. DO NOT call it an independently confirmed improvement or
+promote until BOTH jobs and analysis finish. No third-party hidden-card
+leak; action selected from public hypothetical codebook and own pair.
+H134's six 4,000-deal runs and seven skeptical/source jobs already PASS;
+the measured fixed-opening upper ceilings remain FOUR 73.475%,
+FIVE 50.4375%, SIX 40.5625%. H134 pivot recommendation remains
+FOUR early rounds, FIVE/SIX coordinated late plans plus first-round
+rank preservation. **Official champions unchanged:** H129/H127/H126.
