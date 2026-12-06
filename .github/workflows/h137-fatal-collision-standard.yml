@@ -1,0 +1,39 @@
+name: "H137 fatal collision anatomy 4-5-6 STANDARD"
+on:
+  push:
+    paths:
+      - ".github/workflows/h137-fatal-collision-standard.yml"
+      - "h137_fatal_collision_standard.py"
+      - "test_h137_fatal_collision_standard.py"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h134_prefix_ceiling_standard test_h136_matched_oracle_attribution test_h137_fatal_collision_standard
+  fatal_anatomy:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 871400000, count: 2000 }
+          - { players: 4, start: 872400000, count: 2000 }
+          - { players: 5, start: 871500000, count: 2000 }
+          - { players: 5, start: 872500000, count: 2000 }
+          - { players: 6, start: 871600000, count: 2000 }
+          - { players: 6, start: 872600000, count: 2000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h137_fatal_collision_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 30
