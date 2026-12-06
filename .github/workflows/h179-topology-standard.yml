@@ -1,0 +1,21 @@
+name: H179 exact rank-one STANDARD topology
+on:
+  push:
+    paths:
+      - "h179_rank_one_topology_standard.py"
+      - "test_h179_rank_one_topology_standard.py"
+      - "H179_RANK_ONE_TOPOLOGY_STANDARD_THEOREM.md"
+      - ".github/workflows/h179-topology-standard.yml"
+  workflow_dispatch:
+jobs:
+  theorem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h179_rank_one_topology_standard.py test_h179_rank_one_topology_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h179_rank_one_topology_standard
+      - run: python -u h179_rank_one_topology_standard.py
