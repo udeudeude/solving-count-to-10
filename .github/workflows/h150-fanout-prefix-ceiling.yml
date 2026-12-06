@@ -1,0 +1,39 @@
+name: "H150 physical opening ceiling for target sponsors"
+on:
+  push:
+    paths:
+      - "h150_fanout_prefix_ceiling.py"
+      - "test_h150_fanout_prefix_ceiling.py"
+      - ".github/workflows/h150-fanout-prefix-ceiling.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h134_prefix_ceiling_standard test_h148_target_fanout_standard test_h150_fanout_prefix_ceiling
+  oracle:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 918400000, count: 2000}
+          - {players: 4, start: 919400000, count: 2000}
+          - {players: 5, start: 918500000, count: 2000}
+          - {players: 5, start: 919500000, count: 2000}
+          - {players: 6, start: 918600000, count: 2000}
+          - {players: 6, start: 919600000, count: 2000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h150_fanout_prefix_ceiling.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 8
