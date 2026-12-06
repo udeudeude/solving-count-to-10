@@ -1,0 +1,36 @@
+name: H174 conditional actual-win SIX diagnostic
+on:
+  push:
+    paths:
+      - "h174_conditional_conversion_six.py"
+      - "test_h174_conditional_conversion_six.py"
+      - "H174_CONDITIONAL_CONVERSION_PROTOCOL.md"
+      - ".github/workflows/h174-conditional-conversion.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h174_conditional_conversion_six.py test_h174_conditional_conversion_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h174_conditional_conversion_six test_h172_selfconsistent_six
+  exploratory:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 977400000, count: 500}
+          - {start: 978400000, count: 500}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h174_conditional_conversion_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 5
