@@ -1,3 +1,9 @@
+## H136: Matched FOUR opening ceiling verified; only 0.30 points of late potential left (2026-12-06 UTC)
+
+[Post-repair H136 original-source skeptical tests and both disjoint n2,000 FOUR matched-cohort jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47593249805). The current H129 FOUR champion won **2,927/4,000 (73.175%)** while the *same 4,000 original physical hands* had **2,939/4,000 (73.475%)** omniscient last-two-round feasible wins. Just **12/4,000 (0.300 percentage points)** of champion defeats were physically recoverable given the unchanged six-round opening. Of 794 physically possible late rescues, H129 achieved 782, a **98.49% late conversion**. FIRST publicly fatal rank exhaustion was observed in 927/4,000, concentrated in rounds three through five (693/927), with 134 additional physically impossible cases without that certificate. This corrects H134's different-cohort subtraction and strongly supports **redesigning FOUR's early play**. The matched FIVE and SIX H136 jobs remain in progress; report only completed cohorts. [Method and witnesses](H136_MATCHED_ORACLE_ATTRIBUTION.md). The separate [H135 10,000-deal SIX holdout](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587714005) has one completed 5,000-deal cohort, not sufficient for promotion. **Champions unchanged: H129/H127/H126.**
+
+---
+
 ## H134: Exact physical ceiling of current FOUR/FIVE/SIX openings (2026-12-05)
 
 [**All seven H134 jobs PASSED**](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587470026): original-source and exhaustive skeptic tests plus **24,000 fresh one-card STANDARD physical deals**, independently seeded twice per player count. After each current champion's unchanged opening, an **offline omniscient** auditor exhausts every legal final-two-round play. Its feasibility rate is an exact physical upper bound on *any* endgame policy retaining that opening, not a playable strategy.
