@@ -1,0 +1,39 @@
+name: "H151 one-round sponsor physical ceiling ablations"
+on:
+  push:
+    paths:
+      - "h151_one_round_fanout.py"
+      - "test_h151_one_round_fanout.py"
+      - ".github/workflows/h151-one-round-fanout.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h150_fanout_prefix_ceiling test_h151_one_round_fanout
+  physical:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 920400000, count: 2000}
+          - {players: 4, start: 921400000, count: 2000}
+          - {players: 5, start: 920500000, count: 2000}
+          - {players: 5, start: 921500000, count: 2000}
+          - {players: 6, start: 920600000, count: 2000}
+          - {players: 6, start: 921600000, count: 2000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h151_one_round_fanout.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 10
