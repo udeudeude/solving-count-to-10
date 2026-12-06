@@ -1,0 +1,20 @@
+name: "H166 FOUR FIVE SIX original-game complementarity"
+on:
+  push:
+    paths:
+      - "H166_TWO_SEAT_COMPLEMENTARITY_STANDARD_THEOREM.md"
+      - "test_h166_multicount_joint_witness.py"
+      - "test_h165_physical_witness.py"
+      - ".github/workflows/h166-standard-physical-complementarity.yml"
+  workflow_dispatch:
+jobs:
+  original-physical-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h165_physical_witness test_h166_multicount_joint_witness
