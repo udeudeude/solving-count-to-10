@@ -4467,3 +4467,102 @@ H130's successfully source-verified all-or-nothing FOUR public guard achieved 1 
 
 **Pilot:** eight prior independently confirmed incremental improvements, latest FOUR H129 73.70% in its own untouched n8000 comparison; FIVE H127, SIX H126. 3-player two-card not optimized. H131 is exploratory, not yet another champion.
 
+
+---
+
+## 2026-12-06 UTC, session 95: H133 multi-start and H134 24,000-deal physical ceilings
+
+**Priority:** exclusively FOUR/FIVE/SIX STANDARD one-card variants. Preserved
+unaltered historical and current controls, public attributed simultaneous
+rounds, private-hand-only actionable choices, and FOUR unequal hand sizes.
+THREE two-distinct-card remains only historical reference. No automatic
+strategy promotion.
+
+**H133 new executable research:** I expanded
+[`exact_public_team_six.py`](exact_public_team_six.py) with an *optional*,
+backward-compatible `starts="portfolio"` option; its default historical
+planner remains unchanged and has explicit source-test equality. The H133
+SIX strategy evaluates five fully public deterministic private-pair
+codebooks (H116 historical, smaller, larger, complemented historical,
+cyclic seat/rank/target), independently running two exact true-original-
+physical-deal-weighted coordinate sweeps and selecting the strongest.
+Because the frozen H126 baseline is one of the candidates, mathematical
+*conditional expected* victory mass is nondecreasing; physical individual
+regressions remain allowed. No real opponent cards are read by the policy.
+[Theory/preregistered failures](H133_MULTISTART_SIX_THEOREM.md) ·
+[policy/paired experiment](h133_multistart_six.py) ·
+[tests](test_h133_multistart_six.py) ·
+[Actions](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587316439).
+**H133 skeptical job PASSED** 30 source tests; public challenger produced
+different tables in 3 of 10 skeptical example physical openings, demonstrating
+the mechanism is active. First independently seeded DEVELOPMENT cohort SIX
+847600000, n180 **passed**: H126 41 versus H133 44 victories,
+6 rescues/3 regressions, 28 strict true-expected-positive public
+tables out of 50 eligible prefixes, +0.610778 percentage points
+estimated original-deal population gain on the sampled prefixes;
+actual +1.6667 ±3.2667 points (approximate paired 95% halfwidth).
+Witness first rescue 847600030, first regression 847600005.
+Second cohort 848600000 n180 was **still running at this handoff**;
+these are developmental and cannot establish a new champion or significance.
+Do not promote from a single block.
+
+**H134 NEW mathematically decisive measurement:** [all 7 jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587470026),
+21 skeptical tests including source-engine exhaustive two-round parity,
+SIX distinct independently seeded 4,000-deal cohorts, 24,000 original
+physical 4/5/6 STANDARD deals in total. The exact OFFLINE (not
+playable) oracle centrally enumerates up to 64 legal first choices
+and the forced second round after each count's confirmed opening.
+It answers whether *any* omniscient policy could still win under
+that opening; it is a hard ceiling on every legitimate decentralized
+late planner with the **same opening**, never a legal strategy.
+[Full six-cohort results and limitation](H134_COMPLETED_RESULTS.md) ·
+[original physical auditor](h134_prefix_ceiling_standard.py).
+
+For FOUR: 4,337/8,000 already won at cutoff, 2,122/8,000 permanently
+impossible even with omniscience, 1,541/8,000 salvageable by omniscient
+terminal coordination: ceiling **5,878/8,000=73.475%**.
+FIVE: 840 early, 3,965 impossible, 3,195 salvageable, ceiling
+**4,035/8,000=50.4375%**.
+SIX: 132 early, 4,755 impossible, 3,113 salvageable, ceiling
+**3,245/8,000=40.5625%**.
+The public **all-three-copies-exhausted but target-unattained**
+necessary-impossibility certificate explains 1,880 of FOUR's
+2,122 doomed states, 3,932 of FIVE's 3,965, and **4,704 of SIX's
+4,755** (~98.9%). Other physical conflicts have witnessed
+counterexamples: SIX seed 850600276 and 851600167.
+Two independently seeded 4,000-deal blocks per count passed.
+
+**Research judgment:** Champion FOUR H129's independently estimated
+73.70% victory rate is statistically consistent with the 73.48%
+fixed-opening upper bound: further FOUR late-round tinkering is near a
+ceiling; prioritize redesign of its early opening. FIVE H127 40.43%
+versus its 50.44% bound, and SIX H126 21.63% versus its 40.56% bound,
+both from **distinct physical cohorts**, imply roughly 10 and 19
+percentage points of potential *omniscient* (not necessarily
+decentralized-realizable) late gap. SIX opening already physically
+destroys ~59.4% of deals, so optimize both opening and coordination;
+do not erroneously read this as proof a SIX late plan can win 40%.
+No new champions. Existing eight independently confirmed incremental
+improvements remain, not nine.
+
+**Wild ledger, test status:** (H133) start from formally worse
+codebooks to search better decentralized local coordination equilibria:
+implemented and skeptically verified, full empirical replication
+pending. (H134) a protocol may already be effectively optimal in
+its late phase despite a modest overall win rate: empirical support
+for FOUR, cross-seed bound only; FIVE/SIX clearly not close to the
+same physical ceiling. (H134 counterpressure) the simplest public
+rank-depletion certificate explains almost all SIX physically
+impossible endgames; dedicated early exhaustion avoidance is
+valuable. Distinguish mathematical pointwise conditional feasibility,
+the true posterior expectation theorem, and independently sampled
+empirical victory rates.
+
+**Next exact actions:** collect second H133 SIX development job,
+calculate both cohorts' paired rescues/regressions and conditional-gain
+calibration, and only consider a new untouched holdout if replicated
+physical benefit is promising. Run matched-deal champion versus H134
+omniscient upper bound, separating unrecoverable from recoverable
+defeats. Investigate PUBLIC early SIX/FIVE exhausted-rank prevention
+without peeking at actual unseen cards. Keep H129/H127/H126 as
+champions until independent challenge passes.
