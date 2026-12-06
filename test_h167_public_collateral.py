@@ -38,7 +38,11 @@ class H167Tests(unittest.TestCase):
                 for mode in MODES:
                     policy=PublicCollateral(players,mode)
                     target,hist,residual=opening_only(physical,players,policy)
-                    self.assertLessEqual(max(map(len,residual),default=0),2)
+                    # A rare early victory stops the opening immediately;
+                    # only live cutoffs need <=2 residual cards per seat.
+                    if target <= 10:
+                        self.assertEqual(len(hist),CUT[players])
+                        self.assertLessEqual(max(map(len,residual),default=0),2)
                     feasible=omniscient_two_rounds(target,residual)
                     self.assertFalse(fatal_public_rank(target,hist) and feasible)
                     outcome,trace=play(physical,policy,trace=True,
