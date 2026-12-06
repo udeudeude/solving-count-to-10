@@ -40,7 +40,7 @@ class H148Tests(unittest.TestCase):
     def test_guard_last_future_rank(self):
         for players in (4,5,6):
             # Public copy-count 2 at future rank 8, target 2 has 3 copies.
-            history=((1,((0,8),(1,8),(2,3),(3,4)),2),)
+            history=((1,((0,8),(1,8),(2,1),(3,4)),2),)
             seat=next(p for p in range(players)
                       if p not in sponsors(2,1,players,2))
             self.assertEqual(detour((2,8,9),2,history,seat,2,
