@@ -8,7 +8,7 @@ from h139_coherent_collision_standard import CoherentCollisionStandard
 from h148_target_fanout_standard import TargetFanout,MODES
 from h150_fanout_prefix_ceiling import (
     opening_only,fatal_public_rank)
-from standard_champions import champion_standard
+from standard_champions import pre_h160_standard
 from final_round_reservation import independent_replay
 
 
@@ -22,7 +22,7 @@ class H150SourceSkeptic(unittest.TestCase):
                 seed=917000000+players*1000+j
                 hands=deal(players,Random(seed))
                 champion_win,champion_trace=play(
-                    hands,champion_standard(players),
+                    hands,pre_h160_standard(players),
                     Random(seed+10000000),trace=True,cards_per_turn=1)
                 self.assertEqual(independent_replay(hands,champion_trace)>10,
                                  champion_win)

@@ -8,7 +8,7 @@ from game import deal, play
 from h134_prefix_ceiling_standard import CUT, advance, common_prefix, omniscient_two_rounds
 from h137_fatal_collision_standard import (
     beginning_hands, cohort, first_fatal_round, intervention_degree, public_death)
-from standard_champions import champion_standard, pre_h141_five
+from standard_champions import pre_h160_standard, pre_h141_five
 
 
 def independent_degree(initial, history):
@@ -51,7 +51,7 @@ class H137OriginalSourceTests(unittest.TestCase):
                     self.assertEqual(tuple(map(len,physical)), (30//players,)*players)
                 # Exact original-source simulator on the same physical deal.
                 actual, trace = play(
-                    physical, (pre_h141_five() if players==5 else champion_standard(players)),
+                    physical, (pre_h141_five() if players==5 else pre_h160_standard(players)),
                     Random(870000000+players*1000+seed+10000000),
                     cards_per_turn=1, trace=True)
                 self.assertEqual(trace[:len(prefix)], prefix)

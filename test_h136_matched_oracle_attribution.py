@@ -4,7 +4,7 @@ from random import Random
 from game import deal, play
 from h134_prefix_ceiling_standard import common_prefix, omniscient_two_rounds
 from h136_matched_oracle_attribution import cohort, first_public_dead_rank, inspect_deal
-from standard_champions import champion_standard, pre_h141_five
+from standard_champions import pre_h160_standard, pre_h141_five
 
 class H136Tests(unittest.TestCase):
     def test_public_first_dead_and_skipped_rank(self):
@@ -18,7 +18,7 @@ class H136Tests(unittest.TestCase):
             for seed in range(866000000+1000*n,866000000+1000*n+3):
                 won, possible, early, _ = inspect_deal(n, seed, audit=True)
                 hands=deal(n,Random(seed))
-                source_win,source_trace=play(hands,(pre_h141_five() if n==5 else champion_standard(n)),
+                source_win,source_trace=play(hands,(pre_h141_five() if n==5 else pre_h160_standard(n)),
                     Random(seed+10000000),cards_per_turn=1,trace=True)
                 target,public,residual=common_prefix(hands,n,seed)
                 self.assertEqual(source_win,won)

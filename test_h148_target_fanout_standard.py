@@ -7,7 +7,7 @@ from h148_target_fanout_standard import (
     MODES, TargetFanout, detour, sponsors, first_public_death)
 from h134_prefix_ceiling_standard import CUT
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard
+from standard_champions import pre_h160_standard
 
 
 class H148Tests(unittest.TestCase):
@@ -54,7 +54,7 @@ class H148Tests(unittest.TestCase):
                 seed=916000000+1000*players+k
                 physical=deal(players,Random(seed))
                 orig_win,original=play(
-                    physical,champion_standard(players),
+                    physical,pre_h160_standard(players),
                     Random(seed+10000000),trace=True,cards_per_turn=1)
                 self.assertEqual((independent_replay(physical,original)>10),
                                  orig_win)

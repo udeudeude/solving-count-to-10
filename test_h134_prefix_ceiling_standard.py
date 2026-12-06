@@ -8,7 +8,7 @@ from h134_prefix_ceiling_standard import (
     CUT, OPENINGS, advance, common_prefix,
     missing_rank_certificate, omniscient_two_rounds,
 )
-from standard_champions import champion_standard, pre_h141_five
+from standard_champions import pre_h160_standard, pre_h141_five
 
 
 class H134PrefixCeilingTests(unittest.TestCase):
@@ -18,7 +18,7 @@ class H134PrefixCeilingTests(unittest.TestCase):
                               853000000 + 1000*n + 8):
                 cards = deal(n, Random(seed))
                 target, opening, residual = common_prefix(cards, n, seed)
-                won, actual = play(cards, (pre_h141_five() if n==5 else champion_standard(n)),
+                won, actual = play(cards, (pre_h141_five() if n==5 else pre_h160_standard(n)),
                                    Random(seed+10000000), trace=True,
                                    cards_per_turn=1)
                 self.assertEqual(actual[:len(opening)], opening)

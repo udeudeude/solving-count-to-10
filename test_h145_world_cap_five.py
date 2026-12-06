@@ -6,12 +6,12 @@ from game import deal,play
 from final_round_reservation import independent_replay
 from h141_selfconsistent_five import H141TrueOpeningFive,changed_five_plan
 from h145_world_cap_five import CAPS,cohort
-from standard_champions import champion_standard,pre_h141_five
+from standard_champions import pre_h156_five,pre_h141_five
 from h124_correct_five import CorrectedChampionFive
 
 class H145Skeptic(unittest.TestCase):
     def test_frozen_champion_and_previous_control(self):
-        self.assertEqual(champion_standard(5),H141TrueOpeningFive("last",5000,2))
+        self.assertEqual(pre_h156_five(),H141TrueOpeningFive("last",5000,2))
         self.assertEqual(pre_h141_five(),CorrectedChampionFive(2))
         self.assertEqual(CAPS,{"low":1000,"champion":5000,"extended":10000})
 
