@@ -17,7 +17,7 @@ from game import deal, play
 from h124_correct_five import CorrectedChampionFive, corrected_public_team_five
 from h128_four_true_prior import CorrectedFourTeam, plan
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard, pre_h126_six
+from standard_champions import champion_standard, pre_h126_six, pre_h141_five
 
 
 @dataclass(frozen=True)
@@ -99,7 +99,10 @@ def conditional_comparison(players, prefix):
 def cohort(players, start, count, audit=15):
     if players not in (4, 5, 6) or count < 2:
         raise ValueError("requires 4/5/6 STANDARD and >=2 deals")
-    champ, challenger = champion_standard(players), alternative(players)
+    # FIVE in H132 compared historical H127, not the later promoted H141.
+    # Keep the historical experimental control frozen after champion promotion.
+    champ = pre_h141_five() if players == 5 else champion_standard(players)
+    challenger = alternative(players)
     outcomes = {"champion": bytearray(count), "extra_sweep": bytearray(count)}
     stats = Counter()
     first = {}
