@@ -165,7 +165,7 @@ class H188CountFive:
 
 def cohort(start,n,audit=5):
     if n<2 or not 0<=audit<=n:raise ValueError("n>=2")
-    arms={"champion":champion_standard()}
+    arms={"champion":champion_standard(5)}
     for mode in MODES:
         arms[mode+"_anonymous"]=CountCertificateCharter(5,mode)
         arms[mode+"_corrected"]=H188CountFive(mode)

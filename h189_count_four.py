@@ -134,7 +134,7 @@ class H189CountFour:
 
 def cohort(start,n,audit=4):
     if n<2 or not 0<=audit<=n:raise ValueError("n>=2 required")
-    arms={"champion":champion_standard()}
+    arms={"champion":champion_standard(4)}
     for mode in MODES:
         arms[mode+"_anonymous"]=CountCertificateCharter(4,mode)
         arms[mode+"_corrected"]=H189CountFour(mode,2)
