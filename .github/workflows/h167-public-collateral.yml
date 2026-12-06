@@ -1,0 +1,40 @@
+name: "H167 rank-aware collateral opening feasibility"
+on:
+  push:
+    paths:
+      - "h167_public_collateral.py"
+      - "test_h167_public_collateral.py"
+      - "H167_PUBLIC_COLLATERAL_PROTOCOL.md"
+      - ".github/workflows/h167-public-collateral.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_standard_four_five_six test_h167_public_collateral
+  developmental_ceilings:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 967400000, count: 1000}
+          - {players: 4, start: 968400000, count: 1000}
+          - {players: 5, start: 967500000, count: 1000}
+          - {players: 5, start: 968500000, count: 1000}
+          - {players: 6, start: 967600000, count: 1000}
+          - {players: 6, start: 968600000, count: 1000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h167_public_collateral.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 6
