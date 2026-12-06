@@ -1,0 +1,39 @@
+name: "H138 shadow collision detours 4-5-6 STANDARD"
+on:
+  push:
+    paths:
+      - ".github/workflows/h138-shadow-collision-standard.yml"
+      - "h138_collision_shadow_standard.py"
+      - "test_h138_collision_shadow_standard.py"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h137_fatal_collision_standard test_h138_collision_shadow_standard
+  shadow:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 891400000, count: 2000 }
+          - { players: 4, start: 892400000, count: 2000 }
+          - { players: 5, start: 891500000, count: 2000 }
+          - { players: 5, start: 892500000, count: 2000 }
+          - { players: 6, start: 891600000, count: 2000 }
+          - { players: 6, start: 892600000, count: 2000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h138_collision_shadow_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 8
