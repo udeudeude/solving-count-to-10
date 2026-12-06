@@ -1,0 +1,36 @@
+name: H196 SIX bidirectional portfolio exact physical posterior
+on:
+  push:
+    paths:
+      - 'h196_bidirectional_six.py'
+      - 'test_h196_bidirectional_six.py'
+      - '.github/workflows/h196-bidirectional-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h196_bidirectional_six
+  cohort_A:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h196_bidirectional_six.py 1040600000 400 --audit 8
+  cohort_B:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h196_bidirectional_six.py 1041600000 400 --audit 8
