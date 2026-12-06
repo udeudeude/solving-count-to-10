@@ -1,0 +1,21 @@
+name: H195 four five six multi-seat correlated signal exploratory screen
+on:
+  push:
+    paths:
+      - 'h195_pair_block_exploration.py'
+      - 'test_h195_pair_block_exploration.py'
+      - '.github/workflows/h195-pair-block-exploration.yml'
+  workflow_dispatch:
+jobs:
+  explore_standard_three_counts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check original integer objective and frozen random starts
+        run: |
+          python -m unittest -v test_h195_pair_block_exploration
+          python h195_pair_block_exploration.py --restarts 40
