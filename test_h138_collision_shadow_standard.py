@@ -9,7 +9,7 @@ from h134_prefix_ceiling_standard import CUT, advance, common_prefix
 from h138_collision_shadow_standard import (
     MODES, alternative, cohort, one_round_shadow, owner)
 from h137_fatal_collision_standard import public_death
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h141_five
 
 
 class H138Skeptic(unittest.TestCase):
@@ -49,7 +49,7 @@ class H138Skeptic(unittest.TestCase):
                     self.assertEqual(tuple(len(h) for h in hands),
                                      (30//players,)*players)
                 _target,prefix,_residual=common_prefix(hands,players,seed)
-                won,trace=play(hands,champion_standard(players),
+                won,trace=play(hands,(pre_h141_five() if players==5 else champion_standard(players)),
                                Random(seed+10000000),trace=True,
                                cards_per_turn=1)
                 self.assertEqual(trace[:len(prefix)],prefix)

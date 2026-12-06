@@ -7,7 +7,7 @@ from final_round_reservation import independent_replay
 from h134_prefix_ceiling_standard import CUT, common_prefix
 from h138_collision_shadow_standard import MODES
 from h139_coherent_collision_standard import CoherentCollisionStandard
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h141_five
 
 
 class H139SourceSkeptic(unittest.TestCase):
@@ -18,7 +18,7 @@ class H139SourceSkeptic(unittest.TestCase):
                 physical=deal(players,Random(seed))
                 _end,original,_rem=common_prefix(physical,players,seed)
                 old_win,old_trace=play(
-                    physical,champion_standard(players),
+                    physical,(pre_h141_five() if players==5 else champion_standard(players)),
                     Random(seed+10000000),trace=True,cards_per_turn=1)
                 self.assertEqual(old_trace[:len(original)],original)
                 self.assertEqual(independent_replay(physical,old_trace)>10,old_win)

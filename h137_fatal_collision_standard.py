@@ -16,7 +16,7 @@ from random import Random
 
 from game import deal, play
 from h134_prefix_ceiling_standard import CUT, advance, common_prefix
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h141_five
 from final_round_reservation import independent_replay
 
 
@@ -105,7 +105,7 @@ def cohort(players, start, n, audit=30):
         _target, opening, _residual = common_prefix(hands, players, seed)
         fatal = first_fatal_round(opening)
         if i < audit:
-            actual, trace = play(hands, champion_standard(players),
+            actual, trace = play(hands, (pre_h141_five() if players==5 else champion_standard(players)),
                                  Random(seed+10000000), trace=True,
                                  cards_per_turn=1)
             assert trace[:len(opening)] == opening
