@@ -64,7 +64,8 @@ class TargetFanout:
         # The unchanged standard opening is only queried before its cut.
         # At the cut it uses its own anonymous terminal, never an
         # incompatible policy-conditioned posterior.
-        base=CoherentCollisionStandard(self.players,"untouched")(
+        base=CoherentCollisionStandard(self.players,
+            "last" if self.players==5 else "untouched")(
             hand,target,history,seat,rng)
         return detour(hand,target,history,seat,base,self.players,self.mode)
 
@@ -82,7 +83,8 @@ def cohort(players,start,n,audit=8):
     if players not in CUT or n<2 or not 0<=audit<=n:
         raise ValueError("4/5/6 and at least two deals required")
     arms={"champion":champion_standard(players),
-          "anonymous":CoherentCollisionStandard(players,"untouched")}
+          "anonymous":CoherentCollisionStandard(players,
+            "last" if players==5 else "untouched")}
     arms.update({mode:TargetFanout(players,mode) for mode in MODES})
     won={k:bytearray(n) for k in arms}
     stats=Counter()
