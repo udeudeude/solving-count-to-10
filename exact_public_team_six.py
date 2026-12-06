@@ -33,7 +33,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116"):
+    if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116","h172_learned","h172_far"):
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
@@ -60,6 +60,10 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         # never reuse the old H117 tables for a signaling history.
         from h120_signal_six import H120SignalOpening
         reference=H120SignalOpening()
+    elif reference_id in ("h172_learned","h172_far"):
+        # H172 must infer from the ALTERED, legally precommitted opening.
+        from h172_selfconsistent_six import H172Reference
+        reference=H172Reference(reference_id.split("_",1)[1])
     elif reference_id == "h116":
         # H116 has the same first three rounds as the old shield, but
         # a different fourth-round prescription in certified-zero states.

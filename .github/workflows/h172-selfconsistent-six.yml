@@ -1,0 +1,37 @@
+name: H172 changed-opening exact physical posterior SIX
+on:
+  push:
+    paths:
+      - "h172_selfconsistent_six.py"
+      - "test_h172_selfconsistent_six.py"
+      - "exact_public_team_six.py"
+      - "H172_SELFCONSISTENT_SIX_PROTOCOL.md"
+      - ".github/workflows/h172-selfconsistent-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q exact_public_team_six.py h172_selfconsistent_six.py test_h172_selfconsistent_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h171_first_round_scout test_h172_selfconsistent_six test_h122_physical_posterior_six
+  development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 975600000, count: 600}
+          - {start: 976600000, count: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h172_selfconsistent_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 5
