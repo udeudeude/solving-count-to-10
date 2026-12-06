@@ -12,7 +12,7 @@ H192 ruled out every single player's arbitrary eight-bit private rank-two claima
 | FIVE | 2,836 / 4,060 (69.85%) | 10 x 65,536 | **0** |
 | SIX | 2,560 / 4,060 (63.05%) | 15 x 65,536 | **0** |
 
-**1,?** placeholders are not used: exactly **31 x 65,536 = 2,031,616** distinct ordered *seat-pair codebook combinations* are covered by the proof algorithm, including codebooks with many simultaneous differences. The baseline is an exact global two-seat best response for each fixed pair while every other seat remains H186. There are neutral plateaus, especially in SIX. The result is **not** a global optimum when three or more players coordinate changing their tables.
+Exactly **31 x 65,536 = 2,031,616** distinct ordered *seat-pair codebook combinations* are covered by the proof algorithm, including codebooks with many simultaneous differences. The baseline is an exact global two-seat best response for each fixed pair while every other seat remains H186. There are neutral plateaus, especially in SIX. The result is **not** a global optimum when three or more players coordinate changing their tables.
 
 ## How full search is exact without brute-running two million games
 

@@ -8,9 +8,7 @@ from itertools import combinations
 from functools import lru_cache
 from math import comb
 
-CAP={4:(8,8,7,7),5:(6,8,0),6:(5,)*6}
-# The FIVE tuple above is overwritten deliberately to the legal equal deal.
-CAP[5]=(6,)*5
+CAP={4:(8,8,7,7),5:(6,)*5,6:(5,)*6}
 LEAD={4:(0,),5:(0,),6:(0,1)}
 
 def parts(s,n):

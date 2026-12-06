@@ -1,0 +1,35 @@
+name: H194 SIX public five-start original-physical portfolio
+on:
+  push:
+    paths:
+      - 'h194_public_portfolio_six.py'
+      - 'test_h194_public_portfolio_six.py'
+      - '.github/workflows/h194-public-portfolio-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h194_public_portfolio_six
+  cohort_A:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h194_public_portfolio_six.py 1030600000 400 --audit 5
+  cohort_B:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h194_public_portfolio_six.py 1031600000 400 --audit 5
