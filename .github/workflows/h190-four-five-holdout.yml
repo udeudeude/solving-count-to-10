@@ -1,0 +1,38 @@
+name: H190 independent FOUR FIVE actual-game promotion holdouts
+on:
+  push:
+    paths:
+      - "h190_standard_holdout.py"
+      - "test_h190_standard_holdout.py"
+      - "H190_FOUR_FIVE_CONFIRMATORY_PROTOCOL.md"
+      - ".github/workflows/h190-four-five-holdout.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h190_standard_holdout.py test_h190_standard_holdout.py
+      - run: python -m unittest -v test_standard_four_five_six test_h188_count_five test_h189_count_four test_h190_standard_holdout
+  holdout:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1010400000, count: 4000}
+          - {players: 4, start: 1011400000, count: 4000}
+          - {players: 5, start: 1010500000, count: 4000}
+          - {players: 5, start: 1011500000, count: 4000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h190_standard_holdout.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 8
