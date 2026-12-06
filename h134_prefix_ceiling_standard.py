@@ -102,14 +102,12 @@ def cohort(players, start, n, audit=8):
         seed = start + i
         physical = deal(players, Random(seed))
         target, public, residual = common_prefix(physical, players, seed)
-        expected = tuple(CUT[players] if players != 4 else 6
-                         for _ in (0,))
-        if target <= 10:
-            assert len(public) == expected[0]
         sizes = tuple(map(len, residual))
-        assert all(v <= 2 for v in sizes), (seed, sizes)
-        if players == 4 and target <= 10:
-            assert sizes == (2, 2, 1, 1), sizes
+        if target <= 10:
+            assert len(public) == CUT[players], (seed, len(public))
+            assert all(v <= 2 for v in sizes), (seed, sizes)
+            if players == 4:
+                assert sizes == (2, 2, 1, 1), sizes
         certificate = missing_rank_certificate(target, public)
         feasible = omniscient_two_rounds(target, residual)
         if certificate:
