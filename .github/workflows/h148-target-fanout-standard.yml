@@ -1,0 +1,39 @@
+name: "H148 target-rank sponsor fanout STANDARD"
+on:
+  push:
+    paths:
+      - "h148_target_fanout_standard.py"
+      - "test_h148_target_fanout_standard.py"
+      - ".github/workflows/h148-target-fanout-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h139_coherent_collision_standard test_h148_target_fanout_standard
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 914400000, count: 1000}
+          - {players: 4, start: 915400000, count: 1000}
+          - {players: 5, start: 914500000, count: 1000}
+          - {players: 5, start: 915500000, count: 1000}
+          - {players: 6, start: 914600000, count: 1000}
+          - {players: 6, start: 915600000, count: 1000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h148_target_fanout_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 10
