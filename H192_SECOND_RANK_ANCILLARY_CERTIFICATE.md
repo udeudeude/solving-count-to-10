@@ -29,6 +29,22 @@ This exact enumeration exhausts **every single entry flip and every pair of entr
 | FIVE | 8,295,300 (69.8522%) | 0 / 40 | 0 / 780 | −720 | −1,440 |
 | SIX | 7,488,000 (63.0542%) | 0 / 48 | 0 / 1,128 | 0 | 0 |
 
+
+### Stronger exact unilateral theorem
+
+Because the other seats' baseline decisions ignore rank two, changing one
+seat's action for one particular (own-ones, own-twos) combination affects a
+disjoint set of physical deals from changes for any other combination at
+that same seat. Thus the single-entry nonpositive gains *add*. To verify
+this independently of the separability argument, the code also exhausts
+**all 256 contingent rank-two count action tables per seat**, keeping the
+other seats on H186. Across FOUR/FIVE/SIX, respectively, that is
+**1,024 / 1,280 / 1,536 exact unilateral policies**, with **zero improvements**.
+There are 4 / 5 / 36 equally good policies respectively, counting unchanged
+baselines. Rank-one count 3 must always claim and is pointwise dominant.
+This is a complete unilateral best-response certificate at the H186
+restricted benchmark, NOT a global multi-seat optimality proof.
+
 SIX has eight neutral single-entry switches, because choosing only one of its two designated one-copy claimants preserves the same restricted optimum. Neither positive local deviation nor beneficial two-entry coordinated change exists. Changes of three or more entries are *not excluded*. This is mathematical evidence *against* a simple rank-two count tie-breaker as the next improvement, not a claim that all use of rank two is valueless.
 
 Reproduce with `python h192_ancillary_rank2_standard.py` and `python -m unittest -v test_h192_ancillary_rank2_standard`. Full benchmark remains the actual decentralized win rate of promoted H189 FOUR / H188 FIVE / H126 SIX; this work does not affect champions.

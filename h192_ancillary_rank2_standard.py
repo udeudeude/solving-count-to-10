@@ -134,6 +134,38 @@ def deviation_certificate(players):
     }
 
 
+def unilateral_full_table_certificate(players):
+    """Exhaust all 256 possible conditional (own 1-count, own 2-count)
+    action-table assignments for EACH single seat while the others retain
+    H186. Thus unlike the one-bit check this certifies a whole unilateral
+    policy change cannot increase first-round singleton probability.
+
+    A holder of all three ones must claim: no other seat can have rank one.
+    That action is pointwise dominant, and is therefore not a free bit.
+    """
+    worlds = weighted_worlds(players)
+    baseline = first_rank_charter(players)
+    old = singleton_mass(worlds, baseline)
+    positive = neutral = 0
+    best = -old
+    for seat in range(players):
+        keys = [(seat, count, twos)
+                for count in (1, 2) for twos in range(4)]
+        for mask in range(256):
+            candidate = baseline.copy()
+            for bit, key in enumerate(keys):
+                if mask & (1 << bit):
+                    candidate[key] = not candidate[key]
+            difference = singleton_mass(worlds, candidate) - old
+            positive += difference > 0
+            neutral += difference == 0
+            best = max(best, difference)
+    return {"players": players, "total": 256 * players,
+            "positive": positive, "neutral": neutral,
+            "best_delta": best}
+
+
 if __name__ == "__main__":
     for players in (4, 5, 6):
         print("H192_EXACT", deviation_certificate(players), flush=True)
+        print("H192_UNILATERAL", unilateral_full_table_certificate(players), flush=True)

@@ -7,7 +7,8 @@ from random import Random
 from game import deal
 from h192_ancillary_rank2_standard import (
     sizes, partitions, weighted_worlds, first_rank_charter, singleton_mass,
-    rank_two_ancillarity, deviation_certificate
+    rank_two_ancillarity, deviation_certificate,
+    unilateral_full_table_certificate
 )
 
 
@@ -53,6 +54,15 @@ class AncillaryRankTwoTests(unittest.TestCase):
                 "pair_count", "pair_positive", "pair_equal", "pair_max_delta"))
             self.assertEqual(observed, expected[n])
             self.assertEqual(got["denominator"], comb(30, 3) * comb(27, 3))
+
+    def test_full_contingent_unilateral_rank_two_codebooks(self):
+        # Every one-seat 2^8 local table, including all multi-bit changes.
+        for players, expected in ((4, (1024, 0, 4, 0)),
+                                  (5, (1280, 0, 5, 0)),
+                                  (6, (1536, 0, 36, 0))):
+            outcome = unilateral_full_table_certificate(players)
+            self.assertEqual(tuple(outcome[k] for k in (
+                "total", "positive", "neutral", "best_delta")), expected)
 
 
 if __name__ == "__main__":
