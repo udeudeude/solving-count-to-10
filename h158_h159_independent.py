@@ -10,7 +10,7 @@ from game import deal,play
 from final_round_reservation import independent_replay
 from h155_reserve_six import H155ReserveSix
 from h156_reserve_five import H156ReserveFive
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h156_five
 
 def challenger(players):
     if players==5: return H156ReserveFive("reserve_pair_crowded",5000,2)
@@ -26,7 +26,7 @@ def exact_paired_p(rescues,regressions):
 def cohort(players,start,n,audit=40):
     if players not in (5,6) or n<2 or not 0<=audit<=n:
         raise ValueError("frozen five/six independent comparison")
-    baseline=champion_standard(players)
+    baseline=pre_h156_five() if players==5 else champion_standard(6)
     proposed=challenger(players)
     wins0=wins1=rescues=regressions=changed=0
     witnesses={}

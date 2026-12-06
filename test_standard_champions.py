@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five,
+    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five, pre_h154_four, pre_h156_five,
     champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
@@ -17,6 +17,8 @@ from h122_physical_posterior_six import CorrectedTeamSix
 from h124_correct_five import CorrectedChampionFive
 from h141_selfconsistent_five import H141TrueOpeningFive
 from h128_four_true_prior import CorrectedFourTeam
+from h154_reserve_four import H154ReserveFour
+from h156_reserve_five import H156ReserveFive
 
 
 class ChampionRegistryTests(unittest.TestCase):
@@ -29,7 +31,8 @@ class ChampionRegistryTests(unittest.TestCase):
         six = champion_standard(6)
         self.assertIsInstance(old, DualLateFour)
         self.assertEqual(old.first_seat, 1)
-        self.assertEqual(four, CorrectedFourTeam(2, "initial"))
+        self.assertEqual(pre_h154_four(), CorrectedFourTeam(2, "initial"))
+        self.assertEqual(four, H154ReserveFour("reserve_triple_near", 2))
         self.assertIsInstance(h110, AnonymousTerminal)
         self.assertEqual((h110.players, h110.seat_mode, h110.threshold_percent,
                           h110.zero_only), (4, "all", 0, True))
@@ -44,7 +47,8 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertIsInstance(pre_h97_four(), PrivateMonopolyShield)
         self.assertEqual(pre_h127_five(), PublicTeamFive("best", 3, "shield"))
         self.assertEqual(pre_h141_five(), CorrectedChampionFive(2))
-        self.assertEqual(five, H141TrueOpeningFive("last",5000,2))
+        self.assertEqual(pre_h156_five(), H141TrueOpeningFive("last",5000,2))
+        self.assertEqual(five, H156ReserveFive("reserve_pair_crowded",5000,2))
         self.assertEqual(six, CorrectedTeamSix(10000, False, 2))
         old_six = pre_h126_six()
         self.assertIsInstance(old_six, AnonymousTerminal)
@@ -182,7 +186,7 @@ class ChampionRegistryTests(unittest.TestCase):
         ):
             physical=deal(5,Random(seed))
             for policy,expected in ((pre_h141_five(),expected_old),
-                                    (champion_standard(5),expected_new)):
+                                    (pre_h156_five(),expected_new)):
                 won,history=play(physical,policy,Random(seed+10_000_000),
                                  cards_per_turn=1,trace=True)
                 self.assertEqual(won,expected,seed)

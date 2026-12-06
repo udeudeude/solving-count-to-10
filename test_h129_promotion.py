@@ -3,15 +3,15 @@ import unittest
 from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard, pre_h129_four
+from standard_champions import pre_h154_four, pre_h129_four
 from h128_four_true_prior import CorrectedFourTeam, frozen_h110_four, plan
 
 
 class H129PromotionTests(unittest.TestCase):
     def test_registry_and_frozen_reference(self):
-        self.assertEqual(champion_standard(4), CorrectedFourTeam(2, "initial"))
+        self.assertEqual(pre_h154_four(), CorrectedFourTeam(2, "initial"))
         self.assertEqual(pre_h129_four(), frozen_h110_four())
-        self.assertNotEqual(champion_standard(4), pre_h129_four())
+        self.assertNotEqual(pre_h154_four(), pre_h129_four())
 
     def test_independent_holdout_rescue_and_regression_source_traces(self):
         for seed, old, new in (
@@ -23,7 +23,7 @@ class H129PromotionTests(unittest.TestCase):
             physical = deal(4, Random(seed))
             oldwin, oldtrace = play(physical, pre_h129_four(),
                       Random(seed + 10000000), trace=True, cards_per_turn=1)
-            newwin, newtrace = play(physical, champion_standard(4),
+            newwin, newtrace = play(physical, pre_h154_four(),
                       Random(seed + 10000000), trace=True, cards_per_turn=1)
             self.assertEqual((oldwin, newwin), (old,new), seed)
             self.assertEqual(oldtrace[:6],newtrace[:6])

@@ -62,14 +62,26 @@ def pre_h129_four():
     return AnonymousTerminal(4, pre_h110_four(), "all", 0, True)
 
 
+def pre_h154_four():
+    """Frozen H129 FOUR public-team champion for all pre-H160 controls."""
+    from h128_four_true_prior import CorrectedFourTeam
+    return CorrectedFourTeam(2, "initial")
+
+
+def pre_h156_five():
+    """Frozen H141 FIVE last-copy self-consistent champion for historical controls."""
+    from h141_selfconsistent_five import H141TrueOpeningFive
+    return H141TrueOpeningFive("last", 5000, 2)
+
+
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
-        from h128_four_true_prior import CorrectedFourTeam
-        return CorrectedFourTeam(2, "initial")
+        from h154_reserve_four import H154ReserveFour
+        return H154ReserveFour("reserve_triple_near", 2)
     if players == 5:
-        from h141_selfconsistent_five import H141TrueOpeningFive
-        return H141TrueOpeningFive("last", 5000, 2)
+        from h156_reserve_five import H156ReserveFive
+        return H156ReserveFive("reserve_pair_crowded", 5000, 2)
     if players == 6:
         from h122_physical_posterior_six import CorrectedTeamSix
         return CorrectedTeamSix(10000, False, 2)
@@ -77,10 +89,10 @@ def champion_standard(players):
 
 
 CHAMPION_EVIDENCE = {
-    4: ("H129 corrected original-deal public team FOUR (2 x 4000)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47577426468"),
-    5: ("H141 last-copy + self-consistent true-deal posterior (H142 2 x 2000)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47603323181"),
+    4: ("H154 duplicate-backed triple sponsor + initial-deal public team (H157 2 x 4000)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47618464663"),
+    5: ("H156 duplicate-backed pair + self-consistent original-deal team (H159 2 x 2000)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47618517532"),
     6: ("H126 corrected original-deal posterior team SIX (2 x 2000)",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098"),
 }

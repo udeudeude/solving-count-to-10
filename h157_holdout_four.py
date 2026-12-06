@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from h154_reserve_four import H154ReserveFour
-from standard_champions import champion_standard
+from standard_champions import pre_h154_four
 
 def exact_paired_p(rescues, regressions):
     n=rescues+regressions
@@ -14,7 +14,7 @@ def exact_paired_p(rescues, regressions):
 
 def cohort(start,count,audit=60):
     if count<2 or not 0<=audit<=count: raise ValueError("bad holdout configuration")
-    old,new=champion_standard(4),H154ReserveFour("reserve_triple_near",2)
+    old,new=pre_h154_four(),H154ReserveFour("reserve_triple_near",2)
     o=c=r=l=changed=0
     witnesses={}
     for i in range(count):

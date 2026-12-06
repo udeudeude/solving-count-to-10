@@ -17,7 +17,7 @@ from game import deal,play
 from h128_four_true_prior import compatible,subtract,weight_of_world,winner
 from h153_duplicate_reserve import DuplicateReserveFanout
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h154_four
 
 MODES=("reserve_triple_near",)
 
@@ -134,7 +134,7 @@ class H154ReserveFour:
 
 def cohort(start,n,audit=4):
     if n<2 or not 0<=audit<=n:raise ValueError("n>=2 required")
-    arms={"champion":champion_standard(4)}
+    arms={"champion":pre_h154_four()}
     for mode in MODES:
         arms[mode+"_anonymous"]=DuplicateReserveFanout(4,mode)
         arms[mode+"_corrected"]=H154ReserveFour(mode,2)

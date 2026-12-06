@@ -1,3 +1,15 @@
+## H160 independent results: FOUR H154 and FIVE H156 promoted, SIX H155 rejected (2026-12-06 UTC)
+
+**NEW confirmed champions:** FOUR **H154** and FIVE **H156** after fully completed, preregistered independent original-deal holdouts. FOUR H157 two n4,000: H129 **5,857/8,000 (73.2125%)** versus H154 **6,007/8,000 (75.0875%)**, +150 rescues net, **+1.875 percentage points**, 311 rescues/161 regressions, exact paired p **4.6413e-12**. FIVE H159 two n2,000: H141 **1,787/4,000 (44.675%)** versus H156 **1,917/4,000 (47.925%)**, +130 net, **+3.250 points**, 315 rescues/185 regressions, exact p **6.5973e-9**. Both independent cohorts positive and all skeptic + original engine jobs passed: [H157](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618464663) and [H158/H159](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618517532).
+
+**SIX H158 fails independent replication:** two n2,000 H126 904/4,000 (22.600%) vs H155 873/4,000 (21.825%), -31 net, -0.775 points, 379 rescues/410 regressions, paired p 0.2855. One cohort tied, the second negative. The positive developmental H155 +12/280 did not generalize. **SIX remains H126.** Complete source suite at preregistration SHA passed [47618517520](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618517520); post-promotion suite must be separately verified.
+
+Frozen old champions: `pre_h154_four()`=H129; `pre_h156_five()`=H141. Eleven total independent pilot improvements, evaluated by actual win gains, not activity. [Full numerical witnesses, confidence ranges and hypotheses](H160_H157_H158_H159_CONFIRMED.md).
+
+**Next emphasis:** Explain SIX's negative transfer using offline feasible/unfeasible rank loss and information-set entropy, then devise new conservative opening policies. No three-player two-card simulation this cycle. Keep exact original physical prior and no opponent hidden-hand access.
+
+---
+
 ## H150 confirmed negative: target-speaker scarcity destroys physically winnable STANDARD openings (2026-12-06 UTC)
 
 [All seven H150 independent source/test and 12,000 matched physical original-deal jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47613297513). A new exact **offline omniscient two-round feasibility** oracle isolates damage to the opening from deficiencies in the late coordination policy. On separate 4,000-deal paired 4/5/6 STANDARD samples, the frozen champions' openings left **2,959 FOUR (73.975%)**, **2,294 FIVE (57.350%)**, **1,620 SIX (40.500%)** physically winnable, whereas the new public rotating **two-target-speaker** convention left only **1,344 FOUR (33.600%)**, **2,160 FIVE (54.000%)**, **1,382 SIX (34.550%)** winnable. This is an early PHYSICAL loss of **40.375 / 3.350 / 5.950 percentage points**, not something a clever final-round Bayesian planner can repair. A less restrictive three-speaker protocol largely preserves the physical ceilings at **2,887 FOUR / 2,262 FIVE / 1,569 SIX**, but has no demonstrated player win improvement. [Complete cohorts and exact witness counts](H150_COMPLETED_RESULTS.md).
