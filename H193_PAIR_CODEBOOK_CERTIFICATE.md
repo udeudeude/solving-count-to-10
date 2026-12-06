@@ -31,3 +31,7 @@ The coefficients are sums of four explicitly recomputed exact one-claim outcomes
 - **H193-C open:** the public symbolic meaning of wasted rank-two cards might improve **SIX actual decentralized terminal conversion** even when it cannot improve first-round singleton rank-one probability. Such a strategy requires a correctly conditioned whole-protocol physical posterior, source replay, and disjoint complete-game holdouts, not this rank-one-only certificate.
 
 Reproduce: `python h193_pair_signal.py`; `python -m unittest -v test_h193_pair_signal`. NO champion promotion. FOUR H189, FIVE H188, SIX H126. Thirteen historical confirmed improvements.
+
+## Independent source verification
+
+[H193 GitHub original-game skeptical tests and complete exact outputs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47697458246): three independent tests, 31 seat pairs across 4/5/6, all nonpositive changes, no missing physical weighted deals. The earlier first-run verification [also passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47697407684). This does not extend the theorem to actual full-game victories.

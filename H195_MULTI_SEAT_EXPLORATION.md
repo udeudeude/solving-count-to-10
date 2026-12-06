@@ -23,3 +23,7 @@ Reproduce: `python h195_pair_block_exploration.py --restarts 40` and `python -m 
 - **H195-C (next):** optimize complete-game SIX terminal winning probability under correct public history instead of treating rank-one singleton election as an adequate surrogate. H194's new seeded larger replication of historical H133 is already running; note its algorithmic identity openly.
 
 Champions unchanged FOUR H189, FIVE H188, SIX H126; 13 historically confirmed actual-win improvements.
+
+## Independent execution verification
+
+[H195 GitHub source-check and deterministic 40-restart-per-count experiment PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47697758157). Three player-count objective invariants independently checked. Exploratory optimization alone still cannot establish global optimality.
