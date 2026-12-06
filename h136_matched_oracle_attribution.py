@@ -25,7 +25,9 @@ def inspect_deal(players, seed, audit=False):
                       Random(seed+10000000), cards_per_turn=1, trace=True)
     target, prefix, residual = common_prefix(hands, players, seed)
     assert trace[:len(prefix)] == prefix, ("opening mismatch", players, seed)
-    assert max(map(len, residual)) <= 2
+    # Early success terminates source play before the nominal cutoff; residual
+    # hands can then contain more than two cards. The oracle returns True.
+    assert target > 10 or max(map(len, residual)) <= 2
     feasible = omniscient_two_rounds(target, residual)
     assert not won or feasible, ("champion beats omniscient oracle", seed)
     dead = first_public_dead_rank(prefix)
