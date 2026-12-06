@@ -1,0 +1,25 @@
+name: H192 rank-two ancillary certificate and promoted champion audits
+on:
+  push:
+    paths:
+      - 'h192_ancillary_rank2_standard.py'
+      - 'test_h192_ancillary_rank2_standard.py'
+      - 'test_standard_champions.py'
+      - 'test_h160_promotions.py'
+      - '.github/workflows/h192-rank-two-ancillary.yml'
+      - 'standard_champions.py'
+  workflow_dispatch:
+jobs:
+  exact_finite_certificate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify rank-two signal and original-deal invariants
+        run: |
+          python -m unittest -v test_h192_ancillary_rank2_standard
+          python h192_ancillary_rank2_standard.py
+      - name: Verify post-H191 historical champion references
+        run: python -m unittest -v test_h160_promotions test_standard_champions test_h191_promoted_champions
