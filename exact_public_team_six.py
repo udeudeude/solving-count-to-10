@@ -33,7 +33,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton"):
+    if order not in ("forward","reverse","best") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare"):
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
@@ -67,6 +67,11 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     elif reference_id == "h176_high_singleton":
         from h176_selective_six import H176Opening
         reference=H176Opening()
+    elif reference_id == "h181_thin20_spare":
+        # H182: condition the public likelihood on the WHOLE predeclared
+        # own-hand hash thinning rule, including counterfactual first moves.
+        from h181_champion_anchored_thinning_standard import ChampionAnchoredThinning
+        reference=ChampionAnchoredThinning(6,"thin20_spare")
     elif reference_id == "h116":
         # H116 has the same first three rounds as the old shield, but
         # a different fourth-round prescription in certified-zero states.
