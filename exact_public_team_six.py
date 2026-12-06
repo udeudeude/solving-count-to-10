@@ -23,7 +23,7 @@ from policy_conditioned_posterior import actual_shield
 
 
 @lru_cache(maxsize=64)
-def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old", weighting="legacy"):
+def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old", weighting="legacy", starts="baseline"):
     """Return (seat-specific public hypothetical-pair tables, mass, statistics).
 
     statistics=(number of rank worlds, reference winning weighted mass,
@@ -37,9 +37,11 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
+    if starts not in ("baseline", "portfolio"):
+        raise ValueError("preagreed public plan starting codebooks only")
     if order=="best":
-        f=exact_public_team_plan_six(history,cap,passes,"forward",reference_id,weighting)
-        r=exact_public_team_plan_six(history,cap,passes,"reverse",reference_id,weighting)
+        f=exact_public_team_plan_six(history,cap,passes,"forward",reference_id,weighting,starts)
+        r=exact_public_team_plan_six(history,cap,passes,"reverse",reference_id,weighting,starts)
         return r if r[2][2]>f[2][2] else f
     for _before,moves,_after in history:
         if len(moves)!=6 or tuple(p for p,_v in moves)!=tuple(range(6)):
@@ -153,49 +155,87 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     if not 0 < mass <= bound:
         raise AssertionError(("bad physical world mass",weighting,mass))
 
-    tables=[[baseline for _pair,baseline in seat_options]
-            for seat_options in options]
+    # H133: preserve the original optimizer as the first portfolio member.
+    # Each additional seed is a public deterministic codebook over hypothetical
+    # PRIVATE pairs. Actual other players' unplayed cards are never consulted.
+    def seed_tables(kind):
+        result = []
+        for seat, seat_options in enumerate(options):
+            choices = []
+            for pair, baseline in seat_options:
+                if pair[0] == pair[1]:
+                    selection = 0
+                elif kind == "baseline":
+                    selection = baseline
+                elif kind == "min":
+                    selection = 0
+                elif kind == "max":
+                    selection = 1
+                elif kind == "complement":
+                    selection = 1 - baseline
+                elif kind == "cyclic":
+                    selection = (seat + pair[0] + pair[1] + target) % 2
+                else:
+                    raise ValueError("unsupported public initialization")
+                choices.append(selection)
+            result.append(choices)
+        return result
+
     @lru_cache(maxsize=100000)
     def win(actions):
         counts=[0]*10
         for value in actions:counts[value-1]+=1
         return int(win_from_fourth(target,tuple(counts),remaining))
-    def action_tuple(indices):
+    def action_tuple(indices, tables):
         return tuple(options[seat][indices[seat]][0][tables[seat][indices[seat]]]
                      for seat in range(6))
-    def expected():
-        return sum(weight*win(action_tuple(indices))
+    def expected(tables):
+        return sum(weight*win(action_tuple(indices,tables))
                    for indices,weight in world_indices)
-    original=expected()
-    flips=0
-    seats=tuple(range(6)) if order=="forward" else tuple(range(5,-1,-1))
-    for _pass in range(passes):
-        changed=0
-        for seat in seats:
-            gains=[0]*len(options[seat])
-            for indices,weight in world_indices:
-                idx=indices[seat]
-                pair,_old=options[seat][idx]
-                if pair[0]==pair[1]:
-                    continue
-                actions=list(action_tuple(indices))
-                baseline_score=win(tuple(actions))
-                actions[seat]=pair[1-tables[seat][idx]]
-                gains[idx]+=weight*(win(tuple(actions))-baseline_score)
-            for idx,gain in enumerate(gains):
-                if gain>0:
-                    tables[seat][idx]=1-tables[seat][idx]
-                    changed+=1
-        flips+=changed
-        if not changed:break
-    improved=expected()
-    if improved<original:
-        raise AssertionError(("coordinate ascent score decreased",original,improved))
-    result=tuple({pair:pair[table[idx]]
-                  for idx,(pair,_default) in enumerate(opts)}
-                 for opts,table in zip(options,tables))
-    return result,mass,(nworld,original,improved,flips)
 
+    original=expected(seed_tables("baseline"))
+    best_score=-1
+    best_tables=None
+    best_flips=0
+    seats=tuple(range(6)) if order=="forward" else tuple(range(5,-1,-1))
+    # Deterministic ordering and strict objective comparisons make ties
+    # prefer the historical champion, which is always candidate number one.
+    kinds=("baseline",) if starts=="baseline" else (
+        "baseline","min","max","complement","cyclic")
+    for kind in kinds:
+        tables=seed_tables(kind)
+        flips=0
+        for _pass in range(passes):
+            changed=0
+            for seat in seats:
+                gains=[0]*len(options[seat])
+                for indices,weight in world_indices:
+                    idx=indices[seat]
+                    pair,_old=options[seat][idx]
+                    if pair[0]==pair[1]:
+                        continue
+                    actions=list(action_tuple(indices,tables))
+                    baseline_score=win(tuple(actions))
+                    actions[seat]=pair[1-tables[seat][idx]]
+                    gains[idx]+=weight*(win(tuple(actions))-baseline_score)
+                for idx,gain in enumerate(gains):
+                    if gain>0:
+                        tables[seat][idx]=1-tables[seat][idx]
+                        changed+=1
+            flips+=changed
+            if not changed:break
+        improved=expected(tables)
+        if improved>best_score:
+            best_score=improved
+            best_tables=tables
+            best_flips=flips
+    if best_score<original:
+        raise AssertionError(("public portfolio worse than champion",
+                              original,best_score))
+    result=tuple({pair:pair[best_tables[seat][idx]]
+                  for idx,(pair,_default) in enumerate(opts)}
+                 for seat,opts in enumerate(options))
+    return result,mass,(nworld,original,best_score,best_flips)
 
 @dataclass(frozen=True)
 class ExactPublicTeamSix:
