@@ -1,0 +1,36 @@
+name: H198 SIX 12000 untouched bidirectional true-win confirmation
+on:
+  push:
+    paths:
+      - 'h198_six_holdout.py'
+      - 'test_h198_six_holdout.py'
+      - '.github/workflows/h198-six-holdout.yml'
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h198_six_holdout
+  cohort_A:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h198_six_holdout.py 1050600000 6000 --audit 20
+  cohort_B:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h198_six_holdout.py 1051600000 6000 --audit 20
