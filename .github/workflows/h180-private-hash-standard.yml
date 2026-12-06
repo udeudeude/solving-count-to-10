@@ -1,0 +1,40 @@
+name: H180 private-hand hash anti-crowding STANDARD
+on:
+  push:
+    paths:
+      - "h180_private_hash_claim_standard.py"
+      - "test_h180_private_hash_claim_standard.py"
+      - "H180_PRIVATE_HASH_CLAIM_PROTOCOL.md"
+      - ".github/workflows/h180-private-hash-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h179_rank_one_topology_standard.py h180_private_hash_claim_standard.py test_h180_private_hash_claim_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h179_rank_one_topology_standard test_h180_private_hash_claim_standard
+  comparison:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 991400000, count: 1000}
+          - {players: 4, start: 992400000, count: 1000}
+          - {players: 5, start: 991500000, count: 1000}
+          - {players: 5, start: 992500000, count: 1000}
+          - {players: 6, start: 991600000, count: 1000}
+          - {players: 6, start: 992600000, count: 1000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h180_private_hash_claim_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 5
