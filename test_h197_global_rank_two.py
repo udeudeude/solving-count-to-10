@@ -36,7 +36,7 @@ class GlobalRankTwoTests(unittest.TestCase):
                 def policy(hand,target,history,seat,rng):
                     c=hand.count(1);d=hand.count(2)
                     claim=(c==3 or (c in (1,2) and bits[index(seat,c,d)]))
-                    return 1 if claim else min(x for x in hand if x!=1)
+                    return 1 if claim else min((x for x in hand if x!=1),default=1)
                 win,trace=play(hands,policy,Random(seed+1000),
                                cards_per_turn=1,trace=True)
                 self.assertEqual(independent_replay(hands,trace)>10,win)
