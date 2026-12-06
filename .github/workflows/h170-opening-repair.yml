@@ -1,0 +1,40 @@
+name: "H170 exact opening repair radius across STANDARD"
+on:
+  push:
+    paths:
+      - "h170_opening_repair_radius.py"
+      - "test_h170_opening_repair_radius.py"
+      - "H170_OPENING_REPAIR_PROTOCOL.md"
+      - ".github/workflows/h170-opening-repair.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h170_opening_repair_radius.py test_h170_opening_repair_radius.py
+      - run: python -m unittest -v test_standard_four_five_six test_h170_opening_repair_radius
+  opening_repair_development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 970400000, count: 350}
+          - {players: 4, start: 971400000, count: 350}
+          - {players: 5, start: 970500000, count: 350}
+          - {players: 5, start: 971500000, count: 350}
+          - {players: 6, start: 970600000, count: 350}
+          - {players: 6, start: 971600000, count: 350}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h170_opening_repair_radius.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 4 --pair-cap 24
