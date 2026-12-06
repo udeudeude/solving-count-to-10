@@ -41,7 +41,7 @@ class H199Tests(unittest.TestCase):
                      1071600000,1071600001):
             hands = deal(6, Random(seed))
             traces = {}
-            for name, strategy in (("h126", pre_h191_standard(6)),
+            for name, strategy in (("h126", lambda: pre_h191_standard(6)),
                                    ("h196", H196BidirectionalSix),
                                    ("h199", H199ThirdSweepSix)):
                 won,history = play(hands,strategy(),Random(seed + 10000000),
