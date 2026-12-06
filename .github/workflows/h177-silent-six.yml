@@ -1,0 +1,36 @@
+name: H177 silent policy posterior SIX
+on:
+  push:
+    paths:
+      - "h177_silent_posterior_six.py"
+      - "test_h177_silent_posterior_six.py"
+      - "H177_H178_FROZEN_PROTOCOL.md"
+      - ".github/workflows/h177-silent-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h177_silent_posterior_six.py test_h177_silent_posterior_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h176_selective_six test_h177_silent_posterior_six
+  diagnostics:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 985700000, count: 300}
+          - {start: 986700000, count: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h177_silent_posterior_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 5
