@@ -21,6 +21,7 @@ from h154_reserve_four import H154ReserveFour
 from h156_reserve_five import H156ReserveFive
 from h189_count_four import H189CountFour
 from h188_count_five import H188CountFive
+from h196_bidirectional_six import H196BidirectionalSix
 
 
 class ChampionRegistryTests(unittest.TestCase):
@@ -53,8 +54,9 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(pre_h156_five(), H141TrueOpeningFive("last",5000,2))
         self.assertEqual(five, H188CountFive("count_rotate_certificate",5000,2))
         self.assertEqual(pre_h191_standard(5), H156ReserveFive("reserve_pair_crowded",5000,2))
-        self.assertEqual(six, CorrectedTeamSix(10000, False, 2))
-        self.assertEqual(pre_h191_standard(6), six)
+        self.assertEqual(six, H196BidirectionalSix())
+        self.assertEqual(pre_h191_standard(6), CorrectedTeamSix(10000, False, 2))
+        self.assertIn('H196', CHAMPION_EVIDENCE[6][0])
         self.assertEqual(pre_h160_standard(4),pre_h154_four())
         self.assertEqual(pre_h160_standard(5),pre_h156_five())
         self.assertEqual(pre_h160_standard(6),CorrectedTeamSix(10000,False,2))

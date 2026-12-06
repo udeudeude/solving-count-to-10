@@ -9,7 +9,7 @@ from collections import Counter
 from dataclasses import dataclass
 from random import Random
 from game import deal,play
-from standard_champions import champion_standard,pre_h126_six
+from standard_champions import pre_h191_standard,pre_h126_six
 from exact_public_team_six import exact_public_team_plan_six
 from exact_belief import prior_play_compatible
 from final_round_reservation import independent_replay
@@ -26,12 +26,12 @@ class H194PortfolioSix:
 
     def __call__(self,hand,target,history,seat,rng):
         if len(history)!=3 or len(hand)!=2:
-            return champion_standard(6)(hand,target,history,seat,rng)
+            return pre_h191_standard(6)(hand,target,history,seat,rng)
         tables,mass,stats=exact_public_team_plan_six(
             tuple(history),self.cap,self.passes,"forward",
             "h116","initial","portfolio")
         if not tables:
-            return champion_standard(6)(hand,target,history,seat,rng)
+            return pre_h191_standard(6)(hand,target,history,seat,rng)
         own=tuple(sorted(hand))
         if own not in tables[seat]:
             raise AssertionError(("true own pair excluded from H194 physical prior",
@@ -52,7 +52,7 @@ def cohort(start,count,audit=5):
         hands=deal(6,Random(seed))
         assert tuple(map(len,hands))==(5,)*6
         traces={}
-        for name,policy in (("h126",champion_standard(6)),
+        for name,policy in (("h126",pre_h191_standard(6)),
                             ("h194",H194PortfolioSix())):
             won,trace=play(hands,policy,Random(seed+10000000),
                            trace=True,cards_per_turn=1)

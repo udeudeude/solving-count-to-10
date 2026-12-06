@@ -9,7 +9,7 @@ from math import comb
 from random import Random
 
 from game import deal,play
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 from h196_bidirectional_six import H196BidirectionalSix
 from final_round_reservation import independent_replay
 
@@ -41,7 +41,7 @@ def cohort(start,count=COUNT,audit=20):
         raise ValueError("H198 frozen untouched independent 6000-deal cohorts")
     if not 0 <= audit <= count:
         raise ValueError("invalid skeptical replay limit")
-    old=champion_standard(6)
+    old=pre_h191_standard(6)
     proposal=H196BidirectionalSix()
     wins=Counter()
     rescues=regressions=identical=changed=0

@@ -4,7 +4,7 @@ from collections import Counter
 from random import Random
 from game import deal,play
 from h198_six_holdout import COUNT,SEEDS,paired_exact,verify_observed,cohort
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 from h196_bidirectional_six import H196BidirectionalSix
 
 class SixHoldoutTests(unittest.TestCase):
@@ -23,7 +23,7 @@ class SixHoldoutTests(unittest.TestCase):
             self.assertEqual(Counter(x for h in physical for x in h),
                              Counter({v:3 for v in range(1,11)}))
             traces=[]
-            for policy in (champion_standard(6),H196BidirectionalSix()):
+            for policy in (pre_h191_standard(6),H196BidirectionalSix()):
                 won,history=play(physical,policy,Random(seed+10000000),
                                  trace=True,cards_per_turn=1)
                 verify_observed(physical,history,won)

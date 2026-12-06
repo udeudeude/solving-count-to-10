@@ -117,8 +117,8 @@ def champion_standard(players):
         from h188_count_five import H188CountFive
         return H188CountFive("count_rotate_certificate", 5000, 2)
     if players == 6:
-        from h122_physical_posterior_six import CorrectedTeamSix
-        return CorrectedTeamSix(10000, False, 2)
+        from h196_bidirectional_six import H196BidirectionalSix
+        return H196BidirectionalSix()
     raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
 
 
@@ -127,6 +127,6 @@ CHAMPION_EVIDENCE = {
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47686800929"),
     5: ("H188 private-count rotating charter + original-deal FIVE terminal, H190 2 x 4000 positive, paired p=2.479e-5",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47686800929"),
-    6: ("H126 corrected original-deal posterior team SIX (2 x 2000)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098"),
+    6: ("H196 bidirectional original-deal Bayesian SIX, H198 2 x 6000 positive, paired p=2.40987385e-5",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47703850947"),
 }

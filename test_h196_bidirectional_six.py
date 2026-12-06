@@ -4,7 +4,7 @@ from random import Random
 from exact_public_team_six import exact_public_team_plan_six
 from final_round_reservation import independent_replay
 from game import deal,play
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 from h194_public_portfolio_six import H194PortfolioSix
 from h196_bidirectional_six import H196BidirectionalSix,exact_paired_p
 
@@ -42,7 +42,7 @@ class BidirectionalSixTests(unittest.TestCase):
         for seed in (1030600004,1031600014,1966201,1966202,1966203):
             physical=deal(6,Random(seed))
             traces=[]
-            for policy in (champion_standard(6),H194PortfolioSix(),
+            for policy in (pre_h191_standard(6),H194PortfolioSix(),
                            H196BidirectionalSix()):
                 won,history=play(physical,policy,Random(seed+10000000),
                                  trace=True,cards_per_turn=1)
