@@ -1,0 +1,25 @@
+name: H191 promotion independent champion and frozen-control checks
+on:
+  push:
+    paths:
+      - "standard_champions.py"
+      - "h181_champion_anchored_thinning_standard.py"
+      - "h183_role_charter_standard.py"
+      - "h186_count_certificate_standard.py"
+      - "h188_count_five.py"
+      - "h189_count_four.py"
+      - "h190_standard_holdout.py"
+      - "test_h191_promoted_champions.py"
+      - ".github/workflows/h191-promoted-champions.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q standard_champions.py h181_champion_anchored_thinning_standard.py h183_role_charter_standard.py h186_count_certificate_standard.py h188_count_five.py h189_count_four.py h190_standard_holdout.py test_h191_promoted_champions.py
+      - run: python -m unittest -v test_standard_four_five_six test_h181_champion_anchored_thinning_standard test_h183_role_charter_standard test_h186_count_certificate_standard test_h188_count_five test_h189_count_four test_h190_standard_holdout test_h191_promoted_champions

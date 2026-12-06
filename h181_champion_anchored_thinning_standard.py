@@ -14,7 +14,7 @@ from game import deal, play
 from h134_prefix_ceiling_standard import CUT, omniscient_two_rounds
 from h150_fanout_prefix_ceiling import opening_only, fatal_public_rank
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 from last_copy_shield_standard import paired
 
 SALT = "H181-champion-anchored-predeal-v1"
@@ -30,7 +30,7 @@ class ChampionAnchoredThinning:
             raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
         self.players = players
         self.mode = mode
-        self.reference = champion_standard(players)
+        self.reference = pre_h191_standard(players)
 
     def selected(self, hand, seat):
         digits = (SALT + "|" + str(self.players) + "|" + str(seat)
@@ -60,7 +60,7 @@ class ChampionAnchoredThinning:
 def cohort(players, start, count, audit=5):
     if players not in CUT or count < 2 or not 0 <= audit <= count:
         raise ValueError("FOUR/FIVE/SIX, positive cohort and valid audit")
-    arms = {"champion": champion_standard(players)}
+    arms = {"champion": pre_h191_standard(players)}
     arms.update({name: ChampionAnchoredThinning(players, name)
                  for name in MODES})
     feasible = {key: bytearray(count) for key in arms}

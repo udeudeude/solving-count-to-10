@@ -5,7 +5,7 @@ from random import Random
 from game import deal
 from h181_champion_anchored_thinning_standard import (
     ChampionAnchoredThinning, MODES, cohort)
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 
 
 class TestH181(unittest.TestCase):
@@ -23,7 +23,7 @@ class TestH181(unittest.TestCase):
 
     def test_only_eligible_first_round_rank_one_moves_change(self):
         for players in (4,5,6):
-            champion = champion_standard(players)
+            champion = pre_h191_standard(players)
             for k in range(24):
                 hands = deal(players, Random(993100000 + players*1000 + k))
                 for seat, hand in enumerate(hands):

@@ -17,7 +17,7 @@ from game import deal,play
 from h128_four_true_prior import compatible,subtract,weight_of_world,winner
 from h186_count_certificate_standard import CountCertificateCharter
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 
 MODES=("count_rotate_certificate",)
 
@@ -134,7 +134,7 @@ class H189CountFour:
 
 def cohort(start,n,audit=4):
     if n<2 or not 0<=audit<=n:raise ValueError("n>=2 required")
-    arms={"champion":champion_standard(4)}
+    arms={"champion":pre_h191_standard(4)}
     for mode in MODES:
         arms[mode+"_anonymous"]=CountCertificateCharter(4,mode)
         arms[mode+"_corrected"]=H189CountFour(mode,2)

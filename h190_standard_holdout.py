@@ -12,7 +12,7 @@ from random import Random
 from game import deal,play
 from h188_count_five import H188CountFive
 from h189_count_four import H189CountFour
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 from final_round_reservation import independent_replay
 
 
@@ -34,7 +34,7 @@ def challenger(players):
 def cohort(players,start,n,audit=8):
     if players not in (4,5) or n<2 or not 0<=audit<=n:
         raise ValueError("invalid FOUR/FIVE original physical confirmation")
-    arm={"champion":champion_standard(players),
+    arm={"champion":pre_h191_standard(players),
          "challenger":challenger(players)}
     outcome={name:bytearray(n) for name in arm}
     sample={}

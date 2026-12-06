@@ -90,8 +90,12 @@ def pre_h160_standard(players):
     raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
 
 
-def champion_standard(players):
-    """Latest champion on untouched, paired, original-engine STANDARD deals."""
+def pre_h191_standard(players):
+    """Frozen H154/H156/H126 champions used to generate H181-H190 evidence.
+
+    DO NOT route this through champion_standard, which now promotes FOUR/FIVE.
+    This also prevents the H186 opening reference from recursing into itself.
+    """
     if players == 4:
         from h154_reserve_four import H154ReserveFour
         return H154ReserveFour("reserve_triple_near", 2)
@@ -104,11 +108,25 @@ def champion_standard(players):
     raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
 
 
+def champion_standard(players):
+    """Latest champion on untouched, paired, original-engine STANDARD deals."""
+    if players == 4:
+        from h189_count_four import H189CountFour
+        return H189CountFour("count_rotate_certificate", 2)
+    if players == 5:
+        from h188_count_five import H188CountFive
+        return H188CountFive("count_rotate_certificate", 5000, 2)
+    if players == 6:
+        from h122_physical_posterior_six import CorrectedTeamSix
+        return CorrectedTeamSix(10000, False, 2)
+    raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
+
+
 CHAMPION_EVIDENCE = {
-    4: ("H154 duplicate-backed triple sponsor + initial-deal public team (H157 2 x 4000)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47618464663"),
-    5: ("H156 duplicate-backed pair + self-consistent original-deal team (H159 2 x 2000)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47618517532"),
+    4: ("H189 private-count rotating charter + original-deal FOUR terminal, H190 2 x 4000 positive, paired p=7.485e-8",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47686800929"),
+    5: ("H188 private-count rotating charter + original-deal FIVE terminal, H190 2 x 4000 positive, paired p=2.479e-5",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47686800929"),
     6: ("H126 corrected original-deal posterior team SIX (2 x 2000)",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098"),
 }

@@ -1,3 +1,19 @@
+## 2026-12-06: TWO NEW INDEPENDENTLY CONFIRMED STANDARD CHAMPIONS
+
+**H190 success, all five jobs PASS** [complete 16,000-deal paired original-engine results](H190_COMPLETED_RESULTS.md), [Actions](https://github.com/udeudeude/solving-count-to-10/actions/runs/47686800929). Precommitted original-game promotion rule fulfilled for BOTH priority counts after two separately favorable untouched 4,000-game blocks each, exact pooled two-sided paired p<0.005 per count, guarding two comparisons:
+
+| ONE-CARD STANDARD | Former independent champion | NEW independent champion | Complete-game wins across untouched 8,000 | Actual gain | Exact paired p |
+| --- | --- | --- | --- | --- | --- |
+| **FOUR** | H154 | **H189 private-count charter + original-deal Bayesian terminal** | 6,073 → **6,267** | **+2.425 percentage points** | **7.485×10^-8** |
+| **FIVE** | H156 | **H188 private-count charter + original-deal Bayesian terminal** | 3,703 → **3,884** | **+2.2625 points** | **2.479×10^-5** |
+| **SIX** | H126 | **H126 unchanged** | Separate H187 development 275 → 269/1200 (new failed) | no promoted gain | 0.768 |
+
+These are **ACTUAL DECENTRALIZED ORIGINAL-GAME VICTORIES**, not omniscient physical feasibility. The H186 private rank-one multiplicity / rotating claimant charter / public last-copy certificate, properly conditioned whole-policy initial physical Bayesian terminal, is a genuinely stronger FOUR and FIVE protocol. Updated [standard_champions.py](standard_champions.py) and [frozen historical pre-H191 controls](standard_champions.py) prevent self-referential recursion into the moving champion and preserve reproducibility of H181/H183/H186/H188/H189/H190. [H191 independent skeptical tests](test_h191_promoted_champions.py), [dedicated verification workflow](.github/workflows/h191-promoted-champions.yml). Original exact TWO holdouts passed; new post-promotion suite should also be checked before broad release claims.
+
+**Current confirmed champions: FOUR H189, FIVE H188, SIX H126; 13 historically independently confirmed improvements (previously 11).** No three-player research this cycle. The H190 exact threshold was preregistered before result inspection; do not reinterpret its criterion post hoc.
+
+---
+
 ## H190 fresh untouched 16,000-game FOUR/FIVE confirmation registered (2026-12-06)
 
 [H190 frozen protocol](H190_FOUR_FIVE_CONFIRMATORY_PROTOCOL.md), [source](h190_standard_holdout.py), [skeptic](test_h190_standard_holdout.py), [workflow](.github/workflows/h190-four-five-holdout.yml): after TWO individually favorable but statistically inconclusive developmental actual-game 400-deal cohorts per count, independently compare frozen H154 vs H189 FOUR and H156 vs H188 FIVE on **two NEW 4,000-deal original one-card complete-game paired cohorts each**, total **16,000 untouched physical deals**. Exact initial 30-card original physical posterior for the entire new H186 charter, no opponent-private leaks, per-cohort independent replay and unequal FOUR 8/8/7/7 source rules. No THREE computation. Strict precommitted promotion only if each independent 4,000-deal block is positive and pooled two-sided exact paired p<**0.005** per count (two count-family multiple-comparison control); otherwise champions unchanged. No H190 outcome claimed until jobs pass. H187 SIX matched true-game trial still independently pending.

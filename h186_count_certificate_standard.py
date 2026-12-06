@@ -9,7 +9,7 @@ from math import comb
 from random import Random
 import argparse
 from game import deal,play
-from standard_champions import champion_standard
+from standard_champions import pre_h191_standard
 from h134_prefix_ceiling_standard import CUT,omniscient_two_rounds
 from h150_fanout_prefix_ceiling import opening_only,fatal_public_rank
 from last_copy_shield_standard import paired
@@ -74,7 +74,7 @@ class CountCertificateCharter:
             raise ValueError('4/5/6 one-card STANDARD and frozen H186 mode only')
         self.players=players
         self.mode=mode
-        self.reference=champion_standard(players)
+        self.reference=pre_h191_standard(players)
 
     def charter(self,round_number):
         first=CHARTERS[self.players]
@@ -111,7 +111,7 @@ class CountCertificateCharter:
 def cohort(players,start,n,audit=5):
     if players not in SIZES or n<2 or not 0<=audit<=n:
         raise ValueError('invalid 4/5/6 physical cohort')
-    arms={'champion':champion_standard(players)}
+    arms={'champion':pre_h191_standard(players)}
     arms.update({m:CountCertificateCharter(players,m) for m in MODES})
     feasible={m:bytearray(n) for m in arms}
     first_unique=Counter()
