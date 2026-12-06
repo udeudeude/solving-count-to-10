@@ -8,14 +8,15 @@ from game import deal, play
 from h132_planning_order_standard import (
     ReorderedTeamSix, alternative, conditional_comparison,
 )
-from standard_champions import champion_standard, pre_h141_five
+from standard_champions import pre_h154_four, pre_h141_five, pre_h160_standard
 
 
 class H132ExtraSweepsTests(unittest.TestCase):
     def test_known_original_standard_engine_and_private_only(self):
         cuts = {4: 6, 5: 4, 6: 3}
         for players in (4, 5, 6):
-            old = pre_h141_five() if players == 5 else champion_standard(players)
+            old = (pre_h154_four() if players == 4 else
+                   pre_h141_five() if players == 5 else pre_h160_standard(6))
             new = alternative(players)
             for seed in range(8):
                 hands = deal(players, Random(844000000 + players * 1000 + seed))
@@ -50,7 +51,7 @@ class H132ExtraSweepsTests(unittest.TestCase):
         eligible = 0
         for seed in range(844600000, 844600030):
             original = deal(6, Random(seed))
-            _result, trace = play(original, champion_standard(6),
+            _result, trace = play(original, pre_h160_standard(6),
                                   trace=True, cards_per_turn=1)
             if len(trace) <= 3:
                 continue
