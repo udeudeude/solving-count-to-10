@@ -1,0 +1,40 @@
+name: H181 champion-anchored rank-one thinning STANDARD
+on:
+  push:
+    paths:
+      - "h181_champion_anchored_thinning_standard.py"
+      - "test_h181_champion_anchored_thinning_standard.py"
+      - "H181_ANCHORED_CLAIM_PROTOCOL.md"
+      - ".github/workflows/h181-anchored-claim-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h181_champion_anchored_thinning_standard.py test_h181_champion_anchored_thinning_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h181_champion_anchored_thinning_standard
+  comparison:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 993400000, count: 1200}
+          - {players: 4, start: 994400000, count: 1200}
+          - {players: 5, start: 993500000, count: 1200}
+          - {players: 5, start: 994500000, count: 1200}
+          - {players: 6, start: 993600000, count: 1200}
+          - {players: 6, start: 994600000, count: 1200}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h181_champion_anchored_thinning_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 6
