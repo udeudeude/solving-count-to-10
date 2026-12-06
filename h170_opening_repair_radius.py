@@ -129,6 +129,11 @@ def source_replay(physical, players, policy, changes, expected):
     """Separate original game engine verifies counterfactual public prefix."""
     mapping = {(r, s): v for r, s, v in changes}
     def changed(hand, target, history, seat, rng):
+        # Counterfactual opening histories are intentionally OUTSIDE the
+        # champion's frozen posterior support. Never run that planner on
+        # incompatible evidence: a legal anonymous terminal suffices here.
+        if len(history) >= CUT[players]:
+            return min(hand)
         original = policy(hand, target, history, seat, rng)
         return mapping.get((len(history), seat), original)
     won, trace = play(
