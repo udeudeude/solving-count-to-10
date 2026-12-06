@@ -1,0 +1,9 @@
+# H147: targeted verification of rare FIVE computational-cap states
+
+H146 independent original-source [public-support census passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47608742863). Exactly three nonfatal four-round LAST public histories have 5,001..10,000 compatible rank-worlds among two n1,500 original physical FIVE cohorts, all in cohort 909500000. These rare cases require existing H141 cap5,000 to fall back to an anonymous terminal, whereas cap10,000 would use exact self-consistent joint Bayesian coordination.
+
+**Frozen exploratory follow-up, NOT an independent holdout:** use identical H146 structural DEVELOPMENT seed cohorts 908500000..908501499 and 909500000..909501499, identify all three rare prefixes from public history alone, calculate exact original-deal weighted conditional winning mass, compare cap5 vs cap10 full physical original-source games. Record before/after exact winning mass, conditional gain, changed traces, rescue/regression examples and independent source-engine replay. Seed 909500344 is the first verified cap overflow. Do not reuse these physical games as untouched independent holdout if the challenger is promising.
+
+**Proof prediction:** Because the cap5 policy falls back to the very anonymous strategy that initializes the cap10 joint plan on cap-overflow states, each independently accepted table flip is nonnegative in original-deal conditional expected wins and cap10 is never WORSE in mathematical expected mass on any supported public history. Strict gain is only demonstrated by positive weighted improvement. Individual real dealt games can still regress: conditional expected success is not individual nonregression.
+
+[Source](h147_cap_witness_five.py) · [skeptic tests](test_h147_cap_witness_five.py) · [workflow](.github/workflows/h147-cap-witness-five.yml). No H147 result claimed until source verification completes. Current champions FOUR H129 / FIVE H141 / SIX H126.
