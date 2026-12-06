@@ -1,0 +1,40 @@
+name: H186 count-sensitive rank-one certificate STANDARD
+on:
+  push:
+    paths:
+      - "h186_count_certificate_standard.py"
+      - "test_h186_count_certificate_standard.py"
+      - "H186_PRIVATE_MULTIPLICITY_THEOREM.md"
+      - ".github/workflows/h186-private-multiplicity-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h186_count_certificate_standard.py test_h186_count_certificate_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h186_count_certificate_standard
+  comparison:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1001400000, count: 1000}
+          - {players: 4, start: 1001410000, count: 1000}
+          - {players: 5, start: 1001500000, count: 1000}
+          - {players: 5, start: 1001510000, count: 1000}
+          - {players: 6, start: 1001700000, count: 1000}
+          - {players: 6, start: 1001710000, count: 1000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h186_count_certificate_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 6
