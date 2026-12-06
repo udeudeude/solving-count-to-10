@@ -1,3 +1,13 @@
+## 2026-12-06 session 11: H154 complete-game +3.40 point FOUR development, H157 holdout frozen
+
+[H154 3 independent source development jobs all PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618308456). Two distinct n500 complete original-engine FOUR deals: H129 375+358=733, H154 modified duplicate-backed triple-sponsor opening with correct original-deal Bayesian terminal 385+382=767 (+34/1000 = +3.40 points). 53 rescued defeats, 19 sacrificed previous wins; both cohorts favorable. Same altered opening with anonymous final 377+373=750; correcting posterior contributed +17 net victories. Exploratory candidate chosen using earlier development, not a new champion.
+
+[FROZEN H157 independent promotion study](H157_FROZEN_FOUR_HOLDOUT.md): exactly H154ReserveFour triple near two passes against H129, two untouched 4000-deal physical source blocks seeds 943400000 and 944400000, rigorous exact paired p<.01 pooled and both cohorts favorable required for promotion. [Implementation](h157_holdout_four.py), [skeptical tests](test_h157_holdout_four.py), [source Actions workflow](.github/workflows/h157-holdout-four.yml). Record first rescue/regression and all traces. No independent H157 results known at registration; do not tune on them.
+
+H155 SIX and H156 FIVE remain separate development; H156 import bug repaired in prior commit. No champion promotion before verified prospective holdout.
+
+---
+
 ## 2026-12-06 session 11: full three-count corrected-posterior pipeline registered
 
 Following [verified H153 opening feasibility gains](H153_COMPLETED_RESULTS.md), [H156 FIVE self-consistent true-deal posterior](h156_reserve_five.py) and [independent source tests](test_h156_reserve_five.py) were added with [frozen two fresh n200 development blocks](.github/workflows/h156-reserve-five.yml): H141 original champion versus H153 crowded-pair altered LAST opening with SAME anonymous solver and own correctly recomputed conditional initial-deal Bayesian public team. [Pre-result design](H156_FIVE_RESERVE_FROZEN.md). H154 FOUR and H155 SIX similarly frozen separately. All three primary 4/5/6 variants have new legal full-game variants under independently auditable self-consistent posterior; none of these experimental source tests or outcome jobs can be called passed before inspection. Historical champions unchanged until untouched independent holdout evidence.

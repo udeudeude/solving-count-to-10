@@ -1,0 +1,35 @@
+name: "H157 prospective independent FOUR confirmation"
+on:
+  push:
+    paths:
+      - "h157_holdout_four.py"
+      - "test_h157_holdout_four.py"
+      - ".github/workflows/h157-holdout-four.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h154_reserve_four test_h157_holdout_four
+  independent:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 943400000, count: 4000}
+          - {start: 944400000, count: 4000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h157_holdout_four.py ${{ matrix.start }} ${{ matrix.count }} --audit 60
