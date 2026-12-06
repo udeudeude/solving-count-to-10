@@ -1,0 +1,36 @@
+name: H199 SIX third exact sweep paired actual games
+on:
+  push:
+    paths:
+      - 'h199_third_sweep_six.py'
+      - 'test_h199_third_sweep_six.py'
+      - '.github/workflows/h199-third-sweep-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h199_third_sweep_six
+  cohort_A:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h199_third_sweep_six.py 1070600000 400
+  cohort_B:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h199_third_sweep_six.py 1071600000 400
