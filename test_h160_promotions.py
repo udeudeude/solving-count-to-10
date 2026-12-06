@@ -4,7 +4,7 @@ from random import Random
 from game import deal,play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    champion_standard, pre_h154_four, pre_h156_five, pre_h191_standard)
+    pre_h154_four, pre_h156_five, pre_h191_standard)
 from h128_four_true_prior import CorrectedFourTeam
 from h141_selfconsistent_five import H141TrueOpeningFive
 from h154_reserve_four import H154ReserveFour
@@ -18,7 +18,7 @@ class H160Promotions(unittest.TestCase):
         self.assertEqual(pre_h156_five(),H141TrueOpeningFive("last",5000,2))
         self.assertEqual(pre_h191_standard(4),H154ReserveFour("reserve_triple_near",2))
         self.assertEqual(pre_h191_standard(5),H156ReserveFive("reserve_pair_crowded",5000,2))
-        self.assertEqual(champion_standard(6),CorrectedTeamSix(10000,False,2))
+        self.assertEqual(pre_h191_standard(6),CorrectedTeamSix(10000,False,2))
 
     def check_original(self,n,seed,old,new,expected):
         hands=deal(n,Random(seed))
@@ -53,7 +53,7 @@ class H160Promotions(unittest.TestCase):
                               (946600002,(True,False)),
                               (947600002,(False,True)),
                               (947600003,(True,False))):
-            self.check_original(6,seed,champion_standard(6),
+            self.check_original(6,seed,pre_h191_standard(6),
                                 H155ReserveSix("reserve_pair_crowded",10000,2),
                                 outcomes)
 
