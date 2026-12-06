@@ -1,0 +1,36 @@
+name: "H168 SIX bilateral block-codebook research"
+on:
+  push:
+    paths:
+      - "h168_block_codebook_six.py"
+      - "test_h168_block_codebook_six.py"
+      - "H168_BIPARTITE_CODEBOOK_PROTOCOL.md"
+      - ".github/workflows/h168-block-codebook-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h165_joint_codebook_six test_h168_block_codebook_six
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 968600000, count: 120}
+          - {start: 969600000, count: 120}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h168_block_codebook_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 6
