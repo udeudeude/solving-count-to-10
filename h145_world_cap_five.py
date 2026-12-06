@@ -19,9 +19,10 @@ CAPS={"low":1000,"champion":5000,"extended":10000}
 
 def cohort(start,n,audit=8):
     if n<2 or not 0<=audit<=n:raise ValueError("FIVE paired n>=2 and valid audit")
+    # Champion first: replay auditing of other arms compares with this trace.
     policies={
-        "low":H141TrueOpeningFive("last",1000,2),
         "champion":champion_standard(5),
+        "low":H141TrueOpeningFive("last",1000,2),
         "extended":H141TrueOpeningFive("last",10000,2),
     }
     assert policies["champion"]==H141TrueOpeningFive("last",5000,2)
