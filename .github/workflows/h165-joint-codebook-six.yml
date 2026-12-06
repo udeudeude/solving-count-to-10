@@ -1,0 +1,36 @@
+name: "H165 SIX pairwise contingent-codebook research"
+on:
+  push:
+    paths:
+      - "h165_joint_codebook_six.py"
+      - "test_h165_joint_codebook_six.py"
+      - "H165_JOINT_CODEBOOK_PROTOCOL.md"
+      - ".github/workflows/h165-joint-codebook-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h165_joint_codebook_six
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 961600000, count: 150}
+          - {start: 962600000, count: 150}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h165_joint_codebook_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 8
