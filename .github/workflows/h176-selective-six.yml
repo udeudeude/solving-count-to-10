@@ -1,0 +1,37 @@
+name: H176 selective SIX exact conditional posterior
+on:
+  push:
+    paths:
+      - "h176_selective_six.py"
+      - "test_h176_selective_six.py"
+      - "exact_public_team_six.py"
+      - "H176_SELECTIVE_SIX_PROTOCOL.md"
+      - ".github/workflows/h176-selective-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q exact_public_team_six.py h176_selective_six.py test_h176_selective_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h176_selective_six test_h122_physical_posterior_six
+  development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 981600000, count: 600}
+          - {start: 982600000, count: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h176_selective_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 5
