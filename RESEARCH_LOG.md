@@ -4602,3 +4602,8 @@ the measured fixed-opening upper ceilings remain FOUR 73.475%,
 FIVE 50.4375%, SIX 40.5625%. H134 pivot recommendation remains
 FOUR early rounds, FIVE/SIX coordinated late plans plus first-round
 rank preservation. **Official champions unchanged:** H129/H127/H126.
+
+
+## Session 96 H136 paired FOUR/FIVE/SIX champion-versus-physical-ceiling audit (2026-12-06 UTC)
+
+Implemented a prespecified, source-audited matched-deal study: [exact theorem and cohort design](H136_MATCHED_ORACLE_ATTRIBUTION.md), [new implementation](h136_matched_oracle_attribution.py), [independent original-source skeptical tests](test_h136_matched_oracle_attribution.py), [six cohort GitHub Actions workflow](.github/workflows/h136-matched-oracle-standard.yml). For each of FOUR/FIVE/SIX the actual current champion and a physically omniscient **offline only** two-round feasibility solver are evaluated on identical original physical hands, with two independent n=2,000 seed blocks per count. This avoids misleading subtraction of H134 ceilings and historical champion rates on different cohorts. Separate first round of publicly visible fatal rank exhaustion; compare no-exhaustion physical impossibility. **Proof:** champion victories are a subset of omniscient feasible worlds, so matched difference is exactly the finite-sample count of feasible-but-failed plays. This identifies mathematical headroom, not a legal policy. The hypothesis that public rank death has a sharply concentrated causal timing window is newly recorded, not assumed true. All cohorts and tests require remote verification before any performance claim; H129/H127/H126 remain frozen confirmed champions. All new work is primary one-card STANDARD 4/5/6, 0% on three-player secondary two-card.

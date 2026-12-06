@@ -1,3 +1,7 @@
+## Session 96: H136 paired physical gap audit launched (2026-12-06 UTC)
+
+Check [H136 six 2,000-deal cohorts](.github/workflows/h136-matched-oracle-standard.yml), [method](H136_MATCHED_ORACLE_ATTRIBUTION.md) and [skeptical tests](test_h136_matched_oracle_attribution.py). Exact one-deal partition champion-win / physically feasible champion loss / impossible, plus first public fatal rank depletion timing (FOUR/FIVE/SIX separately). Results are pending until GitHub Actions passes. H135 untouched SIX 10k multistart confirmation also remains priority; check independently. No promotion based on this descriptive ceiling alone. Current H129 FOUR, H127 FIVE, H126 SIX.
+
 ## Session 95 final follow-through (2026-12-06 UTC): H133 complete, H135 untouched confirmation launched
 
 [**All three H133 source and paired developmental jobs PASSED**](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587316439). SIX original-engine cohorts n180+n180: independently confirmed H126 control 41+45=**86/360** victories; public multistart challenger 44+47=**91/360**. Rescues 6+8=14 and regressions 3+6=9, net +5; exact paired p=0.404873 and approximate 95% interval **[-1.22,+4.00] percentage points**. Two separate positive true-original-posterior conditional mass estimates +0.6108 and +0.6801 points, average +0.6454 points. Model theorem does not guarantee individual wins. First real witnesses A 847600030 rescue / 847600005 regression; B 848600009 / 848600007. [Full honest development report](H133_COMPLETED_RESULTS.md).

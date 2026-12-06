@@ -1,0 +1,39 @@
+name: "H136 matched oracle attribution 4-5-6 STANDARD"
+on:
+  push:
+    paths:
+      - ".github/workflows/h136-matched-oracle-standard.yml"
+      - "h136_matched_oracle_attribution.py"
+      - "test_h136_matched_oracle_attribution.py"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h134_prefix_ceiling_standard test_h136_matched_oracle_attribution
+  matched:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 864400000, count: 2000 }
+          - { players: 4, start: 865400000, count: 2000 }
+          - { players: 5, start: 864500000, count: 2000 }
+          - { players: 5, start: 865500000, count: 2000 }
+          - { players: 6, start: 864600000, count: 2000 }
+          - { players: 6, start: 865600000, count: 2000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h136_matched_oracle_attribution.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 30
