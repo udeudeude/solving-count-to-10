@@ -1,0 +1,36 @@
+name: "H169 globally optimal FOUR terminal public codebook"
+on:
+  push:
+    paths:
+      - "h169_exact_global_four.py"
+      - "test_h169_exact_global_four.py"
+      - "H169_EXACT_FOUR_TERMINAL_PROTOCOL.md"
+      - ".github/workflows/h169-exact-global-four.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h168_block_codebook_six test_h169_exact_global_four
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 970400000, count: 200}
+          - {start: 971400000, count: 200}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h169_exact_global_four.py ${{ matrix.start }} ${{ matrix.count }} --audit 6
