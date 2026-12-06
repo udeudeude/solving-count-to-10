@@ -1,0 +1,36 @@
+name: "H164 SIX payoff-relevant decision information"
+on:
+  push:
+    paths:
+      - "h164_payoff_information_six.py"
+      - "test_h164_payoff_information_six.py"
+      - "H164_PAYOFF_INFORMATION_PROTOCOL.md"
+      - ".github/workflows/h164-six-payoff-information.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h164_payoff_information_six
+  development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 955600000, count: 120}
+          - {start: 956600000, count: 120}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h164_payoff_information_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 8
