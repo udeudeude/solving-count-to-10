@@ -1,3 +1,19 @@
+## H134: Exact physical ceiling of current FOUR/FIVE/SIX openings (2026-12-05)
+
+[**All seven H134 jobs PASSED**](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587470026): original-source and exhaustive skeptic tests plus **24,000 fresh one-card STANDARD physical deals**, independently seeded twice per player count. After each current champion's unchanged opening, an **offline omniscient** auditor exhausts every legal final-two-round play. Its feasibility rate is an exact physical upper bound on *any* endgame policy retaining that opening, not a playable strategy.
+
+| Variant | Won by cutoff | Lost irretrievably by cutoff | Omniscient late recoverable | Fixed-opening win ceiling |
+| --- | ---: | ---: | ---: | ---: |
+| FOUR | 54.21% | 26.53% | 19.26% | **73.48%** |
+| FIVE | 10.50% | 49.56% | 39.94% | **50.44%** |
+| SIX | 1.65% | 59.44% | 38.91% | **40.56%** |
+
+**Unexpected priority reversal:** confirmed FOUR H129 (73.70% on an earlier, different 8,000-deal cohort) is statistically at the upper limit of its **current opening**. For significant FOUR gains, redesign its *first six rounds* rather than the final two. Confirmed FIVE H127 (40.43%) and SIX H126 (21.63%) have large estimated gaps to their respective omniscient ceilings, approximately 10 and 19 percentage points, although these are not necessarily achievable with private hands. SIX also loses nearly 60% of deals before endgame coordination can help. Fully depleted unattained ranks alone certify **4,704 of SIX's 4,755 physically lost late states** in this study. [Complete replicated counts, methodology, witnesses and caveats](H134_COMPLETED_RESULTS.md).
+
+**H133 distinct-start public codebooks:** [30 skeptical tests PASSED; first n180 SIX development cohort](https://github.com/udeudeude/solving-count-to-10/actions/runs/47587316439) H126 41 wins versus multi-start candidate 44, 6 rescues/3 regressions; true-posterior conditional expected score improves on 28 eligible public plans. **Second n180 developmental cohort pending**, no holdout or promotion. [H133 proof and fixed protocol](H133_MULTISTART_SIX_THEOREM.md). **Champions unchanged:** FOUR H129, FIVE H127, SIX H126; eight previously confirmed improvements, no new promotion.
+
+---
+
 ## H132: SIX computational seat order changes plans, but not yet wins (2026-12-05)
 
 [All seven dedicated skeptical and paired-development jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47582419740). **No champion change.** Prespecified new DEVELOPMENT comparisons of 2-pass true-physical Bayesian terminal team plans against extra third sweeps (FOUR, FIVE) or the publicly better forward/reverse 3-pass table (SIX):
