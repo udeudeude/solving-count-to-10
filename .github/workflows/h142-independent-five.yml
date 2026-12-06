@@ -1,0 +1,35 @@
+name: "H142 FIVE untouched 4000-deal H141 confirmation"
+on:
+  push:
+    paths:
+      - ".github/workflows/h142-independent-five.yml"
+      - "h142_independent_five.py"
+      - "test_h142_independent_five.py"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h141_selfconsistent_five test_h142_independent_five
+  physical:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 901500000, count: 2000 }
+          - { start: 902500000, count: 2000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h142_independent_five.py ${{ matrix.start }} ${{ matrix.count }} --audit 40
