@@ -1,0 +1,40 @@
+name: H183 optimal heterogeneous rank-one charter STANDARD
+on:
+  push:
+    paths:
+      - "h183_role_charter_standard.py"
+      - "test_h183_role_charter_standard.py"
+      - "H183_ROLE_CHARTER_THEOREM.md"
+      - ".github/workflows/h183-role-charter-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h183_role_charter_standard.py test_h183_role_charter_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h183_role_charter_standard
+  comparison:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 999400000, count: 1000}
+          - {players: 4, start: 999410000, count: 1000}
+          - {players: 5, start: 999500000, count: 1000}
+          - {players: 5, start: 999510000, count: 1000}
+          - {players: 6, start: 999600000, count: 1000}
+          - {players: 6, start: 999610000, count: 1000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h183_role_charter_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }} --audit 6
