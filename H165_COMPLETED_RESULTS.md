@@ -36,3 +36,10 @@ The observed +1.33-point sample difference (p 0.289) is not independent confirma
 **Proof versus observation:** The interaction identity and per-public exact score nonregression are mathematical, with finite exhaustiveness and independent score verification. The number of reachable posterior traps and physical results are empirical on fresh seeds. The H166 full-game construction proves game-wide two-seat complementarity for all 4/5/6, but not champion-policy reachability for FOUR/FIVE.
 
 [Implementation](h165_joint_codebook_six.py) · [Skeptical tests](test_h165_joint_codebook_six.py) · [Frozen design](H165_JOINT_CODEBOOK_PROTOCOL.md) · [Independent complete logs](https://github.com/udeudeude/solving-count-to-10/actions/runs/47638625938).
+
+
+### Holdout power and research triage
+
+Using the eight discordant pairs among 300 developmental deals as a rough disagreement-rate estimate (8/300) and the +0.10278-point average conditional effect as an illustrative long-run effect size, a two-sided 5% paired normal approximation needs **roughly 198,000 original deals** for 80% power; if the true effect is +0.30 points, roughly **23,200** are needed. These are *scenario-dependent*, extremely uncertain planning calculations, not evidence about the true effect. Consequently an immediate small promotional holdout would be predictably inconclusive if the conditional estimate is representative. Allocate experimental resources preferentially to higher-leverage FOUR/FIVE/SIX candidate changes while keeping this tested H165 joint escape available as a mathematically valid component.
+
+The independent [H166 FOUR/FIVE/SIX original-physical verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47638963495) has now PASSED, with no game-rule anomalies.

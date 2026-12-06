@@ -25,3 +25,6 @@ The independent skeptical [original game test](test_h166_multicount_joint_witnes
 **Critical qualification:** A constructive exact physical world by itself does not show a *positive posterior weighted mass* for these changes in an actually reachable champion public history. H165 separately tests that considerably stronger empirical claim for SIX using an independent original-labeled-deal posterior and paired, complete original games. Its finding of strict pairwise improvements belongs in its completed-results document, not in this existence proof.
 
 [H165 frozen developmental protocol](H165_JOINT_CODEBOOK_PROTOCOL.md) · [Source of constructed witnesses](test_h166_multicount_joint_witness.py).
+
+
+**Independent verification:** [H166 original-engine Actions run 47638963495](https://github.com/udeudeude/solving-count-to-10/actions/runs/47638963495) completed SUCCESS, including all 4/5/6 foundational STANDARD tests, the earlier six-player witness and these new twelve physically realized counterfactual games. This is stronger than private local standalone replay, although the public-prefix observations remain constructive rather than champion-policy samples.
