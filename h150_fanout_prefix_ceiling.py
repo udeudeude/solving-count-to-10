@@ -13,7 +13,7 @@ from game import deal,play
 from h134_prefix_ceiling_standard import CUT,advance,omniscient_two_rounds
 from h139_coherent_collision_standard import CoherentCollisionStandard
 from h148_target_fanout_standard import TargetFanout,MODES
-from standard_champions import champion_standard, pre_h154_four, pre_h156_five
+from standard_champions import pre_h160_standard
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
 
@@ -86,9 +86,7 @@ def cohort(players,start,n,audit=8):
         assert tuple(map(len,hands))==(
             (8,8,7,7) if players==4 else (30//players,)*players)
         if i<audit:
-            _actual,champ_trace=play(hands,(pre_h154_four() if players==4 else
-                                      pre_h156_five() if players==5 else
-                                      champion_standard(6)),
+            _actual,champ_trace=play(hands,pre_h160_standard(players),
                                      Random(seed+10000000),trace=True,
                                      cards_per_turn=1)
             assert champ_trace[:len(summaries["champion_opening"][1])]==(

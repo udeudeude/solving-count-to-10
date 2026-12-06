@@ -11,7 +11,7 @@ from random import Random
 from game import deal,play
 from h134_prefix_ceiling_standard import CUT
 from h139_coherent_collision_standard import CoherentCollisionStandard
-from standard_champions import champion_standard
+from standard_champions import pre_h160_standard
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
 
@@ -82,7 +82,7 @@ def first_public_death(trace):
 def cohort(players,start,n,audit=8):
     if players not in CUT or n<2 or not 0<=audit<=n:
         raise ValueError("4/5/6 and at least two deals required")
-    arms={"champion":champion_standard(players),
+    arms={"champion":pre_h160_standard(players),
           "anonymous":CoherentCollisionStandard(players,
             "last" if players==5 else "untouched")}
     arms.update({mode:TargetFanout(players,mode) for mode in MODES})

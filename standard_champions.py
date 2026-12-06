@@ -74,6 +74,22 @@ def pre_h156_five():
     return H141TrueOpeningFive("last", 5000, 2)
 
 
+def pre_h160_standard(players):
+    """Frozen H129/H141/H126 champions just BEFORE the H160 promotions.
+
+    Historical multi-count experiments must never silently switch controls
+    when current champions change. SIX is constructed explicitly, too.
+    """
+    if players == 4:
+        return pre_h154_four()
+    if players == 5:
+        return pre_h156_five()
+    if players == 6:
+        from h122_physical_posterior_six import CorrectedTeamSix
+        return CorrectedTeamSix(10000, False, 2)
+    raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
+
+
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:

@@ -11,7 +11,8 @@ from random import Random
 
 from game import deal, play
 from standard_champions import (
-    champion_standard, pre_h141_five, pre_h129_four, pre_h127_five, pre_h126_six,
+    pre_h154_four, pre_h141_five, pre_h129_four, pre_h127_five, pre_h126_six,
+    pre_h160_standard,
 )
 
 CUT = {4: 6, 5: 4, 6: 3}
@@ -128,7 +129,9 @@ def cohort(players, start, n, audit=8):
                 witness.setdefault("omniscient_feasible", seed)
         if i < audit:
             actual, transcript = play(
-                physical, (pre_h141_five() if players==5 else champion_standard(players)),
+                physical, (pre_h141_five() if players==5 else
+                            pre_h154_four() if players==4 else
+                            pre_h160_standard(6)),
                 rng=Random(seed + 10000000), trace=True, cards_per_turn=1)
             assert transcript[:len(public)] == public, (
                 "frozen opening differs from confirmed champion",

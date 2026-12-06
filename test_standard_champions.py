@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five, pre_h154_four, pre_h156_five,
+    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five, pre_h154_four, pre_h156_five, pre_h160_standard,
     champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
@@ -50,6 +50,9 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(pre_h156_five(), H141TrueOpeningFive("last",5000,2))
         self.assertEqual(five, H156ReserveFive("reserve_pair_crowded",5000,2))
         self.assertEqual(six, CorrectedTeamSix(10000, False, 2))
+        self.assertEqual(pre_h160_standard(4),pre_h154_four())
+        self.assertEqual(pre_h160_standard(5),pre_h156_five())
+        self.assertEqual(pre_h160_standard(6),CorrectedTeamSix(10000,False,2))
         old_six = pre_h126_six()
         self.assertIsInstance(old_six, AnonymousTerminal)
         self.assertEqual((old_six.players, old_six.seat_mode,

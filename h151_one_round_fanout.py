@@ -21,7 +21,7 @@ from h148_target_fanout_standard import detour
 from h150_fanout_prefix_ceiling import opening_only,fatal_public_rank
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h160_standard
 
 # First public rank exhaustion concentrated at FOUR r3-r5, FIVE r2-r3,
 # SIX r1-r2 in H136/H137. Register these windows BEFORE opening outcomes.
@@ -96,7 +96,7 @@ def cohort(players,start,n,audit=8):
                 assert not won or feasible
                 if key=="baseline":
                     champion_won,champion_trace=play(
-                        hands,champion_standard(players),
+                        hands,pre_h160_standard(players),
                         Random(seed+10000000),cards_per_turn=1,trace=True)
                     assert champion_trace[:len(history)]==history
                     assert (independent_replay(hands,champion_trace)>10)==champion_won

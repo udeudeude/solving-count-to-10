@@ -17,7 +17,7 @@ from h148_target_fanout_standard import sponsors
 from h150_fanout_prefix_ceiling import opening_only, fatal_public_rank
 from final_round_reservation import independent_replay
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h160_standard
 
 MODES = ("obsolete_pair", "obsolete_triple", "crowded_pair")
 
@@ -103,7 +103,7 @@ def cohort(players, start, n, audit=12, live=100):
             (8, 8, 7, 7) if players == 4
             else (30 // players,) * players)
         if i < audit:
-            won, trace = play(hands, champion_standard(players),
+            won, trace = play(hands, pre_h160_standard(players),
                               Random(seed+10000000), trace=True,
                               cards_per_turn=1)
             assert trace[:len(prefixes["baseline"])] == prefixes["baseline"]

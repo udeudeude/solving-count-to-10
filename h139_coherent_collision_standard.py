@@ -17,7 +17,7 @@ from game import deal, play
 from h134_prefix_ceiling_standard import CUT, OPENINGS
 from h138_collision_shadow_standard import MODES, alternative
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard, pre_h141_five
+from standard_champions import pre_h160_standard, pre_h141_five
 
 
 @dataclass(frozen=True)
@@ -55,7 +55,7 @@ class CoherentCollisionStandard:
 def cohort(players,start,n,audit=6):
     if players not in CUT or n < 2 or not 0<=audit<=n:
         raise ValueError("primary STANDARD with n>=2")
-    arms={"champion":(pre_h141_five() if players==5 else champion_standard(players))}
+    arms={"champion":(pre_h141_five() if players==5 else pre_h160_standard(players))}
     arms.update({mode:CoherentCollisionStandard(players,mode)
                  for mode in ("untouched",*MODES)})
     out={mode:bytearray(n) for mode in arms}

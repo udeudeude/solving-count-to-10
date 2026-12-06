@@ -13,7 +13,7 @@ from game import deal,play
 from h141_selfconsistent_five import H141TrueOpeningFive,changed_five_plan
 from h142_independent_five import exact_two_sided_p
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h156_five
 
 CAPS={"low":1000,"champion":5000,"extended":10000}
 
@@ -21,7 +21,7 @@ def cohort(start,n,audit=8):
     if n<2 or not 0<=audit<=n:raise ValueError("FIVE paired n>=2 and valid audit")
     # Champion first: replay auditing of other arms compares with this trace.
     policies={
-        "champion":champion_standard(5),
+        "champion":pre_h156_five(),
         "low":H141TrueOpeningFive("last",1000,2),
         "extended":H141TrueOpeningFive("last",10000,2),
     }
