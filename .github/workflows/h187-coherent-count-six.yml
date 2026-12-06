@@ -1,0 +1,37 @@
+name: H187 coherently conditioned SIX rotating charter full games
+on:
+  push:
+    paths:
+      - "exact_public_team_six.py"
+      - "h187_coherent_charter_six.py"
+      - "test_h187_coherent_charter_six.py"
+      - "H187_COHERENT_COUNT_SIX_PROTOCOL.md"
+      - ".github/workflows/h187-coherent-count-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q exact_public_team_six.py h186_count_certificate_standard.py h187_coherent_charter_six.py test_h187_coherent_charter_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h186_count_certificate_standard test_exact_public_team_six test_h187_coherent_charter_six
+  experiment:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1003600000, count: 600}
+          - {start: 1004600000, count: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h187_coherent_charter_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 6
