@@ -6,7 +6,7 @@ from game import deal,play
 from final_round_reservation import independent_replay
 from h142_independent_five import cohort,exact_two_sided_p
 from h141_selfconsistent_five import H141TrueOpeningFive
-from standard_champions import champion_standard
+from standard_champions import pre_h141_five
 
 
 class H142Skeptic(unittest.TestCase):
@@ -21,7 +21,7 @@ class H142Skeptic(unittest.TestCase):
         for i in range(9):
             seed=898900000+i
             physical=deal(5,Random(seed))
-            for policy in (champion_standard(5),
+            for policy in (pre_h141_five(),
                            H141TrueOpeningFive("last",5000,2)):
                 won,history=play(physical,policy,Random(seed+10000000),
                                  trace=True,cards_per_turn=1)

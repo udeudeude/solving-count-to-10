@@ -11,7 +11,7 @@ from random import Random
 from final_round_reservation import independent_replay
 from game import deal,play
 from h141_selfconsistent_five import H141TrueOpeningFive
-from standard_champions import champion_standard
+from standard_champions import pre_h141_five
 
 
 def exact_two_sided_p(rescues,regressions):
@@ -23,7 +23,7 @@ def exact_two_sided_p(rescues,regressions):
 
 def cohort(start,n,audit=40):
     if n<2 or not 0<=audit<=n:raise ValueError("frozen count and audit valid")
-    control=champion_standard(5)
+    control=pre_h141_five()
     candidate=H141TrueOpeningFive("last",5000,2)
     old=new=rescues=regressions=changed=0
     witnesses={}

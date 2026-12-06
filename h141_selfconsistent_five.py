@@ -18,7 +18,7 @@ from final_round_reservation import independent_replay
 from game import deal,play
 from h139_coherent_collision_standard import CoherentCollisionStandard
 from last_copy_shield_standard import paired
-from standard_champions import champion_standard
+from standard_champions import pre_h141_five
 
 MODES=("untouched","last")
 
@@ -165,7 +165,7 @@ class H141TrueOpeningFive:
 
 def cohort(start,n,audit=5):
     if n<2 or not 0<=audit<=n:raise ValueError("n>=2")
-    arms={"champion":champion_standard(5)}
+    arms={"champion":pre_h141_five()}
     for mode in MODES:
         arms[mode+"_anonymous"]=CoherentCollisionStandard(5,mode)
         arms[mode+"_corrected"]=H141TrueOpeningFive(mode)

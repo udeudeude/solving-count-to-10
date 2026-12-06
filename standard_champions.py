@@ -50,6 +50,12 @@ def pre_h127_five():
     return baseline_standard(5)
 
 
+def pre_h141_five():
+    """Frozen independently confirmed H127 FIVE champion for H141/H142 comparison."""
+    from h124_correct_five import CorrectedChampionFive
+    return CorrectedChampionFive(2)
+
+
 def pre_h129_four():
     """Frozen H110 FOUR champion; original H128/H129 source reference."""
     from anonymous_terminal_standard import AnonymousTerminal
@@ -62,8 +68,8 @@ def champion_standard(players):
         from h128_four_true_prior import CorrectedFourTeam
         return CorrectedFourTeam(2, "initial")
     if players == 5:
-        from h124_correct_five import CorrectedChampionFive
-        return CorrectedChampionFive(2)
+        from h141_selfconsistent_five import H141TrueOpeningFive
+        return H141TrueOpeningFive("last", 5000, 2)
     if players == 6:
         from h122_physical_posterior_six import CorrectedTeamSix
         return CorrectedTeamSix(10000, False, 2)
@@ -73,8 +79,8 @@ def champion_standard(players):
 CHAMPION_EVIDENCE = {
     4: ("H129 corrected original-deal public team FOUR (2 x 4000)",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47577426468"),
-    5: ("H127 corrected original-deal posterior PublicTeamFive (2 x 3000)",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47566437045"),
+    5: ("H141 last-copy + self-consistent true-deal posterior (H142 2 x 2000)",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47603323181"),
     6: ("H126 corrected original-deal posterior team SIX (2 x 2000)",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47565912098"),
 }

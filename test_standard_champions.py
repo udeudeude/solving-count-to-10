@@ -5,7 +5,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
-    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five,
+    baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five,
     champion_standard, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
@@ -15,6 +15,7 @@ from public_team_five import PublicTeamFive
 from policy_conditioned_posterior import actual_shield
 from h122_physical_posterior_six import CorrectedTeamSix
 from h124_correct_five import CorrectedChampionFive
+from h141_selfconsistent_five import H141TrueOpeningFive
 from h128_four_true_prior import CorrectedFourTeam
 
 
@@ -42,7 +43,8 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(pre_h110_four(), h110.reference)
         self.assertIsInstance(pre_h97_four(), PrivateMonopolyShield)
         self.assertEqual(pre_h127_five(), PublicTeamFive("best", 3, "shield"))
-        self.assertEqual(five, CorrectedChampionFive(2))
+        self.assertEqual(pre_h141_five(), CorrectedChampionFive(2))
+        self.assertEqual(five, H141TrueOpeningFive("last",5000,2))
         self.assertEqual(six, CorrectedTeamSix(10000, False, 2))
         old_six = pre_h126_six()
         self.assertIsInstance(old_six, AnonymousTerminal)
@@ -168,6 +170,25 @@ class ChampionRegistryTests(unittest.TestCase):
                     physical, old_trace[:3], p, rank))
                 nchanges += 1
             self.assertGreater(nchanges, 0)
+
+
+    def test_h142_independent_five_rescue_regression_witnesses(self):
+        """Preserve frozen H127 and independently verified H141 replacement."""
+        for seed, expected_old, expected_new in (
+            (901500000, False, True),
+            (901500008, True, False),
+            (902500002, False, True),
+            (902500006, True, False),
+        ):
+            physical=deal(5,Random(seed))
+            for policy,expected in ((pre_h141_five(),expected_old),
+                                    (champion_standard(5),expected_new)):
+                won,history=play(physical,policy,Random(seed+10_000_000),
+                                 cards_per_turn=1,trace=True)
+                self.assertEqual(won,expected,seed)
+                self.assertEqual(independent_replay(physical,history)>10,won)
+                self.assertTrue(all(tuple(p for p,_v in moves)==tuple(range(5))
+                                    for _t,moves,_a in history))
 
 
 if __name__=="__main__":
