@@ -1,0 +1,20 @@
+name: H193 pair-seat correlated signal exact certificate
+on:
+  push:
+    paths:
+      - 'h193_pair_signal.py'
+      - 'test_h193_pair_signal.py'
+      - '.github/workflows/h193-pair-signal.yml'
+  workflow_dispatch:
+jobs:
+  original_physical_pair_certificate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently verify physical rules and exact pair optimality
+        run: |
+          python -m unittest -v test_h193_pair_signal
+          python h193_pair_signal.py
