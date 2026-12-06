@@ -1,0 +1,19 @@
+name: "H149 exact physical target-occupancy theorem"
+on:
+  push:
+    paths:
+      - "h149_target_contention_exact.py"
+      - "test_h149_target_contention_exact.py"
+      - ".github/workflows/h149-target-contention-exact.yml"
+  workflow_dispatch:
+jobs:
+  exhaustive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h149_target_contention_exact test_standard_four_five_six
+      - run: python h149_target_contention_exact.py
