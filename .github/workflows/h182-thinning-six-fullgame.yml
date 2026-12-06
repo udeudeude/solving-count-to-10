@@ -1,0 +1,37 @@
+name: H182 coherently conditioned SIX thinning full games
+on:
+  push:
+    paths:
+      - "exact_public_team_six.py"
+      - "h182_selfconsistent_thinning_six.py"
+      - "test_h182_selfconsistent_thinning_six.py"
+      - "H182_COHERENT_SIX_PROTOCOL.md"
+      - ".github/workflows/h182-thinning-six-fullgame.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q exact_public_team_six.py h181_champion_anchored_thinning_standard.py h182_selfconsistent_thinning_six.py test_h182_selfconsistent_thinning_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h181_champion_anchored_thinning_standard test_h182_selfconsistent_thinning_six test_exact_public_team_six
+  experiment:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 997600000, count: 300}
+          - {start: 998600000, count: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h182_selfconsistent_thinning_six.py ${{ matrix.start }} ${{ matrix.count }} --audit 6
