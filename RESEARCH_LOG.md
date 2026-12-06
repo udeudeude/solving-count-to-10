@@ -1,3 +1,9 @@
+## 2026-12-06 session 11: full three-count corrected-posterior pipeline registered
+
+Following [verified H153 opening feasibility gains](H153_COMPLETED_RESULTS.md), [H156 FIVE self-consistent true-deal posterior](h156_reserve_five.py) and [independent source tests](test_h156_reserve_five.py) were added with [frozen two fresh n200 development blocks](.github/workflows/h156-reserve-five.yml): H141 original champion versus H153 crowded-pair altered LAST opening with SAME anonymous solver and own correctly recomputed conditional initial-deal Bayesian public team. [Pre-result design](H156_FIVE_RESERVE_FROZEN.md). H154 FOUR and H155 SIX similarly frozen separately. All three primary 4/5/6 variants have new legal full-game variants under independently auditable self-consistent posterior; none of these experimental source tests or outcome jobs can be called passed before inspection. Historical champions unchanged until untouched independent holdout evidence.
+
+---
+
 ## 2026-12-06 session 11: H153 verified and H154/H155 development source committed
 
 **H153 completed with all seven jobs passed:** [Actions 47618158671](https://github.com/udeudeude/solving-count-to-10/actions/runs/47618158671). 12,000 matched physical one-card 4/5/6 deals, two independent 2,000-deal cohorts each. Original opening exact feasible FOUR 2,956/4,000 vs **duplicate-reserve triple sponsor 3,060** (+104 / +2.60 points; cohort +49/+55; 166 feasibility rescues / 62 destroyed); FIVE 2,281 vs **crowded pair 2,371** (+90 / +2.25 points; +55/+35); SIX 1,681 vs crowded **1,756** (+75 / +1.875; +26/+49) and triple **1,752** (+71 / +1.775; +28/+43). Unrestricted pairs remained catastrophic, especially FOUR 1,387 feasible vs 2,956 baseline. [Detailed result table, failures, and 200-per-count anonymous full-game samples](H153_COMPLETED_RESULTS.md).

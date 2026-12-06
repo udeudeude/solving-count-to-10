@@ -1,0 +1,35 @@
+name: "H156 true-deal Bayesian FIVE duplicate-backed crowded pair"
+on:
+  push:
+    paths:
+      - "h156_reserve_five.py"
+      - "test_h156_reserve_five.py"
+      - ".github/workflows/h156-reserve-five.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q .
+      - run: python -m unittest -v test_game test_standard_four_five_six test_h156_reserve_five
+  paired_development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 939500000, count: 200}
+          - {start: 940500000, count: 200}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h156_reserve_five.py ${{ matrix.start }} ${{ matrix.count }} --audit 10
