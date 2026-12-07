@@ -26,6 +26,12 @@ The model predicts H209's separately observed **FIVE 99.62/99.85%, SIX 99.18/99.
 
 The surprising mathematical distinction: for BOTH FIVE and SIX the *holder→odd* orientation has higher **next-claimant accuracy**, although H211 proves its weighted **single-seat bit error** is worse (larger wrong-parity fallbacks). Public group-level decoding is not equivalent to four independent messages! The odd-holder code also issues substantially fewer missing-label guesses. If the objective is a *high-confidence identified absent player*, favor-even issues more; if the objective is the probability of picking a holder, favor-odd is better.
 
+## Stronger exact result: the naive first-positive public decoder is already optimal
+
+**There is no strictly better claimant-selection rule that uses only the same four displayed parity bits, with the same first-round code.** For every one of the 16 possible four-bit public observations, the small exhaustive original-deal table assigns each of the four possible missing-seat identities its exact conditional physical weight. Selecting the holder who minimizes the posterior probability of being the missing seat is the Bayes-optimal action for selecting any actual holder.
+
+The H209 first-positive holder decoder, including the fallback to the first outside seat if there are no apparent holders, **attains that Bayes optimum in all 16 public patterns**, for BOTH FIVE/SIX and BOTH even/odd modes. This is a computer-assisted finite exact integer certificate (all 16 patterns, 4 candidate actions each), independently verified against the election totals above. Thus a more sophisticated rank-one claimant decoder on these **four parity bits alone** cannot improve success probability. The residual claimant errors require changing the signal, extracting more from the actual discarded rank rather than just parity, or using other history. This does not imply optimal complete-game play.
+
 ## Independent reproducibility and mathematical boundaries
 
 - `h212_exact_parity_election_standard.py` enumerates all small even-count vectors for each of four empty-seat positions using exact integer combinatorial weights, validates the denominator **4 × C(27,15) = 69,535,440**.
@@ -37,7 +43,7 @@ The surprising mathematical distinction: for BOTH FIVE and SIX the *holder→odd
 - H212-A a counterintuitive reversed parity alphabet can yield better group-level decision accuracy despite worse single-seat bit reliability: **proved**, for both player counts.
 - H212-B a signal's precision and its coverage exhibit an unavoidable tradeoff even without statistical noise: **computed exactly** for the two registered codes.
 - H212-C maximize a bit's independent recoverability to maximize complete-game success: **not supported**; H209 shows discarded resources have independent value.
-- H212-D an exact optimal decoder using the full pattern of FOUR public parity observations could exceed H209's simple first-positive decoder while keeping identical cards and no extra signaling costs: **OPEN and particularly attractive**, because it improves information extraction without spending further resources. Potentially compute deterministic optimal Bayesian decoding via this same tiny exact combinatorial state table.
+- H212-D a better decoder using only the four parity bits can improve first-positive rank-one election: **DISPROVED by complete exact 16-pattern Bayes search**. Decoding the actual full rank values, rather than only their parity, is still a distinct untested hypothesis. Potentially compute deterministic optimal Bayesian decoding via this same tiny exact combinatorial state table.
 - H212-E an exact decoder may help ONLY if the full changed-opening posterior also improves actual terminal games: **OPEN (H210 work)**.
 
 FOUR is the logical control case; no THREE-player computation. Existing independently confirmed champions unchanged FOUR H189, FIVE H188, SIX H196.
