@@ -1,5 +1,6 @@
 """Independent skeptical checks of H241, including source-engine replay."""
 import unittest
+from fractions import Fraction
 from random import Random
 
 from h241_posterior_obstruction import (PREFIX,SIZES,counterfactual,
@@ -8,6 +9,10 @@ from h240_indistinguishable_original_worlds import (
     WORLDS, PreagreedNoLeakPolicy)
 from game import play
 from final_round_reservation import independent_replay
+
+PROBABILITIES = {4: Fraction(27,33888869300),
+                 5: Fraction(25568217,2115546554921800),
+                 6: Fraction(58620351,6769748975749760)}
 
 EXPECTED = {
     4: (12,5117580,2073276,3044304),
@@ -22,6 +27,9 @@ class H241Tests(unittest.TestCase):
             self.assertEqual((z['worlds'],z['mass'],z['win9'],z['win10']),
                              (worlds,mass,win9,win10))
             self.assertEqual(z['oracle'],mass)
+            self.assertEqual(Fraction(z['selection_probability']),
+                             PROBABILITIES[players])
+            self.assertLess(z['selection_probability_decimal'], 1e-7)
             self.assertEqual(z['Bayes_action'],10)
             self.assertGreater(z['perfect_information_gain'],.20)
             self.assertLess(z['perfect_information_gain'],.41)
