@@ -6,9 +6,9 @@
 
 There exist decision-codebook states where **neither changing player A's choice nor changing player B's choice alone improves the team's exact conditional winning objective, but changing both does**. One independent synthetic example gives 0 improvement from either single flip and a weighted improvement of exactly 7 from the joint flip. Forty-eight deterministic synthetic distributions, independently rescored for every candidate two-type deviation, verified the exact identity:
 
-\`gain(i,j) = gain(i) + gain(j) + interaction(i,j)\`
+`gain(i,j) = gain(i) + gain(j) + interaction(i,j)`
 
-where \`interaction(i,j)\` includes the signed difference of both-flip/single-flip/no-flip outcomes **only in hypothetical worlds containing both local information types**. Importantly each unary term still includes worlds in which only its own type occurs. Accept only strictly positive exact **original 30-card** posterior weighted gain, maximum two accepted pairs; independently recompute the full exact weighted objective after each accepted move. H216 opening, original initial-deal posterior and fallback unchanged; real opponent hands never used live.
+where `interaction(i,j)` includes the signed difference of both-flip/single-flip/no-flip outcomes **only in hypothetical worlds containing both local information types**. Importantly each unary term still includes worlds in which only its own type occurs. Accept only strictly positive exact **original 30-card** posterior weighted gain, maximum two accepted pairs; independently recompute the full exact weighted objective after each accepted move. H216 opening, original initial-deal posterior and fallback unchanged; real opponent hands never used live.
 
 ## Independently paired complete-game FIVE victories
 
