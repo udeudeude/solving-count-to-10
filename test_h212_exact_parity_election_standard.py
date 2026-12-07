@@ -9,6 +9,7 @@ from h186_count_certificate_standard import CHARTERS
 from h209_active_parity_signal_standard import H209Signal, MODES, outsiders, claimant, missing_seat
 from h212_exact_parity_election_standard import (
     EVEN_CARDS, ODD_CARDS, messages, exact_election,
+    posterior_pattern_counts, certify_optimal_claimant_decoder,
 )
 
 
@@ -67,6 +68,23 @@ class H212ExactElectionTests(unittest.TestCase):
                                  expected[(n,mode)][1])
                 self.assertLess(stats["missing_correct"],stats["missing_issued"])
                 self.assertGreater(stats["claimant_correct"],total*98//100)
+
+    def test_exact_bayes_optimality_all_sixteen_public_bit_patterns(self):
+        # Independent decision-theoretic minimax-over-public-pattern check:
+        # the best claimant is any seat with LOWEST posterior probability
+        # of being the unique rank-one nonholder.
+        for n in (5,6):
+            for mode in MODES:
+                weights=posterior_pattern_counts(n,mode)
+                self.assertEqual(len(weights),2**4)
+                won,checked=certify_optimal_claimant_decoder(n,mode)
+                self.assertEqual(checked,16)
+                s,total=exact_election(n,mode)
+                self.assertEqual(won,Fraction(s["claimant_correct"],total))
+                for public,missmass in weights.items():
+                    first=next((i for i,yes in enumerate(public) if yes),0)
+                    self.assertEqual(missmass[first],min(missmass))
+                    self.assertGreater(sum(missmass),0)
 
     def test_exact_prediction_agrees_with_new_original_deals_within_sampling(self):
         # Analytically exact source should predict independently shuffled
