@@ -20,6 +20,18 @@ This lower bound requires no assumption that H203's classifier is optimal. It do
 
 This distinction is important: a chosen rank-one holder is correct whenever it is any of THREE valid holders. A trivial fixed seat already succeeds 75%; it may convey ZERO information about the 2-bit missing-seat identity. Claiming >=1.5 bits from a 93% holder hit rate is mathematically INVALID.
 
+## The weaker, VALID information implication from holder success
+
+The holder classifier DOES yield a weaker nonzero information certificate. Let A=f(Y) be the selected purported **holder**, and let r=P(M=A) be the probability that A is actually the unique missing seat. Given A, the event M=A has probability r; otherwise M lies among the other three. Entropy maximization and concavity imply
+
+    H(M|Y) <= H(M|A) <= h2(r) + (1-r) log2(3),
+
+hence
+
+    I(M;Y) >= 2 - h2(r) - (1-r) log2(3).
+
+Using H203's separately held-out chosen-holder errors as r, FIVE r=1998/17002 yields an empirical lower bound **0.0791 bits**; SIX r=691/9827 yields **0.1594 bits**. This is NOT 1.5 bits. A conservative illustrative two-count Bonferroni 95%-family Wilson upper bound for r gives estimated minimums about **0.0728 bits FIVE** and **0.1485 bits SIX**. The inequality is exact conditional on true r and the uniform missing seat, while numerical lower estimates and coverage are statistical under a random physical-deal model. A direct four-class missing-seat decoder can certify a much stronger result, if its accuracy warrants it. That is H206's separate, preregistered question.
+
 ## An actionable new measurement
 
 To quantify public information rigorously, construct a decoder that estimates the **unique missing seat** among the four outside candidates using only the public first-round transcript. A natural deterministic decoder uses the same H203 per-seat score table but predicts the *minimum* rather than the maximum likelihood-ratio seat, breaking ties publicly. Evaluate its exact missing-seat accuracy on untouched deals, with separate estimates for FIVE and SIX.
