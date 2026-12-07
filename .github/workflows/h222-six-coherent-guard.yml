@@ -1,0 +1,37 @@
+name: H222 SIX coherent guarded opening developmental actual games
+on:
+  push:
+    paths:
+      - "H222_SIX_COHERENT_GUARD_PROTOCOL.md"
+      - "h222_coherent_guard_six.py"
+      - "test_h222_coherent_guard_six.py"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h222-six-coherent-guard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py exact_public_team_six.py h219_last_copy_guard.py h222_coherent_guard_six.py test_h222_coherent_guard_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h219_last_copy_guard test_h222_coherent_guard_six
+  development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1512600000, count: 250}
+          - {start: 1513600000, count: 250}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h222_coherent_guard_six.py ${{ matrix.start }} ${{ matrix.count }}
