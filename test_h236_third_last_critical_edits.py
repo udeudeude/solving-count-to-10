@@ -35,6 +35,21 @@ class H236Skeptic(unittest.TestCase):
         x=single_edit_geometry(9,residual,(9,9,9,8),spent)
         self.assertNotIn(3,{i for i,_,_ in x["rescue"]})
 
+    def test_counterintuitive_outsider_can_rescue_unique_last_copy(self):
+        # 9 and 10 are each on their final card, each played exactly once.
+        # With no 8, both become dead. An OUTSIDER holding 8 can alter their
+        # own played 7 -> 8, causing 8,9,10 to count in the SAME round.
+        residual=((9,7,6),(7,8,6),(10,4),(6,5))
+        spent=Counter({v:3 for v in range(1,11)})
+        for hand in residual:
+            for v in hand:
+                spent[v]-=1
+        x=single_edit_geometry(8,residual,(9,7,10,6),spent)
+        self.assertEqual(x["dead"],(9,10))
+        self.assertFalse(x["old_possible"])
+        self.assertIn((1,8,11),x["rescue"])
+        self.assertNotIn(1,x["culprits"])
+
     def test_preexisting_extinction_is_rejected(self):
         residual,spent=synthetic()
         with self.assertRaises(ValueError):
