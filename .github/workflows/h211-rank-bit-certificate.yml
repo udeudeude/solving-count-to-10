@@ -1,0 +1,20 @@
+name: H211 exact rank-bit channel certificate STANDARD
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'h211_rank_bit_capacity_standard.py'
+      - 'test_h211_rank_bit_capacity_standard.py'
+      - '.github/workflows/h211-rank-bit-certificate.yml'
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h211_rank_bit_capacity_standard
+      - run: python h211_rank_bit_capacity_standard.py
