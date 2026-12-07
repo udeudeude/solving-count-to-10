@@ -1,0 +1,39 @@
+name: H228 exact six-player alternating-seat posterior portfolio
+
+on:
+  push:
+    paths:
+      - "H228_FROZEN_PARITY_SIX_PROTOCOL.md"
+      - "h228_parity_portfolio_six.py"
+      - "test_h228_parity_portfolio_six.py"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h228-six-parity-portfolio.yml"
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py exact_public_team_six.py h228_parity_portfolio_six.py test_h228_parity_portfolio_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h228_parity_portfolio_six
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1591600000, count: 400}
+          - {start: 1592600000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h228_parity_portfolio_six.py ${{ matrix.start }} ${{ matrix.count }}
