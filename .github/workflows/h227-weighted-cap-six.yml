@@ -1,0 +1,38 @@
+name: H227 weighted original-posterior SIX cap rescue
+
+on:
+  push:
+    paths:
+      - "H227_FROZEN_SAMPLED_CAP_PROTOCOL.md"
+      - "h227_weighted_sample_six.py"
+      - "test_h227_weighted_sample_six.py"
+      - ".github/workflows/h227-weighted-cap-six.yml"
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py exact_public_team_six.py h227_weighted_sample_six.py test_h227_weighted_sample_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h227_weighted_sample_six
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1581600000, count: 400}
+          - {start: 1582600000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h227_weighted_sample_six.py ${{ matrix.start }} ${{ matrix.count }}
