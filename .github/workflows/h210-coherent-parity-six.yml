@@ -1,0 +1,36 @@
+name: H210 coherent parity-signaled SIX complete games
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'h210_coherent_parity_six.py'
+      - 'test_h210_coherent_parity_six.py'
+      - 'exact_public_team_six.py'
+      - '.github/workflows/h210-coherent-parity-six.yml'
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h209_active_parity_signal_standard test_h210_coherent_parity_six
+  cohort_a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h210_coherent_parity_six.py 1270600000 --count 400 --audit 8
+  cohort_b:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h210_coherent_parity_six.py 1271600000 --count 400 --audit 8
