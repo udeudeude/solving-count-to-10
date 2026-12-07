@@ -1,0 +1,36 @@
+name: H225 SIX four-order public team codebook development
+on:
+  push:
+    paths:
+      - "h225_interleaved_six.py"
+      - "test_h225_interleaved_six.py"
+      - "H225_FROZEN_INTERLEAVED_SIX_PROTOCOL.md"
+      - ".github/workflows/h225-six-interleaved-orders.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py exact_public_team_six.py h225_interleaved_six.py test_h225_interleaved_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h225_interleaved_six
+  development:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1561600000, count: 400}
+          - {start: 1562600000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h225_interleaved_six.py ${{ matrix.start }} ${{ matrix.count }}
