@@ -1,0 +1,39 @@
+name: H206 missing-owner information FIVE SIX
+on:
+  push:
+    paths:
+      - 'h206_negative_knowledge_standard.py'
+      - 'test_h206_negative_knowledge_standard.py'
+      - '.github/workflows/h206-negative-knowledge.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h206_negative_knowledge_standard
+      - run: python -u h206_negative_knowledge_standard.py 4
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h206_negative_knowledge_standard.py 5 1211500000 --count 40000
+      - run: python -u h206_negative_knowledge_standard.py 5 1212500000 --count 40000
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h206_negative_knowledge_standard.py 6 1211600000 --count 40000
+      - run: python -u h206_negative_knowledge_standard.py 6 1212600000 --count 40000
