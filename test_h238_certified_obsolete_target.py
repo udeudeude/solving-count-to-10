@@ -78,8 +78,6 @@ class H238Skeptic(unittest.TestCase):
             rng = Random(173000000 + n)
             for _ in range(2000):
                 hands = deal(n,rng)
-                residual = tuple(tuple(h[-(2 if size>CUT[n]-0 else 1):])
-                                  for h,size in zip(hands,SIZES[n]))
                 # FOUR seats 2 and 3 have only one final card after
                 # penultimate; all FIVE/SIX seats have two.
                 residual = tuple(tuple(h[-(2 if n!=4 or s<2 else 1):])
