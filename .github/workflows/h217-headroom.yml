@@ -1,0 +1,40 @@
+name: H217 original physical champion headroom all primary counts
+on:
+  push:
+    paths:
+      - "H217_CHAMPION_HEADROOM_PROTOCOL.md"
+      - "h217_champion_headroom.py"
+      - "test_h217_champion_headroom.py"
+      - ".github/workflows/h217-headroom.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h217_champion_headroom.py test_h217_champion_headroom.py
+      - run: python -m unittest -v test_standard_four_five_six test_h217_champion_headroom
+  cohort:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1351400000}
+          - {players: 4, start: 1352400000}
+          - {players: 5, start: 1351500000}
+          - {players: 5, start: 1352500000}
+          - {players: 6, start: 1351600000}
+          - {players: 6, start: 1352600000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h217_champion_headroom.py ${{ matrix.players }} ${{ matrix.start }} 1000
