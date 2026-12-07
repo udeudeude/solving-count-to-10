@@ -1,0 +1,18 @@
+name: H244 original-deck universal order witness
+on:
+  push:
+    paths:
+      - "h244_h242_order_witness.py"
+      - ".github/workflows/h244-order-witness.yml"
+  workflow_dispatch:
+jobs:
+  original_five_four_worlds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h244_order_channel.py h244_h242_order_witness.py
+      - run: python h244_h242_order_witness.py
