@@ -19,3 +19,17 @@ SIX's singleton recovery adds **125/4060 = 3.0788177 percentage points** to rank
 The theorem does **not** establish better actual game victory rates, physical feasibility after the opening, or best complete-game strategy. To test that, [H202 legal adaptive charter](h202_zero_claim_rescue_standard.py) and [new physical-cohort workflow](.github/workflows/h202-zero-claim-rescue.yml) run two independently seeded full-deal opening-feasibility comparisons per player count. Omniscient feasibility evaluation is strictly offline; acting seats only see own cards and attributable public play. Any H202 altered SIX opening needs a **new conditioned Bayesian posterior** before a credible full-game challenge against H196. No hidden-hand leakage; no postdeal discussion; inactive unequal FOUR seats do not play.
 
 **Unorthodox hypothesis H202-A:** fewer prospective volunteers after *no one* has volunteered causes faster guaranteed progress in an overloaded six-person group. **H202-B:** even if 125/4060 first-rank recoveries accelerate, future ranks may lose enough collateral to diminish physically winnable openings. **H202-C:** public non-one collateral is itself an information channel which could identify which noncharter seat is missing rank one, improving on 3/4 before any extra claim. Record evidence on all three; do not confuse rank-one theorem with a complete-game victory proof.
+
+## Completed physical-deal tests, 2026-12-06
+
+All four dedicated jobs succeeded [here](https://github.com/udeudeude/solving-count-to-10/actions/runs/47721822231), including 7 skeptical original-engine tests and the 4,060-placement enumerator for each primary count. Each player count used two **fresh disjoint 1,000-deal** blocks. These are offline full-game-opening feasibility tests, **not actual decentralized victories**:
+
+| One-card STANDARD | Cohort seeds | H186 rotating feasible | H202 singleton feasible | H202 rank-one success by round 2 |
+|---|---|---:|---:|---:|
+| FOUR | 1131400000, 1131410000 | 1591 / 2000 | 1591 / 2000 | 2000 / 2000 |
+| FIVE | 1131500000, 1131510000 | 1260 / 2000 | 1260 / 2000 | 1897 / 2000 |
+| SIX | 1131600000, 1131610000 | **935 / 2000** | 922 / 2000 | **1944 / 2000** (rotating 1859) |
+
+SIX A: feasible 461→453, 10 rescues/18 regressions, p=.18493; round-2 rank-one successes 931→970. SIX B: feasible 474→469, 11 rescues/16 regressions, p=.44207; rank-one 928→974. Pooled SIX physical feasibility **935→922**, 21 rescues versus 34 regressions, **exact paired p=0.1047894824**, a -0.65 percentage point difference. Both cohorts favored the old opener in physically feasible terminal positions, but this is NOT conclusive at a stringent statistical threshold. The new opener changed 197/2000 SIX public opening histories and no FOUR/FIVE openings. Example SIX physical rescue seeds 1131600121, 1131610027; lost-feasibility seeds 1131600020, 1131610041.
+
+Thus a **proved increase in speed of reaching rank two** is not evidence for better progress toward reaching rank eleven. This rejects promotion by proxy on an isolated rank-one metric. The stronger rank-one position is not a bound on complete-game performance. No actual H202 policy championship promotion. H196 remains independently confirmed SIX champion; H189 FOUR and H188 FIVE unchanged.
