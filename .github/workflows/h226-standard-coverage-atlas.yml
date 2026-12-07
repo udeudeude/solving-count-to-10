@@ -1,0 +1,40 @@
+name: H226 independent STANDARD posterior-cap coverage atlas
+on:
+  push:
+    paths:
+      - "h226_coverage_atlas.py"
+      - "test_h226_coverage_atlas.py"
+      - "H226_FROZEN_COVERAGE_PROTOCOL.md"
+      - ".github/workflows/h226-standard-coverage-atlas.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h226_coverage_atlas.py test_h226_coverage_atlas.py
+      - run: python -m unittest -v test_standard_four_five_six test_h226_coverage_atlas
+  atlas:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1571400000, count: 250}
+          - {players: 4, start: 1572400000, count: 250}
+          - {players: 5, start: 1571500000, count: 250}
+          - {players: 5, start: 1572500000, count: 250}
+          - {players: 6, start: 1571600000, count: 250}
+          - {players: 6, start: 1572600000, count: 250}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h226_coverage_atlas.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
