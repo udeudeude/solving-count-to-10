@@ -37,7 +37,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
-    if starts not in ("baseline", "portfolio"):
+    if starts not in ("baseline", "portfolio", "portfolio_parity"):
         raise ValueError("preagreed public plan starting codebooks only")
     if order in ("best","best_four"):
         # Preserve H196's forward-first tie convention exactly. Additional
@@ -234,6 +234,14 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
                     selection = 1 - baseline
                 elif kind == "cyclic":
                     selection = (seat + pair[0] + pair[1] + target) % 2
+                elif kind == "even_high":
+                    selection = int(seat % 2 == 0)
+                elif kind == "odd_high":
+                    selection = int(seat % 2 == 1)
+                elif kind == "near_target":
+                    selection = int(abs(pair[1]-target) < abs(pair[0]-target))
+                elif kind == "far_target":
+                    selection = int(abs(pair[1]-target) > abs(pair[0]-target))
                 else:
                     raise ValueError("unsupported public initialization")
                 choices.append(selection)
@@ -265,7 +273,10 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     # Deterministic ordering and strict objective comparisons make ties
     # prefer the historical champion, which is always candidate number one.
     kinds=("baseline",) if starts=="baseline" else (
-        "baseline","min","max","complement","cyclic")
+        ("baseline","min","max","complement","cyclic")
+        if starts=="portfolio" else
+        ("baseline","min","max","complement","cyclic",
+         "even_high","odd_high","near_target","far_target"))
     for kind in kinds:
         tables=seed_tables(kind)
         flips=0
