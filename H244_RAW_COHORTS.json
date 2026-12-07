@@ -1,0 +1,640 @@
+{
+  "protocol": "H244_FROZEN_ORDER_CHANNEL_PROTOCOL.md",
+  "source": "h244_order_channel.py",
+  "main_workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/47943551381",
+  "witness_workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/47943844098",
+  "tests": "16 skeptical tests plus 6 original physical cohorts all passed, 4 scripted original constructed FOUR/FIVE order-decoder worlds win",
+  "cohorts": [
+    {
+      "job_id": 147063008450,
+      "counts": {
+        "actual_wins": 212,
+        "all_pairs": 508,
+        "exhaustive_assignment_checks": 1046,
+        "games": 250,
+        "games_any_bit": 192,
+        "games_at_least_two_bits": 127,
+        "games_before_penultimate": 168,
+        "games_before_third_last": 123,
+        "games_early_ten_sender": 50,
+        "games_monopoly_sender": 33,
+        "games_ten_sender": 85,
+        "losing_any_bit": 28,
+        "losing_at_least_two_bits": 15,
+        "losing_before_penultimate": 17,
+        "losing_before_third_last": 8,
+        "losing_early_ten_sender": 1,
+        "losing_monopoly_sender": 4,
+        "losing_ten_sender": 6,
+        "max_concurrent_pairs": 295,
+        "max_disjoint_bits": 401,
+        "slots_any_bit": 508,
+        "slots_before_penultimate": 335,
+        "slots_before_third_last": 186,
+        "slots_early_ten_sender": 60,
+        "slots_monopoly_sender": 43,
+        "slots_ten_sender": 104,
+        "winning_any_bit": 164,
+        "winning_at_least_two_bits": 112,
+        "winning_before_penultimate": 151,
+        "winning_before_third_last": 115,
+        "winning_early_ten_sender": 49,
+        "winning_monopoly_sender": 29,
+        "winning_ten_sender": 79
+      },
+      "first_witnesses": {
+        "any_bit": {
+          "cards": [
+            2,
+            3
+          ],
+          "round": 3,
+          "seat": 2,
+          "seed": 1743400000,
+          "target": 9
+        },
+        "before_penultimate": {
+          "cards": [
+            2,
+            3
+          ],
+          "round": 3,
+          "seat": 2,
+          "seed": 1743400000,
+          "target": 9
+        },
+        "before_third_last": {
+          "cards": [
+            2,
+            3
+          ],
+          "round": 3,
+          "seat": 2,
+          "seed": 1743400000,
+          "target": 9
+        },
+        "early_ten_sender": {
+          "cards": [
+            3,
+            8
+          ],
+          "round": 3,
+          "seat": 3,
+          "seed": 1743400000,
+          "target": 9
+        },
+        "monopoly_sender": {
+          "cards": [
+            4,
+            5
+          ],
+          "round": 4,
+          "seat": 1,
+          "seed": 1743400002,
+          "target": 7
+        },
+        "ten_sender": {
+          "cards": [
+            3,
+            8
+          ],
+          "round": 3,
+          "seat": 3,
+          "seed": 1743400000,
+          "target": 9
+        }
+      },
+      "games": 250,
+      "players": 4,
+      "start": 1743400000
+    },
+    {
+      "job_id": 147063007918,
+      "counts": {
+        "actual_wins": 205,
+        "all_pairs": 440,
+        "exhaustive_assignment_checks": 928,
+        "games": 250,
+        "games_any_bit": 166,
+        "games_at_least_two_bits": 111,
+        "games_before_penultimate": 148,
+        "games_before_third_last": 96,
+        "games_early_ten_sender": 51,
+        "games_monopoly_sender": 29,
+        "games_ten_sender": 75,
+        "losing_any_bit": 27,
+        "losing_at_least_two_bits": 21,
+        "losing_before_penultimate": 22,
+        "losing_before_third_last": 12,
+        "losing_early_ten_sender": 6,
+        "losing_monopoly_sender": 3,
+        "losing_ten_sender": 8,
+        "max_concurrent_pairs": 260,
+        "max_disjoint_bits": 342,
+        "slots_any_bit": 440,
+        "slots_before_penultimate": 309,
+        "slots_before_third_last": 170,
+        "slots_early_ten_sender": 62,
+        "slots_monopoly_sender": 34,
+        "slots_ten_sender": 101,
+        "winning_any_bit": 139,
+        "winning_at_least_two_bits": 90,
+        "winning_before_penultimate": 126,
+        "winning_before_third_last": 84,
+        "winning_early_ten_sender": 45,
+        "winning_monopoly_sender": 26,
+        "winning_ten_sender": 67
+      },
+      "first_witnesses": {
+        "any_bit": {
+          "cards": [
+            1,
+            5
+          ],
+          "round": 4,
+          "seat": 0,
+          "seed": 1744400003,
+          "target": 7
+        },
+        "before_penultimate": {
+          "cards": [
+            1,
+            5
+          ],
+          "round": 4,
+          "seat": 0,
+          "seed": 1744400003,
+          "target": 7
+        },
+        "before_third_last": {
+          "cards": [
+            4,
+            5
+          ],
+          "round": 3,
+          "seat": 0,
+          "seed": 1744400004,
+          "target": 9
+        },
+        "early_ten_sender": {
+          "cards": [
+            3,
+            8
+          ],
+          "round": 2,
+          "seat": 0,
+          "seed": 1744400008,
+          "target": 9
+        },
+        "monopoly_sender": {
+          "cards": [
+            1,
+            2
+          ],
+          "round": 4,
+          "seat": 2,
+          "seed": 1744400014,
+          "target": 4
+        },
+        "ten_sender": {
+          "cards": [
+            3,
+            8
+          ],
+          "round": 2,
+          "seat": 0,
+          "seed": 1744400008,
+          "target": 9
+        }
+      },
+      "games": 250,
+      "players": 4,
+      "start": 1744400000
+    },
+    {
+      "job_id": 147063008021,
+      "counts": {
+        "actual_wins": 132,
+        "all_pairs": 417,
+        "exhaustive_assignment_checks": 926,
+        "games": 250,
+        "games_any_bit": 148,
+        "games_at_least_two_bits": 89,
+        "games_before_penultimate": 86,
+        "games_before_third_last": 38,
+        "games_early_ten_sender": 16,
+        "games_monopoly_sender": 18,
+        "games_ten_sender": 50,
+        "losing_any_bit": 49,
+        "losing_at_least_two_bits": 19,
+        "losing_before_penultimate": 19,
+        "losing_before_third_last": 7,
+        "losing_early_ten_sender": 2,
+        "losing_monopoly_sender": 6,
+        "losing_ten_sender": 8,
+        "max_concurrent_pairs": 243,
+        "max_disjoint_bits": 327,
+        "slots_any_bit": 417,
+        "slots_before_penultimate": 131,
+        "slots_before_third_last": 45,
+        "slots_early_ten_sender": 17,
+        "slots_monopoly_sender": 19,
+        "slots_ten_sender": 66,
+        "winning_any_bit": 99,
+        "winning_at_least_two_bits": 70,
+        "winning_before_penultimate": 67,
+        "winning_before_third_last": 31,
+        "winning_early_ten_sender": 14,
+        "winning_monopoly_sender": 12,
+        "winning_ten_sender": 42
+      },
+      "first_witnesses": {
+        "any_bit": {
+          "cards": [
+            2,
+            1
+          ],
+          "round": 3,
+          "seat": 4,
+          "seed": 1743500001,
+          "target": 4
+        },
+        "before_penultimate": {
+          "cards": [
+            1,
+            2
+          ],
+          "round": 1,
+          "seat": 4,
+          "seed": 1743500002,
+          "target": 4
+        },
+        "before_third_last": {
+          "cards": [
+            1,
+            2
+          ],
+          "round": 1,
+          "seat": 4,
+          "seed": 1743500002,
+          "target": 4
+        },
+        "early_ten_sender": {
+          "cards": [
+            1,
+            4
+          ],
+          "round": 1,
+          "seat": 2,
+          "seed": 1743500007,
+          "target": 5
+        },
+        "monopoly_sender": {
+          "cards": [
+            3,
+            4
+          ],
+          "round": 3,
+          "seat": 1,
+          "seed": 1743500011,
+          "target": 7
+        },
+        "ten_sender": {
+          "cards": [
+            1,
+            4
+          ],
+          "round": 1,
+          "seat": 2,
+          "seed": 1743500007,
+          "target": 5
+        }
+      },
+      "games": 250,
+      "players": 5,
+      "start": 1743500000
+    },
+    {
+      "job_id": 147063008030,
+      "counts": {
+        "actual_wins": 120,
+        "all_pairs": 380,
+        "exhaustive_assignment_checks": 854,
+        "games": 250,
+        "games_any_bit": 146,
+        "games_at_least_two_bits": 82,
+        "games_before_penultimate": 81,
+        "games_before_third_last": 29,
+        "games_early_ten_sender": 10,
+        "games_monopoly_sender": 14,
+        "games_ten_sender": 42,
+        "losing_any_bit": 60,
+        "losing_at_least_two_bits": 26,
+        "losing_before_penultimate": 22,
+        "losing_before_third_last": 5,
+        "losing_early_ten_sender": 1,
+        "losing_monopoly_sender": 4,
+        "losing_ten_sender": 12,
+        "max_concurrent_pairs": 232,
+        "max_disjoint_bits": 302,
+        "slots_any_bit": 380,
+        "slots_before_penultimate": 125,
+        "slots_before_third_last": 32,
+        "slots_early_ten_sender": 11,
+        "slots_monopoly_sender": 15,
+        "slots_ten_sender": 55,
+        "winning_any_bit": 86,
+        "winning_at_least_two_bits": 56,
+        "winning_before_penultimate": 59,
+        "winning_before_third_last": 24,
+        "winning_early_ten_sender": 9,
+        "winning_monopoly_sender": 10,
+        "winning_ten_sender": 30
+      },
+      "first_witnesses": {
+        "any_bit": {
+          "cards": [
+            3,
+            4
+          ],
+          "round": 2,
+          "seat": 2,
+          "seed": 1744500000,
+          "target": 6
+        },
+        "before_penultimate": {
+          "cards": [
+            3,
+            4
+          ],
+          "round": 2,
+          "seat": 2,
+          "seed": 1744500000,
+          "target": 6
+        },
+        "before_third_last": {
+          "cards": [
+            2,
+            1
+          ],
+          "round": 1,
+          "seat": 2,
+          "seed": 1744500001,
+          "target": 3
+        },
+        "early_ten_sender": {
+          "cards": [
+            4,
+            5
+          ],
+          "round": 1,
+          "seat": 2,
+          "seed": 1744500029,
+          "target": 6
+        },
+        "monopoly_sender": {
+          "cards": [
+            1,
+            2
+          ],
+          "round": 3,
+          "seat": 2,
+          "seed": 1744500005,
+          "target": 6
+        },
+        "ten_sender": {
+          "cards": [
+            3,
+            8
+          ],
+          "round": 3,
+          "seat": 0,
+          "seed": 1744500008,
+          "target": 9
+        }
+      },
+      "games": 250,
+      "players": 5,
+      "start": 1744500000
+    },
+    {
+      "job_id": 147063008205,
+      "counts": {
+        "actual_wins": 42,
+        "all_pairs": 158,
+        "exhaustive_assignment_checks": 342,
+        "games": 180,
+        "games_any_bit": 66,
+        "games_at_least_two_bits": 35,
+        "games_before_penultimate": 21,
+        "games_ten_sender": 11,
+        "losing_any_bit": 40,
+        "losing_at_least_two_bits": 17,
+        "losing_before_penultimate": 10,
+        "losing_ten_sender": 5,
+        "max_concurrent_pairs": 103,
+        "max_disjoint_bits": 130,
+        "slots_any_bit": 158,
+        "slots_before_penultimate": 28,
+        "slots_ten_sender": 11,
+        "winning_any_bit": 26,
+        "winning_at_least_two_bits": 18,
+        "winning_before_penultimate": 11,
+        "winning_ten_sender": 6
+      },
+      "first_witnesses": {
+        "any_bit": {
+          "cards": [
+            1,
+            3
+          ],
+          "round": 2,
+          "seat": 1,
+          "seed": 1743600007,
+          "target": 6
+        },
+        "before_penultimate": {
+          "cards": [
+            4,
+            5
+          ],
+          "round": 1,
+          "seat": 0,
+          "seed": 1743600026,
+          "target": 6
+        },
+        "ten_sender": {
+          "cards": [
+            4,
+            6
+          ],
+          "round": 2,
+          "seat": 2,
+          "seed": 1743600022,
+          "target": 7
+        }
+      },
+      "games": 180,
+      "players": 6,
+      "start": 1743600000
+    },
+    {
+      "job_id": 147063008306,
+      "counts": {
+        "actual_wins": 42,
+        "all_pairs": 130,
+        "exhaustive_assignment_checks": 280,
+        "games": 180,
+        "games_any_bit": 65,
+        "games_at_least_two_bits": 29,
+        "games_before_penultimate": 15,
+        "games_ten_sender": 9,
+        "losing_any_bit": 40,
+        "losing_at_least_two_bits": 14,
+        "losing_before_penultimate": 9,
+        "losing_ten_sender": 3,
+        "max_concurrent_pairs": 97,
+        "max_disjoint_bits": 114,
+        "slots_any_bit": 130,
+        "slots_before_penultimate": 23,
+        "slots_ten_sender": 10,
+        "winning_any_bit": 25,
+        "winning_at_least_two_bits": 15,
+        "winning_before_penultimate": 6,
+        "winning_ten_sender": 6
+      },
+      "first_witnesses": {
+        "any_bit": {
+          "cards": [
+            1,
+            2
+          ],
+          "round": 2,
+          "seat": 2,
+          "seed": 1744600002,
+          "target": 5
+        },
+        "before_penultimate": {
+          "cards": [
+            1,
+            2
+          ],
+          "round": 1,
+          "seat": 4,
+          "seed": 1744600012,
+          "target": 6
+        },
+        "ten_sender": {
+          "cards": [
+            2,
+            3
+          ],
+          "round": 2,
+          "seat": 4,
+          "seed": 1744600016,
+          "target": 4
+        }
+      },
+      "games": 180,
+      "players": 6,
+      "start": 1744600000
+    }
+  ],
+  "pooled": {
+    "4": {
+      "actual_wins": 417,
+      "all_pairs": 948,
+      "exhaustive_assignment_checks": 1974,
+      "games": 500,
+      "games_any_bit": 358,
+      "games_at_least_two_bits": 238,
+      "games_before_penultimate": 316,
+      "games_before_third_last": 219,
+      "games_early_ten_sender": 101,
+      "games_monopoly_sender": 62,
+      "games_ten_sender": 160,
+      "losing_any_bit": 55,
+      "losing_at_least_two_bits": 36,
+      "losing_before_penultimate": 39,
+      "losing_before_third_last": 20,
+      "losing_early_ten_sender": 7,
+      "losing_monopoly_sender": 7,
+      "losing_ten_sender": 14,
+      "max_concurrent_pairs": 555,
+      "max_disjoint_bits": 743,
+      "slots_any_bit": 948,
+      "slots_before_penultimate": 644,
+      "slots_before_third_last": 356,
+      "slots_early_ten_sender": 122,
+      "slots_monopoly_sender": 77,
+      "slots_ten_sender": 205,
+      "winning_any_bit": 303,
+      "winning_at_least_two_bits": 202,
+      "winning_before_penultimate": 277,
+      "winning_before_third_last": 199,
+      "winning_early_ten_sender": 94,
+      "winning_monopoly_sender": 55,
+      "winning_ten_sender": 146
+    },
+    "5": {
+      "actual_wins": 252,
+      "all_pairs": 797,
+      "exhaustive_assignment_checks": 1780,
+      "games": 500,
+      "games_any_bit": 294,
+      "games_at_least_two_bits": 171,
+      "games_before_penultimate": 167,
+      "games_before_third_last": 67,
+      "games_early_ten_sender": 26,
+      "games_monopoly_sender": 32,
+      "games_ten_sender": 92,
+      "losing_any_bit": 109,
+      "losing_at_least_two_bits": 45,
+      "losing_before_penultimate": 41,
+      "losing_before_third_last": 12,
+      "losing_early_ten_sender": 3,
+      "losing_monopoly_sender": 10,
+      "losing_ten_sender": 20,
+      "max_concurrent_pairs": 475,
+      "max_disjoint_bits": 629,
+      "slots_any_bit": 797,
+      "slots_before_penultimate": 256,
+      "slots_before_third_last": 77,
+      "slots_early_ten_sender": 28,
+      "slots_monopoly_sender": 34,
+      "slots_ten_sender": 121,
+      "winning_any_bit": 185,
+      "winning_at_least_two_bits": 126,
+      "winning_before_penultimate": 126,
+      "winning_before_third_last": 55,
+      "winning_early_ten_sender": 23,
+      "winning_monopoly_sender": 22,
+      "winning_ten_sender": 72
+    },
+    "6": {
+      "actual_wins": 84,
+      "all_pairs": 288,
+      "exhaustive_assignment_checks": 622,
+      "games": 360,
+      "games_any_bit": 131,
+      "games_at_least_two_bits": 64,
+      "games_before_penultimate": 36,
+      "games_ten_sender": 20,
+      "losing_any_bit": 80,
+      "losing_at_least_two_bits": 31,
+      "losing_before_penultimate": 19,
+      "losing_ten_sender": 8,
+      "max_concurrent_pairs": 200,
+      "max_disjoint_bits": 244,
+      "slots_any_bit": 288,
+      "slots_before_penultimate": 51,
+      "slots_ten_sender": 21,
+      "winning_any_bit": 51,
+      "winning_at_least_two_bits": 33,
+      "winning_before_penultimate": 17,
+      "winning_ten_sender": 12
+    }
+  },
+  "not_challenger": true,
+  "three_player_tests": 0
+}
