@@ -37,8 +37,8 @@ class H229Skeptic(unittest.TestCase):
                          "far_future_obsolete"),1) # 6 >= 2+4
         self.assertEqual(h229_selection(own,2,public,7,4,
                          "far_future_obsolete"),1)
-        self.assertEqual(h229_selection(own,2,public,8,6,
-                         "far_future_obsolete"),8) # 8 < 2+6
+        self.assertEqual(h229_selection(own,2,public,7,6,
+                         "far_future_obsolete"),7) # 7 < 2+6
         # Any held card can be selected, not a fictitious public copy.
         self.assertRaises(ValueError,h229_selection,own,2,public,10,4,
                           "monopoly_obsolete")
