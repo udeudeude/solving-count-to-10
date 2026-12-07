@@ -1,0 +1,40 @@
+name: H219 resource-locked future rank guard original physical screen
+on:
+  push:
+    paths:
+      - "H219_RESOURCE_LOCKED_SILENCE_PROTOCOL.md"
+      - "h219_last_copy_guard.py"
+      - "test_h219_last_copy_guard.py"
+      - ".github/workflows/h219-resource-lock.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h219_last_copy_guard.py test_h219_last_copy_guard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h219_last_copy_guard
+  physical:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1391400000}
+          - {players: 4, start: 1392400000}
+          - {players: 5, start: 1391500000}
+          - {players: 5, start: 1392500000}
+          - {players: 6, start: 1391600000}
+          - {players: 6, start: 1392600000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h219_last_copy_guard.py ${{ matrix.players }} ${{ matrix.start }} 500
