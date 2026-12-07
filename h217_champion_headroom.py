@@ -14,7 +14,14 @@ from game import deal,play
 from h134_prefix_ceiling_standard import CUT,omniscient_two_rounds
 from h150_fanout_prefix_ceiling import fatal_public_rank
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard
+from standard_champions import champion_standard,pre_h218_five
+
+def h217_frozen_policy(players):
+    """Historical H217 policies; never silently change after champion promotion.
+
+    In particular, the H217 FIVE cohort measured frozen H188, not H216.
+    """
+    return pre_h218_five() if players == 5 else champion_standard(players)
 
 SEEDS = {
     4:(1351400000,1352400000),
@@ -32,7 +39,7 @@ def audited_deal(players, seed):
     physical=deal(players,Random(seed))
     if tuple(map(len,physical)) != SIZES[players]:
         raise AssertionError("non-original 30-card dealing")
-    won,trace=play(physical,champion_standard(players),
+    won,trace=play(physical,h217_frozen_policy(players),
                    Random(seed+10000000),trace=True,cards_per_turn=1)
     if (independent_replay(physical,trace)>10)!=won:
         raise AssertionError("source independent replay disagrees")

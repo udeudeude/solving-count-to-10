@@ -7,22 +7,24 @@ import unittest
 from random import Random
 from game import deal,play
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard,pre_h191_standard,CHAMPION_EVIDENCE
+from standard_champions import champion_standard,pre_h191_standard,pre_h218_five,CHAMPION_EVIDENCE
 from h154_reserve_four import H154ReserveFour
 from h156_reserve_five import H156ReserveFive
 from h189_count_four import H189CountFour
 from h188_count_five import H188CountFive
+from h216_five_portfolio import H216FivePortfolio
 from h186_count_certificate_standard import CountCertificateCharter
 
 
 class H191Tests(unittest.TestCase):
     def test_types_are_correct_and_historical_baseline_frozen(self):
         self.assertIsInstance(champion_standard(4),H189CountFour)
-        self.assertIsInstance(champion_standard(5),H188CountFive)
+        self.assertIsInstance(champion_standard(5),H216FivePortfolio)
+        self.assertIsInstance(pre_h218_five(),H188CountFive)
         self.assertIsInstance(pre_h191_standard(4),H154ReserveFour)
         self.assertIsInstance(pre_h191_standard(5),H156ReserveFive)
         self.assertIn("H189",CHAMPION_EVIDENCE[4][0])
-        self.assertIn("H188",CHAMPION_EVIDENCE[5][0])
+        self.assertIn("H216",CHAMPION_EVIDENCE[5][0])
         with self.assertRaises(ValueError):pre_h191_standard(3)
 
     def test_count_reference_never_recurses(self):

@@ -1,3 +1,11 @@
+## 2026-12-07 H218 confirms FIVE H216 as champion; H217 explains FOUR/FIVE/SIX losses
+
+[H218 prospective untouched 8,000 FIVE complete games](H218_COMPLETED_RESULTS.md) [3/3 original-engine jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051): frozen H188 **3897/8000** wins vs new H216 **4108/8000**, matched +**211 actual victories = +2.6375 percentage points**, 508 rescues/297 regressions, exact p=**9.78423e-14**. Both independent 4,000-game blocks improved (106 and 105), passing the predeclared promotion gate. H216 FIVE is now confirmed; FOUR H189, SIX H196 unchanged. Previous H188 reference explicitly frozen, no original policy changed to fit holdout.
+
+[H217 complete cross-count headroom](H217_COMPLETED_RESULTS.md) [7/7 jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771538963): FOUR fixed H189 opening had just **9/2000** physically rescuable late failures; FIVE old frozen H188 had **308/2000**; SIX H196 had **331/2000**, but **1181/1194 irreversible SIX opening failures** had already exhausted some still-needed rank. Different counts demand different research: FOUR opening, FIVE Bayesian terminal and opening, SIX prevent rank extinction *and* improve late coordination. Offline omniscient audit is NOT a legal player policy. Fifteen historical independently confirmed actual-win promotions; no THREE work this cycle. [Detailed handoff](RESEARCH_LOG.md).
+
+---
+
 ## 2026-12-07 H216 FIVE Bayesian terminal breakthrough prospectively under confirmation
 
 [H216 two independent 400-game FIVE actual-win cohorts](H216_COMPLETED_RESULTS.md) [3/3 GitHub jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771356081): frozen H188 wins **409/800**, H216 multistart team posterior wins **445/800** (+4.50pp, 63 paired rescues/27 losses, p=.000187756). Both independent development blocks favorable but **NOT a new champion** without [H218 untouched 8000-game prospective replication](H218_FIVE_FROZEN_CONFIRMATION.md), [running workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051). H217 source-original matched oracle headroom (SIX still pending): FOUR H189 terminal gap **9/2000**, FIVE H188 gap **308/2000**. No THREE work; champions unchanged H189/H188/H196. [Detailed log](RESEARCH_LOG.md).

@@ -6,7 +6,7 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
     baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five, pre_h154_four, pre_h156_five, pre_h160_standard, pre_h191_standard,
-    champion_standard, CHAMPION_EVIDENCE)
+    champion_standard, pre_h218_five, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
 from frontier_risk_tax_standard import FrontierRiskTax
@@ -21,6 +21,7 @@ from h154_reserve_four import H154ReserveFour
 from h156_reserve_five import H156ReserveFive
 from h189_count_four import H189CountFour
 from h188_count_five import H188CountFive
+from h216_five_portfolio import H216FivePortfolio
 from h196_bidirectional_six import H196BidirectionalSix
 
 
@@ -52,7 +53,9 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertEqual(pre_h127_five(), PublicTeamFive("best", 3, "shield"))
         self.assertEqual(pre_h141_five(), CorrectedChampionFive(2))
         self.assertEqual(pre_h156_five(), H141TrueOpeningFive("last",5000,2))
-        self.assertEqual(five, H188CountFive("count_rotate_certificate",5000,2))
+        self.assertEqual(five, H216FivePortfolio())
+        self.assertEqual(pre_h218_five(), H188CountFive("count_rotate_certificate",5000,2))
+        self.assertIn("H216", CHAMPION_EVIDENCE[5][0])
         self.assertEqual(pre_h191_standard(5), H156ReserveFive("reserve_pair_crowded",5000,2))
         self.assertEqual(six, H196BidirectionalSix())
         self.assertEqual(pre_h191_standard(6), CorrectedTeamSix(10000, False, 2))

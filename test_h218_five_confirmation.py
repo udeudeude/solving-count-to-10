@@ -13,7 +13,9 @@ class H218Skeptic(unittest.TestCase):
     def test_frozen_policies_and_no_test_holdout_peeking(self):
         self.assertEqual(SEEDS,(1361500000,1362500000))
         self.assertEqual(COUNT,4000)
-        self.assertEqual(type(champion_standard(5)).__name__,"H188CountFive")
+        # The historic challenger/control remain frozen; the current
+        # champion legitimately changes after both H218 blocks pass.
+        self.assertEqual(type(champion_standard(5)).__name__,"H216FivePortfolio")
         self.assertRaises(ValueError,cohort,1363500000,2)
         self.assertRaises(ValueError,cohort,SEEDS[0],4001)
         self.assertEqual(H188CountFive().mode,"count_rotate_certificate")

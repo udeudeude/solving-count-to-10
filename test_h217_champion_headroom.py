@@ -4,7 +4,7 @@ from random import Random
 
 from game import deal,play
 from final_round_reservation import independent_replay
-from h217_champion_headroom import (SIZES,SEEDS,audited_deal,cohort)
+from h217_champion_headroom import (SIZES,SEEDS,audited_deal,cohort,h217_frozen_policy)
 from standard_champions import champion_standard
 
 
@@ -29,9 +29,10 @@ class H217Skeptic(unittest.TestCase):
         self.assertEqual(SEEDS[4],(1351400000,1352400000))
         self.assertEqual(SEEDS[5],(1351500000,1352500000))
         self.assertEqual(SEEDS[6],(1351600000,1352600000))
-        for players,name in ((4,"H189CountFour"),(5,"H188CountFive"),
+        for players,name in ((4,"H189CountFour"),(5,"H216FivePortfolio"),
                              (6,"H196BidirectionalSix")):
             self.assertEqual(type(champion_standard(players)).__name__,name)
+        self.assertEqual(type(h217_frozen_policy(5)).__name__,"H188CountFive")
 
 
 if __name__=="__main__":
