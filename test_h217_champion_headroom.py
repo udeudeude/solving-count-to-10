@@ -29,10 +29,12 @@ class H217Skeptic(unittest.TestCase):
         self.assertEqual(SEEDS[4],(1351400000,1352400000))
         self.assertEqual(SEEDS[5],(1351500000,1352500000))
         self.assertEqual(SEEDS[6],(1351600000,1352600000))
-        for players,name in ((4,"H189CountFour"),(5,"H216FivePortfolio"),
+        for players,name in ((4,"H220CoherentFour"),(5,"H216FivePortfolio"),
                              (6,"H196BidirectionalSix")):
             self.assertEqual(type(champion_standard(players)).__name__,name)
-        self.assertEqual(type(h217_frozen_policy(5)).__name__,"H188CountFive")
+        for players,expected in ((4,"H189CountFour"),(5,"H188CountFive"),
+                                 (6,"H196BidirectionalSix")):
+            self.assertEqual(type(h217_frozen_policy(players)).__name__,expected)
 
 
 if __name__=="__main__":

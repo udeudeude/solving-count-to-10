@@ -108,6 +108,12 @@ def pre_h191_standard(players):
     raise ValueError("FOUR/FIVE/SIX one-card STANDARD only")
 
 
+def pre_h222_four():
+    """Freeze H189 FOUR for historical H217/H221 controls after H220 promotion."""
+    from h189_count_four import H189CountFour
+    return H189CountFour("count_rotate_certificate", 2)
+
+
 def pre_h218_five():
     """Frozen H188 FIVE control for H216/H218 original, untouched confirmation."""
     from h188_count_five import H188CountFive
@@ -117,8 +123,8 @@ def pre_h218_five():
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
-        from h189_count_four import H189CountFour
-        return H189CountFour("count_rotate_certificate", 2)
+        from h220_coherent_guard_four import H220CoherentFour
+        return H220CoherentFour()
     if players == 5:
         from h216_five_portfolio import H216FivePortfolio
         return H216FivePortfolio()
@@ -129,8 +135,8 @@ def champion_standard(players):
 
 
 CHAMPION_EVIDENCE = {
-    4: ("H189 private-count rotating charter + original-deal FOUR terminal, H190 2 x 4000 positive, paired p=7.485e-8",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47686800929"),
+    4: ("H220 original-deal corrected FOUR future-last-copy protected opening vs frozen H189; H221 2 x 4000 positive, 532 rescues/270 regressions, exact paired p=1.40640162482302e-20",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47781220246"),
     5: ("H216 FIVE multistart exact original-deal Bayesian terminal vs frozen H188, H218 2 x 4000 independent positive, 508 rescues/297 regressions, paired p=9.78423e-14",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051"),
     6: ("H196 bidirectional original-deal Bayesian SIX, H198 2 x 6000 positive, paired p=2.40987385e-5",

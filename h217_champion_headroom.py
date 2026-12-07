@@ -14,14 +14,21 @@ from game import deal,play
 from h134_prefix_ceiling_standard import CUT,omniscient_two_rounds
 from h150_fanout_prefix_ceiling import fatal_public_rank
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard,pre_h218_five
+from standard_champions import pre_h218_five,pre_h222_four
+from h196_bidirectional_six import H196BidirectionalSix
 
 def h217_frozen_policy(players):
     """Historical H217 policies; never silently change after champion promotion.
 
     In particular, the H217 FIVE cohort measured frozen H188, not H216.
     """
-    return pre_h218_five() if players == 5 else champion_standard(players)
+    if players==4:
+        return pre_h222_four()
+    if players==5:
+        return pre_h218_five()
+    if players==6:
+        return H196BidirectionalSix()
+    raise ValueError("H217 historic 4/5/6 frozen only")
 
 SEEDS = {
     4:(1351400000,1352400000),
