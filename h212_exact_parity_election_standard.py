@@ -81,6 +81,55 @@ def exact_election(players,mode):
     return stats,total
 
 
+def posterior_pattern_counts(players,mode):
+    """Exact likelihood mass of each four-bit pattern for each missing seat.
+
+    This supports a COMPLETE 16-pattern, four-candidate Bayes decision
+    certificate. All parity-only public decoders factor through this table.
+    """
+    if players not in (5,6) or mode not in MODES:
+        raise ValueError("FIVE/SIX, frozen parity signal only")
+    cap=30//players
+    patterns={}
+    for missing in range(4):
+        sizes=tuple(cap-int(i!=missing) for i in range(4))
+        charter=TOTAL_NONONES-sum(sizes)
+        for counts in product(*(range(k+1) for k in sizes)):
+            left=EVEN_CARDS-sum(counts)
+            if not 0<=left<=charter:
+                continue
+            weight=comb(charter,left)
+            for k,e in zip(sizes,counts):
+                weight*=comb(k,e)
+            observed=messages(players,mode,missing,counts)
+            if observed not in patterns:
+                patterns[observed]=[0,0,0,0]
+            patterns[observed][missing]+=weight
+    assert sum(sum(w) for w in patterns.values())==4*comb(27,15)
+    return {pattern:tuple(v) for pattern,v in patterns.items()}
+
+
+def certify_optimal_claimant_decoder(players,mode):
+    """EXACT: no deterministic decoder of FOUR public parity bits can
+    beat the frozen H209 first-positive candidate on rank-one ownership.
+    Includes all 2**4=16 patterns, with ties allowed.
+    """
+    weights=posterior_pattern_counts(players,mode)
+    assert len(weights)==16, (players,mode,len(weights))
+    heuristic_errors=optimal_errors=0
+    for pattern,missing_masses in weights.items():
+        selected=next((i for i,holder in enumerate(pattern) if holder),0)
+        heuristic_errors+=missing_masses[selected]
+        optimal_errors+=min(missing_masses)
+        assert missing_masses[selected]==min(missing_masses), (
+            players,mode,pattern,selected,missing_masses)
+    denominator=4*comb(27,15)
+    assert heuristic_errors==optimal_errors
+    stats,_=exact_election(players,mode)
+    assert denominator-heuristic_errors==stats["claimant_correct"]
+    return Fraction(denominator-optimal_errors,denominator),len(weights)
+
+
 def certificate():
     for players in (5,6):
         for mode in MODES:
@@ -98,6 +147,8 @@ def certificate():
                   "missing_precision_pct",round(100*missing/issued,8),
                   "nonclaimant_worlds",total-correct,
                   "false_missing_labels",issued-missing,
+                  "bayes_optimal_16_patterns",
+                  str(certify_optimal_claimant_decoder(players,mode)[0]),
                   flush=True)
 
 
