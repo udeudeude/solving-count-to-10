@@ -1,0 +1,73 @@
+name: H209 active parity collateral STANDARD
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'h209_active_parity_signal_standard.py'
+      - 'test_h209_active_parity_signal_standard.py'
+      - '.github/workflows/h209-active-parity-standard.yml'
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h209_active_parity_signal_standard
+  validate_4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h209_active_parity_signal_standard.py validate 4 1250400000 --count 20000
+      - run: python -u h209_active_parity_signal_standard.py validate 4 1251400000 --count 20000
+  physical_4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h209_active_parity_signal_standard.py physical 4 1252400000 --count 1000
+      - run: python -u h209_active_parity_signal_standard.py physical 4 1253400000 --count 1000
+  validate_5:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h209_active_parity_signal_standard.py validate 5 1250500000 --count 20000
+      - run: python -u h209_active_parity_signal_standard.py validate 5 1251500000 --count 20000
+  physical_5:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h209_active_parity_signal_standard.py physical 5 1252500000 --count 1000
+      - run: python -u h209_active_parity_signal_standard.py physical 5 1253500000 --count 1000
+  validate_6:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h209_active_parity_signal_standard.py validate 6 1250600000 --count 20000
+      - run: python -u h209_active_parity_signal_standard.py validate 6 1251600000 --count 20000
+  physical_6:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h209_active_parity_signal_standard.py physical 6 1252600000 --count 1000
+      - run: python -u h209_active_parity_signal_standard.py physical 6 1253600000 --count 1000
