@@ -33,7 +33,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low","h210_parity_even_holder","h210_parity_odd_holder","h222_guard_obsolete","h222_guard_reroute","h230_mono_six","h230_two_six"):
+    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low","h210_parity_even_holder","h210_parity_odd_holder","h222_guard_obsolete","h222_guard_reroute","h230_mono_six","h230_two_six","h231_distance2","h231_distance3","h231_distance4"):
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
@@ -118,6 +118,18 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
             if len(history) < 3:
                 return opening(hand, target, history, seat, rng)
             return fourth(hand, target, history, seat, rng)
+    elif reference_id in ("h231_distance2","h231_distance3","h231_distance4"):
+        # H231: exactly reconstruct D-specific altered early choices under
+        # the true initial physical deal, never recycling H196's prior.
+        from h231_distance_guard_standard import H231Opening
+        from standard_champions import pre_h126_six
+        distance = int(reference_id[-1])
+        opening = H231Opening(6, distance)
+        fourth = pre_h126_six()
+        def reference(hand, target, history, seat, rng):
+            if len(history) < 3:
+                return opening(hand,target,history,seat,rng)
+            return fourth(hand,target,history,seat,rng)
     elif reference_id in ("h222_guard_obsolete", "h222_guard_reroute"):
         # H222: the original first three rounds are genuinely H219-guarded.
         # A changed opening REQUIRES a changed compatible physical-deal prior.

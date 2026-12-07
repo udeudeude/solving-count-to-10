@@ -1,0 +1,56 @@
+name: H231 distance-gated resource conservation STANDARD
+on:
+  push:
+    paths:
+      - 'h231_distance_guard_standard.py'
+      - 'test_h231_distance_guard_standard.py'
+      - 'exact_public_team_six.py'
+      - 'H231_FROZEN_DISTANCE_GUARD_PROTOCOL.md'
+      - '.github/workflows/h231-distance-gated-resource.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m compileall -q game.py exact_public_team_six.py h231_distance_guard_standard.py test_h231_distance_guard_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h229_private_monopoly_opening test_h230_coherent_monopoly_six test_h231_distance_guard_standard
+  physical_screen:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, seed: 1621400000 }
+          - { players: 4, seed: 1622400000 }
+          - { players: 5, seed: 1621500000 }
+          - { players: 5, seed: 1622500000 }
+          - { players: 6, seed: 1621600000 }
+          - { players: 6, seed: 1622600000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h231_distance_guard_standard.py screen ${{ matrix.seed }} 500 --players ${{ matrix.players }}
+  true_six:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [1631600000,1632600000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h231_distance_guard_standard.py six ${{ matrix.seed }} 400
