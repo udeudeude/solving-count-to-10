@@ -1,0 +1,20 @@
+name: H241 exact original-deal conditional information
+on:
+  push:
+    paths:
+      - "h241_posterior_obstruction.py"
+      - "test_h241_posterior_obstruction.py"
+      - ".github/workflows/h241-posterior-obstruction.yml"
+  workflow_dispatch:
+jobs:
+  check_original_engine_and_posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h241_posterior_obstruction.py test_h241_posterior_obstruction.py
+      - run: python -m unittest -v test_standard_four_five_six test_h241_posterior_obstruction
+      - run: python -u h241_posterior_obstruction.py
