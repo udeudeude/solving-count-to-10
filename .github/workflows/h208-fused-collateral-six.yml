@@ -1,0 +1,36 @@
+name: H208 public-rank resource fusion SIX
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'h208_fused_collateral_six.py'
+      - 'test_h208_fused_collateral_six.py'
+      - 'exact_public_team_six.py'
+      - '.github/workflows/h208-fused-collateral-six.yml'
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h208_fused_collateral_six
+  cohort_a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h208_fused_collateral_six.py 1248600000 --count 400 --audit 10
+  cohort_b:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h208_fused_collateral_six.py 1249600000 --count 400 --audit 10

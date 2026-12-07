@@ -33,7 +33,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest"):
+    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low"):
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
@@ -94,6 +94,11 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         else:
             from h204_public_order_standard import simple_model
             reference = H203PassiveCollateral(6, simple_model(6, "highest"))
+    elif reference_id in ("h208_favor_high", "h208_favor_low"):
+        # H208: the *fused* public claimant is a distinct predeclared
+        # policy; do not borrow H205's different physical-deal likelihood.
+        from h208_fused_collateral_six import opening as h208_opening
+        reference = h208_opening(reference_id.replace("h208_", ""))
     elif reference_id == "h116":
         # H116 has the same first three rounds as the old shield, but
         # a different fourth-round prescription in certified-zero states.
