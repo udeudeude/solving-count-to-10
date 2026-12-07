@@ -1,0 +1,36 @@
+name: H221 FOUR guarded opening independent 8000 actual game confirmation
+on:
+  push:
+    paths:
+      - "H221_FOUR_CONFIRMATION.md"
+      - "h221_four_holdout.py"
+      - "test_h221_four_holdout.py"
+      - ".github/workflows/h221-four-holdout.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h220_coherent_guard_four.py h221_four_holdout.py test_h221_four_holdout.py
+      - run: python -m unittest -v test_standard_four_five_six test_h220_coherent_guard_four test_h221_four_holdout
+  holdout:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1431400000, count: 4000}
+          - {start: 1432400000, count: 4000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h221_four_holdout.py ${{ matrix.start }} ${{ matrix.count }}
