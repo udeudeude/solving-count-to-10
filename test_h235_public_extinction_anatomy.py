@@ -40,13 +40,13 @@ class FirstDeathTests(unittest.TestCase):
         self.assertEqual((event["rank"],event["all_newly_dead"],
                           event["count_newly_dead"]),(8,(8,9),2))
 
-    def test_three_copies_of_already_counted_rank_are_not_fatal(self):
+    def test_last_unique_copy_can_die_before_its_count_is_reached(self):
         public=(
             (1,((0,1),(1,3),(2,3),(3,4)),2),
-            (2,((0,2),(1,3),(2,4),(3,5)),3),
+            (2,((0,7),(1,3),(2,4),(3,5)),2),
         )
-        # 3 exhausted in round two, but after is 3 and still needed:
-        # The rank-3 duplicate in round one was not counted.
+        # 3 exhausted in round two while target remains 2:
+        # The two copies played together in round one were not counted.
         event=first_fatal_public_extinction(public)
         self.assertEqual(event["rank"],3)
         self.assertEqual(event["distance_from_frontier"],0)
