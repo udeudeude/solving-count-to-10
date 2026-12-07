@@ -56,7 +56,7 @@ class H223Skeptic(unittest.TestCase):
 
     def test_frozen_count_and_seed_boundary(self):
         self.assertEqual(COUNT,500)
-        self.assertEqual(set(STARTS),(4,5,6))
+        self.assertEqual(set(STARTS),{4,5,6})
         self.assertRaises(ValueError,H223CertifiedTerminal,3)
         self.assertRaises(ValueError,cohort,6,1531600800,2)
         self.assertRaises(ValueError,cohort,5,STARTS[5][0],501)
