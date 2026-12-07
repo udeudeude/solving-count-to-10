@@ -1,0 +1,20 @@
+name: H242 preagreed obsolete-card public timing bit
+on:
+  push:
+    paths:
+      - "h242_obsolete_action_signal.py"
+      - "test_h242_obsolete_action_signal.py"
+      - ".github/workflows/h242-obsolete-action-signal.yml"
+  workflow_dispatch:
+jobs:
+  proof_and_source_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h242_obsolete_action_signal.py test_h242_obsolete_action_signal.py
+      - run: python -m unittest -v test_standard_four_five_six test_h242_obsolete_action_signal
+      - run: python -u h242_obsolete_action_signal.py
