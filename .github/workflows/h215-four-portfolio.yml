@@ -1,0 +1,36 @@
+name: H215 FOUR posterior multi-start independent comparison
+on:
+  push:
+    paths:
+      - "H215_FOUR_TERMINAL_PORTFOLIO_PROTOCOL.md"
+      - "h215_four_portfolio.py"
+      - "test_h215_four_portfolio.py"
+      - ".github/workflows/h215-four-portfolio.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h215_four_portfolio.py test_h215_four_portfolio.py
+      - run: python -m unittest -v test_standard_four_five_six test_h186_count_certificate_standard test_h189_count_four test_h215_four_portfolio
+  cohort:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1331400000, count: 400}
+          - {start: 1332400000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h215_four_portfolio.py ${{ matrix.start }} ${{ matrix.count }}
