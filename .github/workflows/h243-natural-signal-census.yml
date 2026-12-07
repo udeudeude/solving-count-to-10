@@ -1,0 +1,39 @@
+name: H243 natural no-sacrifice signal channel census
+on:
+  push:
+    paths:
+      - "h243_natural_signal_census.py"
+      - "test_h243_natural_signal_census.py"
+      - "H243_FROZEN_NATURAL_SIGNAL_CENSUS.md"
+      - ".github/workflows/h243-natural-signal-census.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_engine_and_certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py standard_champions.py h243_natural_signal_census.py test_h243_natural_signal_census.py
+      - run: python -m unittest -v test_standard_four_five_six test_h243_natural_signal_census
+  independent_observational_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1741400000, count: 400 }
+          - { players: 4, start: 1742400000, count: 400 }
+          - { players: 5, start: 1741500000, count: 400 }
+          - { players: 5, start: 1742500000, count: 400 }
+          - { players: 6, start: 1741600000, count: 300 }
+          - { players: 6, start: 1742600000, count: 300 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h243_natural_signal_census.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
