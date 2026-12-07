@@ -1,3 +1,9 @@
+## 2026-12-07 H216 FIVE Bayesian terminal breakthrough prospectively under confirmation
+
+[H216 two independent 400-game FIVE actual-win cohorts](H216_COMPLETED_RESULTS.md) [3/3 GitHub jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771356081): frozen H188 wins **409/800**, H216 multistart team posterior wins **445/800** (+4.50pp, 63 paired rescues/27 losses, p=.000187756). Both independent development blocks favorable but **NOT a new champion** without [H218 untouched 8000-game prospective replication](H218_FIVE_FROZEN_CONFIRMATION.md), [running workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051). H217 source-original matched oracle headroom (SIX still pending): FOUR H189 terminal gap **9/2000**, FIVE H188 gap **308/2000**. No THREE work; champions unchanged H189/H188/H196. [Detailed log](RESEARCH_LOG.md).
+
+---
+
 ## 2026-12-07 H215: FOUR endgame multistart raises exact objective, not actual victories
 
 [H215 complete two-cohort original-game evidence](RESEARCH_LOG.md), [all 3 specialized jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771069722). Exact unchanged-opening physical posterior FOUR terminal multistart, including both imagined seat-update orders, strictly improves exact conditional expectation in 6 of 800 game prefixes, but H189 and H215 both win **631/800** real original deals, one paired rescue and one paired regression (p=1.0). Conditional expected gain need not convert into realized sample gain; no promotion. [Frozen protocol](H215_FOUR_TERMINAL_PORTFOLIO_PROTOCOL.md) | [live original-rule code](h215_four_portfolio.py). Champions FOUR H189, FIVE H188, SIX H196. Mainline full tests pending at handoff.
