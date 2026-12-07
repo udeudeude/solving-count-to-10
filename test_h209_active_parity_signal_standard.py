@@ -78,8 +78,41 @@ class H209SkepticalTests(unittest.TestCase):
                     if guess is not None and 1 in physical[guess]:
                         wrong+=1
             self.assertGreater(zero,50)
-            # A tempting signal is NOT a deductive guarantee.
-            self.assertGreater(wrong,0)
+            # Rare false labels need not occur in a small random sample.
+            self.assertGreaterEqual(wrong,0)
+
+        # Construct exact full-deck counterexamples rather than relying on
+        # improbable Monte Carlo occurrences. One empty seat has ONLY evens
+        # and a holder has ONLY odds to spend: a unique observed odd label
+        # falsely identifies that holder as the rank-one-empty player.
+        adversarial = {
+            5: (
+                (3,5,6,7,8,9),
+                (2,2,4,6,8,10),       # actual empty, forced even
+                (1,3,3,5,7,9),        # actual holder, forced odd
+                (1,2,4,6,8,10),
+                (1,4,5,7,9,10),
+            ),
+            6: (
+                (3,5,7,9,10),
+                (3,5,7,9,10),
+                (2,4,6,8,10),         # actual empty, forced even
+                (1,3,5,7,9),          # actual holder, forced odd
+                (1,2,4,6,8),
+                (1,2,4,6,8),
+            ),
+        }
+        for n,physical in adversarial.items():
+            self.assertEqual(tuple(map(len,physical)),SIZES[n])
+            self.assertEqual(Counter(v for h in physical for v in h),
+                             Counter({v:3 for v in range(1,11)}))
+            rule=H209Signal(n,"even_holder")
+            moves=tuple((s,rule(tuple(h),1,(),s,Random(0)))
+                        for s,h in enumerate(physical))
+            self.assertFalse(any(v==1 for _s,v in moves))
+            wrong=missing_seat(n,moves,"even_holder")
+            self.assertEqual(wrong,2 if n==5 else 3)
+            self.assertIn(1,physical[wrong])
 
     def test_small_unseen_cohorts_and_paired_validity(self):
         for n in (4,5,6):
