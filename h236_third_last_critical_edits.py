@@ -54,7 +54,12 @@ def single_edit_geometry(target, residual, played, spent):
                 if possible:
                     rescue.append((s,card,nxt))
                     if dead and s not in culprits:
-                        raise AssertionError("outside seat cannot unspend dead rank")
+                        # If the only remaining copy was played ONCE, an outsider
+                        # can supply a missing earlier rank and thereby count it
+                        # before its disappearance. Duplicate fatalities cannot
+                        # be reversed by changing any outsider.
+                        if any(played.count(v)!=1 for v in dead) or nxt<=max(dead):
+                            raise AssertionError("impossible outsider rescue")
     return dict(old_possible=old,dead=dead,culprits=tuple(sorted(culprits)),
                 rescue=tuple(rescue),after=after)
 
@@ -122,7 +127,12 @@ def cohort(players,start,count=None,audit=8):
             stats["rescuing_seats"]+=len({s for s,_,_ in rescue})
             stats["same_target_rescue"]+=int(any(nxt==after for _,_,nxt in rescue))
             if fatal:
-                assert all(s in result["culprits"] for s,_,_ in rescue)
+                outsiders=[(s,card,nxt) for s,card,nxt in rescue
+                           if s not in result["culprits"]]
+                stats["fatal_outsider_rescue"]+=int(bool(outsiders))
+                stats["fatal_culprit_rescue"]+=int(any(
+                    s in result["culprits"] for s,_,_ in rescue))
+                witnesses.setdefault("outsider_prerequisite_rescue",seed) if outsiders else None
             witnesses.setdefault("fatal_rescue" if fatal else "nonfatal_rescue",seed)
         elif not result["old_possible"]:
             stats["not_one_seat_recoverable"]+=1
