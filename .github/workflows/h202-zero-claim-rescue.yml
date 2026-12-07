@@ -1,0 +1,48 @@
+name: H202 exact rank-one rescue and physical STANDARD cohorts
+on:
+  push:
+    paths:
+      - 'h202_zero_claim_rescue_standard.py'
+      - 'test_h202_zero_claim_rescue_standard.py'
+      - '.github/workflows/h202-zero-claim-rescue.yml'
+  workflow_dispatch:
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h202_zero_claim_rescue_standard
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h202_zero_claim_rescue_standard.py 4 1131400000 1000
+      - run: python -u h202_zero_claim_rescue_standard.py 4 1131410000 1000
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h202_zero_claim_rescue_standard.py 5 1131500000 1000
+      - run: python -u h202_zero_claim_rescue_standard.py 5 1131510000 1000
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h202_zero_claim_rescue_standard.py 6 1131600000 1000
+      - run: python -u h202_zero_claim_rescue_standard.py 6 1131610000 1000
