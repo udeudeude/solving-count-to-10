@@ -1,0 +1,40 @@
+name: H237 terminal predecessor actual victories 4-5-6
+on:
+  push:
+    paths:
+      - "h237_terminal_predecessor.py"
+      - "test_h237_terminal_predecessor.py"
+      - "H237_FROZEN_TERMINAL_PREDECESSOR_PROTOCOL.md"
+      - ".github/workflows/h237-terminal-predecessor.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h237_terminal_predecessor.py test_h237_terminal_predecessor.py
+      - run: python -m unittest -v test_standard_four_five_six test_h237_terminal_predecessor
+  actual_victories:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1691400000, count: 300}
+          - {players: 4, start: 1692400000, count: 300}
+          - {players: 5, start: 1691500000, count: 300}
+          - {players: 5, start: 1692500000, count: 300}
+          - {players: 6, start: 1691600000, count: 200}
+          - {players: 6, start: 1692600000, count: 200}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h237_terminal_predecessor.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
