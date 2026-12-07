@@ -1,0 +1,36 @@
+name: H220 coherent altered-opening FOUR actual victories
+on:
+  push:
+    paths:
+      - "H220_COHERENT_GUARD_FOUR_PROTOCOL.md"
+      - "h220_coherent_guard_four.py"
+      - "test_h220_coherent_guard_four.py"
+      - ".github/workflows/h220-coherent-four.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h220_coherent_guard_four.py test_h220_coherent_guard_four.py
+      - run: python -m unittest -v test_standard_four_five_six test_h220_coherent_guard_four
+  paired:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1411400000, count: 400}
+          - {start: 1412400000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h220_coherent_guard_four.py ${{ matrix.start }} ${{ matrix.count }}
