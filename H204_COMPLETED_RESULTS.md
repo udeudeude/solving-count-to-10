@@ -47,3 +47,19 @@ The early-rank metric again diverges sharply: on the 2,000 SIX physical deals, a
 - **Next:** before investing in expensive fully coherent original-deal Bayesian terminal adaptation, use counterfactual paired physical outcome investigation of H203/H204: which future ranks do newly selected early claimants destroy? A resource-preserving public-card criterion may be better than maximizing rank-one success alone. Independently test actual games with the whole changed opening's proper posterior only after that.
 
 **No new champion.** FOUR H189, FIVE H188, SIX H196. Fourteen historical independently confirmed improvements in original complete games. All H204 research directed at FOUR/FIVE/SIX STANDARD, ZERO THREE-player work.
+
+
+## Cross-experiment replication of H203's unchanged learned classifier (exploratory pooled calculation)
+
+The H204 experiment's FIVE and SIX physical cohorts were **new independent seeds**, frozen after observing H203's initial 2,000-deal feasibility findings, with the *same unchanged predeal H203 classifier* and frozen H202 fixed baseline. Thus H204 provides a prospective **replication** of H203's resource-preservation result, not just a new human-heuristic evaluation:
+
+| Counts, same H203 learned/fixed policy pair | H203 initial two cohorts (2,000) | H204 follow-up two cohorts (2,000) | All four disjoint cohorts (4,000) |
+| --- | ---: | ---: | ---: |
+| FIVE H202 fixed feasible | 1,295 | 1,262 | 2,557 |
+| FIVE H203 trained feasible | 1,287 | 1,269 | 2,556 (−1) |
+| SIX H202 fixed feasible | 986 | 923 | 1,909 |
+| SIX H203 trained feasible | 1,003 | 937 | **1,940 (+31)** |
+
+For SIX, original H203 paired differences **30 rescued / 13 regressed** and fresh H204 comparison **26 rescued / 12 regressed**. Pooled **56 rescued / 25 regressed**, **+31/4,000 = +0.775 percentage points**; recalculated two-sided exact paired-binomial p≈**0.0007521261**. Both separately seeded H203 and H204 2,000-deal summaries favored the same fixed classifier, with all four individual 1,000-deal block differences positive. For FIVE, H203 **58/66** and H204 **64/57**, pooled **122/123**, p=1.0. FOUR identical by construction in both experiments.
+
+This pooled combination was calculated AFTER inspecting both frozen experiments, so its p value is descriptive and exploratory rather than a separately preregistered pooled confirmation threshold. The outcome is *physically possible terminal positions* measured by an offline omniscient oracle, **not decentralized actual game victories**. A new H203-compatible conditional original-deal Bayesian terminal and untouched actual complete-game holdouts remain necessary for any champion promotion. H196 remains SIX's genuine game-win champion.

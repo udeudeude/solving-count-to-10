@@ -5215,3 +5215,8 @@ Original four-job experiment verified: 4/4 PASS, see [H203 completed details](H2
 
 
 [Preregistration](H204_PUBLIC_ORDER_PROTOCOL.md) was committed before any H204 outcomes. Original three experimental jobs passed; first independent job failed solely type mismatch of Python set versus tuple; corrected test-only commit [here](https://github.com/udeudeude/solving-count-to-10/commit/da38633ec0b6b16cba6d7faa45ea52cb0ee394e8), new full four-job H204 workflow PASS. Detailed rescue/regression and negative records are in [H204 completed results](H204_COMPLETED_RESULTS.md). No champion promotion. ZERO THREE computation.
+
+
+## 2026-12-06 cross-experiment H203/H204 untouched physical replication analysis
+
+[Reproducible calculations and explicit caveat](H204_COMPLETED_RESULTS.md): H204 reused H203's FROZEN pretrained public rank-one claimant table, but evaluated it on two new disjoint n1000 physical-deal cohorts in each original STANDARD count, independent of H203's two earlier n1000 blocks. Pool SIX H202 fixed **1909/4000** vs unchanged H203 trained **1940/4000**: 56 paired extra-feasible vs25 destroyed, +31 = +0.775pp, independently recomputed exact two-sided p≈**0.000752126**. SIX all four independent block signs favorable. FIVE H202 2557/4000 vs H203 2556/4000, 122/123 discordances, exact p=1.0; FOUR identical. This pooled combination was computed after the outcomes, so post hoc exploratory, NOT a predeclared 0.01 confirmation, and ALL metrics are omniscient physical feasibility NOT real game successes. Never promote on this alone. New H203 original physical posterior and untouched actual-game comparison would be necessary. No THREE computation.
