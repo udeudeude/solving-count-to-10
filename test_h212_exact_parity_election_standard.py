@@ -84,7 +84,14 @@ class H212ExactElectionTests(unittest.TestCase):
                 for public,missmass in weights.items():
                     first=next((i for i,yes in enumerate(public) if yes),0)
                     self.assertEqual(missmass[first],min(missmass))
-                    self.assertGreater(sum(missmass),0)
+                    if not any(public) and (n,mode)!=(6,"odd_holder"):
+                        # Exactly one logical public bit string has zero
+                        # physical likelihood under these 3 original-deal
+                        # variants. Zero-mass patterns cannot be used for
+                        # actual decision-theoretic improvements.
+                        self.assertEqual(sum(missmass),0)
+                    else:
+                        self.assertGreater(sum(missmass),0)
 
     def test_exact_prediction_agrees_with_new_original_deals_within_sampling(self):
         # Analytically exact source should predict independently shuffled
