@@ -1,0 +1,40 @@
+name: H230 coherent six-player private-monopoly actual victories
+
+on:
+  push:
+    paths:
+      - "H230_FROZEN_COHERENT_SIX_PROTOCOL.md"
+      - "h230_coherent_monopoly_six.py"
+      - "test_h230_coherent_monopoly_six.py"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h230-coherent-monopoly-six.yml"
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py exact_public_team_six.py h230_coherent_monopoly_six.py test_h230_coherent_monopoly_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h229_private_monopoly_opening test_h230_coherent_monopoly_six
+
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1611600000, count: 600}
+          - {start: 1612600000, count: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h230_coherent_monopoly_six.py ${{ matrix.start }} ${{ matrix.count }}
