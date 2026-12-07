@@ -57,7 +57,7 @@ class H204SourceSkeptic(unittest.TestCase):
                 self.assertTrue(set(a).isdisjoint(train))
                 for b in blocks[:i]:
                     self.assertTrue(set(a).isdisjoint(b))
-        self.assertEqual(set(PHYSICAL_STARTS),(4,5,6))
+        self.assertEqual(set(PHYSICAL_STARTS),{4,5,6})
 
 
 if __name__=="__main__":
