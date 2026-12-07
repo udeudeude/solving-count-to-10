@@ -35,7 +35,9 @@ class NaturalSignalTests(unittest.TestCase):
         trace=((8,((0,2),(1,3),(2,4),(3,5)),8),
                (8,((0,6),(1,1),(2,3),(3,4)),8))
         self.assertTrue(reversible_swap(trace,0,0))
-        self.assertTrue(reversible_swap(trace,0,1))\n        self.assertTrue(reversible_swap(trace,0,2))\n        self.assertTrue(reversible_swap(trace,0,3))
+        self.assertTrue(reversible_swap(trace,0,1))
+        self.assertTrue(reversible_swap(trace,0,2))
+        self.assertTrue(reversible_swap(trace,0,3))
 
     def test_swap_rejects_useful_second_card_and_terminal_inactivity(self):
         trace=((8,((0,2),(1,3),(2,4),(3,5)),8),
