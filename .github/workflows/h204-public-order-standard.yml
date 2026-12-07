@@ -1,0 +1,45 @@
+name: H204 simple public high card STANDARD
+on:
+  push:
+    paths:
+      - 'h204_public_order_standard.py'
+      - 'test_h204_public_order_standard.py'
+      - '.github/workflows/h204-public-order-standard.yml'
+  workflow_dispatch:
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h203_passive_collateral_standard test_h204_public_order_standard
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h204_public_order_standard.py 4
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h204_public_order_standard.py 5
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h204_public_order_standard.py 6
