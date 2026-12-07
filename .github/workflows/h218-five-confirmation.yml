@@ -1,0 +1,36 @@
+name: H218 FIVE H216 independent 8000 physical game confirmation
+on:
+  push:
+    paths:
+      - "H218_FIVE_FROZEN_CONFIRMATION.md"
+      - "h218_five_confirmation.py"
+      - "test_h218_five_confirmation.py"
+      - ".github/workflows/h218-five-confirmation.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h216_five_portfolio.py h218_five_confirmation.py test_h218_five_confirmation.py
+      - run: python -m unittest -v test_standard_four_five_six test_h188_count_five test_h216_five_portfolio test_h218_five_confirmation
+  holdout:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1361500000, count: 4000}
+          - {start: 1362500000, count: 4000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h218_five_confirmation.py ${{ matrix.start }} ${{ matrix.count }}
