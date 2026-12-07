@@ -1,0 +1,21 @@
+name: H212 exact public parity election certificate
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'h212_exact_parity_election_standard.py'
+      - 'test_h212_exact_parity_election_standard.py'
+      - '.github/workflows/h212-parity-election-certificate.yml'
+
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h211_rank_bit_capacity_standard test_h212_exact_parity_election_standard
+      - run: python h211_rank_bit_capacity_standard.py
+      - run: python h212_exact_parity_election_standard.py
