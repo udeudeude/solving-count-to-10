@@ -38,7 +38,7 @@ class H236Skeptic(unittest.TestCase):
     def test_preexisting_extinction_is_rejected(self):
         residual,spent=synthetic()
         with self.assertRaises(ValueError):
-            single_edit_geometry(8,residual,(9,9,9,8),spent)
+            single_edit_geometry(6,residual,(9,9,9,8),spent)
 
     def test_nonexistent_card_and_inconsistent_deck_rejected(self):
         residual,spent=synthetic()
