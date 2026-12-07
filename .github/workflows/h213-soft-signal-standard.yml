@@ -1,0 +1,42 @@
+name: H213 protected parity resource tradeoff FOUR FIVE SIX
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'h213_resource_limited_signal_standard.py'
+      - 'test_h213_resource_limited_signal_standard.py'
+      - '.github/workflows/h213-soft-signal-standard.yml'
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h209_active_parity_signal_standard test_h213_resource_limited_signal_standard
+  paired_physical_and_naive:
+    strategy:
+      matrix:
+        include:
+          - players: 4
+            start: 1301400000
+          - players: 4
+            start: 1302400000
+          - players: 5
+            start: 1301500000
+          - players: 5
+            start: 1302500000
+          - players: 6
+            start: 1301600000
+          - players: 6
+            start: 1302600000
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h213_resource_limited_signal_standard.py ${{ matrix.players }} ${{ matrix.start }} --count 1000 --audit 8
