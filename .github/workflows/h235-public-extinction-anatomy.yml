@@ -1,0 +1,40 @@
+name: H235 first public extinction STANDARD atlas
+on:
+  push:
+    paths:
+      - "h235_public_extinction_anatomy.py"
+      - "test_h235_public_extinction_anatomy.py"
+      - "H235_FROZEN_PUBLIC_EXTINCTION_PROTOCOL.md"
+      - ".github/workflows/h235-public-extinction-anatomy.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h235_public_extinction_anatomy.py test_h235_public_extinction_anatomy.py
+      - run: python -m unittest -v test_standard_four_five_six test_h235_public_extinction_anatomy
+  public_atlas:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1671400000, count: 700}
+          - {players: 4, start: 1672400000, count: 700}
+          - {players: 5, start: 1671500000, count: 700}
+          - {players: 5, start: 1672500000, count: 700}
+          - {players: 6, start: 1671600000, count: 300}
+          - {players: 6, start: 1672600000, count: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h235_public_extinction_anatomy.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
