@@ -34,8 +34,8 @@ class FirstDeathTests(unittest.TestCase):
         self.assertFalse(event["simultaneous_collision"])
 
     def test_earliest_fatal_round_and_lowest_rank_tie(self):
-        public=((1,((0,1),(1,8),(2,8),(3,8),
-                     (4,9),(5,9),(6,9)),2),)
+        public=((1,((0,8),(1,8),(2,8),(3,9),
+                     (4,9),(5,9)),1),)
         event=first_fatal_public_extinction(public)
         self.assertEqual((event["rank"],event["all_newly_dead"],
                           event["count_newly_dead"]),(8,(8,9),2))
@@ -49,7 +49,7 @@ class FirstDeathTests(unittest.TestCase):
         # The two copies played together in round one were not counted.
         event=first_fatal_public_extinction(public)
         self.assertEqual(event["rank"],3)
-        self.assertEqual(event["distance_from_frontier"],0)
+        self.assertEqual(event["distance_from_frontier"],1)
 
     def test_successful_count_has_no_public_fatal_rank(self):
         public=(
