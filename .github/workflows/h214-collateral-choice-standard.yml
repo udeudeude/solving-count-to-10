@@ -1,0 +1,43 @@
+name: H214 collateral choice original FOUR FIVE SIX
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'h214_collateral_choice_standard.py'
+      - 'test_h214_collateral_choice_standard.py'
+      - '.github/workflows/h214-collateral-choice-standard.yml'
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h214_collateral_choice_standard
+  paired_physical_and_actual:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - players: 4
+            start: 1311400000
+          - players: 4
+            start: 1312400000
+          - players: 5
+            start: 1311500000
+          - players: 5
+            start: 1312500000
+          - players: 6
+            start: 1311600000
+          - players: 6
+            start: 1312600000
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h214_collateral_choice_standard.py ${{ matrix.players }} ${{ matrix.start }} --count 1000 --audit 8
