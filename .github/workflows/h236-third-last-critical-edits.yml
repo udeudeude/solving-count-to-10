@@ -1,0 +1,40 @@
+name: H236 third-last critical edits STANDARD atlas
+on:
+  push:
+    paths:
+      - "h236_third_last_critical_edits.py"
+      - "test_h236_third_last_critical_edits.py"
+      - "H236_FROZEN_CRITICAL_EDITS_PROTOCOL.md"
+      - ".github/workflows/h236-third-last-critical-edits.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h236_third_last_critical_edits.py test_h236_third_last_critical_edits.py
+      - run: python -m unittest -v test_standard_four_five_six test_h236_third_last_critical_edits
+  atlas:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1681400000, count: 300}
+          - {players: 4, start: 1682400000, count: 300}
+          - {players: 5, start: 1681500000, count: 300}
+          - {players: 5, start: 1682500000, count: 300}
+          - {players: 6, start: 1681600000, count: 150}
+          - {players: 6, start: 1682600000, count: 150}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h236_third_last_critical_edits.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
