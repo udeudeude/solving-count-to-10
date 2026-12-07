@@ -1,0 +1,25 @@
+# H227: prospectively frozen public weighted-sampling SIX cap rescue
+
+7 December 2026. **Registered before outcome checks.** H226 found 28 physically recoverable defeats among 40 H196 over-10,000-world SIX prefixes / 500 original games. This experiment tests whether an implementable decentralized policy can rescue any of them without changing the opening or the already-exact H196 branch.
+
+## Locked question and mechanism
+
+At the third-round public cut, preserve H196 exactly if the rank is extinct, game already won, or the exact posterior has <=10,000 compatible rank worlds. Otherwise, privately *reconstruct from public attributable actions* the hypothetical residual two-card pairs of all six players, conditioned on the known H116 opening convention. Weight each hypothetical original 30-card deal by its exact multinomial physical likelihood, **not** by an imaginary redeal from the twelve leftover cards. Use integer dynamic programming to draw independent posterior samples conditioned on the public transcript. With a fixed SHA-256 public-history seed, all players generate the SAME train/validation draws and contingent response tables, without sharing hands or communicating after dealing.
+
+Train a fixed public portfolio of 4 starting codebooks (baseline, min, max, complement), two forward coordinate-ascent sweeps, on 768 independent weighted rank worlds; select from the four candidates and baseline with a disjoint 1536-draw holdout. Require the selected candidate to beat baseline by >=2 percentage points on validation, otherwise keep baseline. For unseen hypothetical private pairs, use the precommitted H116 action. The fixed two sampling sets are *internal Monte Carlo validation*, not evidence of actual-game improvement. Distributional posterior conditioning, trace legality, and actual victory on untouched physical deals must be separately checked.
+
+**Primary falsifier:** does H227 improve true SIX victories versus frozen H196 *on identical original deals*, specifically on posterior-capped positions? Include every game, and a cap-only subgroup, to detect harm. The fixed H196 opening and all eligible exact-deal endings must be bit-for-bit identical. No live policy receives other seats' true residual hands.
+
+## Development design and decision rules
+
+Two separately seeded development cohorts, SIX STANDARD 5/5/5/5/5/5 original hands, **n=400 each**, starts 1581600000 and 1582600000 (never used in H226). One card per active seat and simultaneous rounds, public moves attributable to their actual owners, independently replay every game. Freeze sample counts, seed derivation, baseline fallback, threshold, and optimizers before examining actual outcomes. Print actual wins, paired rescue/regression counts, exact two-sided discordant-pair binomial p, cap cases, cap-only wins, at least one rescue/regression witness, and internal validation margins. The first two hundred seeds of each cohort are a fast diagnostic, but no tuning based on them; any code corrections must be explained and both full blocks rerun.
+
+A developmental result must improve in BOTH cohorts and attain paired two-sided p < 0.01 to justify a separate 2 x 3000 independent promotion holdout. Any result failing this gate is an informative negative, NOT a new SIX champion. A cap-only improvement is exploratory unless accompanied by a meaningful full-game improvement. Do not swap in an unconditioned residual-deck posterior.
+
+## Mathematics and diagnostics
+
+For each seat, let c_v be the public count of rank v already played by that seat, and h_v its hypothetical remaining two-card multiplicity. Under uniform labeled original 30-card dealing, the relative weight of a whole six-seat rank assignment is proportional to product over all seats and ranks of 1/(c_v+h_v)!. Since every original seat had five cards, multiply each seat's factor by 5! to obtain an EXACT integer local weight. Thus a state-weighted completion dynamic program and recursive inverse-cumulative draws sample the initial-deal conditional distribution **exactly** up to random-number generator precision. This is distinct from weighting residual deck pair choices with remaining-card multiplicities.
+
+Verify using independently enumerated small configurations; test all 4/5/6 original-rule seat counts, deliberately malicious nonattributable histories, uniform deterministic public seed across seats and repeated runs, full physical replay, and cap-only eligibility. H227 is not a proof of improvement; the posterior weight relation above is mathematical, contingent on deterministic H116 opening compatibility. Report uncertainties and failures. THREE is secondary, no work this run.
+
+Hypothesis H227-A: dynamically sampled exact *original* posterior opens capped but viable states without destroying physical resources. Unorthodox alternative H227-B: an intentionally under-computed, entropy-regularized plan can outperform a larger exact planner by avoiding tiny-population contingent decisions; validate separately, not retroactively.
