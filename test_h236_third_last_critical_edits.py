@@ -12,10 +12,11 @@ from standard_champions import champion_standard
 
 def synthetic():
     # All unheld original ranks have already been publicly played.
-    residual=((9,10),(9,10),(9,10),(8,8))
+    residual=((9,10,8),(9,10,7),(9,8),(8,7))
     spent=Counter({v:3 for v in range(1,11)})
-    spent[8]=1
-    spent[9]=spent[10]=0
+    spent[7]=1
+    spent[8]=spent[9]=0
+    spent[10]=1
     return residual,spent
 
 
