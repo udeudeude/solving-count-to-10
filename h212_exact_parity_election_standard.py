@@ -90,7 +90,11 @@ def posterior_pattern_counts(players,mode):
     if players not in (5,6) or mode not in MODES:
         raise ValueError("FIVE/SIX, frozen parity signal only")
     cap=30//players
-    patterns={}
+    # Include all 16 logical bit patterns, including physically impossible
+    # zero-mass patterns. In FIVE (both modes) and SIX even-holder, the
+    # all-negative observation is impossible under exact card constraints.
+    patterns={bits:[0,0,0,0]
+              for bits in product((False,True),repeat=4)}
     for missing in range(4):
         sizes=tuple(cap-int(i!=missing) for i in range(4))
         charter=TOTAL_NONONES-sum(sizes)
