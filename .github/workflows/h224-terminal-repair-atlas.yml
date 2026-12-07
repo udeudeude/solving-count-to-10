@@ -1,0 +1,40 @@
+name: H224 independent two-round coordinated repair diagnostic
+on:
+  push:
+    paths:
+      - "h224_terminal_repair_atlas.py"
+      - "test_h224_terminal_repair_atlas.py"
+      - "H224_FROZEN_TERMINAL_REPAIR_PROTOCOL.md"
+      - ".github/workflows/h224-terminal-repair-atlas.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h224_terminal_repair_atlas.py test_h224_terminal_repair_atlas.py
+      - run: python -m unittest -v test_standard_four_five_six test_h223_certified_veto_standard test_h224_terminal_repair_atlas
+  terminal-atlas:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1531400000, count: 500}
+          - {players: 4, start: 1532400000, count: 500}
+          - {players: 5, start: 1531500000, count: 500}
+          - {players: 5, start: 1532500000, count: 500}
+          - {players: 6, start: 1531600000, count: 500}
+          - {players: 6, start: 1532600000, count: 500}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h224_terminal_repair_atlas.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
