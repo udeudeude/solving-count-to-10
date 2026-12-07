@@ -1,0 +1,39 @@
+name: H232 five-player joint pair-synergy original games
+
+on:
+  push:
+    paths:
+      - "H232_FROZEN_PAIR_SYNERGY_FIVE_PROTOCOL.md"
+      - "h232_pair_synergy_five.py"
+      - "test_h232_pair_synergy_five.py"
+      - ".github/workflows/h232-five-pair-synergy.yml"
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h216_five_portfolio.py h232_pair_synergy_five.py test_h232_pair_synergy_five.py
+      - run: python -m unittest -v test_standard_four_five_six test_h216_five_portfolio test_h232_pair_synergy_five
+
+  development:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1641500000, count: 400}
+          - {start: 1642500000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h232_pair_synergy_five.py ${{ matrix.start }} ${{ matrix.count }}
