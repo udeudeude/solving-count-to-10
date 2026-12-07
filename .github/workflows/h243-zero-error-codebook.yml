@@ -1,0 +1,19 @@
+name: H243 zero-error signal-codebook math
+on:
+  push:
+    paths:
+      - "h243_zero_error_codebook.py"
+      - "test_h243_zero_error_codebook.py"
+      - ".github/workflows/h243-zero-error-codebook.yml"
+  workflow_dispatch:
+jobs:
+  exact_exhaustive_proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h243_zero_error_codebook
+      - run: python -u h243_zero_error_codebook.py
