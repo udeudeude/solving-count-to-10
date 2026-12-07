@@ -1,0 +1,40 @@
+name: H234 temporal monopoly STANDARD atlas
+on:
+  push:
+    paths:
+      - "h234_temporal_monopoly_atlas.py"
+      - "test_h234_temporal_monopoly_atlas.py"
+      - "H234_FROZEN_TEMPORAL_MONOPOLY_PROTOCOL.md"
+      - ".github/workflows/h234-temporal-monopoly-atlas.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h234_temporal_monopoly_atlas.py test_h234_temporal_monopoly_atlas.py
+      - run: python -m unittest -v test_standard_four_five_six test_h234_temporal_monopoly_atlas
+  physical_atlas:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1661400000, count: 300}
+          - {players: 4, start: 1662400000, count: 300}
+          - {players: 5, start: 1661500000, count: 300}
+          - {players: 5, start: 1662500000, count: 300}
+          - {players: 6, start: 1661600000, count: 140}
+          - {players: 6, start: 1662600000, count: 140}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h234_temporal_monopoly_atlas.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
