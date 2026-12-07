@@ -1,0 +1,40 @@
+name: H238 provably safe obsolete-target exchange STANDARD
+on:
+  push:
+    paths:
+      - "h238_certified_obsolete_target.py"
+      - "test_h238_certified_obsolete_target.py"
+      - "H238_CERTIFIED_OBSOLETE_TARGET_EXCHANGE.md"
+      - ".github/workflows/h238-certified-obsolete-target.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h238_certified_obsolete_target.py test_h238_certified_obsolete_target.py
+      - run: python -m unittest -v test_standard_four_five_six test_h238_certified_obsolete_target
+  physical:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1701400000, count: 600}
+          - {players: 4, start: 1702400000, count: 600}
+          - {players: 5, start: 1701500000, count: 600}
+          - {players: 5, start: 1702500000, count: 600}
+          - {players: 6, start: 1701600000, count: 400}
+          - {players: 6, start: 1702600000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h238_certified_obsolete_target.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
