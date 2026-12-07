@@ -41,10 +41,23 @@ Exact integer masses for the two exclusive winning classes:
 | FIVE | 4,285,540,224 | 12,282,664,392 |
 | SIX | 164,825,048,340 | 604,391,197,482 |
 
+
+## How rare is this exact obstruction in ordinary shuffled games?
+
+The same exact integer masses determine the **unconditional probability of seeing this complete actor-private initial hand AND public prefix**, when H240's specified deterministic script is used. Multiply the mass by the constant product of original seat-size factorials, then divide by `30!` (all permutations of the 30 distinguishable physical cards):
+
+| Count | Exact probability | Approximate chance |
+|---|---|---:|
+| FOUR | `27/33,888,869,300` | **1 in 1.255 billion** |
+| FIVE | `25,568,217/2,115,546,554,921,800` | **1 in 82.74 million** |
+| SIX | `58,620,351/6,769,748,975,749,760` | **1 in 115.48 million** |
+
+The construction is a rigorous impossibility witness, but this particular exact scenario is extraordinarily rare even with its cooperative scripted setup. That is an important limitation on using H240 as an explanation for an appreciable share of ordinary champion losses. Nothing here estimates the prevalence of the *general class* of private-information obstructions, which may be much larger. A useful next diagnostic is to measure information-set ambiguity in **naturally encountered champion traces**, rather than extrapolate from this deliberately fabricated prefix.
+
 ## Verification, uncertainty and limits
 
 - [Exhaustive enumerator](h241_posterior_obstruction.py) uses a fresh unique-rank counting implementation and enumerates 12 + 2,520 + 63,000 complete feasible residual assignments, with 30-card conservation checked on EVERY world. Zero contradictory worlds. The numerical outputs were executed in a local isolated Python environment.
-- [Skeptical tests](test_h241_posterior_obstruction.py) separately exercise the actual `game.play` and `independent_replay` using both H240 possible actor choices over systematically selected full original games, verify all publicly attributed active seats and the exact public prefix, and assert the old H240 A/B witnesses appear with positive physical weight. [Continuous verification](.github/workflows/h241-posterior-obstruction.yml).
+- [Skeptical tests](test_h241_posterior_obstruction.py) separately exercise the actual `game.play` and `independent_replay` using both H240 possible actor choices over systematically selected full original games, verify all publicly attributed active seats and the exact public prefix, and assert the old H240 A/B witnesses appear with positive physical weight. [Passing source-engine verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/47921696790).
 - These are exact probabilities **conditional on one highly selected public history and one preagreed scripted policy**, NOT complete-game success rates, a comparison against H220/H216/H196, or evidence that 10 should generally be favored. No champion promotion, independent victory holdout or new optimality claim.
 - Distinguish the proven **one-bit sufficiency** (for this restricted information set), the empirically evaluated exact integer prior, and the **untested hypothesis** that inexpensive earlier public play can convey this or related scheduling information in naturally encountered FIVE/SIX games.
 
