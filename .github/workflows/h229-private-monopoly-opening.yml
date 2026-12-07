@@ -1,0 +1,43 @@
+name: H229 original-standard private monopoly and scheduling ceilings
+
+on:
+  push:
+    paths:
+      - "H229_FROZEN_PRIVATE_MONOPOLY_OPENING_PROTOCOL.md"
+      - "h229_private_monopoly_opening.py"
+      - "test_h229_private_monopoly_opening.py"
+      - ".github/workflows/h229-private-monopoly-opening.yml"
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h229_private_monopoly_opening.py test_h229_private_monopoly_opening.py
+      - run: python -m unittest -v test_standard_four_five_six test_h229_private_monopoly_opening
+
+  opening-screen:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1601400000, count: 1500}
+          - {players: 4, start: 1602400000, count: 1500}
+          - {players: 5, start: 1601500000, count: 1500}
+          - {players: 5, start: 1602500000, count: 1500}
+          - {players: 6, start: 1601600000, count: 1500}
+          - {players: 6, start: 1602600000, count: 1500}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h229_private_monopoly_opening.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
