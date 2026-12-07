@@ -1,0 +1,39 @@
+name: H244 zero-error permutation channel deadlines
+on:
+  push:
+    paths:
+      - "h244_order_channel.py"
+      - "test_h244_order_channel.py"
+      - "H244_FROZEN_ORDER_CHANNEL_PROTOCOL.md"
+      - ".github/workflows/h244-order-channel.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine_and_theorem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py standard_champions.py h244_order_channel.py test_h244_order_channel.py
+      - run: python -m unittest -v test_standard_four_five_six test_h243_zero_error_codebook test_h244_order_channel
+  independent_original_deal_deadline_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1743400000, count: 250 }
+          - { players: 4, start: 1744400000, count: 250 }
+          - { players: 5, start: 1743500000, count: 250 }
+          - { players: 5, start: 1744500000, count: 250 }
+          - { players: 6, start: 1743600000, count: 180 }
+          - { players: 6, start: 1744600000, count: 180 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h244_order_channel.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
