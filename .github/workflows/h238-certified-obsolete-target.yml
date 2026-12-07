@@ -40,3 +40,5 @@ jobs:
         with:
           python-version: "3.11"
       - run: python -u h238_certified_obsolete_target.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
+
+# 2026-12-07 runner recovery: retrigger unchanged pre-registered H237/H238 cohorts.
