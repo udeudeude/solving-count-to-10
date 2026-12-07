@@ -9,6 +9,7 @@ from collections import Counter
 from functools import lru_cache
 from itertools import combinations_with_replacement
 from math import factorial, prod
+from fractions import Fraction
 
 PREFIX = {
     4: ((1,2,3,4),(5,6,7,8),(9,9,10,1),(8,2,3,4),(4,5,5,6),(6,7,7,8)),
@@ -113,12 +114,20 @@ def exact_conditional(players):
     win10=weighted[(0,1)]+weighted[(1,1)]
     oracle=total-weighted[(0,0)]
     best=max(win9,win10)
+    # Exact *unconditional* rarity of this selected public prefix and
+    # actor's entire original hand under H240's fixed scripted policy.
+    # For a rank-world, the number of uniformly shuffled labeled decks is
+    # weight * product(factorial(original_hand_size[seat])).
+    selection_probability=Fraction(
+        total*prod(factorial(sz) for sz in SIZES[players]),factorial(30))
     out=dict(players=players,worlds=sum(tallies.values()),mass=total,
              types={str(key):dict(rank_worlds=tallies[key],mass=weighted[key])
                     for key in ((0,0),(1,0),(0,1),(1,1))},
              win9=win9,win10=win10,best=best,oracle=oracle,
              Bayes_action=9 if win9>=win10 else 10,
              Bayes_rate=best/total,oracle_rate=oracle/total,
+             selection_probability=str(selection_probability),
+             selection_probability_decimal=float(selection_probability),
              perfect_information_gain=(oracle-best)/total,
              examples={str(k):v for k,v in examples.items()})
     return out
