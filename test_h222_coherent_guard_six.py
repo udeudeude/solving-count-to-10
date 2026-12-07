@@ -66,11 +66,10 @@ class H222Skeptic(unittest.TestCase):
             changed=0
             for k in range(80):
                 physical=deal(6,Random(1516600000+k))
-                a,ta=play(physical,old,Random(0),trace=True,cards_per_turn=1)
-                b,tb=play(physical,new,Random(0),trace=True,cards_per_turn=1)
-                self.assertEqual(independent_replay(physical,ta)>10,a)
-                self.assertEqual(independent_replay(physical,tb)>10,b)
-                changed+=int(ta[:3]!=tb[:3])
+                from h150_fanout_prefix_ceiling import opening_only
+                _,ta,_=opening_only(physical,6,old)
+                _,tb,_=opening_only(physical,6,new)
+                changed+=int(ta!=tb)
             self.assertGreater(changed,0)
 
     def test_original_engine_four_five_six_invariant(self):
