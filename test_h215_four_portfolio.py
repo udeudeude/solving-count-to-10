@@ -75,11 +75,10 @@ class H215Skeptic(unittest.TestCase):
                     self.assertEqual(seats, tuple(
                         p for p, h in enumerate(hands) if len(h)>round_num))
 
-    def test_short_independent_paired_cohorts(self):
-        for start in SEEDS:
-            out = cohort(start, 3, audit=3)
-            self.assertEqual(set(out), {"H189", "H215"})
-            self.assertEqual(len(out["H215"]), 3)
+    def test_frozen_seed_guard_without_peeking_at_outcomes(self):
+        # Never evaluate preregistered holdout deals in skepticism tests.
+        self.assertRaises(ValueError, cohort, 1333400000, 3)
+        self.assertEqual(SEEDS, (1331400000, 1332400000))
 
 
 if __name__ == "__main__":
