@@ -89,7 +89,9 @@ def cohort(start,count=COUNT,audit=6):
             if victories["H196"][i] and not victories[mode][i]:
                 witnesses.setdefault((mode,"actual_regression"),seed)
             public=tuple(histories[mode][:3])
-            if len(public) < 3:
+            if len(histories[mode]) <= 3:
+                # Already reached 11 on or before the third simultaneous
+                # round; no posterior or terminal decision was required.
                 stats[(mode,"opening_win")] += 1
                 continue
             used=Counter(v for _t,moves,_after in public for _seat,v in moves)
