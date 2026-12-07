@@ -28,7 +28,7 @@ Under the same preagreed policy (not a hindsight-world lookup), source `game.pla
 | FIVE | 10 now | 9 now | A and B | Neither |
 | SIX | 10 now | 9 now | A and B | Neither |
 
-**Six of six** full original-deck, publicly attributed constructed witness games win under ONE legal private/public rule. The *six wrong-bit controls* lose. All twelve original source traces are checked for complete 30-card conservation, original hand-size schedule, card ownership, public targets, correct rank uniqueness, and independent replay. Additional skeptical tests show legality on 120 ordinary randomly dealt 4/5/6 source games (40 per count). Those random games establish ONLY legal execution, not a better win rate.
+**Six of six** full original-deck, publicly attributed constructed witness games win under ONE legal private/public rule. The *six wrong-bit controls* lose. All eighteen original source traces are checked for complete 30-card conservation, original hand-size schedule, card ownership, public targets, correct rank uniqueness, and independent replay. Additional skeptical tests show legality on 120 ordinary randomly dealt 4/5/6 source games (40 per count). Those random games establish ONLY legal execution, not a better win rate.
 
 This solves H240's exact constructed adversarial pair **under a new public signaling policy**, NOT the real population problem.
 
