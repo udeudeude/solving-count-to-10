@@ -1,0 +1,36 @@
+name: H216 FIVE whole-team terminal portfolio independent game test
+on:
+  push:
+    paths:
+      - "H216_FIVE_TERMINAL_PORTFOLIO_PROTOCOL.md"
+      - "h216_five_portfolio.py"
+      - "test_h216_five_portfolio.py"
+      - ".github/workflows/h216-five-portfolio.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h216_five_portfolio.py test_h216_five_portfolio.py
+      - run: python -m unittest -v test_standard_four_five_six test_h186_count_certificate_standard test_h188_count_five test_h216_five_portfolio
+  cohort:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1341500000, count: 400}
+          - {start: 1342500000, count: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h216_five_portfolio.py ${{ matrix.start }} ${{ matrix.count }}
