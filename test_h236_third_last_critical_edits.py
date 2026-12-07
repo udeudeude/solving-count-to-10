@@ -43,7 +43,7 @@ class H236Skeptic(unittest.TestCase):
     def test_nonexistent_card_and_inconsistent_deck_rejected(self):
         residual,spent=synthetic()
         with self.assertRaises(ValueError):
-            single_edit_geometry(9,residual,(9,9,9,7),spent)
+            single_edit_geometry(9,residual,(9,9,9,6),spent)
         with self.assertRaises(ValueError):
             single_edit_geometry(9,residual,(9,9,9,8),Counter())
 
