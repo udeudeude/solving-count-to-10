@@ -1,0 +1,37 @@
+name: H205 coherent public collateral SIX complete games
+on:
+  push:
+    paths:
+      - 'h205_coherent_passive_six.py'
+      - 'test_h205_coherent_passive_six.py'
+      - 'exact_public_team_six.py'
+      - '.github/workflows/h205-coherent-passive-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h203_passive_collateral_standard test_h204_public_order_standard test_h205_coherent_passive_six
+  cohort_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h205_coherent_passive_six.py 1205600000 --count 320 --audit 8
+  cohort_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h205_coherent_passive_six.py 1206600000 --count 320 --audit 8
