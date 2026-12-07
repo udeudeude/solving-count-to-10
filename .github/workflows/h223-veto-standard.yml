@@ -1,0 +1,43 @@
+name: H223 certified terminal veto 4 5 6 pointwise theorem and paired games
+on:
+  push:
+    paths:
+      - "H223_CERTIFIED_DOOMED_PLAY_THEOREM.md"
+      - "H223_FROZEN_CERTIFIED_VETO_PROTOCOL.md"
+      - "h223_exact_veto_audit.py"
+      - "h223_certified_veto_standard.py"
+      - "test_h223_certified_veto_standard.py"
+      - ".github/workflows/h223-veto-standard.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h223_exact_veto_audit.py h223_certified_veto_standard.py test_h223_certified_veto_standard.py
+      - run: python h223_exact_veto_audit.py
+      - run: python -m unittest -v test_standard_four_five_six test_h223_certified_veto_standard
+  paired-original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1531400000, count: 500}
+          - {players: 4, start: 1532400000, count: 500}
+          - {players: 5, start: 1531500000, count: 500}
+          - {players: 5, start: 1532500000, count: 500}
+          - {players: 6, start: 1531600000, count: 500}
+          - {players: 6, start: 1532600000, count: 500}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h223_certified_veto_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.count }}
