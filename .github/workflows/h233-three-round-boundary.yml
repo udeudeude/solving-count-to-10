@@ -1,0 +1,40 @@
+name: H233 exact three-round STANDARD coordination atlas
+on:
+  push:
+    paths:
+      - "h233_three_round_repair_atlas.py"
+      - "test_h233_three_round_repair_atlas.py"
+      - "H233_FROZEN_THREE_ROUND_BOUNDARY_PROTOCOL.md"
+      - ".github/workflows/h233-three-round-boundary.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h233_three_round_repair_atlas.py test_h233_three_round_repair_atlas.py
+      - run: python -m unittest -v test_standard_four_five_six test_h233_three_round_repair_atlas
+  physical_atlas:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1651400000, count: 250}
+          - {players: 4, start: 1652400000, count: 250}
+          - {players: 5, start: 1651500000, count: 250}
+          - {players: 5, start: 1652500000, count: 250}
+          - {players: 6, start: 1651600000, count: 120}
+          - {players: 6, start: 1652600000, count: 120}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h233_three_round_repair_atlas.py \${{ matrix.players }} \${{ matrix.start }} \${{ matrix.count }}
