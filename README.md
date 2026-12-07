@@ -1,3 +1,9 @@
+## 2026-12-07 H219: protecting the final remaining future card improves physical prospects
+
+[H219 seven verification and experiment jobs passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47780643739). Over two independently seeded 500-game physical trials per primary player count, a simple public rank-extinction safeguard improved FOUR from **768 to 803** potentially winnable openings and SIX from **429 to 460**; FIVE unchanged at **646**. A broader safeguard improved SIX to **469** but FIVE only to 647. Paired exact p=.000821 FOUR gentle, 3.35e-7 SIX gentle, .00137 SIX broad. This is newly replicated FOUR/SIX opening *physical feasibility*, NOT actual complete-game wins: the altered opening still needs its OWN correctly conditioned original-deal Bayesian terminal before fair champion comparisons. [Detailed report](H219_COMPLETED_RESULTS.md). Champions FOUR H189 / FIVE H216 / SIX H196. [H218 genuine FIVE full-win promotion](H218_COMPLETED_RESULTS.md).
+
+---
+
 ## 2026-12-07 H218 confirms FIVE H216 as champion; H217 explains FOUR/FIVE/SIX losses
 
 [H218 prospective untouched 8,000 FIVE complete games](H218_COMPLETED_RESULTS.md) [3/3 original-engine jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051): frozen H188 **3897/8000** wins vs new H216 **4108/8000**, matched +**211 actual victories = +2.6375 percentage points**, 508 rescues/297 regressions, exact p=**9.78423e-14**. Both independent 4,000-game blocks improved (106 and 105), passing the predeclared promotion gate. H216 FIVE is now confirmed; FOUR H189, SIX H196 unchanged. Previous H188 reference explicitly frozen, no original policy changed to fit holdout.
