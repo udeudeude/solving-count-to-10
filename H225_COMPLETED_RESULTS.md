@@ -1,0 +1,19 @@
+# H225 complete: four-order SIX Bayesian development, small positive but not confirmed
+
+7 December 2026. [Frozen protocol](H225_FROZEN_INTERLEAVED_SIX_PROTOCOL.md); [source](h225_interleaved_six.py); [skeptical tests](test_h225_interleaved_six.py); [all three source jobs passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47799853051). Two independent, preregistered **400-original-physical-deal** SIX STANDARD development cohorts, one card per active seat, all moves publicly attributable, original 5/5/5/5/5/5 hands, independently replayed game-by-game. The H196 opening and exact original-physical posterior are unchanged; only shared public codebook optimization search order changes.
+
+| SIX physical seed family | Frozen H196 actual wins | H225 four-order actual wins | Paired rescues | Regressions | Conditional exact improvements |
+|---|---:|---:|---:|---:|---:|
+| 1561600000, 400 deals | 88 | **92** | 6 | 2 | 31 of 107 eligible |
+| 1562600000, 400 deals | 100 | **104** | 8 | 4 | 45 of 129 eligible |
+| **Pooled, 800** | **188 (23.5%)** | **196 (24.5%)** | **14** | **6** | **76 of 236** |
+
+Pooled +8/800 = **+1.00 percentage point actual victories**; two-sided paired exact binomial **p=0.1153183**, approximate matched 95% confidence interval **-0.09 to +2.09 percentage points**. Both signs positive, but **fails** prospectively frozen developmental p<0.01. There is no independent confirmation and **NO SIX PROMOTION**.
+
+**Rigorous mathematical, not empirical, result:** For every eligible public prefix, H225 chooses a codebook with exact initial-physical-deal weighted expected success at least H196's, because it includes the exact old candidate among its four search orders. In the 236 eligible observed prefixes, 76 had strictly better conditional expectation, a pooled sum of **62.413907 percentage points** over all sampled prefixes (= **0.0780pp across all 800 physical deals**). This exact posterior expectation advantage is *not* a pointwise guarantee that any particular hand wins; indeed six regressions occurred. Observed +1.0pp is too imprecise to infer a positive true rate.
+
+**Coverage:** For 800 original deals, **551** prefixes reached the fourth round but had either >10,000 compatible posterior rank worlds or some publicly exhausted future rank; the original H225 measure conflates these. **13** games finished by the opening, leaving **236 eligible** plans; 51 actual complete traces differed at the terminal (20+31). This high fallback rate is a serious research bottleneck. [H226 frozen separate 4/5/6 audit](H226_FROZEN_COVERAGE_PROTOCOL.md) now explicitly splits the cap vs extinction causes and classifies physical feasibility offline.
+
+**Falsifiable hypotheses:** H225-A supported (new optimization orders strictly improve expected score in 76 public situations); H225-B supported as an experimental possibility (small positive, non-significant actual changes despite conditional dominance); H225-C remains unproven as an improvement in *actual victories* versus direct signals; H225-D partially supported (only 76/236 eligible prefixes strictly improve, a modest weighted gain). Explicit rescue/regression witnesses: first cohort 1561600019 / 1561600243, second 1562600001 / 1562600032. No live policy ever uses an opponent's actual unplayed cards.
+
+**Handoff:** Do not launch the preregistered 2x3000 confirmation, since the stated developmental gate did not pass. Focus SIX on making more *physically recoverable* fourth-round positions usable by a properly conditioned posterior rather than adding marginal search orders to the already-eligible ~30%. H226 diagnoses which blocked states were computationally capped versus truly impossible. FOUR H220 and FIVE H216 retain higher-priority exploration of their distinct bottlenecks. Champions unchanged: FOUR H220, FIVE H216, SIX H196; sixteen historically confirmed actual-victory promotions. No THREE simulation in H225.
