@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - "h238_certified_obsolete_target.py"
+      - "h238_independent_cut_audit.py"
       - "test_h238_certified_obsolete_target.py"
       - "H238_CERTIFIED_OBSOLETE_TARGET_EXCHANGE.md"
       - ".github/workflows/h238-certified-obsolete-target.yml"
@@ -18,6 +19,7 @@ jobs:
           python-version: "3.11"
       - run: python -m compileall -q h238_certified_obsolete_target.py test_h238_certified_obsolete_target.py
       - run: python -m unittest -v test_standard_four_five_six test_h238_certified_obsolete_target
+      - run: python -u h238_independent_cut_audit.py --sample 15000
   physical:
     needs: skeptical
     runs-on: ubuntu-latest
