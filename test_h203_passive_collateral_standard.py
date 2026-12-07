@@ -58,9 +58,11 @@ class H203Skeptic(unittest.TestCase):
                              int(1 in hands[chosen]))
             if 1 not in hands[chosen]:
                 later=((1,first,1),(1,tuple(enumerate(acts)),1))
-                acts2=[rule(tuple(h[1:] if False else
-                          [v for v in h if v!=acts[s]]),1,later,s,Random(0))
-                       for s,h in enumerate(hands)]
+                residual=[list(h) for h in hands]
+                for s, card in enumerate(acts):
+                    residual[s].remove(card)  # exactly ONE physical copy
+                acts2=[rule(tuple(h),1,later,s,Random(0))
+                       for s,h in enumerate(residual)]
                 self.assertEqual(sum(a==1 for a in acts2),1)
             # Prediction function never receives the hands; the same
             # public first row always selects the same claimant.
