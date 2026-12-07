@@ -1,0 +1,36 @@
+name: H207 independent SIX real-victory holdout
+on:
+  push:
+    paths:
+      - 'h207_six_confirmation.py'
+      - 'test_h207_six_confirmation.py'
+      - '.github/workflows/h207-six-confirmation.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h205_coherent_passive_six test_h207_six_confirmation
+  cohort_a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h207_six_confirmation.py 1225600000 --count 2000 --audit 10
+  cohort_b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h207_six_confirmation.py 1226600000 --count 2000 --audit 10
