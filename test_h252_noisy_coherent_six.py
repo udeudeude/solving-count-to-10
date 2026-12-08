@@ -12,7 +12,7 @@ class H252Tests(unittest.TestCase):
         self.assertEqual(paired_p(4,4),1)
         self.assertLess(paired_p(12,0),0.01)
     def test_original_one_card_bayesian_coherence(self):
-        for seed in (1759600000,1759600001,1759600002,1760600000,1760600001,1760600002):
+        for seed in (1761600000,1761600001,1761600002,1762600000,1762600001,1762600002):
             hands=deal(6,Random(seed))
             old,h0=play(hands,champion_standard(6),Random(seed+10000000),
                         trace=True,cards_per_turn=1)
