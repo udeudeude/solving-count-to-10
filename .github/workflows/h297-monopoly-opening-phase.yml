@@ -1,0 +1,27 @@
+name: H297 Original Three-Copy Monopoly Appointment Theorem
+on:
+  push:
+    paths:
+      - 'h297_monopoly_opening_phase.py'
+      - 'test_h297_monopoly_opening_phase.py'
+      - '.github/workflows/h297-monopoly-opening-phase.yml'
+  workflow_dispatch:
+jobs:
+  exact-mathematics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h297_monopoly_opening_phase.py
+  original-deal-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h297_monopoly_opening_phase
