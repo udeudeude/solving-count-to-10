@@ -254,7 +254,7 @@ def cohort(start,n=GAMES):
         if old_win and not new_win:witnesses.setdefault("regression",seed)
         if len(old)>4:
             public=tuple(old[:4])
-            _tables,info=h289_five_plan(public)
+            _tables,_mass,info=h289_five_plan(public)
             _old_tables,_oldmass,ref_info=h216_five_plan(public)
             counts["eligible_prefixes"]+=1
             counts["strict_exact_gain"]+=int(info[2]>ref_info[2])
