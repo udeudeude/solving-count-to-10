@@ -1,0 +1,45 @@
+name: H292 Two-Rank Private Opening
+on:
+  push:
+    paths:
+      - 'h292_dual_opening.py'
+      - 'test_h292_dual_opening.py'
+      - 'H292_*.md'
+      - '.github/workflows/h292-dual-opening.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h292_dual_opening
+      - run: |
+          python h292_dual_opening.py 4
+          python h292_dual_opening.py 5
+          python h292_dual_opening.py 6
+
+  paired-original-standard:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2036920100}
+          - {players: 4, start: 2036921100}
+          - {players: 5, start: 2037920100}
+          - {players: 5, start: 2037921100}
+          - {players: 6, start: 2038920100}
+          - {players: 6, start: 2038921100}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python h292_dual_opening.py \${{ matrix.players }} --start \${{ matrix.start }} --games 300 --audit 300
