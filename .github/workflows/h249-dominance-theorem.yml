@@ -1,0 +1,19 @@
+name: H249 independent one-sided resource theorem
+on:
+  push:
+    paths:
+      - "h249_independent_dominance.py"
+      - "H249_ONE_SIDED_DOMINANCE_THEOREM.md"
+      - ".github/workflows/h249-dominance-theorem.yml"
+  workflow_dispatch:
+jobs:
+  independent_full_enumeration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h249_independent_dominance.py
+      - run: python h249_independent_dominance.py
