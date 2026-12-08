@@ -1,0 +1,35 @@
+name: H263 H262 frozen independent FOUR 6000-game holdout
+on:
+  push:
+    paths:
+      - "h263_h262_untouched_holdout.py"
+      - "test_h263_h262_untouched_holdout.py"
+      - "H263_FROZEN_H262_HOLDOUT.md"
+      - ".github/workflows/h263-h262-holdout.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_frozen_source_and_original_deck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h263_h262_untouched_holdout
+      - run: git hash-object h262_public_ten_mutex.py
+  independent_untouched_original_3000:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 1811400000, games: 3000 }
+          - { start: 1812400000, games: 3000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h263_h262_untouched_holdout.py ${{ matrix.start }} ${{ matrix.games }}
