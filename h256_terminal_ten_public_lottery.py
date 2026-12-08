@@ -17,7 +17,7 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import champion_standard
 
-CUT = {4: 6, 5: 3, 6: 3}
+CUT = {4: 6, 5: 4, 6: 3}
 DRAW = {4: 0, 5: 2, 6: 3}
 CAPACITY = {4: (2, 2, 1, 1), 5: (2,) * 5, 6: (2,) * 6}
 STARTS = {4: (1771400000, 1772400000),
