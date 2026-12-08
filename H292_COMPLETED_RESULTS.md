@@ -12,6 +12,8 @@ Every number below is actual one-card full-game victory count on the SAME 600 sh
 | FIVE | **319/600** | 128/600 | 129/600 | 37 / 227 | 1.64518e-34 **adverse** | 59 / 58 | 1.0 |
 | SIX | **142/600** | 54/600 | 46/600 | 23 / 119 | 8.27709e-17 **adverse** | 9 / 17 | 0.1686 |
 
+**Uncertainty:** Approximate paired normal 95% confidence intervals for the *challenger minus champion* complete-game win-rate differences are FOUR **-7.50 percentage points** (approximately -11.19 to -3.81), FIVE **-31.67 points** (approximately -36.33 to -27.00), SIX **-16.00 points** (approximately -19.68 to -12.32). These are derived from the 600 paired ternary differences (+1 rescue, -1 regression, 0 concordant) per count; exact discordant-pair p-values are in the table above.
+
 Separate 300-deal champion vs challenger blocks: FOUR 244:221 and 237:215; FIVE 166:70 and 153:59; SIX 78:25 and 64:21. For all counts both blocks were adverse. We do NOT commission untouched holdouts, because even the development gate is decisively failed. All six physical replay jobs and the five-test mathematical skepticism job passed. These are genuine outcomes, not posterior scores or illegal hindsight calendars.
 
 ## The striking disconnect: counting 1 and 2 earlier is not synonymous with winning
