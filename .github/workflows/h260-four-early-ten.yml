@@ -1,0 +1,34 @@
+name: H260 coherent short ten opening FOUR
+on:
+  push:
+    paths:
+      - "h260_short_ten_preemption.py"
+      - "test_h260_short_ten_preemption.py"
+      - "H260_FROZEN_SHORT_TEN_PROTOCOL.md"
+      - ".github/workflows/h260-four-early-ten.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_prior_and_original_deck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h260_short_ten_preemption
+  independent_original_paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 1791400000, games: 900 }
+          - { start: 1792400000, games: 900 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h260_short_ten_preemption.py ${{ matrix.start }} ${{ matrix.games }}
