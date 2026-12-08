@@ -1,0 +1,38 @@
+name: H287 all-count original-game physical calendar
+on:
+  push:
+    paths:
+      - "h287_rainbow_calendar.py"
+      - "h287_ablation.py"
+      - "test_h287_rainbow_calendar.py"
+      - ".github/workflows/h287-rainbow-calendar.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h287_rainbow_calendar
+  paired_offline_calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2030876100, games: 1000}
+          - {players: 4, start: 2030976100, games: 1000}
+          - {players: 5, start: 2031876100, games: 1000}
+          - {players: 5, start: 2031976100, games: 1000}
+          - {players: 6, start: 2032876100, games: 1000}
+          - {players: 6, start: 2032976100, games: 1000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h287_ablation.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
