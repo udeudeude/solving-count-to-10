@@ -49,8 +49,8 @@ class H280IndependentSkeptics(unittest.TestCase):
     def test_frozen_original_and_adversarial_study_seeds(self):
         self.assertEqual(SAMPLE,100)
         self.assertEqual(CHALLENGES,120)
-        self.assertEqual(set(STARTS),(4,5,6))
-        self.assertEqual(set(ADVERSARIAL),(4,5,6))
+        self.assertEqual(set(STARTS),{4,5,6})
+        self.assertEqual(set(ADVERSARIAL),{4,5,6})
         for players in (4,5,6):
             a,b=STARTS[players]
             self.assertGreaterEqual(b-a,SAMPLE)
