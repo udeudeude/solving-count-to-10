@@ -1,0 +1,27 @@
+name: H299 Exact Private Multiplicity Phase Diagram
+on:
+  push:
+    paths:
+      - 'h299_count_phase.py'
+      - 'test_h299_count_phase.py'
+      - '.github/workflows/h299-count-phase.yml'
+  workflow_dispatch:
+jobs:
+  exact-phase:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h299_count_phase.py
+  skeptical-original-onecard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h299_count_phase
