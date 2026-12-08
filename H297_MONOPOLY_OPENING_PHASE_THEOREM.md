@@ -22,6 +22,8 @@ The monopoly exception changes them to:
 | FIVE | 2116/4060 = 52.12%, collision 0 | **2476/4060 = 60.99%**, collision 828/4060 | two if lambda < **10/23**, single if > |
 | SIX | 1810/4060 = 44.58%, collision 0 | **2360/4060 = 58.13%**, collision 600/4060 | two if lambda < **11/12**, single if > |
 
+The phase diagram is **exact for every nonnegative collision penalty**, not merely a sampled grid. To prove no overlooked set briefly dominates between tested penalties, compare every appointment's affine score U'-lambda*C' at lambda=0 and at the switch. The two-owner score dominates at both endpoints of [0,switch]; beyond the switch, the single-owner winner's zero-collision slope cannot be overtaken by any set with nonnegative collision count. In FOUR, the one-long-seat strategy already maximizes U' at lambda=0 with zero collision. These endpoint checks are executable exact rational assertions in the proof script.
+
 At equality, the respective single and double configurations tie. Objective is the **local** probability numerator U'-lambda*C', not whole-game victory. With no appointed players at all, monopoly alone counts rank 1 with exact probabilities FOUR 182/4060, FIVE 100/4060, SIX 60/4060.
 
 The surprise: **private numerical monopoly certificates are free collision-wise, yet collision-free single nomination loses 8.87 percentage points of first-rank coverage in FIVE and 13.55 in SIX versus two nominees**. The certificate shifts the H290 penalty thresholds from FIVE 95/207 to **10/23** and SIX 14/15 to **11/12**. These are precise, count-specific tradeoffs, NOT evidence that risky two-owner openings produce more complete-game wins.
