@@ -1,0 +1,1481 @@
+{
+  "study": "H250",
+  "workflow_run": 47970829082,
+  "original_cohorts": [
+    {
+      "counts": {
+        "champion_wins": 236,
+        "fixed_seat_eligible": 19,
+        "full_advanced_less": 46,
+        "full_advanced_more": 1,
+        "full_any": 100,
+        "full_changed_actions": 130,
+        "full_changed_target": 47,
+        "full_forced_useful": 12,
+        "full_positive_in_losses": 4,
+        "full_positive_in_wins": 96,
+        "full_positive_seats": 123,
+        "full_postponed_target": 35,
+        "full_two_emitters": 23,
+        "games": 300,
+        "passive_advanced_less": 2,
+        "passive_advanced_more": 1,
+        "passive_any": 19,
+        "passive_changed_actions": 26,
+        "passive_changed_target": 3,
+        "passive_forced_useful": 12,
+        "passive_positive_in_losses": 1,
+        "passive_positive_in_wins": 18,
+        "passive_positive_seats": 19,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 0,
+        "qualified": 128
+      },
+      "games": 300,
+      "players": 4,
+      "start": 1753600000,
+      "witnesses": {
+        "full_signal": {
+          "baseline": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "emitters": [
+            0
+          ],
+          "seed": 1753600010,
+          "target": 5
+        },
+        "full_target_harm": {
+          "baseline": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "changed_after": 5,
+          "original_after": 7,
+          "seed": 1753600017,
+          "target": 5
+        },
+        "passive_signal": {
+          "baseline": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "emitters": [
+            0
+          ],
+          "seed": 1753600010,
+          "target": 5
+        },
+        "passive_target_harm": {
+          "baseline": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed_after": 5,
+          "original_after": 6,
+          "seed": 1753600074,
+          "target": 4
+        }
+      }
+    },
+    {
+      "counts": {
+        "champion_wins": 238,
+        "fixed_seat_eligible": 20,
+        "full_advanced_less": 64,
+        "full_advanced_more": 2,
+        "full_any": 116,
+        "full_changed_actions": 148,
+        "full_changed_target": 66,
+        "full_forced_useful": 11,
+        "full_positive_in_losses": 7,
+        "full_positive_in_wins": 109,
+        "full_positive_seats": 138,
+        "full_postponed_target": 49,
+        "full_two_emitters": 22,
+        "games": 300,
+        "passive_advanced_less": 0,
+        "passive_advanced_more": 1,
+        "passive_any": 14,
+        "passive_changed_actions": 24,
+        "passive_changed_target": 1,
+        "passive_forced_useful": 11,
+        "passive_positive_in_wins": 14,
+        "passive_positive_seats": 14,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 0,
+        "qualified": 140
+      },
+      "games": 300,
+      "players": 4,
+      "start": 1754600000,
+      "witnesses": {
+        "full_signal": {
+          "baseline": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "emitters": [
+            0
+          ],
+          "seed": 1754600007,
+          "target": 4
+        },
+        "full_target_harm": {
+          "baseline": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed_after": 3,
+          "original_after": 7,
+          "seed": 1754600012,
+          "target": 3
+        },
+        "passive_signal": {
+          "baseline": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "emitters": [
+            0
+          ],
+          "seed": 1754600007,
+          "target": 4
+        }
+      }
+    },
+    {
+      "counts": {
+        "champion_wins": 164,
+        "fixed_seat_eligible": 5,
+        "full_advanced_less": 29,
+        "full_advanced_more": 7,
+        "full_any": 74,
+        "full_changed_actions": 97,
+        "full_changed_target": 36,
+        "full_forced_useful": 15,
+        "full_positive_in_losses": 16,
+        "full_positive_in_wins": 58,
+        "full_positive_seats": 87,
+        "full_postponed_target": 22,
+        "full_two_emitters": 13,
+        "games": 300,
+        "passive_advanced_less": 1,
+        "passive_advanced_more": 4,
+        "passive_any": 29,
+        "passive_changed_actions": 42,
+        "passive_changed_target": 5,
+        "passive_forced_useful": 15,
+        "passive_positive_in_losses": 6,
+        "passive_positive_in_wins": 23,
+        "passive_positive_seats": 32,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 3,
+        "qualified": 110
+      },
+      "games": 300,
+      "players": 5,
+      "start": 1753700000,
+      "witnesses": {
+        "full_signal": {
+          "baseline": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "emitters": [
+            3,
+            4
+          ],
+          "seed": 1753700001,
+          "target": 3
+        },
+        "full_target_harm": {
+          "baseline": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "changed_after": 3,
+          "original_after": 4,
+          "seed": 1753700001,
+          "target": 3
+        },
+        "passive_signal": {
+          "baseline": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "emitters": [
+            4
+          ],
+          "seed": 1753700001,
+          "target": 3
+        },
+        "passive_target_harm": {
+          "baseline": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "changed_after": 5,
+          "original_after": 6,
+          "seed": 1753700063,
+          "target": 4
+        }
+      }
+    },
+    {
+      "counts": {
+        "champion_wins": 154,
+        "fixed_seat_eligible": 8,
+        "full_advanced_less": 34,
+        "full_advanced_more": 7,
+        "full_any": 87,
+        "full_changed_actions": 104,
+        "full_changed_target": 41,
+        "full_forced_useful": 16,
+        "full_positive_in_losses": 21,
+        "full_positive_in_wins": 66,
+        "full_positive_seats": 107,
+        "full_postponed_target": 32,
+        "full_two_emitters": 20,
+        "games": 300,
+        "passive_advanced_less": 2,
+        "passive_advanced_more": 4,
+        "passive_any": 36,
+        "passive_changed_actions": 35,
+        "passive_changed_target": 6,
+        "passive_forced_useful": 16,
+        "passive_positive_in_losses": 9,
+        "passive_positive_in_wins": 27,
+        "passive_positive_seats": 38,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 2,
+        "qualified": 120
+      },
+      "games": 300,
+      "players": 5,
+      "start": 1754700000,
+      "witnesses": {
+        "full_signal": {
+          "baseline": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "emitters": [
+            3
+          ],
+          "seed": 1754700001,
+          "target": 3
+        },
+        "full_target_harm": {
+          "baseline": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "changed_after": 3,
+          "original_after": 5,
+          "seed": 1754700001,
+          "target": 3
+        },
+        "passive_signal": {
+          "baseline": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "emitters": [
+            4
+          ],
+          "seed": 1754700016,
+          "target": 3
+        },
+        "passive_target_harm": {
+          "baseline": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "changed_after": 5,
+          "original_after": 6,
+          "seed": 1754700161,
+          "target": 3
+        }
+      }
+    },
+    {
+      "counts": {
+        "champion_wins": 91,
+        "fixed_seat_eligible": 4,
+        "full_advanced_less": 18,
+        "full_advanced_more": 8,
+        "full_any": 40,
+        "full_changed_actions": 85,
+        "full_changed_target": 26,
+        "full_forced_useful": 21,
+        "full_positive_in_losses": 20,
+        "full_positive_in_wins": 20,
+        "full_positive_seats": 47,
+        "full_postponed_target": 22,
+        "full_two_emitters": 7,
+        "games": 400,
+        "passive_advanced_less": 1,
+        "passive_advanced_more": 4,
+        "passive_any": 15,
+        "passive_changed_actions": 54,
+        "passive_changed_target": 5,
+        "passive_forced_useful": 21,
+        "passive_positive_in_losses": 6,
+        "passive_positive_in_wins": 9,
+        "passive_positive_seats": 16,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 1,
+        "qualified": 83
+      },
+      "games": 400,
+      "players": 6,
+      "start": 1753800000,
+      "witnesses": {
+        "full_signal": {
+          "baseline": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "emitters": [
+            2
+          ],
+          "seed": 1753800000,
+          "target": 3
+        },
+        "full_target_harm": {
+          "baseline": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "changed_after": 3,
+          "original_after": 7,
+          "seed": 1753800000,
+          "target": 3
+        },
+        "passive_signal": {
+          "baseline": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "emitters": [
+            5
+          ],
+          "seed": 1753800064,
+          "target": 6
+        },
+        "passive_target_harm": {
+          "baseline": [
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "changed_after": 8,
+          "original_after": 9,
+          "seed": 1753800225,
+          "target": 6
+        }
+      }
+    },
+    {
+      "counts": {
+        "champion_wins": 89,
+        "fixed_seat_eligible": 3,
+        "full_advanced_less": 14,
+        "full_advanced_more": 5,
+        "full_any": 41,
+        "full_changed_actions": 84,
+        "full_changed_target": 19,
+        "full_forced_useful": 22,
+        "full_positive_in_losses": 25,
+        "full_positive_in_wins": 16,
+        "full_positive_seats": 44,
+        "full_postponed_target": 14,
+        "full_two_emitters": 3,
+        "games": 400,
+        "passive_advanced_less": 3,
+        "passive_advanced_more": 3,
+        "passive_any": 18,
+        "passive_changed_actions": 60,
+        "passive_changed_target": 6,
+        "passive_forced_useful": 22,
+        "passive_positive_in_losses": 12,
+        "passive_positive_in_wins": 6,
+        "passive_positive_seats": 20,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 2,
+        "qualified": 91
+      },
+      "games": 400,
+      "players": 6,
+      "start": 1754800000,
+      "witnesses": {
+        "full_signal": {
+          "baseline": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "emitters": [
+            4
+          ],
+          "seed": 1754800011,
+          "target": 4
+        },
+        "full_target_harm": {
+          "baseline": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "changed_after": 4,
+          "original_after": 5,
+          "seed": 1754800011,
+          "target": 4
+        },
+        "passive_signal": {
+          "baseline": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "emitters": [
+            3
+          ],
+          "seed": 1754800025,
+          "target": 4
+        },
+        "passive_target_harm": {
+          "baseline": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "changed": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "changed_after": 4,
+          "original_after": 5,
+          "seed": 1754800072,
+          "target": 3
+        }
+      }
+    }
+  ],
+  "aggregated": {
+    "4": {
+      "games": 600,
+      "counts": {
+        "champion_wins": 474,
+        "fixed_seat_eligible": 39,
+        "full_advanced_less": 110,
+        "full_advanced_more": 3,
+        "full_any": 216,
+        "full_changed_actions": 278,
+        "full_changed_target": 113,
+        "full_forced_useful": 23,
+        "full_positive_in_losses": 11,
+        "full_positive_in_wins": 205,
+        "full_positive_seats": 261,
+        "full_postponed_target": 84,
+        "full_two_emitters": 45,
+        "games": 600,
+        "passive_advanced_less": 2,
+        "passive_advanced_more": 2,
+        "passive_any": 33,
+        "passive_changed_actions": 50,
+        "passive_changed_target": 4,
+        "passive_forced_useful": 23,
+        "passive_positive_in_losses": 1,
+        "passive_positive_in_wins": 32,
+        "passive_positive_seats": 33,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 0,
+        "qualified": 268
+      }
+    },
+    "5": {
+      "games": 600,
+      "counts": {
+        "champion_wins": 318,
+        "fixed_seat_eligible": 13,
+        "full_advanced_less": 63,
+        "full_advanced_more": 14,
+        "full_any": 161,
+        "full_changed_actions": 201,
+        "full_changed_target": 77,
+        "full_forced_useful": 31,
+        "full_positive_in_losses": 37,
+        "full_positive_in_wins": 124,
+        "full_positive_seats": 194,
+        "full_postponed_target": 54,
+        "full_two_emitters": 33,
+        "games": 600,
+        "passive_advanced_less": 3,
+        "passive_advanced_more": 8,
+        "passive_any": 65,
+        "passive_changed_actions": 77,
+        "passive_changed_target": 11,
+        "passive_forced_useful": 31,
+        "passive_positive_in_losses": 15,
+        "passive_positive_in_wins": 50,
+        "passive_positive_seats": 70,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 5,
+        "qualified": 230
+      }
+    },
+    "6": {
+      "games": 800,
+      "counts": {
+        "champion_wins": 180,
+        "fixed_seat_eligible": 7,
+        "full_advanced_less": 32,
+        "full_advanced_more": 13,
+        "full_any": 81,
+        "full_changed_actions": 169,
+        "full_changed_target": 45,
+        "full_forced_useful": 43,
+        "full_positive_in_losses": 45,
+        "full_positive_in_wins": 36,
+        "full_positive_seats": 91,
+        "full_postponed_target": 36,
+        "full_two_emitters": 10,
+        "games": 800,
+        "passive_advanced_less": 4,
+        "passive_advanced_more": 7,
+        "passive_any": 33,
+        "passive_changed_actions": 114,
+        "passive_changed_target": 11,
+        "passive_forced_useful": 43,
+        "passive_positive_in_losses": 18,
+        "passive_positive_in_wins": 15,
+        "passive_positive_seats": 36,
+        "passive_postponed_target": 0,
+        "passive_two_emitters": 3,
+        "qualified": 174
+      }
+    }
+  }
+}
