@@ -245,8 +245,8 @@ class H265Coherent:
                 if own not in tables[seat]:
                     raise AssertionError(("H265 SIX own cards excluded",seat,own))
                 return tables[seat][own]
-            from standard_champions import pre_h191_standard
-            return pre_h191_standard(6)(hand,target,history,seat,rng)
+            from standard_champions import pre_h126_six
+            return pre_h126_six()(hand,target,history,seat,rng)
         return hand[0] if len(hand)==1 else H265Opening(self.players,self.mode)(
             hand,target,history,seat,rng)
 

@@ -186,9 +186,9 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         # H265: replay full altered third-last public rank mutex on every
         # hypothetical original physical hand, never H196 old likelihood.
         from h265_rank_mutex_standard import H265Opening
-        from standard_champions import pre_h191_standard
+        from standard_champions import pre_h126_six
         changed=H265Opening(6,reference_id.replace("h265_",""))
-        fourth=pre_h191_standard(6)
+        fourth=pre_h126_six()
         def reference(hand,target,history,seat,rng):
             if len(history)<3:
                 return changed(hand,target,history,seat,rng)
