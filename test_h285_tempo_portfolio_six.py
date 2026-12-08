@@ -21,12 +21,11 @@ class H285SkepticalTests(unittest.TestCase):
                 won, trace = play(physical, champion_standard(n),
                                   Random(seed + 10000000), trace=True, cards_per_turn=1)
                 self.assertEqual(independent_replay(physical, trace) > 10, won)
-                for _before, moves, _after in trace:
-                    active = [s for s, hand in enumerate(physical)
-                              if len(hand) > len([1 for _, prev, _ in trace[:trace.index((_before, moves, _after))]
-                                                  for p, _ in prev if p == s])]
+                for round_ix, (_before, moves, _after) in enumerate(trace):
+                    active = tuple(s for s, hand in enumerate(physical)
+                                   if len(hand) > round_ix)
+                    self.assertEqual(tuple(s for s, _ in moves), active)
                     self.assertEqual(len(moves), len(set(s for s, _ in moves)))
-                    self.assertEqual(tuple(s for s, _ in moves), tuple(sorted(s for s, _ in moves)))
 
     def test_frozen_fresh_seeds(self):
         self.assertEqual(GAMES, 400)
