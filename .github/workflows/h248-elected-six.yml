@@ -1,0 +1,36 @@
+name: H248 public-elected SIX early signal trial
+on:
+  push:
+    paths:
+      - "h248_elected_sender_six.py"
+      - "test_h248_elected_sender_six.py"
+      - "H248_FROZEN_ELECTED_SENDER_PROTOCOL.md"
+      - ".github/workflows/h248-elected-six.yml"
+      - "exact_public_team_six.py"
+  workflow_dispatch:
+jobs:
+  skeptical_private_policy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py exact_public_team_six.py h248_elected_sender_six.py test_h248_elected_sender_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h248_elected_sender_six
+  paired_original_six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 1749600000, games: 200 }
+          - { start: 1750600000, games: 200 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h248_elected_sender_six.py ${{ matrix.start }} ${{ matrix.games }}
