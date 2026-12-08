@@ -1,0 +1,35 @@
+name: H276 coherent shifted adjacent SIX original deal trial
+on:
+  push:
+    paths:
+      - "h276_shifted_six.py"
+      - "test_h276_shifted_six.py"
+      - "H276_FROZEN_SHIFTED_SIX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h276-shifted-six.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h272_two_seat_risk test_h274_posterior_pair_identity test_h276_shifted_six
+  matched_original_six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1971600000, n: 600}
+          - {start: 1972600000, n: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h276_shifted_six.py ${{ matrix.start }} ${{ matrix.n }}
