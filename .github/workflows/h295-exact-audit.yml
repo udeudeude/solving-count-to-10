@@ -1,0 +1,17 @@
+name: H295 Exact Second-Turn Audit
+on:
+  push:
+    paths:
+      - 'h295_exact_audit.py'
+      - '.github/workflows/h295-exact-audit.yml'
+  workflow_dispatch:
+jobs:
+  independent-original-mass:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h295_exact_audit.py
