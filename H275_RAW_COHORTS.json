@@ -1,0 +1,46 @@
+{
+  "frozen_source": "https://github.com/udeudeude/solving-count-to-10/blob/main/h275_antipodal_four.py",
+  "frozen_protocol": "https://github.com/udeudeude/solving-count-to-10/blob/main/H275_FROZEN_ANTIPODAL_FOUR.md",
+  "original_trial_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48060570101",
+  "corrected_independent_test_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48060605619",
+  "test_only_patch": "9bb9314d674ee06fc917492d983e1c16e76a8c2e",
+  "verified_original_jobs": [
+    {
+      "job": 147457255376,
+      "players": 4,
+      "start": 1961400000,
+      "games": 600,
+      "champion_wins": 487,
+      "challenger_wins": 488,
+      "rescues": 11,
+      "regressions": 10,
+      "interventions": 80,
+      "paired_p": 1,
+      "rescue_seed": 1961400203,
+      "regression_seed": 1961400025,
+      "changed_opening_seed": 1961400014
+    },
+    {
+      "job": 147457255246,
+      "players": 4,
+      "start": 1962400000,
+      "games": 600,
+      "champion_wins": 494,
+      "challenger_wins": 494,
+      "rescues": 9,
+      "regressions": 9,
+      "interventions": 75,
+      "paired_p": 1,
+      "rescue_seed": 1962400098,
+      "regression_seed": 1962400053,
+      "changed_opening_seed": 1962400013
+    }
+  ],
+  "verification": {
+    "complete_original_paired_games": 1200,
+    "complete_original_jobs_passed": 2,
+    "independent_corrected_tests_passed": 9,
+    "second_block_duplicate_replayed_identically": true,
+    "promotion_gate": "failed: both blocks positive and pooled p<0.01 required"
+  }
+}
