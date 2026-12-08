@@ -1,0 +1,40 @@
+name: H284 six-player exact pair-calendar Hall verification
+
+on:
+  push:
+    paths:
+      - 'h284_pair_hall_six.py'
+      - 'test_h284_pair_hall_six.py'
+      - '.github/workflows/h284-pair-hall-six.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent finite Hall proof and original-game replay
+        run: python -m unittest test_h284_pair_hall_six -v
+
+  frozen-original-cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [uniform_a, uniform_b, cluster_a, cluster_b]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact exhaustive representative/Hall search, 20000 original deals
+        run: python h284_pair_hall_six.py ${{ matrix.mode }} 20000 | tee H284-${{ matrix.mode }}.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: H284-${{ matrix.mode }}
+          path: H284-${{ matrix.mode }}.txt
