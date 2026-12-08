@@ -1,0 +1,318 @@
+{
+  "registered_on": "2026-12-07",
+  "workflow_run": 47977806845,
+  "cohorts": [
+    {
+      "counts": {
+        "H251_marker_false": 8,
+        "H251_marker_true": 18,
+        "H251_modified_plays": 11,
+        "H251_silent_false": 206,
+        "H251_silent_true": 252,
+        "H253_marker_false": 8,
+        "H253_marker_true": 34,
+        "H253_modified_plays": 27,
+        "H253_silent_false": 206,
+        "H253_silent_true": 236,
+        "champion_wins": 202,
+        "defeats_with_new_true": 1,
+        "eligible_games": 121,
+        "games": 250,
+        "games_with_new_true": 15,
+        "holders": 270,
+        "new_true_plays": 16,
+        "new_true_plays_in_defeats": 2,
+        "qualified_defeats": 11,
+        "seats": 484
+      },
+      "games": 250,
+      "players": 4,
+      "pooled_mutual_information_bits": {
+        "H251": 0.003101637,
+        "H253": 0.019177691
+      },
+      "start": 1763600000,
+      "witnesses": {
+        "false_rank1": 1763600084,
+        "new_true": 1763600015,
+        "new_true_in_defeat": 1763600195
+      }
+    },
+    {
+      "counts": {
+        "H251_marker_false": 7,
+        "H251_marker_true": 15,
+        "H251_modified_plays": 12,
+        "H251_silent_false": 192,
+        "H251_silent_true": 254,
+        "H253_marker_false": 7,
+        "H253_marker_true": 21,
+        "H253_modified_plays": 18,
+        "H253_silent_false": 192,
+        "H253_silent_true": 248,
+        "champion_wins": 208,
+        "defeats_with_new_true": 0,
+        "eligible_games": 117,
+        "games": 250,
+        "games_with_new_true": 6,
+        "holders": 269,
+        "new_true_plays": 6,
+        "new_true_plays_in_defeats": 0,
+        "qualified_defeats": 8,
+        "seats": 468
+      },
+      "games": 250,
+      "players": 4,
+      "pooled_mutual_information_bits": {
+        "H251": 0.001717343,
+        "H253": 0.006107772
+      },
+      "start": 1764600000,
+      "witnesses": {
+        "false_rank1": 1764600012,
+        "new_true": 1764600058
+      }
+    },
+    {
+      "counts": {
+        "H251_marker_false": 16,
+        "H251_marker_true": 26,
+        "H251_modified_plays": 28,
+        "H251_silent_false": 269,
+        "H251_silent_true": 204,
+        "H253_marker_false": 16,
+        "H253_marker_true": 33,
+        "H253_modified_plays": 35,
+        "H253_silent_false": 269,
+        "H253_silent_true": 197,
+        "champion_wins": 127,
+        "defeats_with_new_true": 4,
+        "eligible_games": 103,
+        "games": 250,
+        "games_with_new_true": 7,
+        "holders": 230,
+        "new_true_plays": 7,
+        "new_true_plays_in_defeats": 4,
+        "qualified_defeats": 33,
+        "seats": 515
+      },
+      "games": 250,
+      "players": 5,
+      "pooled_mutual_information_bits": {
+        "H251": 0.007675202,
+        "H253": 0.015836761
+      },
+      "start": 1765600000,
+      "witnesses": {
+        "false_rank1": 1765600005,
+        "new_true": 1765600001,
+        "new_true_in_defeat": 1765600001
+      }
+    },
+    {
+      "counts": {
+        "H251_marker_false": 14,
+        "H251_marker_true": 23,
+        "H251_modified_plays": 21,
+        "H251_silent_false": 235,
+        "H251_silent_true": 203,
+        "H253_marker_false": 14,
+        "H253_marker_true": 31,
+        "H253_modified_plays": 29,
+        "H253_silent_false": 235,
+        "H253_silent_true": 195,
+        "champion_wins": 137,
+        "defeats_with_new_true": 2,
+        "eligible_games": 95,
+        "games": 250,
+        "games_with_new_true": 8,
+        "holders": 226,
+        "new_true_plays": 8,
+        "new_true_plays_in_defeats": 2,
+        "qualified_defeats": 20,
+        "seats": 475
+      },
+      "games": 250,
+      "players": 5,
+      "pooled_mutual_information_bits": {
+        "H251": 0.005219775,
+        "H253": 0.013966244
+      },
+      "start": 1766600000,
+      "witnesses": {
+        "false_rank1": 1766600011,
+        "new_true": 1766600002,
+        "new_true_in_defeat": 1766600102
+      }
+    },
+    {
+      "counts": {
+        "H251_marker_false": 17,
+        "H251_marker_true": 9,
+        "H251_modified_plays": 22,
+        "H251_silent_false": 230,
+        "H251_silent_true": 116,
+        "H253_marker_false": 17,
+        "H253_marker_true": 10,
+        "H253_modified_plays": 23,
+        "H253_silent_false": 230,
+        "H253_silent_true": 115,
+        "champion_wins": 47,
+        "defeats_with_new_true": 0,
+        "eligible_games": 62,
+        "games": 250,
+        "games_with_new_true": 1,
+        "holders": 125,
+        "new_true_plays": 1,
+        "new_true_plays_in_defeats": 0,
+        "qualified_defeats": 34,
+        "seats": 372
+      },
+      "games": 250,
+      "players": 6,
+      "pooled_mutual_information_bits": {
+        "H251": 0.000024831,
+        "H253": 0.000294247
+      },
+      "start": 1767600000,
+      "witnesses": {
+        "false_rank1": 1767600013,
+        "new_true": 1767600162
+      }
+    },
+    {
+      "counts": {
+        "H251_marker_false": 22,
+        "H251_marker_true": 16,
+        "H251_modified_plays": 20,
+        "H251_silent_false": 248,
+        "H251_silent_true": 122,
+        "H253_marker_false": 22,
+        "H253_marker_true": 20,
+        "H253_modified_plays": 24,
+        "H253_silent_false": 248,
+        "H253_silent_true": 118,
+        "champion_wins": 54,
+        "defeats_with_new_true": 2,
+        "eligible_games": 68,
+        "games": 250,
+        "games_with_new_true": 3,
+        "holders": 138,
+        "new_true_plays": 4,
+        "new_true_plays_in_defeats": 3,
+        "qualified_defeats": 43,
+        "seats": 408
+      },
+      "games": 250,
+      "players": 6,
+      "pooled_mutual_information_bits": {
+        "H251": 0.002202704,
+        "H253": 0.006735547
+      },
+      "start": 1768600000,
+      "witnesses": {
+        "false_rank1": 1768600034,
+        "new_true": 1768600205,
+        "new_true_in_defeat": 1768600229
+      }
+    }
+  ],
+  "summary": {
+    "4": {
+      "games": 500,
+      "counts": {
+        "H251_marker_false": 15,
+        "H251_marker_true": 33,
+        "H251_modified_plays": 23,
+        "H251_silent_false": 398,
+        "H251_silent_true": 506,
+        "H253_marker_false": 15,
+        "H253_marker_true": 55,
+        "H253_modified_plays": 45,
+        "H253_silent_false": 398,
+        "H253_silent_true": 484,
+        "champion_wins": 410,
+        "defeats_with_new_true": 1,
+        "eligible_games": 238,
+        "games": 500,
+        "games_with_new_true": 21,
+        "holders": 539,
+        "new_true_plays": 22,
+        "new_true_plays_in_defeats": 2,
+        "qualified_defeats": 19,
+        "seats": 952
+      },
+      "cohorts": [
+        1763600000,
+        1764600000
+      ],
+      "h253_true_ratio": 1.667,
+      "h253_positive_precision": 0.7857,
+      "h251_positive_precision": 0.6875
+    },
+    "5": {
+      "games": 500,
+      "counts": {
+        "H251_marker_false": 30,
+        "H251_marker_true": 49,
+        "H251_modified_plays": 49,
+        "H251_silent_false": 504,
+        "H251_silent_true": 407,
+        "H253_marker_false": 30,
+        "H253_marker_true": 64,
+        "H253_modified_plays": 64,
+        "H253_silent_false": 504,
+        "H253_silent_true": 392,
+        "champion_wins": 264,
+        "defeats_with_new_true": 6,
+        "eligible_games": 198,
+        "games": 500,
+        "games_with_new_true": 15,
+        "holders": 456,
+        "new_true_plays": 15,
+        "new_true_plays_in_defeats": 6,
+        "qualified_defeats": 53,
+        "seats": 990
+      },
+      "cohorts": [
+        1765600000,
+        1766600000
+      ],
+      "h253_true_ratio": 1.306,
+      "h253_positive_precision": 0.6809,
+      "h251_positive_precision": 0.6203
+    },
+    "6": {
+      "games": 500,
+      "counts": {
+        "H251_marker_false": 39,
+        "H251_marker_true": 25,
+        "H251_modified_plays": 42,
+        "H251_silent_false": 478,
+        "H251_silent_true": 238,
+        "H253_marker_false": 39,
+        "H253_marker_true": 30,
+        "H253_modified_plays": 47,
+        "H253_silent_false": 478,
+        "H253_silent_true": 233,
+        "champion_wins": 101,
+        "defeats_with_new_true": 2,
+        "eligible_games": 130,
+        "games": 500,
+        "games_with_new_true": 4,
+        "holders": 263,
+        "new_true_plays": 5,
+        "new_true_plays_in_defeats": 3,
+        "qualified_defeats": 77,
+        "seats": 780
+      },
+      "cohorts": [
+        1767600000,
+        1768600000
+      ],
+      "h253_true_ratio": 1.2,
+      "h253_positive_precision": 0.4348,
+      "h251_positive_precision": 0.3906
+    }
+  }
+}
