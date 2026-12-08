@@ -1,0 +1,39 @@
+name: H283 full-deck collision-free scheduling theorem and offline paired cohorts
+on:
+  push:
+    paths:
+      - "h283_collision_free_schedule.py"
+      - "test_h283_collision_free_schedule.py"
+      - "H283_COLLISION_FREE_THEOREM.md"
+      - ".github/workflows/h283-collision-free.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Skeptic original-engine and hand-multiplicity audit
+        run: python -m unittest -v test_standard_four_five_six test_h283_collision_free_schedule
+  postdeal_original_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2026683300, n: 1000}
+          - {players: 4, start: 2026684300, n: 1000}
+          - {players: 5, start: 2026783300, n: 1000}
+          - {players: 5, start: 2026784300, n: 1000}
+          - {players: 6, start: 2026883300, n: 1000}
+          - {players: 6, start: 2026884300, n: 1000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h283_collision_free_schedule.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
