@@ -1,0 +1,39 @@
+name: H249 one-sided pulse original STANDARD census
+on:
+  push:
+    paths:
+      - "h249_one_sided_pulse.py"
+      - "test_h249_one_sided_pulse.py"
+      - "H249_FROZEN_ONE_SIDED_PULSE_PROTOCOL.md"
+      - ".github/workflows/h249-one-sided-pulse.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_exact_and_original_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h249_one_sided_pulse.py test_h249_one_sided_pulse.py
+      - run: python -m unittest -v test_standard_four_five_six test_h249_one_sided_pulse
+  independent_original_four_five_six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1751600000, games: 300 }
+          - { players: 4, start: 1752600000, games: 300 }
+          - { players: 5, start: 1751700000, games: 300 }
+          - { players: 5, start: 1752700000, games: 300 }
+          - { players: 6, start: 1751800000, games: 400 }
+          - { players: 6, start: 1752800000, games: 400 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h249_one_sided_pulse.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
