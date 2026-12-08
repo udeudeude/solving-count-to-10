@@ -1,0 +1,21 @@
+name: H282 original STANDARD first-round information theorem
+on:
+  push:
+    paths:
+      - h282_first_round_gap.py
+      - test_h282_first_round_gap.py
+      - .github/workflows/h282-first-round-gap.yml
+  workflow_dispatch:
+jobs:
+  mathematical-and-physical-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exhaustive 4 5 6 geometry and actual original engine replay
+        run: |
+          python -m unittest -v test_h282_first_round_gap
+          python h282_first_round_gap.py
