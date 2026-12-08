@@ -1,0 +1,17 @@
+name: H292 Physical Failure Atlas
+on:
+  push:
+    paths:
+      - 'h292_failure_atlas.py'
+      - '.github/workflows/h292-failure-atlas.yml'
+  workflow_dispatch:
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h292_failure_atlas.py
