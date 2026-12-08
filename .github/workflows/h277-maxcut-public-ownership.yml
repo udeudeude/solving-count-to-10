@@ -1,0 +1,20 @@
+name: H277 exact MAX-CUT public ownership theorem independent proof
+on:
+  push:
+    paths:
+      - "h277_public_claim_maxcut.py"
+      - "test_h277_public_claim_maxcut.py"
+      - "H277_MAXCUT_CLAIMANT_THEOREM.md"
+      - ".github/workflows/h277-maxcut-public-ownership.yml"
+  workflow_dispatch:
+jobs:
+  independent_exact_tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h277_public_claim_maxcut
+      - run: python h277_public_claim_maxcut.py
