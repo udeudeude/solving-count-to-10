@@ -1,0 +1,184 @@
+{
+  "tag": "H287_INDEPENDENT_GITHUB_ORIGINAL_ENGINE_COMPLETE_OFFLINE_NOT_PLAYABLE",
+  "date": "2026-12-08",
+  "run_id": 48129465739,
+  "source_commit": "1c21ee38988b985734afd5149d6f2bc925a56feb",
+  "results": [
+    {
+      "counts": {
+        "deals": 1000,
+        "paired_anchor_first_two_counted": 1000,
+        "paired_anchor_wins": 145,
+        "paired_regressions": 86,
+        "paired_rescues": 43,
+        "single_anchor_first_two_counted": 988,
+        "single_anchor_wins": 188
+      },
+      "first_witnesses": {
+        "first_regression": 2030876160,
+        "first_rescue": 2030876124
+      },
+      "games": 1000,
+      "paired_exact_p": 0.00019194241357169099,
+      "players": 4,
+      "start": 2030876100,
+      "tag": "H287_HINDSIGHT_ONLY_NOT_PLAYABLE",
+      "independent_job_id": 147701409677
+    },
+    {
+      "counts": {
+        "deals": 1000,
+        "paired_anchor_first_two_counted": 1000,
+        "paired_anchor_wins": 131,
+        "paired_regressions": 74,
+        "paired_rescues": 44,
+        "single_anchor_first_two_counted": 992,
+        "single_anchor_wins": 161
+      },
+      "first_witnesses": {
+        "first_regression": 2030976100,
+        "first_rescue": 2030976110
+      },
+      "games": 1000,
+      "paired_exact_p": 0.007330019969069093,
+      "players": 4,
+      "start": 2030976100,
+      "tag": "H287_HINDSIGHT_ONLY_NOT_PLAYABLE",
+      "independent_job_id": 147701409875
+    },
+    {
+      "counts": {
+        "deals": 1000,
+        "paired_anchor_first_two_counted": 1000,
+        "paired_anchor_wins": 581,
+        "paired_regressions": 157,
+        "paired_rescues": 150,
+        "single_anchor_first_two_counted": 998,
+        "single_anchor_wins": 588
+      },
+      "first_witnesses": {
+        "first_regression": 2031876103,
+        "first_rescue": 2031876109
+      },
+      "games": 1000,
+      "paired_exact_p": 0.7320833003037696,
+      "players": 5,
+      "start": 2031876100,
+      "tag": "H287_HINDSIGHT_ONLY_NOT_PLAYABLE",
+      "independent_job_id": 147701409631
+    },
+    {
+      "counts": {
+        "deals": 1000,
+        "paired_anchor_first_two_counted": 1000,
+        "paired_anchor_wins": 583,
+        "paired_regressions": 155,
+        "paired_rescues": 148,
+        "single_anchor_first_two_counted": 994,
+        "single_anchor_wins": 590
+      },
+      "first_witnesses": {
+        "first_regression": 2031976103,
+        "first_rescue": 2031976105
+      },
+      "games": 1000,
+      "paired_exact_p": 0.7303898386841969,
+      "players": 5,
+      "start": 2031976100,
+      "tag": "H287_HINDSIGHT_ONLY_NOT_PLAYABLE",
+      "independent_job_id": 147701409519
+    },
+    {
+      "counts": {
+        "deals": 1000,
+        "paired_anchor_first_two_counted": 1000,
+        "paired_anchor_wins": 822,
+        "paired_regressions": 110,
+        "paired_rescues": 79,
+        "single_anchor_first_two_counted": 1000,
+        "single_anchor_wins": 853
+      },
+      "first_witnesses": {
+        "first_regression": 2032876111,
+        "first_rescue": 2032876113
+      },
+      "games": 1000,
+      "paired_exact_p": 0.028828250312142204,
+      "players": 6,
+      "start": 2032876100,
+      "tag": "H287_HINDSIGHT_ONLY_NOT_PLAYABLE",
+      "independent_job_id": 147701409778
+    },
+    {
+      "counts": {
+        "deals": 1000,
+        "paired_anchor_first_two_counted": 1000,
+        "paired_anchor_wins": 834,
+        "paired_regressions": 112,
+        "paired_rescues": 76,
+        "single_anchor_first_two_counted": 998,
+        "single_anchor_wins": 870
+      },
+      "first_witnesses": {
+        "first_regression": 2032976104,
+        "first_rescue": 2032976150
+      },
+      "games": 1000,
+      "paired_exact_p": 0.010498774606726869,
+      "players": 6,
+      "start": 2032976100,
+      "tag": "H287_HINDSIGHT_ONLY_NOT_PLAYABLE",
+      "independent_job_id": 147701409599
+    }
+  ],
+  "aggregates": {
+    "4": {
+      "deals": 2000,
+      "paired_anchor_first_two_counted": 2000,
+      "paired_anchor_wins": 276,
+      "paired_regressions": 160,
+      "paired_rescues": 87,
+      "single_anchor_first_two_counted": 1980,
+      "single_anchor_wins": 349,
+      "paired_exact_p": 0.000003966391939079164,
+      "first_block_seeds": [
+        2030876100,
+        2030976100
+      ],
+      "first_rescue": 2030876124,
+      "first_regression": 2030876160
+    },
+    "5": {
+      "deals": 2000,
+      "paired_anchor_first_two_counted": 2000,
+      "paired_anchor_wins": 1164,
+      "paired_regressions": 312,
+      "paired_rescues": 298,
+      "single_anchor_first_two_counted": 1992,
+      "single_anchor_wins": 1178,
+      "paired_exact_p": 0.5986780757969061,
+      "first_block_seeds": [
+        2031876100,
+        2031976100
+      ],
+      "first_rescue": 2031876109,
+      "first_regression": 2031876103
+    },
+    "6": {
+      "deals": 2000,
+      "paired_anchor_first_two_counted": 2000,
+      "paired_anchor_wins": 1656,
+      "paired_regressions": 222,
+      "paired_rescues": 155,
+      "single_anchor_first_two_counted": 1998,
+      "single_anchor_wins": 1723,
+      "paired_exact_p": 0.0006563503311882244,
+      "first_block_seeds": [
+        2032876100,
+        2032976100
+      ],
+      "first_rescue": 2032876113,
+      "first_regression": 2032876111
+    }
+  }
+}
