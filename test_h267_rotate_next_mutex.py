@@ -17,8 +17,9 @@ class H267Tests(unittest.TestCase):
         for p in (5,6):
             cut=CUT[p]
             for t in range(2,11):
-                prefix=tuple((t,tuple((s,1) for s in range(p)),t)
-                              for _ in range(cut))
+                prefix=tuple((t,tuple((s,t if i==0 and s==0 else 1)
+                                      for s in range(p)),t)
+                              for i in range(cut))
                 self.assertEqual(privileged(p,t,prefix,"rotate_next"),
                                  (t+cut)%p)
                 self.assertEqual(trigger(p,t,prefix),True)
