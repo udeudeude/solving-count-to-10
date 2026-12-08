@@ -1,0 +1,20 @@
+name: H286 exact rainbow hypergraph no-talk opening
+on:
+  push:
+    paths:
+      - "h286_rainbow_no_talk.py"
+      - "test_h286_rainbow_no_talk.py"
+      - "H286_RAINBOW_FIRST_ROUND_THEOREM.md"
+      - ".github/workflows/h286-rainbow-first-round.yml"
+  workflow_dispatch:
+jobs:
+  independent_exhaustive_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h286_rainbow_no_talk
+      - run: python h286_rainbow_no_talk.py
