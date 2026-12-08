@@ -49,7 +49,7 @@ class H267Tests(unittest.TestCase):
                 self.assertEqual(tuple(map(len,original)),SIZES[players])
                 past,control=play(original,champion_standard(players),
                     Random(seed+10000000),trace=True,cards_per_turn=1)
-                won,history=play(original,H267Coherent(players),
+                won,history=play(original,H267Coherent(players,"rotate_next"),
                     Random(seed+10000000),trace=True,cards_per_turn=1)
                 self.assertEqual((independent_replay(original,history)>10),won)
                 self.assertEqual((independent_replay(original,control)>10),past)
@@ -64,7 +64,7 @@ class H267Tests(unittest.TestCase):
             for k in range(35):
                 seed=1871000000+players*100+k
                 original=deal(players,Random(seed))
-                won,history=play(original,H267Coherent(players),
+                won,history=play(original,H267Coherent(players,"rotate_next"),
                     Random(seed+10000000),trace=True,cards_per_turn=1)
                 cut=CUT[players]
                 if len(history)<=cut+1 or not prior_trigger(players,history[:cut+1]):

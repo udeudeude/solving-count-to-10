@@ -1,0 +1,35 @@
+name: H268 SIX public least-exposed claimant original paired games
+on:
+  push:
+    paths:
+      - "h268_least_exposed_six.py"
+      - "test_h268_least_exposed_six.py"
+      - "H268_FROZEN_LEAST_EXPOSED_SIX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h268-least-exposed-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h264_four_champion_promotion test_h267_rotate_next_mutex test_h268_least_exposed_six
+  actual_original_paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1881600000, n: 400}
+          - {start: 1882600000, n: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h268_least_exposed_six.py ${{ matrix.start }} ${{ matrix.n }}
