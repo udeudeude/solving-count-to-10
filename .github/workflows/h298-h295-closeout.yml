@@ -1,0 +1,20 @@
+name: H298 Independent H295 Paired Cohort Closeout
+on:
+  push:
+    paths:
+      - 'h298_h295_closeout.py'
+      - 'test_h298_h295_closeout.py'
+      - 'H295_COHORT_SUMMARIES.json'
+      - '.github/workflows/h298-h295-closeout.yml'
+  workflow_dispatch:
+jobs:
+  paired-arithmetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h298_h295_closeout.py
+      - run: python -m unittest -v test_h298_h295_closeout
