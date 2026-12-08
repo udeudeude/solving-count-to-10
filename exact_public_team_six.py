@@ -158,6 +158,18 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
             if len(history) < 3:
                 return changed(hand,target,history,seat,rng)
             return fourth(hand,target,history,seat,rng)
+    elif reference_id == "h248_elected_one_shot":
+        # H248: publicly elect sender from first-round attributable ranks,
+        # then replay sender's bit/erasure and receiver's contingent response
+        # for EVERY hypothetical initial physical hand.
+        from h248_elected_sender_six import H248Opening
+        from standard_champions import pre_h126_six
+        changed = H248Opening()
+        fourth = pre_h126_six()
+        def reference(hand, target, history, seat, rng):
+            if len(history) < 3:
+                return changed(hand, target, history, seat, rng)
+            return fourth(hand, target, history, seat, rng)
     elif reference_id == "h116":
         # H116 has the same first three rounds as the old shield, but
         # a different fourth-round prescription in certified-zero states.
