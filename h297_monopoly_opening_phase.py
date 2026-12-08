@@ -77,6 +77,26 @@ def verify():
             assert any(len(A)==1 for A in ties) and any(len(A)==2 for A in ties)
             for lam in (breakpoint+Fraction(1,1000),1,2,10):
                 assert all(len(A)==1 for A in optimal(n,lam)[1])
+    # Rigorous ALL-LAMBDA upper-envelope proof, not just a sampled grid.
+    # Every candidate score is affine in lambda, so two endpoint checks
+    # establish dominance on [0,switch]. Beyond switch, the winning single
+    # claimant has slope 0 and all competing collision counts are >=0.
+    for n in CAPACITIES:
+        one=predicted(n,(0,))
+        if n==4:
+            assert one[1]==0
+            assert all(predicted(n,A)[0]<=one[0] for A in subsets(n))
+            continue
+        threshold={5:Fraction(10,23),6:Fraction(11,12)}[n]
+        two=predicted(n,(0,1))
+        assert one[1]==0 and two[1]>0
+        assert one[0]-threshold*one[1]==two[0]-threshold*two[1]
+        assert all(
+            predicted(n,A)[0]<=two[0] and
+            predicted(n,A)[0]-threshold*predicted(n,A)[1]
+                <=one[0]-threshold*one[1]
+            for A in subsets(n)
+        )
     return {n:{"single":predicted(n,(0,)),
                "two":predicted(n,(0,1)),
                "zero":predicted(n,())} for n in CAPACITIES}
