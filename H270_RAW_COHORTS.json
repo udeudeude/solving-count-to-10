@@ -1,0 +1,332 @@
+{
+  "source_workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48030070844",
+  "skeptical_job": 147352514080,
+  "cohorts": [
+    {
+      "name": "six_a",
+      "job_id": 147352514246,
+      "data": {
+        "counts": {
+          "champion_wins": 88,
+          "force_regress_vs_champion": 10,
+          "force_regress_vs_h268": 2,
+          "force_rescue_vs_champion": 8,
+          "force_rescue_vs_h268": 2,
+          "force_round3_changed": 61,
+          "force_wins": 86,
+          "games": 400,
+          "h268_regress_vs_champion": 11,
+          "h268_regress_vs_h268": 0,
+          "h268_rescue_vs_champion": 9,
+          "h268_rescue_vs_h268": 0,
+          "h268_round3_changed": 66,
+          "h268_wins": 86,
+          "nonowner_double_target": 5,
+          "owner_holds_target": 35,
+          "triggered": 102,
+          "triggered_champion_loss": 81,
+          "waiver_regress_vs_champion": 10,
+          "waiver_regress_vs_h268": 2,
+          "waiver_rescue_vs_champion": 8,
+          "waiver_rescue_vs_h268": 2,
+          "waiver_round3_changed": 61,
+          "waiver_wins": 86
+        },
+        "games": 400,
+        "paired_p": {
+          "force_vs_champion": 0.8145294189453125,
+          "force_vs_h268": 1,
+          "waiver_vs_champion": 0.8145294189453125,
+          "waiver_vs_h268": 1
+        },
+        "players": 6,
+        "start": 1901600000,
+        "witnesses": {
+          "double_target": 1901600007,
+          "force_regress_vs_champion": 1901600105,
+          "force_regress_vs_h268": 1901600105,
+          "force_rescue_vs_champion": 1901600002,
+          "force_rescue_vs_h268": 1901600007,
+          "h268_regress_vs_champion": 1901600007,
+          "h268_rescue_vs_champion": 1901600002,
+          "waiver_regress_vs_champion": 1901600105,
+          "waiver_regress_vs_h268": 1901600105,
+          "waiver_rescue_vs_champion": 1901600002,
+          "waiver_rescue_vs_h268": 1901600007
+        }
+      }
+    },
+    {
+      "name": "six_b",
+      "job_id": 147352513707,
+      "data": {
+        "counts": {
+          "champion_wins": 90,
+          "force_regress_vs_champion": 12,
+          "force_regress_vs_h268": 0,
+          "force_rescue_vs_champion": 8,
+          "force_rescue_vs_h268": 3,
+          "force_round3_changed": 60,
+          "force_wins": 86,
+          "games": 400,
+          "h268_regress_vs_champion": 14,
+          "h268_regress_vs_h268": 0,
+          "h268_rescue_vs_champion": 7,
+          "h268_rescue_vs_h268": 0,
+          "h268_round3_changed": 66,
+          "h268_wins": 83,
+          "nonowner_double_target": 6,
+          "owner_holds_target": 44,
+          "triggered": 94,
+          "triggered_champion_loss": 64,
+          "waiver_regress_vs_champion": 12,
+          "waiver_regress_vs_h268": 0,
+          "waiver_rescue_vs_champion": 8,
+          "waiver_rescue_vs_h268": 3,
+          "waiver_round3_changed": 60,
+          "waiver_wins": 86
+        },
+        "games": 400,
+        "paired_p": {
+          "force_vs_champion": 0.5034446716308594,
+          "force_vs_h268": 0.25,
+          "waiver_vs_champion": 0.5034446716308594,
+          "waiver_vs_h268": 0.25
+        },
+        "players": 6,
+        "start": 1902600000,
+        "witnesses": {
+          "double_target": 1902600014,
+          "force_regress_vs_champion": 1902600014,
+          "force_rescue_vs_champion": 1902600072,
+          "force_rescue_vs_h268": 1902600380,
+          "h268_regress_vs_champion": 1902600014,
+          "h268_rescue_vs_champion": 1902600072,
+          "waiver_regress_vs_champion": 1902600014,
+          "waiver_rescue_vs_champion": 1902600072,
+          "waiver_rescue_vs_h268": 1902600380
+        }
+      }
+    },
+    {
+      "name": "four_a",
+      "job_id": 147352514341,
+      "data": {
+        "counts": {
+          "champion_wins": 205,
+          "force_changed": 2,
+          "force_immediate_progress": 2,
+          "force_less_future_expenditure": 0,
+          "force_more_future_expenditure": 0,
+          "force_new_target_on_source_loss": 0,
+          "force_new_unique_target": 2,
+          "games": 250,
+          "nonowner_double": 4,
+          "nonowner_double_champion_defeat": 0,
+          "owner_vacant": 5,
+          "triggered_champion_defeats": 0,
+          "triggers": 12,
+          "waiver_changed": 0,
+          "waiver_immediate_progress": 0,
+          "waiver_less_future_expenditure": 0,
+          "waiver_more_future_expenditure": 0,
+          "waiver_new_target_on_source_loss": 0,
+          "waiver_new_unique_target": 0
+        },
+        "examples": {
+          "force_first_rescue_opportunity": 1891400137,
+          "nonowner_double": 1891400042
+        },
+        "games": 250,
+        "players": 4,
+        "start": 1891400000,
+        "uniform_policy_blind_nonowner": "7/45",
+        "uniform_policy_blind_same": "8/45"
+      }
+    },
+    {
+      "name": "four_b",
+      "job_id": 147352514270,
+      "data": {
+        "counts": {
+          "champion_wins": 204,
+          "force_changed": 3,
+          "force_immediate_progress": 3,
+          "force_less_future_expenditure": 0,
+          "force_more_future_expenditure": 0,
+          "force_new_target_on_source_loss": 0,
+          "force_new_unique_target": 3,
+          "games": 250,
+          "nonowner_double": 5,
+          "nonowner_double_champion_defeat": 0,
+          "owner_vacant": 9,
+          "triggered_champion_defeats": 0,
+          "triggers": 15,
+          "waiver_changed": 0,
+          "waiver_immediate_progress": 0,
+          "waiver_less_future_expenditure": 0,
+          "waiver_more_future_expenditure": 0,
+          "waiver_new_target_on_source_loss": 0,
+          "waiver_new_unique_target": 0
+        },
+        "examples": {
+          "force_first_rescue_opportunity": 1892400065,
+          "nonowner_double": 1892400065
+        },
+        "games": 250,
+        "players": 4,
+        "start": 1892400000,
+        "uniform_policy_blind_nonowner": "7/45",
+        "uniform_policy_blind_same": "8/45"
+      }
+    },
+    {
+      "name": "five_a",
+      "job_id": 147352514240,
+      "data": {
+        "counts": {
+          "champion_wins": 151,
+          "force_changed": 4,
+          "force_immediate_progress": 4,
+          "force_less_future_expenditure": 2,
+          "force_more_future_expenditure": 0,
+          "force_new_target_on_source_loss": 0,
+          "force_new_unique_target": 4,
+          "games": 300,
+          "nonowner_double": 4,
+          "nonowner_double_champion_defeat": 0,
+          "owner_vacant": 25,
+          "triggered_champion_defeats": 41,
+          "triggers": 94,
+          "waiver_changed": 4,
+          "waiver_immediate_progress": 4,
+          "waiver_less_future_expenditure": 2,
+          "waiver_more_future_expenditure": 0,
+          "waiver_new_target_on_source_loss": 0,
+          "waiver_new_unique_target": 4
+        },
+        "examples": {
+          "force_first_rescue_opportunity": 1891500020,
+          "nonowner_double": 1891500020,
+          "waiver_first_rescue_opportunity": 1891500020
+        },
+        "games": 300,
+        "players": 5,
+        "start": 1891500000,
+        "uniform_policy_blind_nonowner": "4/35",
+        "uniform_policy_blind_same": "1/7"
+      }
+    },
+    {
+      "name": "five_b",
+      "job_id": 147352514281,
+      "data": {
+        "counts": {
+          "champion_wins": 140,
+          "force_changed": 3,
+          "force_immediate_progress": 3,
+          "force_less_future_expenditure": 1,
+          "force_more_future_expenditure": 0,
+          "force_new_target_on_source_loss": 1,
+          "force_new_unique_target": 3,
+          "games": 300,
+          "nonowner_double": 3,
+          "nonowner_double_champion_defeat": 1,
+          "owner_vacant": 42,
+          "triggered_champion_defeats": 48,
+          "triggers": 103,
+          "waiver_changed": 3,
+          "waiver_immediate_progress": 3,
+          "waiver_less_future_expenditure": 1,
+          "waiver_more_future_expenditure": 0,
+          "waiver_new_target_on_source_loss": 1,
+          "waiver_new_unique_target": 3
+        },
+        "examples": {
+          "force_first_rescue_opportunity": 1892500030,
+          "nonowner_double": 1892500030,
+          "waiver_first_rescue_opportunity": 1892500030
+        },
+        "games": 300,
+        "players": 5,
+        "start": 1892500000,
+        "uniform_policy_blind_nonowner": "4/35",
+        "uniform_policy_blind_same": "1/7"
+      }
+    },
+    {
+      "name": "six_census_a",
+      "job_id": 147352514205,
+      "data": {
+        "counts": {
+          "champion_wins": 93,
+          "force_changed": 8,
+          "force_immediate_progress": 8,
+          "force_less_future_expenditure": 6,
+          "force_more_future_expenditure": 0,
+          "force_new_target_on_source_loss": 4,
+          "force_new_unique_target": 8,
+          "games": 350,
+          "nonowner_double": 8,
+          "nonowner_double_champion_defeat": 4,
+          "owner_vacant": 47,
+          "triggered_champion_defeats": 61,
+          "triggers": 91,
+          "waiver_changed": 8,
+          "waiver_immediate_progress": 8,
+          "waiver_less_future_expenditure": 6,
+          "waiver_more_future_expenditure": 0,
+          "waiver_new_target_on_source_loss": 4,
+          "waiver_new_unique_target": 8
+        },
+        "examples": {
+          "force_first_rescue_opportunity": 1891600003,
+          "nonowner_double": 1891600003,
+          "waiver_first_rescue_opportunity": 1891600003
+        },
+        "games": 350,
+        "players": 6,
+        "start": 1891600000,
+        "uniform_policy_blind_nonowner": "5/51",
+        "uniform_policy_blind_same": "2/17"
+      }
+    },
+    {
+      "name": "six_census_b",
+      "job_id": 147352514342,
+      "data": {
+        "counts": {
+          "champion_wins": 79,
+          "force_changed": 1,
+          "force_immediate_progress": 1,
+          "force_less_future_expenditure": 0,
+          "force_more_future_expenditure": 0,
+          "force_new_target_on_source_loss": 0,
+          "force_new_unique_target": 1,
+          "games": 350,
+          "nonowner_double": 1,
+          "nonowner_double_champion_defeat": 0,
+          "owner_vacant": 44,
+          "triggered_champion_defeats": 73,
+          "triggers": 91,
+          "waiver_changed": 1,
+          "waiver_immediate_progress": 1,
+          "waiver_less_future_expenditure": 0,
+          "waiver_more_future_expenditure": 0,
+          "waiver_new_target_on_source_loss": 0,
+          "waiver_new_unique_target": 1
+        },
+        "examples": {
+          "force_first_rescue_opportunity": 1892600237,
+          "nonowner_double": 1892600237,
+          "waiver_first_rescue_opportunity": 1892600237
+        },
+        "games": 350,
+        "players": 6,
+        "start": 1892600000,
+        "uniform_policy_blind_nonowner": "5/51",
+        "uniform_policy_blind_same": "2/17"
+      }
+    }
+  ]
+}
