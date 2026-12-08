@@ -1,0 +1,17 @@
+name: H296 Exact Monopoly Nomination Theorem
+on:
+  push:
+    paths:
+      - 'h296_certificate_nomination_theorem.py'
+      - '.github/workflows/h296-nomination-theorem.yml'
+  workflow_dispatch:
+jobs:
+  independent-mass-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h296_certificate_nomination_theorem.py
