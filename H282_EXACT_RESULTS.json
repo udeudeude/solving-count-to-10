@@ -1,0 +1,17 @@
+{
+  "study": "H282",
+  "date": "2026-12-08",
+  "status": "proved with exhaustive finite verification and independent original engine replay",
+  "verification_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48086635439",
+  "full_deck_one_card_standard": true,
+  "players": {
+    "4": {"capacities": [8,8,7,7], "seat_occupancy_profiles":400, "colored_slot_placements":11875500, "bad_colored_placements":1400, "bad_pair_probability_numerator":70, "bad_pair_probability_denominator":593775, "no_talk_rank1_first_round_ceiling": "3/4", "omniscient_guaranteed_prefix":1},
+    "5": {"capacities": [6,6,6,6,6], "seat_occupancy_profiles":1225, "colored_slot_placements":11875500, "bad_colored_placements":100, "bad_pair_probability_numerator":5, "bad_pair_probability_denominator":593775, "no_talk_rank1_first_round_ceiling":"6/10", "omniscient_guaranteed_prefix":1},
+    "6": {"capacities": [5,5,5,5,5,5], "seat_occupancy_profiles":3130, "colored_slot_placements":11875500, "bad_colored_placements":0, "bad_pair_probability_numerator":0, "bad_pair_probability_denominator":593775, "no_talk_rank1_first_round_ceiling":"12/20", "omniscient_guaranteed_prefix":2}
+  },
+  "independent_skeptical_tests":5,
+  "world_family_deals": [4,10,20],
+  "new_live_wins":null,
+  "champions": {"4":"H262","5":"H216","6":"H196"},
+  "interpretation":"exact worst-deal first-round bound, not random original whole-game win-rate ceiling"
+}
