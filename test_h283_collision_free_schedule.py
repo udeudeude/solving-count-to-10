@@ -63,7 +63,7 @@ class H283Tests(unittest.TestCase):
                                     for before,moves,after in trace))
 
     def test_zero_collisions_does_not_ensure_win(self):
-        hands = deal(6, Random(2026883000))
+        hands = deal(6, Random(2026883300))
         schedule = self.check_complete(hands)
         self.assertLess(evaluate_order(schedule), 11)
         chosen, best_target, permutation = best_round_permutation(schedule)
