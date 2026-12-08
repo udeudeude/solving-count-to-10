@@ -1,0 +1,39 @@
+name: H250 distributed one-sided early certificates STANDARD
+on:
+  push:
+    paths:
+      - "h250_multicast_pulse.py"
+      - "test_h250_multicast_pulse.py"
+      - "H250_FROZEN_MULTICAST_PROTOCOL.md"
+      - ".github/workflows/h250-multicast-pulse.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_and_exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h250_multicast_pulse.py test_h250_multicast_pulse.py
+      - run: python -m unittest -v test_standard_four_five_six test_h250_multicast_pulse
+  independent_original_standard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1753600000, games: 300 }
+          - { players: 4, start: 1754600000, games: 300 }
+          - { players: 5, start: 1753700000, games: 300 }
+          - { players: 5, start: 1754700000, games: 300 }
+          - { players: 6, start: 1753800000, games: 400 }
+          - { players: 6, start: 1754800000, games: 400 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h250_multicast_pulse.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
