@@ -1,0 +1,32 @@
+{
+  "players": 4,
+  "start": 1892400000,
+  "games": 250,
+  "counts": {
+    "champion_wins": 204,
+    "force_changed": 3,
+    "force_immediate_progress": 3,
+    "force_less_future_expenditure": 0,
+    "force_more_future_expenditure": 0,
+    "force_new_target_on_source_loss": 0,
+    "force_new_unique_target": 3,
+    "games": 250,
+    "nonowner_double": 5,
+    "nonowner_double_champion_defeat": 0,
+    "owner_vacant": 9,
+    "triggered_champion_defeats": 0,
+    "triggers": 15,
+    "waiver_changed": 0,
+    "waiver_immediate_progress": 0,
+    "waiver_less_future_expenditure": 0,
+    "waiver_more_future_expenditure": 0,
+    "waiver_new_target_on_source_loss": 0,
+    "waiver_new_unique_target": 0
+  },
+  "examples": {
+    "force_first_rescue_opportunity": 1892400065,
+    "nonowner_double": 1892400065
+  },
+  "uniform_policy_blind_nonowner": "7/45",
+  "uniform_policy_blind_same": "8/45"
+}
