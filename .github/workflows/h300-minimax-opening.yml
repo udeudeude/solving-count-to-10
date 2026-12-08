@@ -1,0 +1,27 @@
+name: H300 Tight Minimax Rank-One Opening
+on:
+  push:
+    paths:
+      - 'h300_minimax_opening.py'
+      - 'test_h300_minimax_opening.py'
+      - '.github/workflows/h300-minimax-opening.yml'
+  workflow_dispatch:
+jobs:
+  exact-minimax:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h300_minimax_opening.py
+  independent-physical-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h300_minimax_opening
