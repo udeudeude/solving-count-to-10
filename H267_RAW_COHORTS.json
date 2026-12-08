@@ -1,0 +1,132 @@
+{
+  "experiment": "H267_FROZEN_ROTATE_NEXT_PROTOCOL",
+  "provenance": {
+    "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48011317228",
+    "physical_jobs": "all four jobs completed successfully",
+    "skeptical": "original constructor-test bug; fixed in later commit"
+  },
+  "cohorts": [
+    {
+      "counts": {
+        "champion_wins": 209,
+        "games": 400,
+        "rotate_next_changed_round": 120,
+        "rotate_next_owner_has_target": 83,
+        "rotate_next_regressions": 20,
+        "rotate_next_rescues": 16,
+        "rotate_next_wins": 205,
+        "trigger_games": 131,
+        "triggered_champion_defeats": 57
+      },
+      "games": 400,
+      "paired_p": {
+        "rotate_next": 0.617719317029696
+      },
+      "players": 5,
+      "start": 1861500000,
+      "witnesses": {
+        "rotate_next_regression": 1861500001,
+        "rotate_next_rescue": 1861500020
+      },
+      "job_id": 147289672322
+    },
+    {
+      "counts": {
+        "champion_wins": 196,
+        "games": 400,
+        "rotate_next_changed_round": 112,
+        "rotate_next_owner_has_target": 75,
+        "rotate_next_regressions": 15,
+        "rotate_next_rescues": 25,
+        "rotate_next_wins": 206,
+        "trigger_games": 126,
+        "triggered_champion_defeats": 66
+      },
+      "games": 400,
+      "paired_p": {
+        "rotate_next": 0.1538599441628321
+      },
+      "players": 5,
+      "start": 1862500000,
+      "witnesses": {
+        "rotate_next_regression": 1862500005,
+        "rotate_next_rescue": 1862500081
+      },
+      "job_id": 147289671992
+    },
+    {
+      "counts": {
+        "champion_wins": 89,
+        "games": 400,
+        "rotate_next_changed_round": 63,
+        "rotate_next_owner_has_target": 30,
+        "rotate_next_regressions": 13,
+        "rotate_next_rescues": 7,
+        "rotate_next_wins": 83,
+        "trigger_games": 96,
+        "triggered_champion_defeats": 71
+      },
+      "games": 400,
+      "paired_p": {
+        "rotate_next": 0.26317596435546875
+      },
+      "players": 6,
+      "start": 1861600000,
+      "witnesses": {
+        "rotate_next_regression": 1861600025,
+        "rotate_next_rescue": 1861600000
+      },
+      "job_id": 147289672355
+    },
+    {
+      "counts": {
+        "champion_wins": 97,
+        "games": 400,
+        "rotate_next_changed_round": 66,
+        "rotate_next_owner_has_target": 35,
+        "rotate_next_regressions": 11,
+        "rotate_next_rescues": 8,
+        "rotate_next_wins": 94,
+        "trigger_games": 103,
+        "triggered_champion_defeats": 75
+      },
+      "games": 400,
+      "paired_p": {
+        "rotate_next": 0.6476058959960938
+      },
+      "players": 6,
+      "start": 1862600000,
+      "witnesses": {
+        "rotate_next_regression": 1862600009,
+        "rotate_next_rescue": 1862600111
+      },
+      "job_id": 147289672318
+    }
+  ],
+  "pooled": {
+    "five": {
+      "games": 800,
+      "champion_wins": 405,
+      "rotate_next_wins": 411,
+      "rotate_next_rescues": 41,
+      "rotate_next_regressions": 35,
+      "trigger_games": 257,
+      "rotate_next_owner_has_target": 158,
+      "rotate_next_changed_round": 232
+    },
+    "six": {
+      "games": 800,
+      "champion_wins": 186,
+      "rotate_next_wins": 177,
+      "rotate_next_rescues": 15,
+      "rotate_next_regressions": 24,
+      "trigger_games": 199,
+      "rotate_next_owner_has_target": 65,
+      "rotate_next_changed_round": 129
+    },
+    "paired_exact_p": {
+      "five": 0.5665734423986847,
+      "six": 0.19959086691960692
+    }
+  }
+}
