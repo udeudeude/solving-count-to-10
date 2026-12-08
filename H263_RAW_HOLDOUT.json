@@ -1,0 +1,63 @@
+{
+  "status": "COMPLETE: both untouched 3000-game FOUR original physical holdouts and separate skeptic job PASS",
+  "frozen_source_blob": "013a5878f66af77263f7c8f1bac472be0e7b2c9b",
+  "workflow_run": 47995756727,
+  "cohorts": [
+    {
+      "players": 4,
+      "start": 1811400000,
+      "games": 3000,
+      "job_id": 147238568912,
+      "counts": {
+        "candidate_wins": 2492,
+        "champion_wins": 2478,
+        "changed_openings": 164,
+        "changed_traces": 164,
+        "games": 3000,
+        "regressions": 0,
+        "rescues": 14
+      },
+      "paired_two_sided_p": 0.0001220703125,
+      "witnesses": {
+        "opening_change": 1811400000,
+        "rescue": 1811400145
+      }
+    },
+    {
+      "players": 4,
+      "start": 1812400000,
+      "games": 3000,
+      "job_id": 147238569265,
+      "counts": {
+        "candidate_wins": 2441,
+        "champion_wins": 2420,
+        "changed_openings": 147,
+        "changed_traces": 147,
+        "games": 3000,
+        "regressions": 1,
+        "rescues": 22
+      },
+      "paired_two_sided_p": 0.0000057220458984375,
+      "witnesses": {
+        "opening_change": 1812400005,
+        "regression": 1812401699,
+        "rescue": 1812400029
+      }
+    }
+  ],
+  "summary": {
+    "games": 6000,
+    "h220_wins": 4898,
+    "h262_wins": 4933,
+    "rescues": 36,
+    "regressions": 1,
+    "changed_openings": 311,
+    "changed_traces": 311,
+    "delta_pp": 0.5833333333333334,
+    "exact_paired_p": 5.529727786779404e-10,
+    "approx_matched_normal_95pp": [
+      0.3851622257253514,
+      0.7815044409413153
+    ]
+  }
+}

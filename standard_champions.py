@@ -123,8 +123,8 @@ def pre_h218_five():
 def champion_standard(players):
     """Latest champion on untouched, paired, original-engine STANDARD deals."""
     if players == 4:
-        from h220_coherent_guard_four import H220CoherentFour
-        return H220CoherentFour()
+        from h262_public_ten_mutex import H262CoherentFour
+        return H262CoherentFour()
     if players == 5:
         from h216_five_portfolio import H216FivePortfolio
         return H216FivePortfolio()
@@ -135,8 +135,8 @@ def champion_standard(players):
 
 
 CHAMPION_EVIDENCE = {
-    4: ("H220 original-deal corrected FOUR future-last-copy protected opening vs frozen H189; H221 2 x 4000 positive, 532 rescues/270 regressions, exact paired p=1.40640162482302e-20",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47781220246"),
+    4: ("H262 original-deal Bayesian public round-five ten mutex vs frozen H220; H262 two independent 1200-game development blocks +12 rescues/0 regressions; H263 source-pinned untouched two 3000-game holdouts BOTH positive, 36 rescues/1 regression, exact paired p=5.529727786779404e-10",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47995756727"),
     5: ("H216 FIVE multistart exact original-deal Bayesian terminal vs frozen H188, H218 2 x 4000 independent positive, 508 rescues/297 regressions, paired p=9.78423e-14",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051"),
     6: ("H196 bidirectional original-deal Bayesian SIX, H198 2 x 6000 positive, paired p=2.40987385e-5",
