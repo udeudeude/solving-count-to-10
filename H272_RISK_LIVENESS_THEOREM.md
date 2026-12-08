@@ -21,3 +21,14 @@ Interesting exact contrast: in FIVE, adding the safe double-certificate to TWO c
 The same model yields a locally Pareto-optimal tradeoff. For FIVE, k=1 owner+double gives U=51/105,C=0; k=2 gives 69/105,9/105; k>=3 is dominated. For SIX, k=1 gives 63/153,0; k=2 gives 90/153,9/153; k=3 gives 99/153,27/153; k>=4 is dominated. In FOUR the two-seat optimum under equal-risk comparisons requires respecting unequal 3/3/2/2 hand lengths, unlike the other counts.
 
 Why the limitation matters: public history may concentrate both target cards very differently from uniform slots, and if both surviving copies are spent together, victory becomes impossible. Only frozen, fully coherent original-deal paired tests can decide whether this mechanism is useful.
+
+
+## An exact risk penalty threshold, not a victory prediction
+
+Under the same deliberately uniform slot model, assign each unique target claim utility +1, an elected-seat target collision penalty -lambda, and silence utility 0. The expected local score is U - lambda*C, using the fractions above. Exhaustive comparison over **every nonempty publicly authorized seat subset** gives:
+
+- FIVE: one elected seat is optimal for lambda > 2, two for 0 <= lambda < 2; tie at lambda=2. A third seat is weakly dominated by two whenever lambda >= 0.
+- SIX: one seat is optimal for lambda > 3; two seats for 1/2 < lambda < 3; three seats for 0 <= lambda < 1/2. At boundaries the neighboring schemes tie.
+- FOUR (unequal capacity, private doubles): single LONG owner is optimal for lambda > 3/4; a pair of SHORT owners for 1/2 < lambda < 3/4; a LONG+SHORT pair for 0 <= lambda < 1/2, with ties at both boundaries. These calculations describe arbitrary owner sets under policy-blind residual slots, not H262's historically advantageous public short-owner selection.
+
+These exact phase transitions reveal a limitation of comparing only how frequently a target is uniquely counted. A collision of the last two copies is fatal, whereas uniquely counting a target is merely *necessary*, not sufficient, for victory. The implied effective penalty in whole-game success may be much larger than the local +1 convention, and can vary sharply with the public transcript. Therefore the most plausible outcome of H272 may be an empirical loss even though its immediate uniqueness rate increases. This is an explicit **skeptical prior to outcomes**, not a retrofitted explanation.
