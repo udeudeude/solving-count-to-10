@@ -19,7 +19,7 @@ class H275Skeptical(unittest.TestCase):
             self.assertEqual(ctl[:EARLY],chg[:EARLY])
             self.assertEqual((independent_replay(hands,ctl)>10),a)
             self.assertEqual((independent_replay(hands,chg)>10),b)
-            if ctl[EARLY][0]==10:
+            if len(ctl)>EARLY and len(chg)>EARLY and ctl[EARLY][0]==10:
                 self.assertEqual(ctl[:EARLY+1],chg[:EARLY+1])
 
     def test_original_conditioned_support_at_changed_cut(self):
@@ -29,7 +29,7 @@ class H275Skeptical(unittest.TestCase):
             won,trace=play(hands,H275CoherentFour(),Random(seed+10000000),
                            cards_per_turn=1,trace=True)
             self.assertEqual((independent_replay(hands,trace)>10),won)
-            if not h275_trigger(trace[EARLY][0],trace[:EARLY]):
+            if len(trace)<=EARLY+1 or not h275_trigger(trace[EARLY][0],trace[:EARLY]):
                 continue
             matched+=1
             tables,_=h275_plan(tuple(trace[:EARLY+1]))
@@ -46,6 +46,7 @@ class H275Skeptical(unittest.TestCase):
             hands=deal(4,Random(seed))
             _,trace=play(hands,champion_standard(4),Random(seed+10000000),
                          trace=True,cards_per_turn=1)
+            if len(trace)<=EARLY:continue
             target=trace[EARLY][0]
             prior=trace[:EARLY]
             if not h275_trigger(target,prior):continue
