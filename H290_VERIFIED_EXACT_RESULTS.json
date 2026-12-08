@@ -1,0 +1,65 @@
+{
+  "version": "H290",
+  "date": "2026-12-08",
+  "variant": "FOUR/FIVE/SIX ORIGINAL STANDARD",
+  "three_rank_one_card_copies": true,
+  "one_card_per_active_player": true,
+  "denominator": 4060,
+  "public_nonempty_seat_subsets": 109,
+  "exhaustive_slot_subset_checks": 442540,
+  "independent_skeptical_tests_passed": 3,
+  "workflow_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48141988386",
+  "optima": [
+    {
+      "players": 4,
+      "capacities": [
+        8,
+        8,
+        7,
+        7
+      ],
+      "optimal_appointed_seats": [
+        0
+      ],
+      "unique_count": 2520,
+      "collision_count": 0,
+      "penalty_transition": "none (one long seat for any penalty>=0)"
+    },
+    {
+      "players": 5,
+      "capacities": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "optimal_appointed_seats": [
+        0,
+        1
+      ],
+      "unique_count": 2416,
+      "collision_count": 828,
+      "penalty_transition": "95/207"
+    },
+    {
+      "players": 6,
+      "capacities": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "optimal_appointed_seats": [
+        0,
+        1
+      ],
+      "unique_count": 2320,
+      "collision_count": 600,
+      "penalty_transition": "14/15"
+    }
+  ],
+  "scope": "Exact local first-round unique rank1/collision tradeoff for preappointed claimants who play rank1 iff holding it, not complete-game winning probabilities, not opponent cards inferred."
+}

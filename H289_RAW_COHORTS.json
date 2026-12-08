@@ -1,0 +1,54 @@
+{
+  "version": "H289",
+  "date": "2026-12-08",
+  "variant": "FIVE STANDARD",
+  "original_engine": true,
+  "run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48141625923",
+  "fixed_diagnostics_only_commit": "a1b9996178069c1a269e6d9db4c905d21c9c93ff",
+  "skeptical_tests_passed": 3,
+  "cohorts": [
+    {
+      "start": 2035891100,
+      "games": 400,
+      "champion_wins": 214,
+      "challenger_wins": 212,
+      "rescues": 1,
+      "regressions": 3,
+      "changed_traces": 32,
+      "eligible_prefixes": 376,
+      "strict_exact_gains": 27,
+      "conditional_gain_sum": 1.8081392170202468,
+      "paired_p": 0.625,
+      "first_rescue": 2035891441,
+      "first_regression": 2035891106
+    },
+    {
+      "start": 2035991100,
+      "games": 400,
+      "champion_wins": 219,
+      "challenger_wins": 220,
+      "rescues": 4,
+      "regressions": 3,
+      "changed_traces": 30,
+      "eligible_prefixes": 371,
+      "strict_exact_gains": 28,
+      "conditional_gain_sum": 0.7308152584535099,
+      "paired_p": 1,
+      "first_rescue": 2035991236,
+      "first_regression": 2035991263
+    }
+  ],
+  "pooled": {
+    "games": 800,
+    "champion_wins": 433,
+    "challenger_wins": 432,
+    "rescues": 5,
+    "regressions": 6,
+    "changed_traces": 62,
+    "eligible_prefixes": 747,
+    "strict_exact_gains": 55,
+    "conditional_gain_sum": 2.5389544754737567,
+    "paired_p": 1
+  },
+  "promotion": false
+}

@@ -1,0 +1,45 @@
+{
+  "version": "H288",
+  "date": "2026-12-08",
+  "variant": "FOUR STANDARD",
+  "original_engine": true,
+  "run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48141252026",
+  "skeptical_tests_passed": 4,
+  "cohorts": [
+    {
+      "start": 2034888100,
+      "games": 600,
+      "champion_wins": 500,
+      "challenger_wins": 500,
+      "rescues": 0,
+      "regressions": 0,
+      "changed_traces": 0,
+      "eligible_terminal_prefix": 338,
+      "strict_posterior_gains": 0,
+      "joint_flip_waves": 0,
+      "paired_p": 1
+    },
+    {
+      "start": 2034988100,
+      "games": 600,
+      "champion_wins": 497,
+      "challenger_wins": 497,
+      "rescues": 0,
+      "regressions": 0,
+      "changed_traces": 0,
+      "eligible_terminal_prefix": 329,
+      "strict_posterior_gains": 0,
+      "joint_flip_waves": 0,
+      "paired_p": 1
+    }
+  ],
+  "pooled": {
+    "games": 1200,
+    "champion_wins": 997,
+    "challenger_wins": 997,
+    "rescues": 0,
+    "regressions": 0,
+    "paired_p": 1
+  },
+  "promotion": false
+}
