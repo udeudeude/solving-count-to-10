@@ -3,6 +3,8 @@
 **8 December 2026. Exact result for original one-card STANDARD FOUR/FIVE/SIX.**
 This closes the gap in [H282](H282_OPENING_INFORMATION_GAP_THEOREM.md): its worst-deal first-round information-theoretic upper bounds are *tight*. This is not an actual complete-game victory claim. Reproduction: [H300 exact code](h300_minimax_opening.py), [independently written skeptical checks](test_h300_minimax_opening.py), [dedicated workflow](.github/workflows/h300-minimax-opening.yml).
 
+**Relation to prior research:** [H186](h186_count_certificate_standard.py) already investigated private numerical rank-one multiplicity claims, and [H202](h202_zero_claim_rescue_standard.py) exactly counted the SIX-player **fixed two-nominee** opening at 2560 unique / 1000 colliding / 500 silent original-slot placements. H300 does **not** present that physical opening count as a newly invented strategy. Its new contribution is the shared **predeal uniform role permutation** and, crucially, the full **sharp global minimax guarantee matching H282's information-theoretic upper bound** on every possible legal deal.
+
 ## Legally executable protocol: public predeal lottery, private multiplicity
 
 Before dealing, publicly and **uniformly randomly** nominate a subset of k seats: **one** in FOUR, **one** in FIVE, **two** in SIX. After dealing, every player privately considers only the number c of ones in their OWN hand:
