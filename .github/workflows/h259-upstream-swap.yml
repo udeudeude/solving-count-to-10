@@ -1,0 +1,34 @@
+name: H259 FOUR upstream forced-ten physical swap diagnosis
+on:
+  push:
+    paths:
+      - "h259_upstream_short_ten_swap.py"
+      - "test_h259_upstream_short_ten_swap.py"
+      - "H259_FROZEN_UPSTREAM_SWAP_PROTOCOL.md"
+      - ".github/workflows/h259-upstream-swap.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h259_upstream_short_ten_swap
+  independent_retro_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 1781400000, games: 1200 }
+          - { start: 1782400000, games: 1200 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h259_upstream_short_ten_swap.py ${{ matrix.start }} ${{ matrix.games }}
