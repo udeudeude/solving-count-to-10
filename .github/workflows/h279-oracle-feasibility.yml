@@ -1,0 +1,38 @@
+name: H279 original-deck retrospective feasible-loss certificates
+on:
+  push:
+    paths:
+      - "h279_omniscient_feasibility.py"
+      - "test_h279_omniscient_feasibility.py"
+      - "H279_FROZEN_OMNISCIENT_FEASIBILITY.md"
+      - ".github/workflows/h279-oracle-feasibility.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h279_omniscient_feasibility
+  original_feasibility:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1981400000, n: 80}
+          - {players: 4, start: 1982400000, n: 80}
+          - {players: 5, start: 1981500000, n: 80}
+          - {players: 5, start: 1982500000, n: 80}
+          - {players: 6, start: 1981600000, n: 80}
+          - {players: 6, start: 1982600000, n: 80}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h279_omniscient_feasibility.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
