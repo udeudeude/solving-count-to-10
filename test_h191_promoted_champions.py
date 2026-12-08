@@ -12,6 +12,7 @@ from h154_reserve_four import H154ReserveFour
 from h156_reserve_five import H156ReserveFive
 from h189_count_four import H189CountFour
 from h220_coherent_guard_four import H220CoherentFour
+from h262_public_ten_mutex import H262CoherentFour
 from h188_count_five import H188CountFive
 from h216_five_portfolio import H216FivePortfolio
 from h186_count_certificate_standard import CountCertificateCharter
@@ -19,13 +20,15 @@ from h186_count_certificate_standard import CountCertificateCharter
 
 class H191Tests(unittest.TestCase):
     def test_types_are_correct_and_historical_baseline_frozen(self):
-        self.assertIsInstance(champion_standard(4),H220CoherentFour)
+        self.assertIsInstance(champion_standard(4),H262CoherentFour)
+        self.assertIsInstance(H220CoherentFour(),H220CoherentFour)  # frozen predecessor remains accessible
         self.assertIsInstance(pre_h222_four(),H189CountFour)
         self.assertIsInstance(champion_standard(5),H216FivePortfolio)
         self.assertIsInstance(pre_h218_five(),H188CountFive)
         self.assertIsInstance(pre_h191_standard(4),H154ReserveFour)
         self.assertIsInstance(pre_h191_standard(5),H156ReserveFive)
-        self.assertIn("H220",CHAMPION_EVIDENCE[4][0])
+        self.assertIn("H262",CHAMPION_EVIDENCE[4][0])
+        self.assertIn("H263",CHAMPION_EVIDENCE[4][0])
         self.assertIn("H216",CHAMPION_EVIDENCE[5][0])
         with self.assertRaises(ValueError):pre_h191_standard(3)
 

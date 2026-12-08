@@ -21,6 +21,7 @@ from h154_reserve_four import H154ReserveFour
 from h156_reserve_five import H156ReserveFive
 from h189_count_four import H189CountFour
 from h220_coherent_guard_four import H220CoherentFour
+from h262_public_ten_mutex import H262CoherentFour
 from h188_count_five import H188CountFive
 from h216_five_portfolio import H216FivePortfolio
 from h196_bidirectional_six import H196BidirectionalSix
@@ -37,9 +38,11 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertIsInstance(old, DualLateFour)
         self.assertEqual(old.first_seat, 1)
         self.assertEqual(pre_h154_four(), CorrectedFourTeam(2, "initial"))
-        self.assertEqual(four, H220CoherentFour())
+        self.assertEqual(four, H262CoherentFour())
+        self.assertIsInstance(H220CoherentFour(),H220CoherentFour)  # explicit historical control intact
         self.assertEqual(pre_h222_four(),H189CountFour("count_rotate_certificate",2))
-        self.assertIn("H220",CHAMPION_EVIDENCE[4][0])
+        self.assertIn("H262",CHAMPION_EVIDENCE[4][0])
+        self.assertIn("H263",CHAMPION_EVIDENCE[4][0])
         self.assertEqual(pre_h191_standard(4), H154ReserveFour("reserve_triple_near", 2))
         self.assertIsInstance(h110, AnonymousTerminal)
         self.assertEqual((h110.players, h110.seat_mode, h110.threshold_percent,
