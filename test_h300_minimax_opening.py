@@ -80,6 +80,19 @@ class H300Skeptic(unittest.TestCase):
             self.assertEqual(grouped["(3,)"], 1)
             self.assertEqual(min(grouped.values()), bound)
 
+    def test_six_specific_failure_world_and_public_roles(self):
+        # H282 gives a complete legal original deal with three separate ones.
+        worlds = no_communication_family(6)
+        hands = next(h for holders, h in worlds if holders == (0, 1, 2))
+        def revealed(roles):
+            return sum(choose_first_move(h, s, roles) == 1
+                       for s, h in enumerate(hands))
+        self.assertEqual(revealed((0, 1)), 2)  # public collision
+        self.assertEqual(revealed((3, 4)), 0)  # public silence
+        self.assertEqual(revealed((0, 3)), 1)  # successful count
+        self.assertEqual(Counter(revealed(roles) for roles in appointed_sets(6)),
+                         Counter({0: 3, 1: 9, 2: 3}))
+
     def test_actual_original_one_card_moves_and_independent_replay(self):
         for n in (4, 5, 6):
             roles = appointed_sets(n)
