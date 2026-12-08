@@ -34,6 +34,8 @@ H282 separately exhibited a genuine original-deck family of C(n,3) deals where e
 
 A fixed deterministic nomination is *not* uniformly safe across all deals; predeal randomized role choice closes the minimax gap. Conversely this does not imply a better average win probability over randomly shuffled decks: independent randomization cannot surpass the best deterministic policy's **average** objective.
 
+**Concrete worst-deal failure example:** H282's constructed, completely legal SIX-player deal with rank-one singleton holders at seats 0,1,2 has 15 equiprobable possible public two-seat lotteries. Appointing (0,1) yields a *collision* (both play one); appointing (3,4) yields *silence* (nobody plays one); appointing (0,3) counts one uniquely. Exactly **9** of the 15 lotteries succeed, **3** collide and **3** are silent. This is a worst-case exact mathematical witness, **not** a sampled or fabricated game seed. The independent original-engine skeptical tests now include this concrete world.
+
 ## Independently exhaustive original-deck averages, and the surprising cost
 
 Enumerating all **4,060** equally likely placements of the three rank-one cards in the 30 physical positions, averaging over all 4/5/15 equally likely public role sets, produces exact expected first-round counts. Fractional numerators are expectations over role draws, not fractional physical outcomes:
