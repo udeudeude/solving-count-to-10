@@ -1,0 +1,76 @@
+{
+  "study": "H265",
+  "generated_utc": "2026-12-08",
+  "run_id": 48001863215,
+  "initial_commit": "92334ed9e8763dd15f6371ebdcf7f16eebce1dff",
+  "fix_commit": "38ff4e6f850ea3005053d8a45e6e3f73efedf56b",
+  "corrected_run_id": 48001947452,
+  "five": [
+    {
+      "counts": {
+        "after_spender_changed_round": 79,
+        "after_spender_owner_has_target": 14,
+        "after_spender_regressions": 16,
+        "after_spender_rescues": 7,
+        "after_spender_wins": 150,
+        "champion_wins": 159,
+        "games": 300,
+        "rotate_changed_round": 33,
+        "rotate_owner_has_target": 66,
+        "rotate_regressions": 4,
+        "rotate_rescues": 11,
+        "rotate_wins": 166,
+        "trigger_games": 96,
+        "triggered_champion_defeats": 44
+      },
+      "games": 300,
+      "paired_p": {
+        "after_spender": 0.0931396484375,
+        "rotate": 0.11846923828125
+      },
+      "players": 5,
+      "start": 1831500000,
+      "witnesses": {
+        "after_spender_regression": 1831500045,
+        "after_spender_rescue": 1831500009,
+        "rotate_regression": 1831500045,
+        "rotate_rescue": 1831500009
+      }
+    },
+    {
+      "counts": {
+        "after_spender_changed_round": 86,
+        "after_spender_owner_has_target": 20,
+        "after_spender_regressions": 18,
+        "after_spender_rescues": 13,
+        "after_spender_wins": 164,
+        "champion_wins": 169,
+        "games": 300,
+        "rotate_changed_round": 30,
+        "rotate_owner_has_target": 72,
+        "rotate_regressions": 6,
+        "rotate_rescues": 7,
+        "rotate_wins": 170,
+        "trigger_games": 109,
+        "triggered_champion_defeats": 46
+      },
+      "games": 300,
+      "paired_p": {
+        "after_spender": 0.47312965989112854,
+        "rotate": 1
+      },
+      "players": 5,
+      "start": 1832500000,
+      "witnesses": {
+        "after_spender_regression": 1832500001,
+        "after_spender_rescue": 1832500017,
+        "rotate_regression": 1832500019,
+        "rotate_rescue": 1832500033
+      }
+    }
+  ],
+  "six": {
+    "status": "corrected_rerun_queued",
+    "original_failures": "H122 old opening posterior reference excluded a true pair under changed history; code fixed to H116 guarded prior, no verified SIX outcomes."
+  }
+}
