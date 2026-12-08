@@ -1,3 +1,13 @@
+## 2026-12-08 H265/H266 complete; H267 actual full-game trial registered
+
+[H265 FIVE/SIX completed](H265_COMPLETED_RESULTS.md): FIVE H216 328/600, H265 rotate 336/600 (p=.185, no promotion); SIX H196 **151/600** against rotate **138/600** (9 genuine rescues, 22 regressions, exact paired p=.02945 against the challenger), after-spender 142/600. Corrected [original-deck changed-posterior run passed all five jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/48001947452).
+
+[H266 complete](H266_COMPLETED_RESULTS.md), [all 1,900 original 4/5/6 source games](H266_RAW_COHORTS.json) and [seven passing jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/48010896407): publicly attributed previous actions strongly predict otherwise-private possession of needed target cards. At third-last rank mutex opportunities, nominee one after rank rotation held target FOUR 85/133, FIVE 156/224, but SIX only 71/173; SIX's publicly least-future-exposed seat was a better candidate (91/173). These H266 comparisons are ONE-ROUND AFTER-GAME physical shadow changes, NOT additional full-game wins.
+
+[H267 fresh FIVE/SIX actual champion comparison registered](H267_FROZEN_ROTATE_NEXT_PROTOCOL.md): publicly shifted temporal rank custodian, correct changed-policy original-deck likelihood, fresh 2x400 matched game cohorts per count and independent skeptics. [Experiment run](https://github.com/udeudeude/solving-count-to-10/actions/runs/48011317228); only completed independently verified actual games can determine promotion. FOUR H262 pinned and unchanged. **Champions: FOUR H262, FIVE H216, SIX H196**, no THREE computations in these studies.
+
+---
+
 ## 2026-12-08 CONFIRMED CHAMPION PROMOTION: FOUR H262; FIVE H216; SIX H196
 
 [H263 fully untouched source-pinned original-deck holdout](H263_COMPLETED_RESULTS.md) PASSED all 3 jobs: **FOUR H220 baseline 4898/6000 vs H262 4933/6000**, **36 genuine rescues, ONE regression**, pooled exact two-sided paired p=**5.5297×10^-10**, both independent 3000-game blocks strictly favorable. Additional [frozen H262 development](H262_COMPLETED_DEVELOPMENT.md) **1915/2400 H220 vs1927/2400 H262** with 12 rescues/0 regressions, exact p=.000488; development deals never reused as holdout. The [champion registry](standard_champions.py) now selects **H262CoherentFour**. Its original source Git blob `013a5878f66af77263f7c8f1bac472be0e7b2c9b` remains UNCHANGED and protected by [H263 original holdout replay](h263_h262_untouched_holdout.py), with explicit frozen H220 baseline. No claim of a mathematically solved game; win-rate improvement is empirical with independent paired confirmation.
