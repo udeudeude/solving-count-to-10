@@ -1,0 +1,31 @@
+name: H302 Reconditioned FIVE H295 Public Repair
+on:
+  push:
+    paths:
+      - 'h302_reconditioned_five.py'
+      - 'test_h302_reconditioned_five.py'
+      - '.github/workflows/h302-reconditioned-five.yml'
+  workflow_dispatch:
+jobs:
+  posterior-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h302_reconditioned_five
+  original-five-paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [2302305000, 2303305000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h302_reconditioned_five.py ${{ matrix.start }} 300 --audit 300
