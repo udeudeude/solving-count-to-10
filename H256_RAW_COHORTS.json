@@ -1,0 +1,96 @@
+{
+  "status": "INTERIM four and five complete; six independently executing",
+  "protocol": "H256_FROZEN_LAST_TEN_LOTTERY_PROTOCOL.md",
+  "corrected_source_commit": "5af3286406e7730562c324671ee6b73ee36877c6",
+  "run_id": 47986624367,
+  "cohorts": [
+    {
+      "counts": {
+        "champion_wins": 498,
+        "changed_traces": 0,
+        "contender_wins": 498,
+        "games": 600,
+        "regressions": 0,
+        "rescues": 0,
+        "trigger_champion_wins": 5,
+        "trigger_contender_wins": 5,
+        "trigger_games": 5
+      },
+      "games": 600,
+      "paired_two_sided_p": 1,
+      "players": 4,
+      "start": 1771400000,
+      "witnesses": {
+        "trigger": 1771400089
+      },
+      "job_id": 147208540658
+    },
+    {
+      "counts": {
+        "champion_wins": 482,
+        "changed_traces": 0,
+        "contender_wins": 482,
+        "games": 600,
+        "regressions": 0,
+        "rescues": 0,
+        "trigger_champion_wins": 4,
+        "trigger_contender_wins": 4,
+        "trigger_games": 4
+      },
+      "games": 600,
+      "paired_two_sided_p": 1,
+      "players": 4,
+      "start": 1772400000,
+      "witnesses": {
+        "trigger": 1772400057
+      },
+      "job_id": 147208540747
+    },
+    {
+      "counts": {
+        "champion_wins": 272,
+        "changed_traces": 3,
+        "contender_wins": 272,
+        "games": 500,
+        "regressions": 0,
+        "rescues": 0,
+        "trigger_champion_wins": 6,
+        "trigger_contender_wins": 6,
+        "trigger_games": 6
+      },
+      "games": 500,
+      "paired_two_sided_p": 1,
+      "players": 5,
+      "start": 1771500000,
+      "witnesses": {
+        "trigger": 1771500071
+      },
+      "job_id": 147208540656
+    },
+    {
+      "counts": {
+        "champion_wins": 259,
+        "changed_traces": 3,
+        "contender_wins": 259,
+        "games": 500,
+        "regressions": 0,
+        "rescues": 0,
+        "trigger_champion_wins": 3,
+        "trigger_contender_wins": 3,
+        "trigger_games": 3
+      },
+      "games": 500,
+      "paired_two_sided_p": 1,
+      "players": 5,
+      "start": 1772500000,
+      "witnesses": {
+        "trigger": 1772500117
+      },
+      "job_id": 147208540674
+    }
+  ],
+  "six_cohorts_pending": [
+    1771600000,
+    1772600000
+  ]
+}
