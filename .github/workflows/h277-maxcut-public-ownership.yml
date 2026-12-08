@@ -4,6 +4,7 @@ on:
     paths:
       - "h277_public_claim_maxcut.py"
       - "test_h277_public_claim_maxcut.py"
+      - "h277_independent_bruteforce.py"
       - "H277_MAXCUT_CLAIMANT_THEOREM.md"
       - ".github/workflows/h277-maxcut-public-ownership.yml"
   workflow_dispatch:
@@ -18,3 +19,4 @@ jobs:
           python-version: '3.11'
       - run: python -m unittest -v test_h277_public_claim_maxcut
       - run: python h277_public_claim_maxcut.py
+      - run: python h277_independent_bruteforce.py
