@@ -1,0 +1,17 @@
+name: H301 Independent One-Card Game Mirror
+on:
+  push:
+    paths:
+      - 'h301_independent_game_mirror.py'
+      - '.github/workflows/h301-independent-game-mirror.yml'
+  workflow_dispatch:
+jobs:
+  independent-3000-original-deals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h301_independent_game_mirror.py
