@@ -2675,3 +2675,94 @@ Started by inspecting README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md, the ori
 ### H284 independent closeout (same 2026-12-08 cycle)
 
 **All FIVE jobs PASSED** in [H284 exact source workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/48106467978); all four 20k source-original SIX deal cohort totals reproduce unchanged, 80,000/80,000 exact hindsight physical pair winners. Skeptic job 5/5 passed, including 1,000 original-game independent replays. The [full completed results](H284_COMPLETED_RESULTS.md), [raw cohorts](H284_RAW_COHORTS.json) and [Hall proof](H284_PAIR_HALL_SIX_THEOREM.md) are committed. None are legal-policy victories and no universal existence theorem has been proved. Champions unchanged H262/H216/H196. **Next: legal temporal information protocol and fresh matched FOUR/FIVE/SIX complete-game wins, not an omniscient oracle.**
+
+
+## 2026-12-08 H285/H286 verified handoff: no-time-talk rainbow obstruction and real SIX null
+
+**At start** inspected README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md,
+original one-card game.py, champion registry, exact public SIX posterior,
+H196/H276/H284 code and current skeptical tests. All new actual-game trials,
+mathematical finite families and original-engine checks concern FOUR/FIVE/SIX
+STANDARD only; zero THREE computation. A separate independent attempt to
+clone the private repo inside the local container failed due unavailable
+GitHub network, so committed code and independent verification used the
+connected GitHub integration and GitHub Actions; no results were invented.
+
+**H286 new exact information theorem:** Construct C(n,3) fully legal original
+30-card worlds, each putting one rank1 AND one rank2 in each of three
+holder seats, fixing each holder's ENTIRE private hand across worlds in
+which it belongs to the holder set. For any deterministic no-talk
+first-round policy, holder responses partition the n seats into A/B/O
+(plays1/plays2/neither). Counting BOTH 1 and2 in first round occurs iff
+the three actual holders form a rainbow triple. Among all C(n,3) holder
+sets at most |A||B||O| succeed; balanced colors give exact maxima
+FOUR 2/4=50%, FIVE4/10=40%, SIX8/20=40%. Averaging over even shared
+predeal randomization preserves at least one adversarial deal below
+these ceilings. Full-information centralized physical first-round 1+2
+counting IS possible in each constructed world, so the obstruction is
+pure coordination. These bounds are first-round worst-deal only, NOT
+eventual victories. [Proof](H286_RAINBOW_FIRST_ROUND_THEOREM.md),
+[archived exact distributions](H286_EXACT_RESULTS.json),
+[all 3 skeptic jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48118216585),
+**17,334** original-game first-round lawful codebook/world replays,
+plus complete separate exhaustive marking arithmetic and FOUR unequal
+hand audits. This improves H282's one-target initial bounds (75/60/60%)
+for counting TWO ranks in the same first turn.
+
+**H285 new lawful SIX strategy CLOSED NEGATIVE as a promotion test:**
+With EXACT original-deal posterior, same H196 first 3 rounds and a
+strict superset of public optimizer seeds/orders, two frozen 400-game
+actual original-deal cohorts produced H196 **105,87** and H285 **102,86**
+wins respectively; pooled 192/800 versus188/800; 12 rescues/16
+regressions, exact paired p=0.5715881884098053. BOTH blocks negative,
+no independent holdouts or promotion. [Reproducible 800-deal evidence](H285_RAW_COHORTS.json),
+[completed analysis](H285_COMPLETED_RESULTS.md).
+ALL 4 corrected skeptical tests passed, 21 eligible exact public
+posteriors among 60 sampled; 10 strict internal conditional-score
+improvements. First skeptic failure was TEST-ONLY strict seed-start
+inequality (>100000 when actual difference=100000); correcting to
+nonoverlapping 400-source intervals did not change policy or seed list.
+Physical experimental jobs each passed original game.py and separate
+independent replay. Failure/rescue examples first block
+2026855138/2026855137, second2026955110/2026955133.
+
+**Significant theoretical correction:** With IDENTICAL opening and exact
+original-deal likelihood, plus physical win_from_fourth, H285's
+superset of H196 response tables weakly increases exact conditional
+score at each public prefix. Total expectation proves H285 cannot
+DECREASE true uniformly random original-deal population win
+probability (under those code-correctness assumptions), even though
+these finite development cohorts were adverse. Reject the superficial
+claim that "better correctly computed exact posterior scores can
+fundamentally harm true expectation"; a statistically decisive
+counterexample would demand code/weighting audit. No champion change.
+No claim of H285 population gain without independent empirical evidence.
+
+**Seven-day pilot assessment** must be actual outcomes, not count of
+experiments: FOUR H262's separate source-pinned untouched +35/6000
+wins over H220 is a defensible genuine improvement. FIVE and SIX
+are NOT solved, and H285 does not improve the empirical record.
+H279/H280 physical full-hand hindsight witnesses and H283/H284
+scheduling theorems are genuine structural insights but NEVER legal
+strategy wins. H286 adds exact decentralized coordination
+impossibility, not new champion victories. Champions remain
+FOUR H262, FIVE H216, SIX H196.
+
+**Next research:** (1) focus on a *real* own-hand/public-history protocol
+that learns rank-holder information in successive rounds without
+sacrificing scarce future numbers. The H286 adversarial rainbow
+families are precise testing grounds: try delaying immediate
+rank-pair execution to publicly transmit role/candidate knowledge,
+with resource accounted for. (2) Reconstruct every changed opening's
+original 30-card likelihood; protect strict attributable public action,
+one card per active seat, no talk, no opponent private cards,
+and unequal FOUR remaining hands. (3) Pair genuine 4/5/6 victory
+comparisons on frozen separate seeds with two-positive/p<.01
+development gate then untouched 3000+3000 holdouts.
+(4) Keep an adversarial SIX fixed-pair timetable existence proof
+or counterexample as SECONDARY mathematical branch; 80k positives
+cannot establish universal feasibility. (5) Regularly pit wild
+information-theoretic timing ideas against disconfirmation in actual
+complete-game losses.
+
+[Research log](RESEARCH_LOG.md) · [hypotheses](UNORTHODOX_HYPOTHESES_LEDGER.md).
