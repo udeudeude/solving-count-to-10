@@ -3,7 +3,7 @@ import unittest
 from collections import Counter
 from random import Random
 
-from exact_belief import prior_play_compatible
+from exact_belief import prior_play_compatible, candidate_pairs
 from game import deal, play
 from final_round_reservation import independent_replay
 from h295_posterior_repair import H295PosteriorRepair
@@ -65,6 +65,40 @@ class H302Skeptic(unittest.TestCase):
                 self.assertIn(own_pair, tables[seat])
                 self.assertIn(tables[seat][own_pair], own_pair)
         self.assertGreater(seen, 0)
+
+    def test_manual_original_hand_replay_matches_pair_support(self):
+        # A fresh, independently written chronological replay detects any
+        # error in the helper used by H302 for posterior admissibility.
+        for seed in (2300306100, 2300306101, 2300306102):
+            physical = deal(5, Random(seed))
+            _, actual = play(physical, H295PosteriorRepair(5),
+                             Random(seed + 10000000),
+                             trace=True, cards_per_turn=1)
+            if len(actual) < 5:
+                continue
+            public = actual[:4]
+            shown = Counter(v for _, moves, _ in public for _, v in moves)
+            left = [v for v in range(1, 11) for _ in range(3-shown[v])]
+            options = candidate_pairs(left)
+            for seat in range(5):
+                prior = [dict(moves)[seat] for _, moves, _ in public]
+                for pair in options:
+                    h = list(pair) + prior[:]
+                    manual = True
+                    for turn, (before, _moves, _after) in enumerate(public):
+                        got = H295PosteriorRepair(5)(
+                            tuple(h), before, public[:turn], seat, Random(0))
+                        if got != prior[turn]:
+                            manual = False
+                            break
+                        h.remove(got)
+                    from_helper = prior_play_compatible(
+                        H295PosteriorRepair(5), pair, public, seat)
+                    self.assertEqual(manual, from_helper,
+                        (seed, seat, pair, prior))
+            tab, _mass, info = h302_five_plan(public)
+            if tab:
+                self.assertLessEqual(info[1], info[2])
 
     def test_posterior_depends_only_on_public_history(self):
         # A second reference object's fresh construction cannot change any
