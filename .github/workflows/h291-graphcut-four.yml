@@ -1,0 +1,34 @@
+name: H291 FOUR globally optimal target-ten graph cut
+on:
+  push:
+    paths:
+      - "h291_graphcut_four.py"
+      - "test_h291_graphcut_four.py"
+      - "H291_FROZEN_TARGET_TEN_MINCUT.md"
+      - ".github/workflows/h291-graphcut-four.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h291_graphcut_four
+  paired_original_four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 2034919100, n: 600}
+          - {start: 2034929100, n: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h291_graphcut_four.py ${{ matrix.start }} ${{ matrix.n }}
