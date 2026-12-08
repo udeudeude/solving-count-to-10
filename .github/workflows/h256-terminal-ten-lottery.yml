@@ -1,0 +1,46 @@
+name: H256 public last-ten anticollision (FOUR FIVE SIX)
+on:
+  push:
+    paths:
+      - "h256_terminal_ten_public_lottery.py"
+      - "test_h256_terminal_ten_public_lottery.py"
+      - "H256_FROZEN_LAST_TEN_LOTTERY_PROTOCOL.md"
+      - ".github/workflows/h256-terminal-ten-lottery.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py standard_champions.py h256_terminal_ten_public_lottery.py test_h256_terminal_ten_public_lottery.py
+      - run: python -m unittest -v test_standard_four_five_six test_h256_terminal_ten_public_lottery
+      - run: |
+          python - <<'PY'
+          from h256_terminal_ten_public_lottery import exact_geometry
+          for n in (4, 5, 6):
+              x = exact_geometry(n, 3)
+              print("H256_GEOMETRY",n,"allocations",x["cases"],"minimum",x["minimum"])
+          PY
+  independent_paired_original_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1771400000, games: 600 }
+          - { players: 4, start: 1772400000, games: 600 }
+          - { players: 5, start: 1771500000, games: 500 }
+          - { players: 5, start: 1772500000, games: 500 }
+          - { players: 6, start: 1771600000, games: 500 }
+          - { players: 6, start: 1772600000, games: 500 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h256_terminal_ten_public_lottery.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
