@@ -1,0 +1,38 @@
+name: H273 independent 4 5 6 original public-pair risk census
+on:
+  push:
+    paths:
+      - "h273_public_pair_risk_census.py"
+      - "test_h273_public_pair_risk_census.py"
+      - "H273_FROZEN_PAIR_RISK_CENSUS.md"
+      - ".github/workflows/h273-public-pair-risk.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h272_two_seat_risk test_h273_public_pair_risk_census
+  independent_source_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1951400000, n: 300}
+          - {players: 4, start: 1952400000, n: 300}
+          - {players: 5, start: 1951500000, n: 400}
+          - {players: 5, start: 1952500000, n: 400}
+          - {players: 6, start: 1951600000, n: 500}
+          - {players: 6, start: 1952600000, n: 500}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h273_public_pair_risk_census.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
