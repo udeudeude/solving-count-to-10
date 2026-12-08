@@ -1,0 +1,21 @@
+name: H246 exact one-round bit erasure theorem
+on:
+  push:
+    paths:
+      - "h246_one_round_erasure.py"
+      - "test_h246_one_round_erasure.py"
+      - "H246_ONE_ROUND_ERASURE_CHANNEL_THEOREM.md"
+      - ".github/workflows/h246-one-round-erasure.yml"
+  workflow_dispatch:
+jobs:
+  exact_original_theorem_and_skeptical_tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h245_one_round_channel.py h246_one_round_erasure.py test_h246_one_round_erasure.py
+      - run: python -m unittest -v test_standard_four_five_six test_h246_one_round_erasure
+      - run: python -u h246_one_round_erasure.py
