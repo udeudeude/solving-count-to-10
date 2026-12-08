@@ -17,3 +17,4 @@ jobs:
           python-version: '3.11'
       - run: python -m unittest -v test_h294_majority_yield
       - run: python h294_majority_yield.py
+      - run: node h294_independent_slots.mjs
