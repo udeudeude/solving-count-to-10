@@ -1,0 +1,79 @@
+{
+  "source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48050197630",
+  "source_commit": "c3b592489638c8b0e7b897e6f9a3de2362f30bb1",
+  "verification": {
+    "jobs_passed": 5,
+    "tests_passed": 13,
+    "original_standard_games": 1600
+  },
+  "cohorts": [
+    {
+      "players": 5,
+      "start": 1921500000,
+      "games": 400,
+      "champion_wins": 211,
+      "challenger_wins": 201,
+      "rescues": 15,
+      "regressions": 25,
+      "trigger_games": 127,
+      "triggered_champion_defeats": 56,
+      "changed_round": 120,
+      "authorized_holder_count": 129,
+      "both_authorized_hold_target": 19,
+      "paired_p": 0.1538599441628321,
+      "rescue_seed": 1921500021,
+      "regression_seed": 1921500004
+    },
+    {
+      "players": 5,
+      "start": 1922500000,
+      "games": 400,
+      "champion_wins": 209,
+      "challenger_wins": 194,
+      "rescues": 16,
+      "regressions": 31,
+      "trigger_games": 125,
+      "triggered_champion_defeats": 51,
+      "changed_round": 113,
+      "authorized_holder_count": 127,
+      "both_authorized_hold_target": 19,
+      "paired_p": 0.03998605682605216,
+      "rescue_seed": 1922500003,
+      "regression_seed": 1922500009
+    },
+    {
+      "players": 6,
+      "start": 1921600000,
+      "games": 400,
+      "champion_wins": 107,
+      "challenger_wins": 102,
+      "rescues": 7,
+      "regressions": 12,
+      "trigger_games": 85,
+      "triggered_champion_defeats": 53,
+      "changed_round": 46,
+      "authorized_holder_count": 71,
+      "both_authorized_hold_target": 8,
+      "paired_p": 0.359283447265625,
+      "rescue_seed": 1921600042,
+      "regression_seed": 1921600030
+    },
+    {
+      "players": 6,
+      "start": 1922600000,
+      "games": 400,
+      "champion_wins": 93,
+      "challenger_wins": 94,
+      "rescues": 12,
+      "regressions": 11,
+      "trigger_games": 112,
+      "triggered_champion_defeats": 84,
+      "changed_round": 68,
+      "authorized_holder_count": 93,
+      "both_authorized_hold_target": 11,
+      "paired_p": 1,
+      "rescue_seed": 1922600004,
+      "regression_seed": 1922600014
+    }
+  ]
+}
