@@ -59,7 +59,8 @@ class H300Skeptic(unittest.TestCase):
             mass = (Fraction(sum(successes), len(roles)),
                     Fraction(sum(collisions), len(roles)))
             self.assertEqual(mass, exact_uniform_deck(n))
-            if n in (5, 6):\n                self.assertEqual(max(successes), min(successes))
+            if n in (5, 6):
+                self.assertEqual(max(successes), min(successes))
             # Original rank-one average-optimal count-only H299 comparator.
             s, d = {4: (1, 15), 5: (1, 31), 6: (1, 63)}[n]
             old_u, old_c, _silent = score(n, s, d)
