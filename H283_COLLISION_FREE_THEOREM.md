@@ -28,7 +28,7 @@ The implementation explicitly regularizes integer edge multiplicities, computes 
 
 A deliberately weaker omniscient experiment first constructs **one deterministic collision-free factorization** per deal and then tests every possible permutation of its first seven rounds (FOUR), six (FIVE), or five (SIX). FOUR's final two-seat round is kept eighth. This changes only the global order of the same collision-free simultaneous plays, not any per-seat allocation.
 
-Local prototype on two independently seeded 1,000-deal original-deck blocks per player count:
+Local prototype and independently reproduced original-engine GitHub Actions on two 1,000-deal blocks per player count, all seven jobs passing ([verified workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/48095906371)):
 
 | Players | Block A physical victories | Block B physical victories | Pooled |
 |---|---:|---:|---:|
@@ -36,7 +36,7 @@ Local prototype on two independently seeded 1,000-deal original-deck blocks per 
 | FIVE | 504 / 1,000 | 494 / 1,000 | **998 / 2,000 (49.9%)** |
 | SIX | 885 / 1,000 | 892 / 1,000 | **1,777 / 2,000 (88.85%)** |
 
-The six blocks are fixed in source at starts 2026683300/2026684300 FOUR, 2026783300/2026784300 FIVE, 2026883300/2026884300 SIX. The local prototype results require confirmation by the separately written GitHub original-game replay jobs before they are treated as independently verified. This is **not a paired trial of playable strategies** and cannot promote a champion: the hypothetical calendar chooser sees the entire secret deal.
+The six blocks are fixed in source at starts 2026683300/2026684300 FOUR, 2026783300/2026784300 FIVE, 2026883300/2026884300 SIX. All six original replay jobs and independent skeptical tests have now passed; [raw cohort evidence](H283_RAW_COHORTS.json) and [completed result report](H283_COMPLETED_RESULTS.md) are archived. This is **not a paired trial of playable strategies** and cannot promote a champion: the hypothetical calendar chooser sees the entire secret deal.
 
 An instructive actual six-player seed is **2026883300**: the rank-collision-free initial matching calendar does not win **under any of its 120 round permutations**. This does not prove the deal itself unwinnable or even that no other collision-free calendar wins. All 1,440 previously tested deals had other centralized winning schedules in H279/H280.
 
