@@ -1,0 +1,34 @@
+name: H289 FIVE rank-phase posterior portfolio
+on:
+  push:
+    paths:
+      - "h289_five_codebook.py"
+      - "test_h289_five_codebook.py"
+      - "H289_FROZEN_FIVE_CODEBOOK.md"
+      - ".github/workflows/h289-five-codebook.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h289_five_codebook
+  paired_original_five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 2035891100, n: 400}
+          - {start: 2035991100, n: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h289_five_codebook.py ${{ matrix.start }} ${{ matrix.n }}
