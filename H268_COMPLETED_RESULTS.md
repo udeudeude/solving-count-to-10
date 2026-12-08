@@ -1,6 +1,6 @@
 # H268 complete: SIX least-exposed public rank owner unsuccessful
 
-Date 2026-12-08. [Frozen protocol](H268_FROZEN_LEAST_EXPOSED_SIX.md) · [all three experimental/test jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48019610839).
+Date 2026-12-08. [Frozen protocol](H268_FROZEN_LEAST_EXPOSED_SIX.md) · [Original-run cohort JSON](H268_RAW_COHORTS.json) · [all three experimental/test jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48019610839).
 
 | SIX original-deal cohort seed | H196 wins | H268 wins | Rescues | Regressions | Exact paired p |
 |---|---:|---:|---:|---:|---:|

@@ -1,0 +1,57 @@
+{
+  "experiment": "H268",
+  "frozen_implementation": "h268_least_exposed_six.py",
+  "action_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48019610839",
+  "cohorts": [
+    {
+      "players": 6,
+      "start": 1881600000,
+      "games": 400,
+      "counts": {
+        "challenger_wins": 88,
+        "champion_wins": 94,
+        "changed_third_last_round": 81,
+        "games": 400,
+        "owner_has_target": 42,
+        "regressions": 19,
+        "rescues": 13,
+        "triggered_champion_defeats": 87,
+        "triggers": 117
+      },
+      "paired_p": 0.37708558747544885,
+      "witnesses": {
+        "regression": 1881600002,
+        "rescue": 1881600019
+      }
+    },
+    {
+      "players": 6,
+      "start": 1882600000,
+      "games": 400,
+      "counts": {
+        "challenger_wins": 97,
+        "champion_wins": 94,
+        "changed_third_last_round": 68,
+        "games": 400,
+        "owner_has_target": 37,
+        "regressions": 10,
+        "rescues": 13,
+        "triggered_champion_defeats": 77,
+        "triggers": 94
+      },
+      "paired_p": 0.6776394844055176,
+      "witnesses": {
+        "regression": 1882600031,
+        "rescue": 1882600125
+      }
+    }
+  ],
+  "pooled": {
+    "games": 800,
+    "champion_wins": 188,
+    "challenger_wins": 185,
+    "rescues": 26,
+    "regressions": 29,
+    "paired_p": 0.7877061896700435
+  }
+}
