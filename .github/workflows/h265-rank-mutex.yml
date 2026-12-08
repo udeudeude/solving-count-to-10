@@ -1,0 +1,37 @@
+name: H265 FIVE SIX coherent third-last public rank mutex
+on:
+  push:
+    paths:
+      - "h265_rank_mutex_standard.py"
+      - "test_h265_rank_mutex_standard.py"
+      - "H265_FROZEN_PUBLIC_RANK_MUTEX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h265-rank-mutex.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h264_four_champion_promotion test_h265_rank_mutex_standard
+  actual_paired_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 5, start: 1831500000, n: 300}
+          - {players: 5, start: 1832500000, n: 300}
+          - {players: 6, start: 1831600000, n: 300}
+          - {players: 6, start: 1832600000, n: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h265_rank_mutex_standard.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
