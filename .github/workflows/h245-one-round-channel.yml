@@ -1,0 +1,39 @@
+name: H245 predeadline one-round signal original census
+on:
+  push:
+    paths:
+      - "h245_one_round_channel.py"
+      - "test_h245_one_round_channel.py"
+      - "H245_FROZEN_ONE_ROUND_CHANNEL_PROTOCOL.md"
+      - ".github/workflows/h245-one-round-channel.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine_and_exact_geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py standard_champions.py h245_one_round_channel.py test_h245_one_round_channel.py
+      - run: python -m unittest -v test_standard_four_five_six test_h245_one_round_channel
+  independently_seeded_original_four_five_six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1745400000, games: 300 }
+          - { players: 4, start: 1746400000, games: 300 }
+          - { players: 5, start: 1745500000, games: 300 }
+          - { players: 5, start: 1746500000, games: 300 }
+          - { players: 6, start: 1745600000, games: 400 }
+          - { players: 6, start: 1746600000, games: 400 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h245_one_round_channel.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
