@@ -1,0 +1,34 @@
+name: H275 coherent FOUR antipodal vs protected H262 champion
+on:
+  push:
+    paths:
+      - "h275_antipodal_four.py"
+      - "test_h275_antipodal_four.py"
+      - "H275_FROZEN_ANTIPODAL_FOUR.md"
+      - ".github/workflows/h275-antipodal-four.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h264_four_champion_promotion test_h275_antipodal_four
+  matched_original_four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 1961400000, n: 600}
+          - {start: 1962400000, n: 600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h275_antipodal_four.py ${{ matrix.start }} ${{ matrix.n }}
