@@ -1,0 +1,37 @@
+name: H267 FIVE SIX actual rotating-next public rank mutex
+on:
+  push:
+    paths:
+      - "h267_rotate_next_mutex.py"
+      - "test_h267_rotate_next_mutex.py"
+      - "H267_FROZEN_ROTATE_NEXT_PROTOCOL.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h267-rotate-next-mutex.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h264_four_champion_promotion test_h267_rotate_next_mutex
+  actual_paired_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 5, start: 1861500000, n: 400}
+          - {players: 5, start: 1862500000, n: 400}
+          - {players: 6, start: 1861600000, n: 400}
+          - {players: 6, start: 1862600000, n: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h267_rotate_next_mutex.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
