@@ -24,6 +24,22 @@ class H252Tests(unittest.TestCase):
             if len(h0)>1 and len(h1)>1:
                 self.assertEqual(h0[1][0],h1[1][0])
                 self.assertEqual(h0[1][2],h1[1][2])
+    def test_capped_altered_posterior_never_invokes_old_h122(self):
+        # Only the altered H252 likelihood is valid at round three.
+        # Force an over-cap plan, then ensure the fallback does not
+        # reconstruct H122's incompatible H116-conditioned posterior.
+        from unittest.mock import patch
+        hand=(7, 10)
+        prefix=((1, tuple((p,1) for p in range(6)),1),)*3
+        sentinel=lambda hand,target,history,seat,rng: hand[0]
+        with patch("h252_noisy_coherent_six.exact_public_team_plan_six",
+                   return_value=((),0,(0,0,0,0))), \
+             patch("standard_champions.pre_h126_six",
+                   return_value=sentinel), \
+             patch("h252_noisy_coherent_six.pre_h191_standard",
+                   side_effect=AssertionError("H116 posterior leaked")):
+            self.assertEqual(H252CoherentSix()(hand,7,prefix,4,Random(0)),7)
+
     def test_invalid_seed(self):
         with self.assertRaises(ValueError):
             cohort(STARTS[0]+4,2)
