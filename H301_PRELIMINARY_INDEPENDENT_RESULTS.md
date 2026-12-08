@@ -1,3 +1,5 @@
+**Verification update (8 December 2026):** The separately written independent game-mirror source completed successfully in [GitHub Actions run 48187010253](https://github.com/udeudeude/solving-count-to-10/actions/runs/48187010253). All six literal `H301_INDEPENDENT` cohort and three `H301_TOTAL` log outputs EXACTLY reproduce the data below. The independent implementation is now reproduced under GitHub Actions. The seven-job test using the ORIGINAL `game.py` remains [queued](https://github.com/udeudeude/solving-count-to-10/actions/runs/48186803218), and current champions are NOT evaluated in the independent mirror. Treat that distinction as material.
+
 # H301 independent local mirror: first complete-game paired results, pending official original-engine confirmation
 
 **8 December 2026, 4/5/6 original one-card STANDARD; all seeds registered in [frozen H301 protocol](H301_FROZEN_MINIMAX_FULLGAME_PROTOCOL.md) before these outcomes.**
