@@ -1,0 +1,982 @@
+{
+  "classification": "OFFLINE omniscient post-deal calendar, NOT legal playable strategy",
+  "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48095906371",
+  "independent_skeptic_job": "147581809378",
+  "cohort_job_ids": [
+    147581809896,
+    147581809974,
+    147581809939,
+    147581810020,
+    147581810051,
+    147581810237
+  ],
+  "totals": {
+    "4": {
+      "games": 2000,
+      "full_oracle_wins": 736,
+      "raw_factorization_wins": 1
+    },
+    "5": {
+      "games": 2000,
+      "full_oracle_wins": 998,
+      "raw_factorization_wins": 0
+    },
+    "6": {
+      "games": 2000,
+      "full_oracle_wins": 1777,
+      "raw_factorization_wins": 0
+    }
+  },
+  "cohorts": [
+    {
+      "classification": "omniscient post-deal schedule, not legal live strategy",
+      "counts": {
+        "best_target_10": 403,
+        "best_target_11": 379,
+        "best_target_8": 12,
+        "best_target_9": 206,
+        "first_round_one": 1000,
+        "fixed_factorization_wins": 1,
+        "games": 1000,
+        "permuted_oracle_wins": 379
+      },
+      "n": 1000,
+      "players": 4,
+      "start": 2026683300,
+      "witnesses": {
+        "first_unsolved": {
+          "hands": [
+            [
+              5,
+              5,
+              3,
+              3,
+              2,
+              9,
+              6,
+              10
+            ],
+            [
+              7,
+              6,
+              9,
+              4,
+              7,
+              6,
+              3,
+              8
+            ],
+            [
+              1,
+              5,
+              2,
+              4,
+              9,
+              7,
+              10
+            ],
+            [
+              1,
+              2,
+              1,
+              10,
+              4,
+              8,
+              8
+            ]
+          ],
+          "orders": [
+            [
+              3,
+              3,
+              2,
+              6,
+              5,
+              10,
+              9,
+              5
+            ],
+            [
+              6,
+              7,
+              4,
+              3,
+              9,
+              8,
+              6,
+              7
+            ],
+            [
+              1,
+              9,
+              10,
+              5,
+              7,
+              2,
+              4
+            ],
+            [
+              10,
+              2,
+              8,
+              8,
+              1,
+              4,
+              1
+            ]
+          ],
+          "permutation": [
+            0,
+            5,
+            1,
+            6,
+            4,
+            2,
+            3
+          ],
+          "seed": 2026683300,
+          "target": 10
+        },
+        "first_winning": {
+          "orders": [
+            [
+              1,
+              3,
+              10,
+              1,
+              3,
+              9,
+              10,
+              7
+            ],
+            [
+              10,
+              2,
+              4,
+              6,
+              7,
+              6,
+              3,
+              8
+            ],
+            [
+              5,
+              9,
+              1,
+              9,
+              2,
+              2,
+              7
+            ],
+            [
+              8,
+              6,
+              5,
+              4,
+              8,
+              4,
+              5
+            ]
+          ],
+          "seed": 2026683303
+        }
+      }
+    },
+    {
+      "classification": "omniscient post-deal schedule, not legal live strategy",
+      "counts": {
+        "best_target_10": 427,
+        "best_target_11": 357,
+        "best_target_8": 29,
+        "best_target_9": 187,
+        "first_round_one": 1000,
+        "fixed_factorization_wins": 0,
+        "games": 1000,
+        "permuted_oracle_wins": 357
+      },
+      "n": 1000,
+      "players": 4,
+      "start": 2026684300,
+      "witnesses": {
+        "first_unsolved": {
+          "hands": [
+            [
+              2,
+              7,
+              1,
+              10,
+              6,
+              6,
+              8,
+              6
+            ],
+            [
+              4,
+              8,
+              7,
+              7,
+              5,
+              9,
+              5,
+              3
+            ],
+            [
+              9,
+              2,
+              10,
+              5,
+              1,
+              8,
+              3
+            ],
+            [
+              9,
+              3,
+              1,
+              4,
+              2,
+              4,
+              10
+            ]
+          ],
+          "orders": [
+            [
+              1,
+              6,
+              8,
+              6,
+              7,
+              6,
+              10,
+              2
+            ],
+            [
+              7,
+              9,
+              3,
+              8,
+              5,
+              7,
+              5,
+              4
+            ],
+            [
+              10,
+              2,
+              5,
+              1,
+              3,
+              9,
+              8
+            ],
+            [
+              3,
+              4,
+              10,
+              4,
+              9,
+              2,
+              1
+            ]
+          ],
+          "permutation": [
+            0,
+            5,
+            2,
+            6,
+            4,
+            3,
+            1
+          ],
+          "seed": 2026684300,
+          "target": 9
+        },
+        "first_winning": {
+          "orders": [
+            [
+              1,
+              3,
+              8,
+              10,
+              5,
+              6,
+              1,
+              8
+            ],
+            [
+              3,
+              9,
+              1,
+              6,
+              7,
+              2,
+              7,
+              10
+            ],
+            [
+              10,
+              2,
+              5,
+              4,
+              2,
+              8,
+              5
+            ],
+            [
+              6,
+              7,
+              4,
+              3,
+              9,
+              4,
+              9
+            ]
+          ],
+          "seed": 2026684306
+        }
+      }
+    },
+    {
+      "classification": "omniscient post-deal schedule, not legal live strategy",
+      "counts": {
+        "best_target_10": 402,
+        "best_target_11": 504,
+        "best_target_8": 23,
+        "best_target_9": 71,
+        "first_round_one": 1000,
+        "fixed_factorization_wins": 0,
+        "games": 1000,
+        "permuted_oracle_wins": 504
+      },
+      "n": 1000,
+      "players": 5,
+      "start": 2026783300,
+      "witnesses": {
+        "first_unsolved": {
+          "hands": [
+            [
+              10,
+              2,
+              8,
+              3,
+              4,
+              6
+            ],
+            [
+              10,
+              1,
+              6,
+              1,
+              5,
+              4
+            ],
+            [
+              7,
+              1,
+              3,
+              8,
+              2,
+              5
+            ],
+            [
+              2,
+              7,
+              10,
+              6,
+              8,
+              9
+            ],
+            [
+              4,
+              7,
+              3,
+              9,
+              5,
+              9
+            ]
+          ],
+          "orders": [
+            [
+              10,
+              8,
+              2,
+              3,
+              4,
+              6
+            ],
+            [
+              1,
+              10,
+              4,
+              5,
+              6,
+              1
+            ],
+            [
+              5,
+              3,
+              7,
+              1,
+              2,
+              8
+            ],
+            [
+              8,
+              2,
+              6,
+              7,
+              9,
+              10
+            ],
+            [
+              3,
+              5,
+              9,
+              9,
+              7,
+              4
+            ]
+          ],
+          "permutation": [
+            0,
+            2,
+            3,
+            5,
+            4,
+            1
+          ],
+          "seed": 2026783300,
+          "target": 9
+        },
+        "first_winning": {
+          "orders": [
+            [
+              9,
+              3,
+              7,
+              9,
+              6,
+              10
+            ],
+            [
+              3,
+              8,
+              10,
+              6,
+              2,
+              5
+            ],
+            [
+              7,
+              2,
+              1,
+              7,
+              8,
+              3
+            ],
+            [
+              1,
+              10,
+              5,
+              2,
+              9,
+              8
+            ],
+            [
+              5,
+              6,
+              4,
+              4,
+              4,
+              1
+            ]
+          ],
+          "seed": 2026783301
+        }
+      }
+    },
+    {
+      "classification": "omniscient post-deal schedule, not legal live strategy",
+      "counts": {
+        "best_target_10": 398,
+        "best_target_11": 494,
+        "best_target_8": 27,
+        "best_target_9": 81,
+        "first_round_one": 1000,
+        "fixed_factorization_wins": 0,
+        "games": 1000,
+        "permuted_oracle_wins": 494
+      },
+      "n": 1000,
+      "players": 5,
+      "start": 2026784300,
+      "witnesses": {
+        "first_unsolved": {
+          "hands": [
+            [
+              9,
+              7,
+              1,
+              2,
+              6,
+              3
+            ],
+            [
+              7,
+              5,
+              7,
+              10,
+              6,
+              4
+            ],
+            [
+              4,
+              3,
+              8,
+              9,
+              1,
+              5
+            ],
+            [
+              9,
+              6,
+              10,
+              5,
+              10,
+              1
+            ],
+            [
+              8,
+              2,
+              8,
+              4,
+              3,
+              2
+            ]
+          ],
+          "orders": [
+            [
+              1,
+              2,
+              7,
+              3,
+              9,
+              6
+            ],
+            [
+              10,
+              7,
+              5,
+              6,
+              7,
+              4
+            ],
+            [
+              3,
+              9,
+              4,
+              1,
+              5,
+              8
+            ],
+            [
+              5,
+              6,
+              9,
+              10,
+              1,
+              10
+            ],
+            [
+              8,
+              3,
+              2,
+              8,
+              4,
+              2
+            ]
+          ],
+          "permutation": [
+            0,
+            3,
+            4,
+            1,
+            5,
+            2
+          ],
+          "seed": 2026784300,
+          "target": 9
+        },
+        "first_winning": {
+          "orders": [
+            [
+              1,
+              7,
+              4,
+              4,
+              6,
+              5
+            ],
+            [
+              6,
+              5,
+              5,
+              7,
+              8,
+              2
+            ],
+            [
+              8,
+              9,
+              9,
+              1,
+              9,
+              4
+            ],
+            [
+              3,
+              2,
+              7,
+              6,
+              2,
+              10
+            ],
+            [
+              10,
+              3,
+              1,
+              10,
+              3,
+              8
+            ]
+          ],
+          "seed": 2026784303
+        }
+      }
+    },
+    {
+      "classification": "omniscient post-deal schedule, not legal live strategy",
+      "counts": {
+        "best_target_10": 115,
+        "best_target_11": 885,
+        "first_round_one": 1000,
+        "fixed_factorization_wins": 0,
+        "games": 1000,
+        "permuted_oracle_wins": 885
+      },
+      "n": 1000,
+      "players": 6,
+      "start": 2026883300,
+      "witnesses": {
+        "first_unsolved": {
+          "hands": [
+            [
+              3,
+              8,
+              8,
+              9,
+              8
+            ],
+            [
+              2,
+              6,
+              3,
+              3,
+              7
+            ],
+            [
+              1,
+              2,
+              9,
+              5,
+              2
+            ],
+            [
+              5,
+              4,
+              10,
+              6,
+              5
+            ],
+            [
+              4,
+              10,
+              7,
+              6,
+              10
+            ],
+            [
+              1,
+              9,
+              4,
+              7,
+              1
+            ]
+          ],
+          "orders": [
+            [
+              3,
+              8,
+              8,
+              9,
+              8
+            ],
+            [
+              6,
+              3,
+              7,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              2,
+              5,
+              9
+            ],
+            [
+              10,
+              5,
+              5,
+              6,
+              4
+            ],
+            [
+              4,
+              10,
+              10,
+              7,
+              6
+            ],
+            [
+              9,
+              7,
+              4,
+              1,
+              1
+            ]
+          ],
+          "permutation": [
+            0,
+            2,
+            1,
+            4,
+            3
+          ],
+          "seed": 2026883300,
+          "target": 10
+        },
+        "first_winning": {
+          "orders": [
+            [
+              8,
+              2,
+              3,
+              8,
+              1
+            ],
+            [
+              1,
+              9,
+              8,
+              7,
+              5
+            ],
+            [
+              7,
+              3,
+              9,
+              10,
+              6
+            ],
+            [
+              4,
+              4,
+              2,
+              1,
+              10
+            ],
+            [
+              3,
+              6,
+              6,
+              2,
+              4
+            ],
+            [
+              10,
+              7,
+              5,
+              5,
+              9
+            ]
+          ],
+          "seed": 2026883301
+        }
+      }
+    },
+    {
+      "classification": "omniscient post-deal schedule, not legal live strategy",
+      "counts": {
+        "best_target_10": 108,
+        "best_target_11": 892,
+        "first_round_one": 1000,
+        "fixed_factorization_wins": 0,
+        "games": 1000,
+        "permuted_oracle_wins": 892
+      },
+      "n": 1000,
+      "players": 6,
+      "start": 2026884300,
+      "witnesses": {
+        "first_unsolved": {
+          "hands": [
+            [
+              6,
+              2,
+              6,
+              10,
+              7
+            ],
+            [
+              9,
+              3,
+              4,
+              8,
+              7
+            ],
+            [
+              8,
+              5,
+              1,
+              7,
+              9
+            ],
+            [
+              10,
+              3,
+              8,
+              4,
+              2
+            ],
+            [
+              2,
+              1,
+              1,
+              5,
+              9
+            ],
+            [
+              6,
+              10,
+              4,
+              5,
+              3
+            ]
+          ],
+          "orders": [
+            [
+              6,
+              10,
+              2,
+              7,
+              6
+            ],
+            [
+              4,
+              7,
+              8,
+              3,
+              9
+            ],
+            [
+              1,
+              5,
+              7,
+              9,
+              8
+            ],
+            [
+              2,
+              8,
+              10,
+              4,
+              3
+            ],
+            [
+              9,
+              2,
+              5,
+              1,
+              1
+            ],
+            [
+              10,
+              3,
+              4,
+              6,
+              5
+            ]
+          ],
+          "permutation": [
+            0,
+            2,
+            1,
+            4,
+            3
+          ],
+          "seed": 2026884314,
+          "target": 10
+        },
+        "first_winning": {
+          "orders": [
+            [
+              3,
+              6,
+              2,
+              10,
+              1
+            ],
+            [
+              7,
+              9,
+              4,
+              6,
+              10
+            ],
+            [
+              10,
+              3,
+              7,
+              1,
+              3
+            ],
+            [
+              5,
+              2,
+              5,
+              5,
+              9
+            ],
+            [
+              8,
+              4,
+              6,
+              2,
+              4
+            ],
+            [
+              1,
+              8,
+              9,
+              8,
+              7
+            ]
+          ],
+          "seed": 2026884300
+        }
+      }
+    }
+  ]
+}
