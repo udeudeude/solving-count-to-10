@@ -69,8 +69,69 @@
       }
     }
   ],
-  "six": {
-    "status": "corrected_rerun_queued",
-    "original_failures": "H122 old opening posterior reference excluded a true pair under changed history; code fixed to H116 guarded prior, no verified SIX outcomes."
-  }
+  "six": [
+    {
+      "players": 6,
+      "start": 1831600000,
+      "games": 300,
+      "counts": {
+        "after_spender_changed_round": 53,
+        "after_spender_owner_has_target": 21,
+        "after_spender_regressions": 10,
+        "after_spender_rescues": 8,
+        "after_spender_wins": 74,
+        "champion_wins": 76,
+        "games": 300,
+        "rotate_changed_round": 47,
+        "rotate_owner_has_target": 30,
+        "rotate_regressions": 12,
+        "rotate_rescues": 5,
+        "rotate_wins": 69,
+        "trigger_games": 69,
+        "triggered_champion_defeats": 50
+      },
+      "paired_p": {
+        "after_spender": 0.8145294189453125,
+        "rotate": 0.143463134765625
+      },
+      "witnesses": {
+        "after_spender_regression": 1831600037,
+        "after_spender_rescue": 1831600088,
+        "rotate_regression": 1831600037,
+        "rotate_rescue": 1831600028
+      }
+    },
+    {
+      "players": 6,
+      "start": 1832600000,
+      "games": 300,
+      "counts": {
+        "after_spender_changed_round": 59,
+        "after_spender_owner_has_target": 23,
+        "after_spender_regressions": 11,
+        "after_spender_rescues": 4,
+        "after_spender_wins": 68,
+        "champion_wins": 75,
+        "games": 300,
+        "rotate_changed_round": 48,
+        "rotate_owner_has_target": 28,
+        "rotate_regressions": 10,
+        "rotate_rescues": 4,
+        "rotate_wins": 69,
+        "trigger_games": 70,
+        "triggered_champion_defeats": 52
+      },
+      "paired_p": {
+        "after_spender": 0.11846923828125,
+        "rotate": 0.1795654296875
+      },
+      "witnesses": {
+        "after_spender_regression": 1832600004,
+        "after_spender_rescue": 1832600074,
+        "rotate_regression": 1832600004,
+        "rotate_rescue": 1832600001
+      }
+    }
+  ],
+  "six_conclusion": "corrected-run 48001947452, both independent jobs PASS; champion 151/600, rotate 138/600 with 9 rescues/22 regressions (p=.02944937 against rotation); after_spender 142/600 with 12 rescues/21 regressions (p=.16275566); no promotion"
 }
