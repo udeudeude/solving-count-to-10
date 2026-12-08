@@ -1,0 +1,56 @@
+{
+  "status": "COMPLETE 3/3 original skeptical/development jobs PASS; SEPARATE H263 untouched confirmation also PASSED",
+  "workflow_run": 47995583086,
+  "source_blob": "013a5878f66af77263f7c8f1bac472be0e7b2c9b",
+  "cohorts": [
+    {
+      "players": 4,
+      "start": 1801400000,
+      "games": 1200,
+      "job_id": 147238005055,
+      "counts": {
+        "candidate_wins": 954,
+        "champion_wins": 946,
+        "full_traces_changed": 57,
+        "games": 1200,
+        "openings_changed": 57,
+        "regressions": 0,
+        "rescues": 8
+      },
+      "paired_two_sided_p": 0.0078125,
+      "witnesses": {
+        "opening_changed": 1801400028,
+        "rescue": 1801400547
+      }
+    },
+    {
+      "players": 4,
+      "start": 1802400000,
+      "games": 1200,
+      "job_id": 147238005046,
+      "counts": {
+        "candidate_wins": 973,
+        "champion_wins": 969,
+        "full_traces_changed": 48,
+        "games": 1200,
+        "openings_changed": 48,
+        "regressions": 0,
+        "rescues": 4
+      },
+      "paired_two_sided_p": 0.125,
+      "witnesses": {
+        "opening_changed": 1802400009,
+        "rescue": 1802400274
+      }
+    }
+  ],
+  "summary": {
+    "games": 2400,
+    "h220_wins": 1915,
+    "h262_wins": 1927,
+    "rescues": 12,
+    "regressions": 0,
+    "changed_openings": 105,
+    "exact_paired_two_sided_p": 0.00048828125
+  }
+}
