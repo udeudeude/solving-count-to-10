@@ -1,0 +1,19 @@
+name: H255 physical information non-dominance theorem
+on:
+  push:
+    paths:
+      - "h255_information_nondominance.py"
+      - "test_h255_information_nondominance.py"
+      - ".github/workflows/h255-information-nondominance.yml"
+  workflow_dispatch:
+jobs:
+  verify_original_worlds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h255_information_nondominance
+      - run: python h255_information_nondominance.py
