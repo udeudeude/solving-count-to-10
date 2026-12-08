@@ -1,0 +1,4406 @@
+{
+  "description": "Retrospective only. H279 constructive oracle certificates are NOT legally playable no-communication strategies.",
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48080733985",
+  "source": "h279_omniscient_feasibility.py",
+  "preregistered": "H279_FROZEN_OMNISCIENT_FEASIBILITY.md",
+  "independently_replayed": true,
+  "by_players": {
+    "4": {
+      "games": 160,
+      "champion_wins": 128,
+      "champion_losses": 32,
+      "certified_feasible_from_losses": 32,
+      "uncertified": 0
+    },
+    "5": {
+      "games": 160,
+      "champion_wins": 72,
+      "champion_losses": 88,
+      "certified_feasible_from_losses": 88,
+      "uncertified": 0
+    },
+    "6": {
+      "games": 160,
+      "champion_wins": 36,
+      "champion_losses": 124,
+      "certified_feasible_from_losses": 124,
+      "uncertified": 0
+    }
+  },
+  "blocks": [
+    {
+      "job_id": 147527764916,
+      "constructive_witnesses": [
+        {
+          "original_hands": [
+            [
+              7,
+              9,
+              4,
+              6,
+              8,
+              4,
+              6,
+              9
+            ],
+            [
+              5,
+              8,
+              5,
+              1,
+              9,
+              7,
+              5,
+              4
+            ],
+            [
+              6,
+              10,
+              2,
+              2,
+              3,
+              7,
+              1
+            ],
+            [
+              10,
+              3,
+              10,
+              2,
+              1,
+              8,
+              3
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "target_after": 7,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 9,
+              "target_before": 7
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 9
+            }
+          ],
+          "seed": 1981400000,
+          "winning_own_seat_orders": [
+            [
+              4,
+              4,
+              9,
+              9,
+              6,
+              8,
+              7,
+              6
+            ],
+            [
+              5,
+              1,
+              8,
+              4,
+              5,
+              7,
+              9,
+              5
+            ],
+            [
+              1,
+              7,
+              2,
+              6,
+              10,
+              2,
+              3
+            ],
+            [
+              8,
+              10,
+              1,
+              3,
+              3,
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              2,
+              8,
+              6,
+              6,
+              5,
+              1,
+              1,
+              4
+            ],
+            [
+              3,
+              8,
+              9,
+              7,
+              9,
+              5,
+              7,
+              8
+            ],
+            [
+              6,
+              9,
+              5,
+              7,
+              4,
+              10,
+              10
+            ],
+            [
+              3,
+              4,
+              2,
+              10,
+              2,
+              1,
+              3
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "target_after": 7,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "target_after": 9,
+              "target_before": 7
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 9,
+              "target_before": 9
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 10,
+              "target_before": 9
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 10
+            }
+          ],
+          "seed": 1981400008,
+          "winning_own_seat_orders": [
+            [
+              5,
+              2,
+              6,
+              1,
+              6,
+              4,
+              1,
+              8
+            ],
+            [
+              7,
+              8,
+              5,
+              8,
+              3,
+              9,
+              7,
+              9
+            ],
+            [
+              9,
+              10,
+              4,
+              7,
+              10,
+              5,
+              6
+            ],
+            [
+              4,
+              1,
+              3,
+              3,
+              2,
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              4,
+              6,
+              7,
+              9,
+              2,
+              2,
+              9,
+              7
+            ],
+            [
+              3,
+              7,
+              5,
+              9,
+              3,
+              5,
+              6,
+              5
+            ],
+            [
+              1,
+              8,
+              1,
+              1,
+              10,
+              8,
+              2
+            ],
+            [
+              8,
+              10,
+              3,
+              4,
+              6,
+              4,
+              10
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "target_after": 9,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 9
+            }
+          ],
+          "seed": 1981400010,
+          "winning_own_seat_orders": [
+            [
+              2,
+              2,
+              4,
+              6,
+              7,
+              7,
+              9,
+              9
+            ],
+            [
+              3,
+              3,
+              5,
+              5,
+              5,
+              6,
+              7,
+              9
+            ],
+            [
+              1,
+              10,
+              1,
+              2,
+              8,
+              8,
+              1
+            ],
+            [
+              3,
+              4,
+              4,
+              6,
+              8,
+              10,
+              10
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "champion_losses": 13,
+        "champion_wins": 67,
+        "games": 80,
+        "search_certified_feasible": 13
+      },
+      "frozen_search": {
+        "restarts": 6,
+        "steps_per_restart": 2400
+      },
+      "games": 80,
+      "players": 4,
+      "start": 1981400000,
+      "unproved_failure_examples": []
+    },
+    {
+      "job_id": 147527764807,
+      "constructive_witnesses": [
+        {
+          "original_hands": [
+            [
+              6,
+              5,
+              8,
+              3,
+              10,
+              6,
+              2,
+              7
+            ],
+            [
+              3,
+              9,
+              9,
+              8,
+              1,
+              3,
+              6,
+              2
+            ],
+            [
+              9,
+              4,
+              10,
+              5,
+              7,
+              10,
+              1
+            ],
+            [
+              2,
+              1,
+              8,
+              4,
+              4,
+              7,
+              5
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "target_after": 9,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 9
+            }
+          ],
+          "seed": 1982400001,
+          "winning_own_seat_orders": [
+            [
+              10,
+              3,
+              8,
+              2,
+              6,
+              6,
+              5,
+              7
+            ],
+            [
+              1,
+              2,
+              3,
+              3,
+              8,
+              9,
+              9,
+              6
+            ],
+            [
+              9,
+              4,
+              7,
+              1,
+              5,
+              10,
+              10
+            ],
+            [
+              2,
+              1,
+              5,
+              8,
+              7,
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              5,
+              1,
+              5,
+              6,
+              3,
+              3,
+              1,
+              6
+            ],
+            [
+              4,
+              4,
+              8,
+              1,
+              4,
+              8,
+              10,
+              10
+            ],
+            [
+              9,
+              9,
+              8,
+              6,
+              10,
+              2,
+              7
+            ],
+            [
+              7,
+              9,
+              3,
+              7,
+              5,
+              2,
+              2
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  9
+                ]
+              ],
+              "target_after": 10,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  10
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 10
+            }
+          ],
+          "seed": 1982400004,
+          "winning_own_seat_orders": [
+            [
+              1,
+              1,
+              3,
+              3,
+              5,
+              5,
+              6,
+              6
+            ],
+            [
+              1,
+              4,
+              4,
+              4,
+              8,
+              10,
+              8,
+              10
+            ],
+            [
+              8,
+              6,
+              2,
+              10,
+              9,
+              9,
+              7
+            ],
+            [
+              3,
+              7,
+              7,
+              5,
+              2,
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              2,
+              9,
+              8,
+              6,
+              10,
+              9,
+              8,
+              7
+            ],
+            [
+              6,
+              4,
+              1,
+              7,
+              6,
+              9,
+              3,
+              3
+            ],
+            [
+              4,
+              10,
+              1,
+              4,
+              5,
+              5,
+              10
+            ],
+            [
+              7,
+              5,
+              8,
+              2,
+              2,
+              3,
+              1
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "target_after": 7,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 7
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "target_after": 9,
+              "target_before": 8
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 9
+            }
+          ],
+          "seed": 1982400005,
+          "winning_own_seat_orders": [
+            [
+              9,
+              6,
+              7,
+              8,
+              8,
+              9,
+              2,
+              10
+            ],
+            [
+              1,
+              3,
+              3,
+              4,
+              6,
+              6,
+              7,
+              9
+            ],
+            [
+              10,
+              4,
+              4,
+              5,
+              5,
+              1,
+              10
+            ],
+            [
+              3,
+              2,
+              2,
+              1,
+              5,
+              7,
+              8
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "champion_losses": 19,
+        "champion_wins": 61,
+        "games": 80,
+        "search_certified_feasible": 19
+      },
+      "frozen_search": {
+        "restarts": 6,
+        "steps_per_restart": 2400
+      },
+      "games": 80,
+      "players": 4,
+      "start": 1982400000,
+      "unproved_failure_examples": []
+    },
+    {
+      "job_id": 147527764699,
+      "constructive_witnesses": [
+        {
+          "original_hands": [
+            [
+              4,
+              8,
+              4,
+              6,
+              8,
+              3
+            ],
+            [
+              6,
+              5,
+              2,
+              8,
+              9,
+              1
+            ],
+            [
+              7,
+              9,
+              4,
+              5,
+              7,
+              2
+            ],
+            [
+              1,
+              10,
+              2,
+              3,
+              1,
+              9
+            ],
+            [
+              10,
+              5,
+              10,
+              3,
+              7,
+              6
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "target_after": 4,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  10
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 4
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  10
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 8
+            }
+          ],
+          "seed": 1981500000,
+          "winning_own_seat_orders": [
+            [
+              6,
+              3,
+              8,
+              4,
+              8,
+              4
+            ],
+            [
+              8,
+              6,
+              2,
+              5,
+              9,
+              1
+            ],
+            [
+              2,
+              4,
+              5,
+              7,
+              7,
+              9
+            ],
+            [
+              1,
+              3,
+              9,
+              1,
+              10,
+              2
+            ],
+            [
+              3,
+              10,
+              10,
+              6,
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              9,
+              2,
+              8,
+              8,
+              7,
+              10
+            ],
+            [
+              5,
+              7,
+              1,
+              2,
+              5,
+              9
+            ],
+            [
+              9,
+              6,
+              10,
+              2,
+              1,
+              7
+            ],
+            [
+              5,
+              4,
+              6,
+              4,
+              4,
+              8
+            ],
+            [
+              3,
+              3,
+              3,
+              6,
+              10,
+              1
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  10
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "target_after": 9,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "target_after": 10,
+              "target_before": 9
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  8
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "target_after": 10,
+              "target_before": 10
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 10
+            }
+          ],
+          "seed": 1981500001,
+          "winning_own_seat_orders": [
+            [
+              2,
+              7,
+              8,
+              8,
+              9,
+              10
+            ],
+            [
+              1,
+              2,
+              5,
+              7,
+              9,
+              5
+            ],
+            [
+              10,
+              6,
+              7,
+              9,
+              2,
+              1
+            ],
+            [
+              4,
+              4,
+              6,
+              5,
+              8,
+              4
+            ],
+            [
+              3,
+              10,
+              1,
+              3,
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              2,
+              1,
+              10,
+              9,
+              10,
+              1
+            ],
+            [
+              3,
+              1,
+              7,
+              9,
+              4,
+              2
+            ],
+            [
+              8,
+              8,
+              2,
+              7,
+              5,
+              6
+            ],
+            [
+              3,
+              4,
+              6,
+              7,
+              5,
+              10
+            ],
+            [
+              5,
+              4,
+              8,
+              6,
+              3,
+              9
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  8
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  4
+                ]
+              ],
+              "target_after": 7,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 7
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 8
+            }
+          ],
+          "seed": 1981500003,
+          "winning_own_seat_orders": [
+            [
+              1,
+              1,
+              2,
+              10,
+              9,
+              10
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              7,
+              9
+            ],
+            [
+              5,
+              2,
+              6,
+              7,
+              8,
+              8
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              10,
+              7
+            ],
+            [
+              6,
+              8,
+              4,
+              3,
+              5,
+              9
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "champion_losses": 45,
+        "champion_wins": 35,
+        "games": 80,
+        "search_certified_feasible": 45
+      },
+      "frozen_search": {
+        "restarts": 6,
+        "steps_per_restart": 2400
+      },
+      "games": 80,
+      "players": 5,
+      "start": 1981500000,
+      "unproved_failure_examples": []
+    },
+    {
+      "job_id": 147527765660,
+      "constructive_witnesses": [
+        {
+          "original_hands": [
+            [
+              2,
+              8,
+              2,
+              9,
+              6,
+              10
+            ],
+            [
+              1,
+              8,
+              8,
+              3,
+              9,
+              7
+            ],
+            [
+              4,
+              6,
+              10,
+              3,
+              4,
+              7
+            ],
+            [
+              6,
+              3,
+              1,
+              2,
+              5,
+              5
+            ],
+            [
+              1,
+              5,
+              7,
+              9,
+              4,
+              10
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  4
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  7
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 8
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  9
+                ]
+              ],
+              "target_after": 10,
+              "target_before": 8
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  10
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 10
+            }
+          ],
+          "seed": 1982500001,
+          "winning_own_seat_orders": [
+            [
+              2,
+              9,
+              6,
+              10,
+              2,
+              8
+            ],
+            [
+              1,
+              8,
+              7,
+              3,
+              8,
+              9
+            ],
+            [
+              4,
+              10,
+              3,
+              6,
+              7,
+              4
+            ],
+            [
+              3,
+              2,
+              1,
+              5,
+              5,
+              6
+            ],
+            [
+              5,
+              4,
+              1,
+              7,
+              9,
+              10
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              1,
+              9,
+              6,
+              2,
+              10,
+              6
+            ],
+            [
+              5,
+              7,
+              4,
+              4,
+              10,
+              6
+            ],
+            [
+              5,
+              3,
+              4,
+              8,
+              1,
+              3
+            ],
+            [
+              9,
+              10,
+              8,
+              2,
+              3,
+              9
+            ],
+            [
+              2,
+              7,
+              7,
+              8,
+              5,
+              1
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  4,
+                  7
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "target_after": 4,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  8
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 4
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  7
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  8
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 8
+            }
+          ],
+          "seed": 1982500002,
+          "winning_own_seat_orders": [
+            [
+              2,
+              1,
+              9,
+              6,
+              6,
+              10
+            ],
+            [
+              7,
+              4,
+              5,
+              10,
+              4,
+              6
+            ],
+            [
+              1,
+              8,
+              3,
+              4,
+              5,
+              3
+            ],
+            [
+              10,
+              2,
+              9,
+              8,
+              3,
+              9
+            ],
+            [
+              7,
+              1,
+              5,
+              2,
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              7,
+              3,
+              6,
+              8,
+              7,
+              8
+            ],
+            [
+              4,
+              3,
+              10,
+              9,
+              10,
+              2
+            ],
+            [
+              1,
+              4,
+              6,
+              2,
+              1,
+              3
+            ],
+            [
+              2,
+              6,
+              9,
+              5,
+              5,
+              5
+            ],
+            [
+              9,
+              7,
+              10,
+              4,
+              8,
+              1
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  4
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  7
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  8
+                ]
+              ],
+              "target_after": 10,
+              "target_before": 6
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  9
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 10
+            }
+          ],
+          "seed": 1982500003,
+          "winning_own_seat_orders": [
+            [
+              7,
+              6,
+              3,
+              7,
+              8,
+              8
+            ],
+            [
+              10,
+              3,
+              4,
+              9,
+              10,
+              2
+            ],
+            [
+              1,
+              1,
+              2,
+              3,
+              4,
+              6
+            ],
+            [
+              2,
+              5,
+              5,
+              6,
+              5,
+              9
+            ],
+            [
+              1,
+              4,
+              7,
+              8,
+              9,
+              10
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "champion_losses": 43,
+        "champion_wins": 37,
+        "games": 80,
+        "search_certified_feasible": 43
+      },
+      "frozen_search": {
+        "restarts": 6,
+        "steps_per_restart": 2400
+      },
+      "games": 80,
+      "players": 5,
+      "start": 1982500000,
+      "unproved_failure_examples": []
+    },
+    {
+      "job_id": 147527765089,
+      "constructive_witnesses": [
+        {
+          "original_hands": [
+            [
+              6,
+              2,
+              7,
+              7,
+              8
+            ],
+            [
+              9,
+              8,
+              8,
+              7,
+              10
+            ],
+            [
+              3,
+              4,
+              1,
+              2,
+              10
+            ],
+            [
+              3,
+              10,
+              1,
+              9,
+              3
+            ],
+            [
+              1,
+              2,
+              4,
+              6,
+              5
+            ],
+            [
+              5,
+              9,
+              5,
+              4,
+              6
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  4,
+                  4
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  5,
+                  5
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  5,
+                  5
+                ]
+              ],
+              "target_after": 4,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 4
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 8
+            }
+          ],
+          "seed": 1981600002,
+          "winning_own_seat_orders": [
+            [
+              7,
+              6,
+              2,
+              7,
+              8
+            ],
+            [
+              8,
+              7,
+              8,
+              9,
+              10
+            ],
+            [
+              10,
+              1,
+              2,
+              4,
+              3
+            ],
+            [
+              10,
+              9,
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              2,
+              6,
+              5,
+              1
+            ],
+            [
+              4,
+              5,
+              5,
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              1,
+              3,
+              2,
+              5,
+              8
+            ],
+            [
+              4,
+              1,
+              5,
+              10,
+              3
+            ],
+            [
+              3,
+              7,
+              7,
+              2,
+              9
+            ],
+            [
+              7,
+              2,
+              1,
+              10,
+              4
+            ],
+            [
+              6,
+              9,
+              10,
+              6,
+              8
+            ],
+            [
+              9,
+              5,
+              8,
+              6,
+              4
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  8
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  10
+                ],
+                [
+                  5,
+                  8
+                ]
+              ],
+              "target_after": 4,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 4
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  4,
+                  9
+                ],
+                [
+                  5,
+                  6
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  5,
+                  5
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 8
+            }
+          ],
+          "seed": 1981600003,
+          "winning_own_seat_orders": [
+            [
+              1,
+              2,
+              3,
+              5,
+              8
+            ],
+            [
+              1,
+              5,
+              4,
+              3,
+              10
+            ],
+            [
+              2,
+              3,
+              7,
+              7,
+              9
+            ],
+            [
+              2,
+              1,
+              7,
+              10,
+              4
+            ],
+            [
+              8,
+              10,
+              6,
+              9,
+              6
+            ],
+            [
+              4,
+              8,
+              9,
+              6,
+              5
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              8,
+              2,
+              6,
+              3,
+              6
+            ],
+            [
+              1,
+              5,
+              7,
+              9,
+              3
+            ],
+            [
+              1,
+              6,
+              4,
+              4,
+              5
+            ],
+            [
+              4,
+              2,
+              5,
+              8,
+              7
+            ],
+            [
+              9,
+              10,
+              1,
+              10,
+              3
+            ],
+            [
+              7,
+              9,
+              2,
+              10,
+              8
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  10
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  7
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  8
+                ]
+              ],
+              "target_after": 3,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  8
+                ],
+                [
+                  4,
+                  9
+                ],
+                [
+                  5,
+                  10
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 3
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  10
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 5
+            }
+          ],
+          "seed": 1981600004,
+          "winning_own_seat_orders": [
+            [
+              6,
+              6,
+              2,
+              3,
+              8
+            ],
+            [
+              7,
+              3,
+              9,
+              1,
+              5
+            ],
+            [
+              1,
+              5,
+              4,
+              4,
+              6
+            ],
+            [
+              2,
+              4,
+              5,
+              8,
+              7
+            ],
+            [
+              10,
+              3,
+              1,
+              9,
+              10
+            ],
+            [
+              2,
+              7,
+              8,
+              10,
+              9
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "champion_losses": 56,
+        "champion_wins": 24,
+        "games": 80,
+        "search_certified_feasible": 56
+      },
+      "frozen_search": {
+        "restarts": 6,
+        "steps_per_restart": 2400
+      },
+      "games": 80,
+      "players": 6,
+      "start": 1981600000,
+      "unproved_failure_examples": []
+    },
+    {
+      "job_id": 147527764791,
+      "constructive_witnesses": [
+        {
+          "original_hands": [
+            [
+              1,
+              6,
+              7,
+              9,
+              8
+            ],
+            [
+              3,
+              3,
+              4,
+              7,
+              3
+            ],
+            [
+              9,
+              10,
+              6,
+              10,
+              8
+            ],
+            [
+              2,
+              7,
+              5,
+              8,
+              1
+            ],
+            [
+              4,
+              2,
+              2,
+              5,
+              10
+            ],
+            [
+              9,
+              5,
+              4,
+              6,
+              1
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "target_after": 4,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  5,
+                  5
+                ]
+              ],
+              "target_after": 4,
+              "target_before": 4
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  10
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "target_after": 7,
+              "target_before": 4
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ]
+              ],
+              "target_after": 7,
+              "target_before": 7
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  8
+                ],
+                [
+                  4,
+                  4
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 7
+            }
+          ],
+          "seed": 1982600000,
+          "winning_own_seat_orders": [
+            [
+              9,
+              7,
+              6,
+              8,
+              1
+            ],
+            [
+              3,
+              3,
+              3,
+              4,
+              7
+            ],
+            [
+              8,
+              6,
+              9,
+              10,
+              10
+            ],
+            [
+              7,
+              2,
+              5,
+              1,
+              8
+            ],
+            [
+              2,
+              2,
+              10,
+              5,
+              4
+            ],
+            [
+              1,
+              5,
+              4,
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              6,
+              8,
+              4,
+              6,
+              5
+            ],
+            [
+              3,
+              9,
+              5,
+              8,
+              9
+            ],
+            [
+              7,
+              10,
+              4,
+              6,
+              7
+            ],
+            [
+              1,
+              1,
+              2,
+              7,
+              2
+            ],
+            [
+              3,
+              1,
+              10,
+              10,
+              3
+            ],
+            [
+              5,
+              9,
+              2,
+              4,
+              8
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  8
+                ]
+              ],
+              "target_after": 2,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 2
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  10
+                ],
+                [
+                  5,
+                  5
+                ]
+              ],
+              "target_after": 8,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  10
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 8
+            }
+          ],
+          "seed": 1982600001,
+          "winning_own_seat_orders": [
+            [
+              4,
+              5,
+              8,
+              6,
+              6
+            ],
+            [
+              3,
+              5,
+              9,
+              9,
+              8
+            ],
+            [
+              4,
+              10,
+              7,
+              7,
+              6
+            ],
+            [
+              1,
+              1,
+              2,
+              2,
+              7
+            ],
+            [
+              1,
+              3,
+              3,
+              10,
+              10
+            ],
+            [
+              2,
+              8,
+              4,
+              5,
+              9
+            ]
+          ]
+        },
+        {
+          "original_hands": [
+            [
+              3,
+              10,
+              7,
+              10,
+              9
+            ],
+            [
+              8,
+              5,
+              3,
+              4,
+              6
+            ],
+            [
+              6,
+              10,
+              4,
+              8,
+              9
+            ],
+            [
+              6,
+              2,
+              1,
+              5,
+              1
+            ],
+            [
+              9,
+              3,
+              1,
+              7,
+              7
+            ],
+            [
+              8,
+              2,
+              5,
+              4,
+              2
+            ]
+          ],
+          "public_trace": [
+            {
+              "moves": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "target_after": 1,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "target_after": 5,
+              "target_before": 1
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "target_after": 6,
+              "target_before": 5
+            },
+            {
+              "moves": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  5,
+                  8
+                ]
+              ],
+              "target_after": 11,
+              "target_before": 6
+            }
+          ],
+          "seed": 1982600002,
+          "winning_own_seat_orders": [
+            [
+              3,
+              7,
+              9,
+              10,
+              10
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              8
+            ],
+            [
+              4,
+              6,
+              8,
+              9,
+              10
+            ],
+            [
+              1,
+              1,
+              2,
+              5,
+              6
+            ],
+            [
+              1,
+              3,
+              7,
+              7,
+              9
+            ],
+            [
+              2,
+              2,
+              4,
+              8,
+              5
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "champion_losses": 68,
+        "champion_wins": 12,
+        "games": 80,
+        "search_certified_feasible": 68
+      },
+      "frozen_search": {
+        "restarts": 6,
+        "steps_per_restart": 2400
+      },
+      "games": 80,
+      "players": 6,
+      "start": 1982600000,
+      "unproved_failure_examples": []
+    }
+  ]
+}
