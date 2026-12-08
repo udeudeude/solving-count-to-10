@@ -13,7 +13,7 @@ The fixed surrounding codebooks are those deterministically selected by H292. Ch
 | Player count | Seat | Its private (rank1 copies, rank2 copies) | Original joint-event probability lost when instead claiming rank1 |
 |---|---:|---|---:|
 | FOUR | 1 | (2,1) | **75,264 / 11,875,500 = 0.633776 percentage points** |
-| FOUR | 1 | (2,2) | 70,560 / 11,875,500 = 0.594082 percentage points |
+| FOUR | 1 | (2,2) | 70,560 / 11,875,500 = 0.594164 percentage points |
 | FIVE | 0 | (2,2) | 2,700 / 11,875,500 = 0.022736 percentage points |
 | SIX | 1 | (2,2) | 600 / 11,875,500 = 0.005052 percentage points |
 
