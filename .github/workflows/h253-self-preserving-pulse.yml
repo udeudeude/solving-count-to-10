@@ -1,0 +1,21 @@
+name: H253 no-cost self-preserving information theorem
+on:
+  push:
+    paths:
+      - "h253_self_preserving_pulse.py"
+      - "test_h253_self_preserving_pulse.py"
+      - "H253_SELF_PRESERVING_PULSE_THEOREM.md"
+      - ".github/workflows/h253-self-preserving-pulse.yml"
+  workflow_dispatch:
+jobs:
+  exhaustive_private_and_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h251_zero_cost_noisy.py h253_self_preserving_pulse.py test_h253_self_preserving_pulse.py
+      - run: python -m unittest -v test_standard_four_five_six test_h251_zero_cost_noisy test_h253_self_preserving_pulse
+      - run: python h253_self_preserving_pulse.py
