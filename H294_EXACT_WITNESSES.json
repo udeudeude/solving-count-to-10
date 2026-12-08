@@ -1,0 +1,176 @@
+{
+  "proof_scope": "fixed H292 40-restart codebook first-turn private-type unilateral rank2-to-rank1 flip; exact original 30-card placement masses, not complete-game outcomes",
+  "denominator": 11875500,
+  "source_job": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48156580838/job/147797479073",
+  "independent_node_js": "h294_independent_slots.mjs",
+  "witnesses_by_player_count": {
+    "4": [
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 75264,
+        "benefit_percentage_points": 0.6337754199823166,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 1,
+        "seat": 1
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 70560,
+        "benefit_percentage_points": 0.5941644562334217,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 2,
+        "seat": 1
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 4480,
+        "benefit_percentage_points": 0.03772472737989979,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 1
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 1680,
+        "benefit_percentage_points": 0.014146772767462422,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 2
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 1680,
+        "benefit_percentage_points": 0.014146772767462422,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 3
+      }
+    ],
+    "5": [
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 2700,
+        "benefit_percentage_points": 0.022735884804850323,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 2,
+        "seat": 0
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 360,
+        "benefit_percentage_points": 0.0030314513073133762,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 0
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 720,
+        "benefit_percentage_points": 0.0060629026146267525,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 1
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 360,
+        "benefit_percentage_points": 0.0030314513073133762,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 2
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 720,
+        "benefit_percentage_points": 0.0060629026146267525,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 3
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 720,
+        "benefit_percentage_points": 0.0060629026146267525,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 4
+      }
+    ],
+    "6": [
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 50,
+        "benefit_percentage_points": 0.0004210349037935245,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 0
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 600,
+        "benefit_percentage_points": 0.005052418845522294,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 2,
+        "seat": 1
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 50,
+        "benefit_percentage_points": 0.0004210349037935245,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 1
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 100,
+        "benefit_percentage_points": 0.000842069807587049,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 2
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 100,
+        "benefit_percentage_points": 0.000842069807587049,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 3
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 100,
+        "benefit_percentage_points": 0.000842069807587049,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 4
+      },
+      {
+        "action": "rank2",
+        "benefit_integer_mass": 100,
+        "benefit_percentage_points": 0.000842069807587049,
+        "counterfactual_action": "rank1",
+        "private_rank1_copies": 2,
+        "private_rank2_copies": 3,
+        "seat": 5
+      }
+    ]
+  }
+}
