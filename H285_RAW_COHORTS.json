@@ -1,0 +1,59 @@
+{
+  "study": "H285",
+  "date": "2026-12-08",
+  "type": "genuine paired original 30-card SIX one-card STANDARD games",
+  "frozen_source": "H285_FROZEN_TEMPO_PORTFOLIO.md",
+  "candidate": "H285TempoPortfolioSix",
+  "champion": "H196BidirectionalSix",
+  "source_hash": "4e9ef3b654ce88ec7626d0280609106f6b614b91",
+  "cohorts": [
+    {
+      "start": 2026855100,
+      "games": 400,
+      "champion_wins": 105,
+      "challenger_wins": 102,
+      "rescues": 6,
+      "regressions": 9,
+      "changed_complete_traces": 44,
+      "first_rescue_seed": 2026855137,
+      "first_regression_seed": 2026855138,
+      "exact_two_sided_p": 0.60723876953125,
+      "independently_replayed": true,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48117360197/job/147658291134"
+    },
+    {
+      "start": 2026955100,
+      "games": 400,
+      "champion_wins": 87,
+      "challenger_wins": 86,
+      "rescues": 6,
+      "regressions": 7,
+      "changed_complete_traces": 41,
+      "first_rescue_seed": 2026955133,
+      "first_regression_seed": 2026955110,
+      "exact_two_sided_p": 1,
+      "independently_replayed": true,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48117360197/job/147658290977"
+    }
+  ],
+  "pooled": {
+    "games": 800,
+    "champion_wins": 192,
+    "challenger_wins": 188,
+    "rescues": 12,
+    "regressions": 16,
+    "changed_complete_traces": 85,
+    "exact_two_sided_p": 0.5715881884098053,
+    "promotion": false,
+    "reason": "Both independent development blocks unfavorable; p >= .01; no untouched holdout run."
+  },
+  "skeptical": {
+    "corrected_job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48117766787/job/147659723418",
+    "tests_passed": 4,
+    "eligible_public_prefixes": 21,
+    "strict_conditional_score_increases": 10,
+    "prefix_source_games": 60,
+    "correction": "First test-only seed-distance asserted >100000 when the predeclared difference was exactly100000. Corrected to >400 nonoverlap. No strategy or source seeds changed."
+  },
+  "qualification": "Exact score dominance and correct unchanged-opening posterior imply nonnegative theoretical population win gain by total expectation, assuming correct likelihood and win evaluator; adverse finite-game sample is not evidence of intrinsic harmful optimization."
+}
