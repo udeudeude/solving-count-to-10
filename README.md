@@ -1,3 +1,9 @@
+## 2026-12-08 H270 CLOSED negative; H271 exact private-monopoly ceiling; H259 historical fix
+
+[H270 full original SIX results](H270_COMPLETED_RESULTS.md) · [all 8 FOUR/FIVE/SIX raw cohorts](H270_RAW_COHORTS.json) · [9 successful verification jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/48030070844). H196 SIX **178/800**, H270 waiver **172/800**, H270 force **172/800**, each 16 genuine rescues/22 regressions (paired exact p=0.417692); neither meets its frozen development gate. Four/five/six independent source censuses found only FOUR 0, FIVE 1, SIX 4 extra one-round target plays in incumbent defeats, not extra whole-game wins. [H271 exact conditional theorem](H271_CERTIFICATE_CEILING_THEOREM.md) shows publicly exclusive rank owner plus private-double certificate leaves 46.7%/51.4%/58.8% of *uniform policy-blind* two-target slot placements uncovered for FOUR/FIVE/SIX, respectively. H259 code/test now explicitly pins its historical H220 source; H217 stale current-champion test corrected to H262. After [previous full-suite two-test failure](https://github.com/udeudeude/solving-count-to-10/actions/runs/48030540356), fresh full-suite verification is required. Champions **FOUR H262, FIVE H216, SIX H196**. Zero three-player effort.
+
+---
+
 ## 2026-12-08 H268 closed negative; H270 private monopoly waiver vs force frozen
 
 [H268 complete](H268_COMPLETED_RESULTS.md): SIX H196 188/800 vs H268 185/800, paired p=.78770619, 26 true rescues and 29 regressions. No promotion.
