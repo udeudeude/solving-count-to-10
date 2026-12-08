@@ -1,0 +1,94 @@
+{
+  "study": "H248",
+  "source_run": 47963732985,
+  "cohorts": [
+    {
+      "counts": {
+        "authenticated_bit": 3,
+        "bit_0": 3,
+        "changed_vs_H196": 10,
+        "changed_vs_H247": 16,
+        "channel_rounds": 43,
+        "erasure": 40,
+        "receiver_override": 1,
+        "regressions_vs_H196": 3,
+        "regressions_vs_H247": 5,
+        "rescues_vs_H196": 1,
+        "rescues_vs_H247": 2
+      },
+      "first_seeds": {
+        "changed_vs_H196": 1749600012,
+        "regression_vs_H196": 1749600135,
+        "regression_vs_H247": 1749600075,
+        "rescue_vs_H196": 1749600152,
+        "rescue_vs_H247": 1749600142
+      },
+      "games": 200,
+      "paired_exact_p": {
+        "H196": 0.625,
+        "H247": 0.453125
+      },
+      "start": 1749600000,
+      "wins": {
+        "H196": 48,
+        "H247": 49,
+        "H248": 46
+      }
+    },
+    {
+      "counts": {
+        "authenticated_bit": 5,
+        "bit_0": 4,
+        "bit_1": 1,
+        "changed_vs_H196": 8,
+        "changed_vs_H247": 14,
+        "channel_rounds": 44,
+        "erasure": 39,
+        "regressions_vs_H196": 2,
+        "regressions_vs_H247": 3,
+        "rescues_vs_H196": 1,
+        "rescues_vs_H247": 4
+      },
+      "first_seeds": {
+        "changed_vs_H196": 1750600059,
+        "regression_vs_H196": 1750600135,
+        "regression_vs_H247": 1750600054,
+        "rescue_vs_H196": 1750600061,
+        "rescue_vs_H247": 1750600025
+      },
+      "games": 200,
+      "paired_exact_p": {
+        "H196": 1,
+        "H247": 1
+      },
+      "start": 1750600000,
+      "wins": {
+        "H196": 46,
+        "H247": 44,
+        "H248": 45
+      }
+    }
+  ],
+  "aggregate": {
+    "games": 400,
+    "wins": {
+      "H196": 94,
+      "H247": 93,
+      "H248": 91
+    },
+    "counts": {
+      "authenticated_bit": 8,
+      "bit_0": 7,
+      "changed_vs_H196": 18,
+      "changed_vs_H247": 30,
+      "channel_rounds": 87,
+      "erasure": 79,
+      "receiver_override": 1,
+      "regressions_vs_H196": 5,
+      "regressions_vs_H247": 8,
+      "rescues_vs_H196": 2,
+      "rescues_vs_H247": 6,
+      "bit_1": 1
+    }
+  }
+}
