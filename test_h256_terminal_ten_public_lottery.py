@@ -99,5 +99,61 @@ class H256Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             H256LastTenLottery(5,(0,0))
 
+
+# Three completely legal original-deck worlds with PUBLIC scripted prefixes
+# reaching target 10 at their actual penultimate decision. These demonstrate
+# physical reachability, NOT that the incumbent champion follows the script.
+WITNESS_PREFIX = {
+    4: ((1,2,4,6), (3,4,5,7), (6,7,8,9),
+        (1,2,3,4), (5,5,6,7), (8,8,9,9)),
+    5: ((1,2,4,6,7), (3,4,5,8,9), (6,7,8,9,2),
+        (1,3,5,6,7)),
+    6: ((1,2,4,5,6,7), (3,4,5,8,9,1),
+        (6,7,8,9,2,3)),
+}
+WITNESS_FINAL = {
+    4: ((10,1), (10,2), (10,), (3,)),
+    5: ((10,1), (10,2), (10,3), (4,5), (8,9)),
+    6: ((10,1), (10,2), (10,3), (4,5), (6,7), (8,9)),
+}
+
+
+class H256OriginalWorldWitnessTests(unittest.TestCase):
+    def test_independently_replayed_real_physical_witness_and_public_lottery(self):
+        for n in (4,5,6):
+            prefix = WITNESS_PREFIX[n]
+            hands = tuple(tuple(row[seat] for row in prefix) + WITNESS_FINAL[n][seat]
+                          for seat in range(n))
+            self.assertEqual(Counter(x for h in hands for x in h),
+                             Counter({v:3 for v in range(1,11)}))
+            self.assertEqual(tuple(map(len,hands)),
+                             (8,8,7,7) if n==4 else (30//n,)*n)
+            successes=0
+            for chosen in combinations(range(n),DRAW[n]):
+                def baseline(hand,target,history,seat,rng):
+                    rnd=len(history)
+                    if rnd<len(prefix):
+                        return prefix[rnd][seat]
+                    return 10 if 10 in hand else min(hand)
+                def intervention(hand,target,history,seat,rng):
+                    rnd=len(history)
+                    if rnd<len(prefix):
+                        return prefix[rnd][seat]
+                    if rnd==len(prefix) and target==10 and 10 in hand:
+                        return rank_ten_decision(hand,seat,n,chosen)
+                    return min(hand)
+                bad,old=play(hands,baseline,Random(1000),trace=True,
+                             cards_per_turn=1)
+                good,new=play(hands,intervention,Random(1000),trace=True,
+                              cards_per_turn=1)
+                self.assertFalse(bad)
+                self.assertEqual(old[:len(prefix)],new[:len(prefix)])
+                self.assertEqual(old[len(prefix)][0],10)
+                self.assertEqual(independent_replay(hands,old)>10,bad)
+                self.assertEqual(independent_replay(hands,new)>10,good)
+                successes+=int(good)
+            self.assertEqual((successes, len(tuple(combinations(range(n),DRAW[n])))),
+                             {4:(1,1),5:(9,10),6:(18,20)}[n])
+
 if __name__=="__main__":
     unittest.main()
