@@ -14,7 +14,7 @@ from random import Random
 
 from game import deal, play
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard
+from h220_coherent_guard_four import H220CoherentFour
 from h258_slot_bias_census import classify_allocation, terminal_residual_hands
 from h256_terminal_ten_public_lottery import check_original
 
@@ -77,7 +77,7 @@ def cohort(start,games=GAMES):
     for j in range(games):
         seed=start+j
         hands=deal(4,Random(seed))
-        champion,history=play(hands,champion_standard(4),
+        champion,history=play(hands,H220CoherentFour(),
                               Random(seed+10_000_000),cards_per_turn=1,trace=True)
         check_original(4,hands,history,champion)
         counts["games"]+=1

@@ -3,7 +3,7 @@ import unittest
 from collections import Counter
 from random import Random
 from game import deal, play
-from standard_champions import champion_standard
+from h220_coherent_guard_four import H220CoherentFour
 from final_round_reservation import independent_replay
 from h259_upstream_short_ten_swap import (
     counterfactual_short_ten_swap, cohort, STARTS)
@@ -14,7 +14,7 @@ class H259Skeptics(unittest.TestCase):
     def test_known_frozen_original_forced_short_collision(self):
         seed=1781400031 # H258 independent original-physical short+short witness
         hands=deal(4,Random(seed))
-        won,trace=play(hands,champion_standard(4),Random(seed+10_000_000),
+        won,trace=play(hands,H220CoherentFour(),Random(seed+10_000_000),
                        cards_per_turn=1,trace=True)
         self.assertFalse(won)
         self.assertEqual(tuple(map(len,hands)),(8,8,7,7))
