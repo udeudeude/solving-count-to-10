@@ -1,0 +1,39 @@
+name: H254 natural zero-cost signal census (FOUR FIVE SIX)
+on:
+  push:
+    paths:
+      - "h254_natural_signal_census.py"
+      - "test_h254_natural_signal_census.py"
+      - "H254_FROZEN_NATURAL_SIGNAL_CENSUS.md"
+      - ".github/workflows/h254-natural-signal-census.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py h251_zero_cost_noisy.py h253_self_preserving_pulse.py h254_natural_signal_census.py test_h254_natural_signal_census.py
+      - run: python -m unittest -v test_standard_four_five_six test_h253_self_preserving_pulse test_h254_natural_signal_census
+  independent_original_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1763600000, games: 250 }
+          - { players: 4, start: 1764600000, games: 250 }
+          - { players: 5, start: 1765600000, games: 250 }
+          - { players: 5, start: 1766600000, games: 250 }
+          - { players: 6, start: 1767600000, games: 250 }
+          - { players: 6, start: 1768600000, games: 250 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h254_natural_signal_census.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
