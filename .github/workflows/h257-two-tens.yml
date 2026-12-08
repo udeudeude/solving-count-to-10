@@ -1,0 +1,39 @@
+name: H257 two remaining tens public election (FOUR FIVE SIX)
+on:
+  push:
+    paths:
+      - "h257_terminal_two_tens.py"
+      - "test_h257_terminal_two_tens.py"
+      - "H257_FROZEN_TWO_TENS_PROTOCOL.md"
+      - ".github/workflows/h257-two-tens.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py standard_champions.py h256_terminal_ten_public_lottery.py h257_terminal_two_tens.py test_h257_terminal_two_tens.py
+      - run: python -m unittest -v test_standard_four_five_six test_h257_terminal_two_tens
+  independent_paired_original_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1781400000, games: 1200 }
+          - { players: 4, start: 1782400000, games: 1200 }
+          - { players: 5, start: 1781500000, games: 1000 }
+          - { players: 5, start: 1782500000, games: 1000 }
+          - { players: 6, start: 1781600000, games: 1000 }
+          - { players: 6, start: 1782600000, games: 1000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h257_terminal_two_tens.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
