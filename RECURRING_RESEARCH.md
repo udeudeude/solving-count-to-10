@@ -1,3 +1,23 @@
+## 2026-12-07 H250 COMPLETE: distributed early certificates disrupt count; H251/H252 frozen
+
+**H250 independently completed:** [all seven original-game and skeptical tests PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47970829082). Six independent original-deck 4/5/6 STANDARD cohorts, total 2,000 incumbent games. [Complete report](H250_COMPLETED_RESULTS.md) | [Six raw cohorts](H250_RAW_COHORTS.json). FOUR actual H220 474/600 wins, FIVE H216 318/600, SIX H196 180/800. The NEW H250 signal strategies are ONE-ROUND retrospective physical counterfactuals with remaining players' moves frozen, not continued full games or actual challenger wins.
+
+| Players | Full-multicast candidate games (among baseline defeats) | Full immediate counting worse/better | Passive candidate games (among defeats) | Passive immediate counting worse/better | Forced-useful substitutions, both authenticated modes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| FOUR n600 | 216 (11) | 110 / 3 | 33 (1) | 2 / 2 | 23 |
+| FIVE n600 | 161 (37) | 63 / 14 | 65 (15) | 3 / 8 | 31 |
+| SIX n800 | 81 (45) | 32 / 13 | 33 (18) | 4 / 7 | 43 |
+
+**Important negative insight:** SIX can physically generate a multi-source positive rank-1 authentic certificate in 81/800 ordinary incumbent games, versus fixed seat 0 eligible in just 7, but forcing all current-target holders to play obsolete rank1 also stops count progress frequently. In FOUR seed1754600012 public target3, incumbent choices ranks 6,3,4,5 count through rank6 to target7; the full signal forces seat playing3 to instead use obsolete1, stalling at3. H250's exact policy-blind 4/5/6 all-seat probability theorem and retrospective harms remain separate from victory prediction.
+
+**H251 proved and coded** the counterintuitive physical-resource-neutral alternative: do NOT suppress false rank1 by spending a necessary card. Replace rank1 only with another obsolete rank; otherwise allow ambiguous rank1, which now means "sender holds target OR sender holds no alternative obsolete rank." All modified actions are obsolete-only and cannot change numerical counting trajectory or physical usefulness for a fixed continuation. [Mathematical theorem plus 29,184-state unweighted exhaustive local audit](H251_ZERO_COST_NOISY_CHANNEL.md), [source](h251_zero_cost_noisy.py), [skeptical workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47971367742), last inspected queued. One-sided perfect authenticated passive channel forced useful replacements 23/31/43 by FOUR/FIVE/SIX; this H251 noisy channel spends **zero** by construction, trading precision instead.
+
+**H252 first genuine changed-policy full-game SIX win trial frozen:** [2 independent 200 original-deck paired cohorts](H252_FROZEN_NOISY_COHERENT_SIX_PROTOCOL.md) vs H196 [three-job workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/47971767292), last inspected queued; [full source](h252_noisy_coherent_six.py). Opens H196 rounds0,2, modifies r1 with cheap noisy H251, rederives actual original-30-card posterior for modified public history using h252_noisy_one before optimizing final rounds. Do NOT borrow H196 original likelihood after changed public actions. Actual wins require independent complete-game original physical replay and paired p<.01 both positive cohorts before fresh holdout. No result/promotion while pending.
+
+**Seven-day pilot interpretation:** actual win improvements none this run; H248 negative SIX real-game 91/400 vs H196 94/400, H249 fixed one-sided signals too scarce SIX 6/800, H250 proves multi-source information potential but acute progress loss, H251 an independent exact/noisy alternative, H252 registered to directly test usefulness. Track genuine wins, proofs, falsifications, and resource cost over job counts. Confirmed champions FOUR H220, FIVE H216, SIX H196. Zero THREE computation.
+
+---
+
 ## 2026-12-07 H248/H249 COMPLETE, H250 multi-source early authenticated OR-channel now registered
 
 [H248 verified real-win negative](https://github.com/udeudeude/solving-count-to-10/blob/main/H248_COMPLETED_RESULTS.md): on 400 frozen paired SIX original STANDARD games with correctly changed-policy original-card posterior, H196 94 actual wins, H247 93, H248 rotating public sender 91. H248 two rescues vs FIVE regressions, exact paired p=0.453125; only eight authenticated bits among 87 channel opportunities, 79 erasures. [All three original jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/47963732985). No promotion.
