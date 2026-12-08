@@ -1,3 +1,13 @@
+## 2026-12-08 H268 closed negative; H270 private monopoly waiver vs force frozen
+
+[H268 complete](H268_COMPLETED_RESULTS.md): SIX H196 188/800 vs H268 185/800, paired p=.78770619, 26 true rescues and 29 regressions. No promotion.
+
+[H270 newly registered](H270_FROZEN_CERTIFIED_MUTEX.md): separately conditioned SIX actual-original-deal Bayesian variants `waiver` (only restore originally intended target suppressed by public mutex) and `force` (compulsory private double-target claim) on new 2x400 paired source blocks. Independent FOUR 2x250, FIVE 2x300, SIX 2x350 physical source censuses measure H269 private monopoly certificate scarcity. [Reproducible source/test/workflow commit](https://github.com/udeudeude/solving-count-to-10/commit/be90ca8f0fd13bcdce1668b0f1cad43d49e606d1). At registration no H270 game outcomes yet. Exact policy-blind same-hand pair probabilities FOUR8/45, FIVE1/7, SIX2/17, NOT public-policy posterior frequencies. Zero THREE effort.
+
+Champions FOUR H262, FIVE H216, SIX H196. Original-deal results and separate holdouts required for any promotion.
+
+---
+
 ## 2026-12-08 H267 CLOSED: FIVE null, SIX adverse; H268 public future-exposure experiment under test
 
 [H267 completed original games](H267_COMPLETED_RESULTS.md) · [H267 four raw physical cohorts](H267_RAW_COHORTS.json) · [original action run](https://github.com/udeudeude/solving-count-to-10/actions/runs/48011317228): all FOUR original-deal paired jobs PASSED independent replay. **FIVE** H216 405/800 vs H267 411/800, 41 rescues/35 regressions, exact paired p=.5665734, development cohorts +10 and -4. **SIX** H196 186/800 vs H267 177/800, 15 rescues/24 regressions, exact p=.1995909, cohorts -6 and -3. Both fail frozen two-block-positive/p<.01 gate; no holdouts and no promotion. Original H267 skeptical workflow red due only to a test invoking invalid default mode; the test now passes explicit frozen "rotate_next", leaving H267 original strategy unchanged. Do not call that an experimental defeat of the physical-trace jobs.
