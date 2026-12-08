@@ -1,0 +1,19 @@
+name: H274 exact posterior covariance two-claimant identity
+on:
+  push:
+    paths:
+      - "h274_posterior_pair_identity.py"
+      - "test_h274_posterior_pair_identity.py"
+      - "H274_POSTERIOR_COVARIANCE_THEOREM.md"
+      - ".github/workflows/h274-posterior-covariance.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h274_posterior_pair_identity test_h272_two_seat_risk
