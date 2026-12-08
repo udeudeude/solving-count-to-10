@@ -1,0 +1,57 @@
+name: H280 exact integer retrospective feasibility original and adversarial
+on:
+  push:
+    paths:
+      - "h280_exact_omni_milp.py"
+      - "test_h280_exact_omni_milp.py"
+      - "H280_FROZEN_EXACT_FEASIBILITY.md"
+      - ".github/workflows/h280-exact-feasibility.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'scipy==1.17.0'
+      - run: python -m unittest -v test_standard_four_five_six test_h279_omniscient_feasibility test_h280_exact_omni_milp
+  original_certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1991400000, n: 100}
+          - {players: 4, start: 1992400000, n: 100}
+          - {players: 5, start: 1991500000, n: 100}
+          - {players: 5, start: 1992500000, n: 100}
+          - {players: 6, start: 1991600000, n: 100}
+          - {players: 6, start: 1992600000, n: 100}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'scipy==1.17.0'
+      - run: python -u h280_exact_omni_milp.py original ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
+  adversarial_certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2000400000, n: 120}
+          - {players: 5, start: 2000500000, n: 120}
+          - {players: 6, start: 2000600000, n: 120}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'scipy==1.17.0'
+      - run: python -u h280_exact_omni_milp.py adversarial ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
