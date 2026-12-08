@@ -1,0 +1,40 @@
+name: H295 Public Posterior Repair FOUR FIVE SIX
+on:
+  push:
+    paths:
+      - 'h295_posterior_repair.py'
+      - 'test_h295_posterior_repair.py'
+      - '.github/workflows/h295-posterior-repair.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h295_posterior_repair
+
+  paired-original-standard:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2040950400}
+          - {players: 4, start: 2040951400}
+          - {players: 5, start: 2040950500}
+          - {players: 5, start: 2040951500}
+          - {players: 6, start: 2040950600}
+          - {players: 6, start: 2040951600}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python h295_posterior_repair.py ${{ matrix.players }} --start ${{ matrix.start }} --games 300 --audit 300
