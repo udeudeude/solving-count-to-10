@@ -1,0 +1,44 @@
+name: H258 independent terminal allocation diagnosis FOUR FIVE SIX
+on:
+  push:
+    paths:
+      - "h258_slot_bias_census.py"
+      - "test_h258_slot_bias_census.py"
+      - "H258_SLOT_BIAS_THEOREM.md"
+      - ".github/workflows/h258-slot-bias.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h258_slot_bias_census
+      - run: |
+          python - <<'PY'
+          from h258_slot_bias_census import unconditioned_slot_lottery
+          for n in (4,5,6):
+              print("H258_EXACT",n,unconditioned_slot_lottery(n))
+          PY
+  independent_offline_original_diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 1781400000, games: 1200 }
+          - { players: 4, start: 1782400000, games: 1200 }
+          - { players: 5, start: 1781500000, games: 1000 }
+          - { players: 5, start: 1782500000, games: 1000 }
+          - { players: 6, start: 1781600000, games: 1000 }
+          - { players: 6, start: 1782600000, games: 1000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h258_slot_bias_census.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
