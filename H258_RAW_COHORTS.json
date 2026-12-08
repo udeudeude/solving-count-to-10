@@ -1,0 +1,165 @@
+{
+  "status": "INTERIM: FOUR/FIVE 4/4 after-the-game physical cohorts passed; SIX two registered diagnostic cohorts running",
+  "protocol": "H257_FROZEN_TWO_TENS_PROTOCOL.md",
+  "workflow_run": 47994200243,
+  "cohorts": [
+    {
+      "counts": {
+        "both_long_challenger_wins": 3,
+        "both_long_champion_wins": 3,
+        "both_long_regressions": 0,
+        "both_long_rescues": 0,
+        "both_long_triggers": 3,
+        "both_short_forced_challenger_wins": 0,
+        "both_short_forced_champion_wins": 0,
+        "both_short_forced_regressions": 0,
+        "both_short_forced_rescues": 0,
+        "both_short_forced_triggers": 11,
+        "challenger_trigger_wins": 24,
+        "champion_trigger_wins": 41,
+        "champion_wins": 957,
+        "double_holder_challenger_wins": 3,
+        "double_holder_champion_wins": 3,
+        "double_holder_regressions": 0,
+        "double_holder_rescues": 0,
+        "double_holder_triggers": 3,
+        "games": 1200,
+        "mixed_long_short_challenger_wins": 18,
+        "mixed_long_short_champion_wins": 35,
+        "mixed_long_short_regressions": 17,
+        "mixed_long_short_rescues": 0,
+        "mixed_long_short_triggers": 35,
+        "regressions": 17,
+        "rescues": 0,
+        "trigger_games": 52
+      },
+      "games": 1200,
+      "players": 4,
+      "start": 1781400000,
+      "unconditioned_reference": "2/3",
+      "witnesses": {
+        "both_long": 1781400760,
+        "both_short_forced": 1781400031,
+        "double_holder": 1781400195,
+        "mixed_long_short": 1781400033,
+        "regression": 1781400033
+      },
+      "job_id": 147233443392
+    },
+    {
+      "counts": {
+        "both_long_challenger_wins": 2,
+        "both_long_champion_wins": 2,
+        "both_long_regressions": 0,
+        "both_long_rescues": 0,
+        "both_long_triggers": 2,
+        "both_short_forced_challenger_wins": 0,
+        "both_short_forced_champion_wins": 0,
+        "both_short_forced_regressions": 0,
+        "both_short_forced_rescues": 0,
+        "both_short_forced_triggers": 22,
+        "challenger_trigger_wins": 21,
+        "champion_trigger_wins": 41,
+        "champion_wins": 951,
+        "double_holder_challenger_wins": 5,
+        "double_holder_champion_wins": 5,
+        "double_holder_regressions": 0,
+        "double_holder_rescues": 0,
+        "double_holder_triggers": 5,
+        "games": 1200,
+        "mixed_long_short_challenger_wins": 14,
+        "mixed_long_short_champion_wins": 34,
+        "mixed_long_short_regressions": 20,
+        "mixed_long_short_rescues": 0,
+        "mixed_long_short_triggers": 34,
+        "regressions": 20,
+        "rescues": 0,
+        "trigger_games": 63
+      },
+      "games": 1200,
+      "players": 4,
+      "start": 1782400000,
+      "unconditioned_reference": "2/3",
+      "witnesses": {
+        "both_long": 1782400411,
+        "both_short_forced": 1782400043,
+        "double_holder": 1782400312,
+        "mixed_long_short": 1782400097,
+        "regression": 1782400097
+      },
+      "job_id": 147233443280
+    },
+    {
+      "counts": {
+        "challenger_trigger_wins": 16,
+        "champion_trigger_wins": 23,
+        "champion_wins": 521,
+        "double_holder_challenger_wins": 1,
+        "double_holder_champion_wins": 1,
+        "double_holder_regressions": 0,
+        "double_holder_rescues": 0,
+        "double_holder_triggers": 1,
+        "games": 1000,
+        "regressions": 9,
+        "rescues": 2,
+        "trigger_games": 26,
+        "two_singletons_challenger_wins": 15,
+        "two_singletons_champion_wins": 22,
+        "two_singletons_regressions": 9,
+        "two_singletons_rescues": 2,
+        "two_singletons_triggers": 25
+      },
+      "games": 1000,
+      "players": 5,
+      "start": 1781500000,
+      "unconditioned_reference": "29/45",
+      "witnesses": {
+        "double_holder": 1781500458,
+        "regression": 1781500081,
+        "rescue": 1781500381,
+        "two_singletons": 1781500027
+      },
+      "job_id": 147233443395
+    },
+    {
+      "counts": {
+        "challenger_trigger_wins": 11,
+        "champion_trigger_wins": 17,
+        "champion_wins": 532,
+        "games": 1000,
+        "regressions": 7,
+        "rescues": 1,
+        "trigger_games": 18,
+        "two_singletons_challenger_wins": 11,
+        "two_singletons_champion_wins": 17,
+        "two_singletons_regressions": 7,
+        "two_singletons_rescues": 1,
+        "two_singletons_triggers": 18
+      },
+      "games": 1000,
+      "players": 5,
+      "start": 1782500000,
+      "unconditioned_reference": "29/45",
+      "witnesses": {
+        "regression": 1782500096,
+        "rescue": 1782500112,
+        "two_singletons": 1782500096
+      },
+      "job_id": 147233443389
+    }
+  ],
+  "six_pending": [
+    {
+      "players": 6,
+      "start": 1781600000,
+      "games": 1000,
+      "job_id": 147233443382
+    },
+    {
+      "players": 6,
+      "start": 1782600000,
+      "games": 1000,
+      "job_id": 147233443588
+    }
+  ]
+}

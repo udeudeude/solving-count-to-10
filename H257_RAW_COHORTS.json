@@ -1,0 +1,111 @@
+{
+  "status": "INTERIM: FOUR/FIVE 4/4 full original paired cohorts passed; SIX two registered original cohorts running",
+  "protocol": "H257_FROZEN_TWO_TENS_PROTOCOL.md",
+  "workflow_run": 47993893088,
+  "cohorts": [
+    {
+      "counts": {
+        "champion_wins": 957,
+        "changed_traces": 20,
+        "contender_wins": 940,
+        "games": 1200,
+        "regressions": 17,
+        "rescues": 0,
+        "trigger_champion_wins": 41,
+        "trigger_contender_wins": 24,
+        "trigger_games": 52
+      },
+      "games": 1200,
+      "paired_two_sided_p": 0.0000152587890625,
+      "players": 4,
+      "start": 1781400000,
+      "witnesses": {
+        "regression": 1781400033,
+        "trigger": 1781400031
+      },
+      "job_id": 147232434014
+    },
+    {
+      "counts": {
+        "champion_wins": 951,
+        "changed_traces": 21,
+        "contender_wins": 931,
+        "games": 1200,
+        "regressions": 20,
+        "rescues": 0,
+        "trigger_champion_wins": 41,
+        "trigger_contender_wins": 21,
+        "trigger_games": 63
+      },
+      "games": 1200,
+      "paired_two_sided_p": 0.0000019073486328125,
+      "players": 4,
+      "start": 1782400000,
+      "witnesses": {
+        "regression": 1782400097,
+        "trigger": 1782400043
+      },
+      "job_id": 147232434208
+    },
+    {
+      "counts": {
+        "champion_wins": 521,
+        "changed_traces": 18,
+        "contender_wins": 514,
+        "games": 1000,
+        "regressions": 9,
+        "rescues": 2,
+        "trigger_champion_wins": 23,
+        "trigger_contender_wins": 16,
+        "trigger_games": 26
+      },
+      "games": 1000,
+      "paired_two_sided_p": 0.0654296875,
+      "players": 5,
+      "start": 1781500000,
+      "witnesses": {
+        "regression": 1781500081,
+        "rescue": 1781500381,
+        "trigger": 1781500027
+      },
+      "job_id": 147232434060
+    },
+    {
+      "counts": {
+        "champion_wins": 532,
+        "changed_traces": 12,
+        "contender_wins": 526,
+        "games": 1000,
+        "regressions": 7,
+        "rescues": 1,
+        "trigger_champion_wins": 17,
+        "trigger_contender_wins": 11,
+        "trigger_games": 18
+      },
+      "games": 1000,
+      "paired_two_sided_p": 0.0703125,
+      "players": 5,
+      "start": 1782500000,
+      "witnesses": {
+        "regression": 1782500096,
+        "rescue": 1782500112,
+        "trigger": 1782500096
+      },
+      "job_id": 147232434182
+    }
+  ],
+  "six_pending": [
+    {
+      "players": 6,
+      "start": 1781600000,
+      "games": 1000,
+      "job_id": 147232434071
+    },
+    {
+      "players": 6,
+      "start": 1782600000,
+      "games": 1000,
+      "job_id": 147232433975
+    }
+  ]
+}

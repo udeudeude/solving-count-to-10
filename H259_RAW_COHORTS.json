@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETE: both physical FOUR retrospective cohorts and skeptical original replay passed",
+  "workflow_run": 47994578567,
+  "cohorts": [
+    {
+      "counts": {
+        "both_long_triggers": 3,
+        "both_short_forced_triggers": 11,
+        "champion_wins": 957,
+        "double_holder_triggers": 3,
+        "forced_short_short_losses": 11,
+        "games": 1200,
+        "mixed_long_short_triggers": 35,
+        "offline_swappable_rescues": 11,
+        "physical_swaps_tested": 22,
+        "saved_with_final_target_after_early_swap": 0,
+        "swap_win_2": 10,
+        "swap_win_3": 10,
+        "two_ten_target10_triggers": 52
+      },
+      "games": 1200,
+      "players": 4,
+      "start": 1781400000,
+      "witnesses": {
+        "first_swappable_rescue": {
+          "seats": [
+            2,
+            3
+          ],
+          "seed": 1781400031
+        }
+      },
+      "job_id": 147234729490
+    },
+    {
+      "counts": {
+        "both_long_triggers": 2,
+        "both_short_forced_triggers": 22,
+        "champion_wins": 951,
+        "double_holder_triggers": 5,
+        "forced_short_short_losses": 22,
+        "games": 1200,
+        "mixed_long_short_triggers": 34,
+        "offline_swappable_rescues": 22,
+        "physical_swaps_tested": 44,
+        "saved_with_final_target_after_early_swap": 0,
+        "swap_win_2": 19,
+        "swap_win_3": 22,
+        "two_ten_target10_triggers": 63
+      },
+      "games": 1200,
+      "players": 4,
+      "start": 1782400000,
+      "witnesses": {
+        "first_swappable_rescue": {
+          "seats": [
+            2,
+            3
+          ],
+          "seed": 1782400043
+        }
+      },
+      "job_id": 147234729036
+    }
+  ],
+  "summary": {
+    "both_long_triggers": 5,
+    "both_short_forced_triggers": 33,
+    "champion_wins": 1908,
+    "double_holder_triggers": 8,
+    "forced_short_short_losses": 33,
+    "games": 2400,
+    "mixed_long_short_triggers": 69,
+    "offline_swappable_rescues": 33,
+    "physical_swaps_tested": 66,
+    "saved_with_final_target_after_early_swap": 0,
+    "swap_win_2": 29,
+    "swap_win_3": 32,
+    "two_ten_target10_triggers": 115
+  }
+}
