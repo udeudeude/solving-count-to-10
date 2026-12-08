@@ -1,8 +1,8 @@
 {
-  "status": "INTERIM four and five complete; six independently executing",
+  "status": "COMPLETE: six original matched cohorts; all seven corrected GitHub jobs PASS",
   "protocol": "H256_FROZEN_LAST_TEN_LOTTERY_PROTOCOL.md",
   "corrected_source_commit": "5af3286406e7730562c324671ee6b73ee36877c6",
-  "run_id": 47986624367,
+  "run_id": 47986771530,
   "cohorts": [
     {
       "counts": {
@@ -87,10 +87,77 @@
         "trigger": 1772500117
       },
       "job_id": 147208540674
+    },
+    {
+      "players": 6,
+      "start": 1771600000,
+      "games": 500,
+      "counts": {
+        "champion_wins": 109,
+        "changed_traces": 2,
+        "contender_wins": 109,
+        "games": 500,
+        "regressions": 0,
+        "rescues": 0,
+        "trigger_champion_wins": 2,
+        "trigger_contender_wins": 2,
+        "trigger_games": 2
+      },
+      "paired_two_sided_p": 1,
+      "witnesses": {
+        "trigger": 1771600175
+      },
+      "job_id": 147209019583
+    },
+    {
+      "players": 6,
+      "start": 1772600000,
+      "games": 500,
+      "counts": {
+        "champion_wins": 136,
+        "changed_traces": 1,
+        "contender_wins": 136,
+        "games": 500,
+        "regressions": 0,
+        "rescues": 0,
+        "trigger_champion_wins": 3,
+        "trigger_contender_wins": 3,
+        "trigger_games": 3
+      },
+      "paired_two_sided_p": 1,
+      "witnesses": {
+        "trigger": 1772600057
+      },
+      "job_id": 147209019514
     }
   ],
-  "six_cohorts_pending": [
-    1771600000,
-    1772600000
-  ]
+  "summary_by_players": {
+    "4": {
+      "games": 1200,
+      "champion_wins": 980,
+      "contender_wins": 980,
+      "trigger_games": 9,
+      "changed_traces": 0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "5": {
+      "games": 1000,
+      "champion_wins": 531,
+      "contender_wins": 531,
+      "trigger_games": 9,
+      "changed_traces": 6,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "6": {
+      "games": 1000,
+      "champion_wins": 245,
+      "contender_wins": 245,
+      "trigger_games": 5,
+      "changed_traces": 3,
+      "rescues": 0,
+      "regressions": 0
+    }
+  }
 }
