@@ -38,7 +38,11 @@ class H252CoherentSix:
             tuple(history),10000,2,"best","h252_noisy_one",
             "initial","portfolio")
         if not tables:
-            return pre_h191_standard(6)(hand,target,history,seat,rng)
+            # No altered-policy plan: use the nonposterior protected shield.
+            # The historical H122 control would reconstruct the incompatible
+            # H116 original-deal posterior and may exclude real own pairs.
+            from standard_champions import pre_h126_six
+            return pre_h126_six()(hand,target,history,seat,rng)
         own = tuple(sorted(hand))
         if own not in tables[seat]:
             raise AssertionError(("H252 real private pair missing from altered-original posterior",
