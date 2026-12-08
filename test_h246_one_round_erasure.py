@@ -52,7 +52,7 @@ class H246Tests(unittest.TestCase):
         hands=[[1,2,3,4,5],[1,6,7,8,9],[2,6,7,8,9],
                [1,3,4,5,10],[2,3,4,5,10],[6,7,8,9,10]]
         self.assertEqual(Counter(v for h in hands for v in h),
-                         Counter({v:3 for v in range(1,11)})
+                         Counter({v:3 for v in range(1,11)}))
         for bit in (0,1):
             def scripted(hand,target,history,seat,rng):
                 if len(history)==0:
