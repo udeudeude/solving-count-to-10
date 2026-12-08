@@ -1,6 +1,6 @@
 # H294 exact private-majority yield paradox for original 4/5/6 STANDARD
 
-**Scope:** first-turn local ORIGINAL-deck joint count objective under frozen H292 codebooks only. This is not a complete-game champion strategy, an exact global codebook optimum, or a recommendation to always yield. [Reproducible code](h294_majority_yield.py) · [independent exact skeptical checks](test_h294_majority_yield.py) · [verification workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/48155816837).
+**Scope:** first-turn local ORIGINAL-deck joint count objective under frozen H292 codebooks only. This is not a complete-game champion strategy, an exact global codebook optimum, or a recommendation to always yield. [Reproducible code](h294_majority_yield.py) · [independent exact skeptical checks](test_h294_majority_yield.py) · [verified 2 Python tests plus independent JavaScript exact slot enumeration, all PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48156580838) · [13 complete exact witnesses](H294_EXACT_WITNESSES.json).
 
 ## Surprising constructive counterexample
 
