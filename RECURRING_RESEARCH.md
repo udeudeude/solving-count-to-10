@@ -1,3 +1,11 @@
+## H291 CLOSEOUT: globally exact FOUR rank10 cut, 1200 original games and all tests independently PASS (2026-12-08)
+
+[Exact target-ten graph theorem](H291_TARGET_TEN_GLOBAL_MINCUT_THEOREM.md), [full original-deal results](H291_COMPLETED_RESULTS.md), [three independently passing GitHub jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/48142525157). H262 **967/1200** matched H291 **967/1200** with zero full physical trace changes, zero rescues or regressions, exact paired p1, despite 1 of 150 eligible final target10 public prefixes having a small strict global-posterior score gain. Proven graph cut after complementing one flexible long-seat rank10 bit, with public H262 original-deck posterior and genuine own-hand actions. Independent four-test skepticism PASS. No holdout, no promotion.
+
+**Next turn: do NOT spend most effort expanding FOUR terminal response portfolios.** H288 global-ish two-type changes zero/667 eligible original prefixes; H291 exact target10 global improvement 1/150 with zero realized changes; H289 FIVE 55/747 eligible strict posterior gains but null 800-game actual outcomes. New target should be *earlier decentralized public-information timing*, especially SIX and FIVE, conditioned on new full original-deal likelihood if opening changes. Preserve exact H290 original three-copy first-round role optimality as a calibration, not a champion. Actual 4/5/6 original engine independent champion comparisons and virgin holdouts remain nonnegotiable. No THREE experiments. [Full evidence handoff](RESEARCH_LOG.md).
+
+---
+
 ## H288–H291 verified/new 2026-12-08 handoff
 
 **Priority:** genuine 4/5/6 ORIGINAL STANDARD no-talk one-card trials, 3-player two-card secondary (ZERO work this session). [Detailed H288–H291 evidence, exact counts, failure seeds and next tasks](RESEARCH_LOG.md).

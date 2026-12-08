@@ -1,3 +1,9 @@
+# 2026-12-08 H291 exact FOUR target-ten mincut independently verified; no new champion
+
+[Mathematical global mincut proof](H291_TARGET_TEN_GLOBAL_MINCUT_THEOREM.md) · [original FOUR 1200-game completed null](H291_COMPLETED_RESULTS.md) · [all 3 skeptical and paired workflow jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48142525157). H262=967/1200, H291=967/1200, **ZERO changed physical traces**, only 1/150 public target10 terminal prefixes strictly better in exact Bayesian score (expected summed +0.0615 wins); the tested global target10 optimizer cannot justify promotion. Earlier same-cycle [H288 FOUR null](H288_COMPLETED_RESULTS.md), [H289 FIVE null](H289_COMPLETED_RESULTS.md) and [H290 original three-copy theorem](H290_ORIGINAL_THREE_COPY_OPENING_THEOREM.md) remain independently verified. FOUR H262, FIVE H216, SIX H196. No THREE research.
+
+---
+
 # H288–H291 (2026-12-08): genuine FOUR/FIVE no-promotion, exact three-copy theorem, global cut test
 
 [H288 FOUR completed 1200 real games](H288_COMPLETED_RESULTS.md): H262=997, H288=997, zero changed plays. [H289 FIVE completed 800 real games](H289_COMPLETED_RESULTS.md): H216=433, H289=432 (5 rescues, 6 regressions; p=1), even though 55/747 eligible terminal Bayesian scores strictly rose. [H290 exact ALL 4/5/6 first-round three-copy theorem](H290_ORIGINAL_THREE_COPY_OPENING_THEOREM.md) independently passed 442,540 physical slot/subset checks: optimal appointed rank1 claimants FOUR one long owner 2520/4060; FIVE two owners 2416/4060; SIX two owners 2320/4060. [H291 exact FOUR terminal graph min-cut](H291_INTERIM_RESEARCH.md) registered original 2x600 game challenge against H262; verification pending, no champion claim. Current genuine champions FOUR H262, FIVE H216, SIX H196. No THREE work. [Evidence log](RESEARCH_LOG.md).

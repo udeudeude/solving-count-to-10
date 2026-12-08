@@ -1,0 +1,52 @@
+{
+  "version": "H291",
+  "date": "2026-12-08",
+  "variant": "FOUR STANDARD",
+  "original_engine": true,
+  "run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48142525157",
+  "skeptical_tests_passed": 4,
+  "cohorts": [
+    {
+      "start": 2034919100,
+      "games": 600,
+      "champion_wins": 482,
+      "challenger_wins": 482,
+      "rescues": 0,
+      "regressions": 0,
+      "changed_traces": 0,
+      "rank_ten_prefixes": 73,
+      "strict_exact_score_gains": 1,
+      "conditional_expected_gain_sum": 0.06153846153846154,
+      "graph_edges": 29,
+      "paired_p": 1
+    },
+    {
+      "start": 2034929100,
+      "games": 600,
+      "champion_wins": 485,
+      "challenger_wins": 485,
+      "rescues": 0,
+      "regressions": 0,
+      "changed_traces": 0,
+      "rank_ten_prefixes": 77,
+      "strict_exact_score_gains": 0,
+      "conditional_expected_gain_sum": 0,
+      "graph_edges": 29,
+      "paired_p": 1
+    }
+  ],
+  "pooled": {
+    "games": 1200,
+    "champion_wins": 967,
+    "challenger_wins": 967,
+    "rescues": 0,
+    "regressions": 0,
+    "changed_traces": 0,
+    "rank_ten_prefixes": 150,
+    "strict_exact_score_gains": 1,
+    "conditional_expected_gain_sum": 0.06153846153846154,
+    "graph_edges": 58,
+    "paired_p": 1
+  },
+  "promotion": false
+}
