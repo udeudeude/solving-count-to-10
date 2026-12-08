@@ -49,3 +49,34 @@ FOUR H262, FIVE H216, SIX H196 remain champion until new verified evidence.
 harm actual success because near-tied assumed conditional plans encode a
 brittle form of public correlation.* Negative evidence would support
 retaining computational slack/robustness instead of search maximization.
+
+## Formal expectation result, clarified after the first development block
+
+**Conditional mathematical guarantee (stronger than initially stated).**
+Since H285 and H196 use identical first-three-round physical actions and
+the H116 original-initial-deal posterior is exact, their public prefixes
+have the same probabilities. For each eligible prefix H, score(H,f)/mass(H)
+is the exact conditional winning probability of the fourth-round private-hand
+response tables f; fifth-round last cards are forced. The nine H285
+initialization tables include all five H196 initializations, and four
+H285 optimization orders include both H196 orders. Therefore
+score(H,H285) >= score(H,H196), with integer original-deal weights,
+and the law of total expectation gives
+P_original(H285 win) >= P_original(H196 win) in the population
+**provided the implementation's likelihood, public-history compatibility
+and win_from_fourth are exact**. Capped or irrecoverable public prefixes
+use the same fallback. Individual paired regressions and negative finite
+samples remain possible.
+
+The original wild hypothesis of intrinsically harmful *correct* exact
+optimization is mathematically falsified under the stated assumptions.
+Statistically compelling adverse genuine-game results would indicate
+a mismatch in weighting, compatibility or physical scoring code, not
+an intrinsic optimization paradox. Preserve this stringent audit target.
+
+**First frozen 400-game cohort, independently replayed actual games:**
+H196 105 wins, H285 102; six rescues, nine regressions, exact paired
+two-sided p=0.60723876953125. First regression seed 2026855138;
+first rescue 2026855137. This negative development block is compatible
+with sampling variation, not proof of worse population win probability.
+The second 400-game block remained in progress at this addendum.
