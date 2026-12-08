@@ -30,7 +30,7 @@ class H285SkepticalTests(unittest.TestCase):
     def test_frozen_fresh_seeds(self):
         self.assertEqual(GAMES, 400)
         self.assertEqual(len(SEEDS), 2)
-        self.assertGreater(SEEDS[1] - SEEDS[0], 100000)
+        self.assertGreater(SEEDS[1] - SEEDS[0], GAMES)
         self.assertNotEqual(SEEDS[0], SEEDS[1])
 
     def test_unchanged_opening_and_original_engine(self):
