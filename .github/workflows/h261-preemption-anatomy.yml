@@ -1,0 +1,34 @@
+name: H261 post-game H260 regression anatomy FOUR
+on:
+  push:
+    paths:
+      - "h261_preemption_regret_atlas.py"
+      - "test_h261_preemption_regret_atlas.py"
+      - "H261_FROZEN_PREEMPTION_ANATOMY.md"
+      - ".github/workflows/h261-preemption-anatomy.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h261_preemption_regret_atlas
+  independent_original_diagnostics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 1791400000, games: 900 }
+          - { start: 1792400000, games: 900 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h261_preemption_regret_atlas.py ${{ matrix.start }} ${{ matrix.games }}

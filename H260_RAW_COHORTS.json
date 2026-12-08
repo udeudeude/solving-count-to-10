@@ -1,0 +1,58 @@
+{
+  "status": "COMPLETE 3/3 original standard one-card Github jobs pass",
+  "workflow_run": 47994929281,
+  "cohorts": [
+    {
+      "players": 4,
+      "start": 1791400000,
+      "games": 900,
+      "job_id": 147235868072,
+      "counts": {
+        "champion_wins": 722,
+        "challenger_wins": 707,
+        "games": 900,
+        "opening_changed": 44,
+        "regressions": 24,
+        "rescues": 9,
+        "whole_trace_changed": 44
+      },
+      "paired_two_sided_p": 0.013530986849218607,
+      "witnesses": {
+        "opening_change": 1791400023,
+        "regression": 1791400023,
+        "rescue": 1791400214
+      }
+    },
+    {
+      "players": 4,
+      "start": 1792400000,
+      "games": 900,
+      "job_id": 147235868102,
+      "counts": {
+        "champion_wins": 728,
+        "challenger_wins": 707,
+        "games": 900,
+        "opening_changed": 48,
+        "regressions": 30,
+        "rescues": 9,
+        "whole_trace_changed": 49
+      },
+      "paired_two_sided_p": 0.0010650196345523,
+      "witnesses": {
+        "opening_change": 1792400009,
+        "regression": 1792400026,
+        "rescue": 1792400009
+      }
+    }
+  ],
+  "summary": {
+    "games": 1800,
+    "champion_wins": 1450,
+    "challenger_wins": 1414,
+    "rescues": 18,
+    "regressions": 54,
+    "opening_changed": 92,
+    "whole_trace_changed": 93,
+    "paired_two_sided_p": 0.00002568720337924735
+  }
+}
