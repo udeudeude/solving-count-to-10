@@ -15,7 +15,7 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from h246_one_round_erasure import sender_action, receiver_decode
 from h245_one_round_channel import remaining_after
-from standard_champions import champion_standard, pre_h191_standard
+from standard_champions import champion_standard, pre_h191_standard, pre_h126_six
 from exact_public_team_six import exact_public_team_plan_six
 
 STARTS = (1747600000, 1748600000)
@@ -63,7 +63,7 @@ class H247CoherentSix:
         tables,mass,stats = exact_public_team_plan_six(
             tuple(history),10000,2,"best","h247_one_shot","initial","portfolio")
         if not tables:
-            return pre_h191_standard(6)(hand,target,history,seat,rng)
+            return pre_h126_six()(hand,target,history,seat,rng)
         own=tuple(sorted(hand))
         if own not in tables[seat]:
             raise AssertionError(("H247 true current pair excluded from "
