@@ -24,6 +24,8 @@ Separate 300-deal champion vs challenger blocks: FOUR 244:221 and 237:215; FIVE 
 | FIVE | 229/600 | **303/600** | +74 | **-190/600** |
 | SIX | 135/600 | **251/600** | +116 | **-96/600** |
 
+**Additional asymmetric trade-off against the identical-tail H186 reference:** H292 increases the number of first turns counting both 1 and 2 by **+67 FOUR, +74 FIVE, +29 SIX** out of 600, but **reduces turns counting rank 1 uniquely at all** by **24 FOUR (439 vs 463), 13 FIVE (410 vs 423), and 17 SIX (370 vs 387)**. The joint-objective codebook is therefore explicitly giving up some successful first-rank openings to win more two-rank openings. This can be a serious resource and recovery cost, not merely a weaker later Bayesian continuation.
+
 The expected single-round joint result from exact original-deck marginalized two-rank multiplicities is FOUR 6,458,564/D (54.3856%), FIVE 5,397,020/D (45.4467%), SIX 4,960,100/D (41.7675%), D=11,875,500 physical placements. Every fixed table's original-deck expectation was computed exactly, and all chosen tables were tested as coordinate-wise best responses. **Neither global codebook optimality nor improved complete-game outcomes is proved**. The original H196/H216/H262 terminal Bayesian posteriors could not legally be reused after the changed first round; H292 deliberately uses a correct own-hand/public-history non-Bayesian H186 continuation. The nearly null H292 vs SAME tail H186 results show the opening improvement did not materially help under that tail, independent of the severe champion gap.
 
 ### Physical retrospective failure and rescue witnesses
