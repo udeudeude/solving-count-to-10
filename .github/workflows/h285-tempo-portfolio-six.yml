@@ -1,0 +1,34 @@
+name: H285 stronger SIX public posterior portfolio
+on:
+  push:
+    paths:
+      - "h285_tempo_portfolio_six.py"
+      - "test_h285_tempo_portfolio_six.py"
+      - "H285_FROZEN_TEMPO_PORTFOLIO.md"
+      - ".github/workflows/h285-tempo-portfolio-six.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h285_tempo_portfolio_six
+  paired_original_six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 2026855100, n: 400}
+          - {start: 2026955100, n: 400}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h285_tempo_portfolio_six.py ${{ matrix.start }} ${{ matrix.n }}
