@@ -20,7 +20,7 @@ For illustrative *uniform two-target placements*, after the first five FOUR roun
 
 | Players | Optimal claimant count at lambda=0 | Local optimum at lambda=1 | Critical penalty transitions |
 |---|---|---|---|
-| FOUR | Two, one long and one short; 33/45 unique, 6/45 collisions | ONE long owner, 29/45 unique, zero collisions | 2/3 (long+short -> two shorts), 3/4 (two shorts -> one long) |
+| FOUR | Two, one long and one short; 33/45 unique, 6/45 collisions | ONE long owner, 29/45 unique, zero collisions | 1/2 (long+short -> two shorts), 3/4 (two shorts -> one long) |
 | FIVE | Two, 69/105 unique, 9/105 collisions | TWO, local reward 60/105 | lambda=2 (two -> one) |
 | SIX | Three, 99/153 unique, 27/153 collisions | TWO, local reward 81/153 | lambda=1/2 (three -> two), lambda=3 (two -> one) |
 
