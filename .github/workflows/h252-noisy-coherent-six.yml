@@ -1,0 +1,37 @@
+name: H252 coherent noisy early certificate SIX true wins
+on:
+  push:
+    paths:
+      - "h252_noisy_coherent_six.py"
+      - "test_h252_noisy_coherent_six.py"
+      - "h251_zero_cost_noisy.py"
+      - "exact_public_team_six.py"
+      - "H252_FROZEN_NOISY_COHERENT_SIX_PROTOCOL.md"
+      - ".github/workflows/h252-noisy-coherent-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_and_posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q game.py exact_public_team_six.py h251_zero_cost_noisy.py h252_noisy_coherent_six.py test_h252_noisy_coherent_six.py
+      - run: python -m unittest -v test_standard_four_five_six test_h251_zero_cost_noisy test_h252_noisy_coherent_six
+  independent_paired_original_six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 1759600000, games: 200 }
+          - { start: 1760600000, games: 200 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h252_noisy_coherent_six.py ${{ matrix.start }} ${{ matrix.games }}
