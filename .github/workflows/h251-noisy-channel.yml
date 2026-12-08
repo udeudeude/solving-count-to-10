@@ -1,0 +1,21 @@
+name: H251 resource-neutral noisy information theorem
+on:
+  push:
+    paths:
+      - "h251_zero_cost_noisy.py"
+      - "test_h251_zero_cost_noisy.py"
+      - "H251_ZERO_COST_NOISY_CHANNEL.md"
+      - ".github/workflows/h251-noisy-channel.yml"
+  workflow_dispatch:
+jobs:
+  exhaustive_private_and_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q h251_zero_cost_noisy.py test_h251_zero_cost_noisy.py
+      - run: python -m unittest -v test_standard_four_five_six test_h251_zero_cost_noisy
+      - run: python h251_zero_cost_noisy.py
