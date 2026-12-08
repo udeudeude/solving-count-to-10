@@ -1,0 +1,64 @@
+{
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48070139415",
+  "verified_at": "2026-12-08",
+  "source_head": "574224487a03098d04e68037d2c19a6b0ffef95a",
+  "frozen_seed_blocks": [
+    {
+      "players": 6,
+      "start": 1971600000,
+      "games": 600,
+      "counts": {
+        "champion_wins": 145,
+        "challenger_wins": 143,
+        "rescues": 15,
+        "regressions": 17,
+        "changed_third_round": 95,
+        "trigger_games": 155,
+        "triggered_champion_defeats": 122,
+        "local_unique": 102,
+        "local_collision": 12,
+        "local_silent": 41
+      },
+      "paired_p": 0.860050065908581,
+      "witnesses": {
+        "rescue": 1971600058,
+        "regression": 1971600020
+      }
+    },
+    {
+      "players": 6,
+      "start": 1972600000,
+      "games": 600,
+      "counts": {
+        "champion_wins": 144,
+        "challenger_wins": 148,
+        "rescues": 18,
+        "regressions": 14,
+        "changed_third_round": 84,
+        "trigger_games": 131,
+        "triggered_champion_defeats": 99,
+        "local_unique": 89,
+        "local_collision": 11,
+        "local_silent": 31
+      },
+      "paired_p": 0.5966148958541453,
+      "witnesses": {
+        "rescue": 1972600020,
+        "regression": 1972600106
+      }
+    }
+  ],
+  "pooled": {
+    "games": 1200,
+    "champion_wins": 289,
+    "challenger_wins": 291,
+    "rescues": 33,
+    "regressions": 31,
+    "paired_two_sided_p": 0.9006532462520334,
+    "changed_third_round": 179,
+    "trigger_games": 286,
+    "local_unique": 191,
+    "local_collision": 23,
+    "local_silent": 72
+  }
+}
