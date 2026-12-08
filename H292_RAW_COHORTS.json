@@ -1,0 +1,259 @@
+{
+  "experiment": "H292 original-deck 4/5/6 one-card physically audited matched development",
+  "source_head": "2a743e73019f95a26eff95316baad1105a40c5d0",
+  "run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48154466444",
+  "cohorts": [
+    {
+      "counts": {
+        "champion_first_both": 123,
+        "champion_first_unique_1": 228,
+        "champion_wins": 244,
+        "changed_first_vs_champion": 111,
+        "changed_first_vs_h186": 111,
+        "h186_reference_first_both": 123,
+        "h186_reference_first_unique_1": 228,
+        "h186_reference_wins": 216,
+        "h292_dual_first_both": 167,
+        "h292_dual_first_unique_1": 219,
+        "h292_dual_wins": 221,
+        "regression_vs_champion": 39,
+        "regression_vs_h186_reference": 15,
+        "rescue_vs_champion": 16,
+        "rescue_vs_h186_reference": 20
+      },
+      "examples": {
+        "regression_vs_champion": 2036920102,
+        "regression_vs_h186_reference": 2036920129,
+        "rescue_vs_champion": 2036920133,
+        "rescue_vs_h186_reference": 2036920106
+      },
+      "games": 300,
+      "mathematical_local_objective": {
+        "baseline": [
+          6285300,
+          9090900,
+          8060892
+        ],
+        "both_count": 6458564,
+        "denominator": 11875500
+      },
+      "paired_exact_p": {
+        "champion": 0.002667262382859803,
+        "h186_reference": 0.49955983320251107
+      },
+      "players": 4,
+      "start": 2036920100,
+      "source_job_id": 147790000783
+    },
+    {
+      "counts": {
+        "champion_first_both": 133,
+        "champion_first_unique_1": 235,
+        "champion_wins": 237,
+        "changed_first_vs_champion": 120,
+        "changed_first_vs_h186": 120,
+        "h186_reference_first_both": 133,
+        "h186_reference_first_unique_1": 235,
+        "h186_reference_wins": 214,
+        "h292_dual_first_both": 156,
+        "h292_dual_first_unique_1": 220,
+        "h292_dual_wins": 215,
+        "regression_vs_champion": 49,
+        "regression_vs_h186_reference": 17,
+        "rescue_vs_champion": 27,
+        "rescue_vs_h186_reference": 18
+      },
+      "examples": {
+        "regression_vs_champion": 2036921105,
+        "regression_vs_h186_reference": 2036921129,
+        "rescue_vs_champion": 2036921118,
+        "rescue_vs_h186_reference": 2036921131
+      },
+      "games": 300,
+      "mathematical_local_objective": {
+        "baseline": [
+          6285300,
+          9090900,
+          8060892
+        ],
+        "both_count": 6458564,
+        "denominator": 11875500
+      },
+      "paired_exact_p": {
+        "champion": 0.015440262020906361,
+        "h186_reference": 1
+      },
+      "players": 4,
+      "start": 2036921100,
+      "source_job_id": 147790001069
+    },
+    {
+      "counts": {
+        "champion_first_both": 127,
+        "champion_first_unique_1": 216,
+        "champion_wins": 166,
+        "changed_first_vs_champion": 256,
+        "changed_first_vs_h186": 256,
+        "h186_reference_first_both": 127,
+        "h186_reference_first_unique_1": 216,
+        "h186_reference_wins": 75,
+        "h292_dual_first_both": 143,
+        "h292_dual_first_unique_1": 199,
+        "h292_dual_wins": 70,
+        "regression_vs_champion": 116,
+        "regression_vs_h186_reference": 33,
+        "rescue_vs_champion": 20,
+        "rescue_vs_h186_reference": 28
+      },
+      "examples": {
+        "regression_vs_champion": 2037920100,
+        "regression_vs_h186_reference": 2037920100,
+        "rescue_vs_champion": 2037920101,
+        "rescue_vs_h186_reference": 2037920101
+      },
+      "games": 300,
+      "mathematical_local_objective": {
+        "baseline": [
+          5353640,
+          8295300,
+          7713440
+        ],
+        "both_count": 5397020,
+        "denominator": 11875500
+      },
+      "paired_exact_p": {
+        "champion": 1.2245370051970577e-17,
+        "h186_reference": 0.6089207154048287
+      },
+      "players": 5,
+      "start": 2037920100,
+      "source_job_id": 147790000638
+    },
+    {
+      "counts": {
+        "champion_first_both": 102,
+        "champion_first_unique_1": 207,
+        "champion_wins": 153,
+        "changed_first_vs_champion": 262,
+        "changed_first_vs_h186": 262,
+        "h186_reference_first_both": 102,
+        "h186_reference_first_unique_1": 207,
+        "h186_reference_wins": 53,
+        "h292_dual_first_both": 160,
+        "h292_dual_first_unique_1": 211,
+        "h292_dual_wins": 59,
+        "regression_vs_champion": 111,
+        "regression_vs_h186_reference": 25,
+        "rescue_vs_champion": 17,
+        "rescue_vs_h186_reference": 31
+      },
+      "examples": {
+        "regression_vs_champion": 2037921102,
+        "regression_vs_h186_reference": 2037921106,
+        "rescue_vs_champion": 2037921100,
+        "rescue_vs_h186_reference": 2037921100
+      },
+      "games": 300,
+      "mathematical_local_objective": {
+        "baseline": [
+          5353640,
+          8295300,
+          7713440
+        ],
+        "both_count": 5397020,
+        "denominator": 11875500
+      },
+      "paired_exact_p": {
+        "champion": 4.2523665426607935e-18,
+        "h186_reference": 0.5044037600228256
+      },
+      "players": 5,
+      "start": 2037921100,
+      "source_job_id": 147790000874
+    },
+    {
+      "counts": {
+        "champion_first_both": 75,
+        "champion_first_unique_1": 128,
+        "champion_wins": 78,
+        "changed_first_vs_champion": 223,
+        "changed_first_vs_h186": 141,
+        "h186_reference_first_both": 119,
+        "h186_reference_first_unique_1": 192,
+        "h186_reference_wins": 27,
+        "h292_dual_first_both": 133,
+        "h292_dual_first_unique_1": 193,
+        "h292_dual_wins": 25,
+        "regression_vs_champion": 65,
+        "regression_vs_h186_reference": 5,
+        "rescue_vs_champion": 12,
+        "rescue_vs_h186_reference": 3
+      },
+      "examples": {
+        "regression_vs_champion": 2038920100,
+        "regression_vs_h186_reference": 2038920186,
+        "rescue_vs_champion": 2038920105,
+        "rescue_vs_h186_reference": 2038920155
+      },
+      "games": 300,
+      "mathematical_local_objective": {
+        "baseline": [
+          4449000,
+          7488000,
+          7139500
+        ],
+        "both_count": 4960100,
+        "denominator": 11875500
+      },
+      "paired_exact_p": {
+        "champion": 5.917714592428801e-10,
+        "h186_reference": 0.7265625
+      },
+      "players": 6,
+      "start": 2038920100,
+      "source_job_id": 147790000484
+    },
+    {
+      "counts": {
+        "champion_first_both": 60,
+        "champion_first_unique_1": 120,
+        "champion_wins": 64,
+        "changed_first_vs_champion": 221,
+        "changed_first_vs_h186": 155,
+        "h186_reference_first_both": 103,
+        "h186_reference_first_unique_1": 195,
+        "h186_reference_wins": 27,
+        "h292_dual_first_both": 118,
+        "h292_dual_first_unique_1": 177,
+        "h292_dual_wins": 21,
+        "regression_vs_champion": 54,
+        "regression_vs_h186_reference": 12,
+        "rescue_vs_champion": 11,
+        "rescue_vs_h186_reference": 6
+      },
+      "examples": {
+        "regression_vs_champion": 2038921103,
+        "regression_vs_h186_reference": 2038921125,
+        "rescue_vs_champion": 2038921165,
+        "rescue_vs_h186_reference": 2038921155
+      },
+      "games": 300,
+      "mathematical_local_objective": {
+        "baseline": [
+          4449000,
+          7488000,
+          7139500
+        ],
+        "both_count": 4960100,
+        "denominator": 11875500
+      },
+      "paired_exact_p": {
+        "champion": 6.027539034309404e-8,
+        "h186_reference": 0.237884521484375
+      },
+      "players": 6,
+      "start": 2038921100,
+      "source_job_id": 147790000751
+    }
+  ]
+}
