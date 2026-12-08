@@ -27,7 +27,7 @@ The **pooled, descriptive** mutual information between the sender's target posse
 
 H253 adds free truthful messages but creates very few extra messages in the *games that the champions actually lose*: FOUR 1.11% of champion losses, FIVE 2.54%, SIX 0.50%. Thus a policy whose only advantage is reacting to **new** H253 markers has very limited empirical opportunity to surpass H251, especially SIX. No actually rescued game has been demonstrated.
 
-Witness original-deck seeds: FOUR new signal in defeat 1763600195; FIVE 1765600001 and 1766600102; SIX 1768600xxx (see [raw exact seed](H254_RAW_COHORTS.json) for the complete witness). Retained full original-deck replay, public identity attribution, no hidden opponent hand exposure in the acting rule, and FOUR's 8/8/7/7 inactive-seat behavior. The skeptical job also independently checks original STANDARD and H253 physical theorem suites. No counterfactual was called a complete-game victory.
+Witness original-deck seeds: FOUR new signal in defeat 1763600195; FIVE 1765600001 and 1766600102; SIX 1768600229. Full first-seed witnesses are retained in [raw cohorts](H254_RAW_COHORTS.json). Retained full original-deck replay, public identity attribution, no hidden opponent hand exposure in the acting rule, and FOUR's 8/8/7/7 inactive-seat behavior. The skeptical job also independently checks original STANDARD and H253 physical theorem suites. No counterfactual was called a complete-game victory.
 
 ## Next experiments
 
