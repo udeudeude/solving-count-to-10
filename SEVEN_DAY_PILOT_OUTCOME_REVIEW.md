@@ -1,0 +1,27 @@
+# Seven-day research pilot: substantive outcome evaluation (2–8 December 2026)
+
+**Evaluation standard:** Did autonomous work produce correct, independently reproduced results and better actual no-talk original STANDARD win rates, not merely run jobs or maintain a plan? Count only legal original one-card policy wins toward champion improvement. Mathematical hindsight schedules are explicitly not champion evidence.
+
+## Evidence meeting the original pilot criteria
+
+1. **Physical model:** The original 30-card, three-copy-each original game.py model has been verified for all primary counts FOUR 8/8/7/7, FIVE 6x5, SIX 5x6, with attributable simultaneous one-card plays, no discussion, no hidden-hand access, independent physical replay, unequal final hands, and true target arithmetic. The secondary three-player two-distinct-card rules remain separate.
+
+2. **Genuine wins and uncertainty:** The strongest independently source-pinned improvement in the latter research is FOUR H262's **+35 net wins in 6,000 untouched paired original deals** against H220, 36 rescues/1 regression, exact paired p=5.5297e-10, both independent blocks positive. FIVE H216's separate 8,000-game untouched confirmation had 508 rescues versus 297 regressions against earlier H188, p=9.78423e-14. SIX H196's separate independent 12,000-game confirmation against its predecessor had paired p=2.40987385e-5. Current champions are H262 FOUR, H216 FIVE, H196 SIX; no later exploratory or mathematical result has warranted replacing them. [Champion registry](standard_champions.py).
+
+3. **Structural mathematics:** H282/H286 rigorously separate centralized physical capabilities from private no-talk informational impossibility in the FIRST round. H283/H287 prove full-card rank-collision-free constructive calendars (some with 1+2 in the first turn); H284 supplies an exact finite matching criterion for a specified SIX five-round fixed-pair timetable. H290's original rank1 three-copy first-turn counts and H291's terminal FOUR exact mincut reduction are independently reproducible. These do **not** establish a guaranteed legal complete-game solution, and the hindsight algorithms are **not** player strategies.
+
+4. **Unexpected, falsified mechanisms:** H273's spectacular local collision reduction failed to yield a meaningful H275 true-game win increase. H283/H287 demonstrate that mathematically legal and even locally stronger omniscient calendars can have worse complete-game outcomes. H288/H291 found essentially no terminal FOUR codebook headroom despite more exhaustive search; H289 found genuine conditional expected-score improvements without reliable sampled wins. These failed hypotheses have materially changed the research priorities.
+
+## What did NOT succeed
+
+The recent stream of complicated terminal Bayesian search variants, local claimant geometry, and retrospective physical scheduling produced far more rigorous explanations than confirmed new champion victories. Multiple designs optimized a *proxy* such as safety, immediate progress, conditional expected payoff, or entropy while complete-game success remained flat or worse. A validated locally optimal conditional table is not the same as global team policy optimization across public rounds. Frequent low-value follow-up experiments risk waste and selection bias.
+
+The workload also produced comparatively little progress toward a practical preagreed protocol that humans could execute without a computer. Do not describe high computational exact-posterior champions as easy-to-play table rules. The unproved universal SIX fixed-pair-calendar conjecture remains open.
+
+## Judgment and next methodological change
+
+**Pilot verdict: substantive mathematical success, demonstrable count-specific playable-strategy success, but inadequate subsequent conversion of theory into new FOUR/FIVE/SIX champion wins.** Continue the investigation, but diversify *away from repeated terminal and local geometry optimization*.
+
+Prioritize one new earlier-round distributed protocol at a time, explicitly modeling its **own original-deck likelihood after changed public plays**. Demand real head-to-head original-game victories over the count-specific champion before spending untouched holdout seeds; preserve failure and counterexample decks. For comparison, maintain a human-executable baseline and record computational cost. Treat SIX and FIVE as especially underserved by recent verified champion advances, while retaining an independent FOUR arm. Use occasional counterintuitive information- and resource-trade experiments rather than only incremental search parameter tuning.
+
+H292's registered novel joint two-target opening is a deliberately hard falsification of this direction: it has a proved exact local posterior score for its frozen codebook and prospective true-game cohorts. Its whole-game disposition must be determined from its physical paired results, not its higher first-round success. H293 separately measures coarsened first-turn public information in exact rational original-deal frequencies.
