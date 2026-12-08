@@ -1,3 +1,8 @@
+
+
+**H292 later skeptical count-level refinement (2026-12-08):** Comparing H292 against H186 *same continuation* (not champion, whose SIX opening differs), H292 raised first-round BOTH-ranks unique cases FOUR +67/600, FIVE +74/600, SIX +29/600 but **lowered uniquely counting rank1 at all** FOUR 463->439 (-24/600), FIVE 423->410 (-13), SIX 387->370 (-17). Thus optimizing the strong two-target event actively sacrifices some weaker essential first-rank successes and their downstream opportunities. These counts are from independently passed H292 physical raw cohorts, not new games. [Corrected interpretation in completed report](H292_COMPLETED_RESULTS.md).
+
+---
 ## H292–H294 closeout: new exact private two-rank codebook, 1800 genuine 4/5/6 STANDARD games NEGATIVE, unexpected information/majority-yield results (2026-12-08)
 
 [H292 COMPLETE original matched true games](H292_COMPLETED_RESULTS.md) · [6 raw cohorts](H292_RAW_COHORTS.json) · [all 7 skeptical and physical jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48154466444). Started with README, RECURRING_RESEARCH, RESEARCH_LOG, game.py, champions, H186/H290/H291 and tests. One card per active seat, public attributable simultaneous plays, no discussion/hidden-hand leak, original FOUR 8/8/7/7, FIVE 6 each, SIX 5 each; zero THREE work.
