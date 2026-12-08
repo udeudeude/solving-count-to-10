@@ -1,0 +1,37 @@
+name: H301 Minimax Predeal Lottery Real STANDARD Games
+on:
+  push:
+    paths:
+      - 'h301_minimax_fullgame_trial.py'
+      - 'test_h301_minimax_fullgame_trial.py'
+      - '.github/workflows/h301-minimax-fullgame.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h301_minimax_fullgame_trial
+  paired-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2301300400}
+          - {players: 4, start: 2302300400}
+          - {players: 5, start: 2301300500}
+          - {players: 5, start: 2302300500}
+          - {players: 6, start: 2301300600}
+          - {players: 6, start: 2302300600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h301_minimax_fullgame_trial.py ${{ matrix.players }} ${{ matrix.start }} 500 --audit 500
