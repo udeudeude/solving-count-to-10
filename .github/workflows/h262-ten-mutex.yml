@@ -1,0 +1,39 @@
+name: H262 four-player public ten mutex original-deal coherent Bayesian
+on:
+  push:
+    paths:
+      - "h262_public_ten_mutex.py"
+      - "test_h262_public_ten_mutex.py"
+      - "H262_FROZEN_PUBLIC_TEN_MUTEX.md"
+      - ".github/workflows/h262-ten-mutex.yml"
+  workflow_dispatch:
+jobs:
+  original_independent_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h262_public_ten_mutex
+      - run: |
+          python - <<'PY'
+          from h262_public_ten_mutex import exact_mutex_geometry
+          print("H262_CONDITIONAL_PROOF",len(exact_mutex_geometry()))
+          PY
+  independent_original_paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { start: 1801400000, games: 1200 }
+          - { start: 1802400000, games: 1200 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h262_public_ten_mutex.py ${{ matrix.start }} ${{ matrix.games }}
