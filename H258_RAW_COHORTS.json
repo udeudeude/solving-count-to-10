@@ -1,5 +1,5 @@
 {
-  "status": "INTERIM: FOUR/FIVE 4/4 after-the-game physical cohorts passed; SIX two registered diagnostic cohorts running",
+  "status": "COMPLETE: SIX after-game original physical allocation audits and skeptic, all 7 jobs PASS",
   "protocol": "H257_FROZEN_TWO_TENS_PROTOCOL.md",
   "workflow_run": 47994200243,
   "cohorts": [
@@ -146,20 +146,132 @@
         "two_singletons": 1782500096
       },
       "job_id": 147233443389
-    }
-  ],
-  "six_pending": [
+    },
     {
       "players": 6,
       "start": 1781600000,
       "games": 1000,
-      "job_id": 147233443382
+      "job_id": 147233443382,
+      "counts": {
+        "challenger_trigger_wins": 6,
+        "champion_trigger_wins": 6,
+        "champion_wins": 225,
+        "games": 1000,
+        "regressions": 3,
+        "rescues": 3,
+        "trigger_games": 11,
+        "two_singletons_challenger_wins": 6,
+        "two_singletons_champion_wins": 6,
+        "two_singletons_regressions": 3,
+        "two_singletons_rescues": 3,
+        "two_singletons_triggers": 11
+      },
+      "unconditioned_reference": "7/11",
+      "witnesses": {
+        "regression": 1781600101,
+        "rescue": 1781600009,
+        "two_singletons": 1781600009
+      }
     },
     {
       "players": 6,
       "start": 1782600000,
       "games": 1000,
-      "job_id": 147233443588
+      "job_id": 147233443588,
+      "counts": {
+        "challenger_trigger_wins": 8,
+        "champion_trigger_wins": 15,
+        "champion_wins": 248,
+        "double_holder_challenger_wins": 4,
+        "double_holder_champion_wins": 4,
+        "double_holder_regressions": 0,
+        "double_holder_rescues": 0,
+        "double_holder_triggers": 4,
+        "games": 1000,
+        "regressions": 7,
+        "rescues": 0,
+        "trigger_games": 16,
+        "two_singletons_challenger_wins": 4,
+        "two_singletons_champion_wins": 11,
+        "two_singletons_regressions": 7,
+        "two_singletons_rescues": 0,
+        "two_singletons_triggers": 12
+      },
+      "unconditioned_reference": "7/11",
+      "witnesses": {
+        "double_holder": 1782600229,
+        "regression": 1782600060,
+        "two_singletons": 1782600060
+      }
     }
-  ]
+  ],
+  "summary_by_players": {
+    "4": {
+      "both_long_challenger_wins": 5,
+      "both_long_champion_wins": 5,
+      "both_long_regressions": 0,
+      "both_long_rescues": 0,
+      "both_long_triggers": 5,
+      "both_short_forced_challenger_wins": 0,
+      "both_short_forced_champion_wins": 0,
+      "both_short_forced_regressions": 0,
+      "both_short_forced_rescues": 0,
+      "both_short_forced_triggers": 33,
+      "challenger_trigger_wins": 45,
+      "champion_trigger_wins": 82,
+      "champion_wins": 1908,
+      "double_holder_challenger_wins": 8,
+      "double_holder_champion_wins": 8,
+      "double_holder_regressions": 0,
+      "double_holder_rescues": 0,
+      "double_holder_triggers": 8,
+      "games": 2400,
+      "mixed_long_short_challenger_wins": 32,
+      "mixed_long_short_champion_wins": 69,
+      "mixed_long_short_regressions": 37,
+      "mixed_long_short_rescues": 0,
+      "mixed_long_short_triggers": 69,
+      "regressions": 37,
+      "rescues": 0,
+      "trigger_games": 115
+    },
+    "5": {
+      "challenger_trigger_wins": 27,
+      "champion_trigger_wins": 40,
+      "champion_wins": 1053,
+      "double_holder_challenger_wins": 1,
+      "double_holder_champion_wins": 1,
+      "double_holder_regressions": 0,
+      "double_holder_rescues": 0,
+      "double_holder_triggers": 1,
+      "games": 2000,
+      "regressions": 16,
+      "rescues": 3,
+      "trigger_games": 44,
+      "two_singletons_challenger_wins": 26,
+      "two_singletons_champion_wins": 39,
+      "two_singletons_regressions": 16,
+      "two_singletons_rescues": 3,
+      "two_singletons_triggers": 43
+    },
+    "6": {
+      "challenger_trigger_wins": 14,
+      "champion_trigger_wins": 21,
+      "champion_wins": 473,
+      "games": 2000,
+      "regressions": 10,
+      "rescues": 3,
+      "trigger_games": 27,
+      "two_singletons_challenger_wins": 10,
+      "two_singletons_champion_wins": 17,
+      "two_singletons_regressions": 10,
+      "two_singletons_rescues": 3,
+      "two_singletons_triggers": 23,
+      "double_holder_challenger_wins": 4,
+      "double_holder_champion_wins": 4,
+      "double_holder_regressions": 0,
+      "double_holder_rescues": 0,
+      "double_holder_triggers": 4
+    }
+  }
 }
