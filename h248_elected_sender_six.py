@@ -152,9 +152,6 @@ def cohort(start, games):
                 hands, policy, Random(seed+10_000_000),
                 cards_per_turn=1, trace=True)
             wins[name] += int(results[name])
-            if independent_replay(hands, histories[name]) > 10 != results[name]:
-                # Do not rely on a chained comparison with booleans.
-                raise AssertionError("independent physical replay diverged")
             if bool(independent_replay(hands, histories[name])>10) != bool(results[name]):
                 raise AssertionError("independent replay")
             for _before, moves, _after in histories[name]:
