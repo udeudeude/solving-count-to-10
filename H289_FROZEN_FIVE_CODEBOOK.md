@@ -9,9 +9,8 @@ three preagreed, unusual rank-dependent initial response tables:
 pair-sum parity, closeness to the current public counting target, and
 a seat/rank-gap residue code. It also adds two nontrivial seat search
 orders. The expanded search considers 9 x 4 = 36 runs; H216's 6 x 2 = 12
-are a literal subset. It changes ONLY the fifth/sixth? No: for FIVE
-six-card hands, the final **fifth public decision (index 4)** occurs
-after four prior attributable rounds. The first four physical rounds
+are a literal subset. For FIVE six-card hands, the fifth public decision (index 4) occurs
+after four prior attributable rounds; only this decision is modified. The first four physical rounds
 must agree byte-for-byte with H216. The H188 / H216 ORIGINAL initial
 thirty-card Bayesian likelihood, including private own-pair consistency,
 is unchanged. The live action sees no opponent's actual hand.
