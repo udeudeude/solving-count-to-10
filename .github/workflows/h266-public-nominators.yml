@@ -1,0 +1,38 @@
+name: H266 FOUR FIVE SIX original public rank nominator census
+on:
+  push:
+    paths:
+      - "h266_public_nominator_census.py"
+      - "test_h266_public_nominator_census.py"
+      - "H266_FROZEN_NOMINATOR_CENSUS.md"
+      - ".github/workflows/h266-public-nominators.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h264_four_champion_promotion test_h266_public_nominator_census
+  original_paired_shadow_census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 1851400000, n: 250}
+          - {players: 4, start: 1852400000, n: 250}
+          - {players: 5, start: 1851500000, n: 350}
+          - {players: 5, start: 1852500000, n: 350}
+          - {players: 6, start: 1851600000, n: 350}
+          - {players: 6, start: 1852600000, n: 350}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h266_public_nominator_census.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.n }}
