@@ -49,7 +49,7 @@ class H277Skeptics(unittest.TestCase):
     def test_exact_optimal_policy_changes_with_collision_penalty(self):
         cases=[
             ((3,3,2,2),0,2,Fraction(33)),
-            ((3,3,2,2),Fraction(7,10),2,Fraction(146,5)/5),
+            ((3,3,2,2),Fraction(7,10),2,Fraction(146,5)),
             ((3,3,2,2),1,1,Fraction(29)),
             ((3,)*5,0,2,Fraction(69)),
             ((3,)*5,1,2,Fraction(60)),
