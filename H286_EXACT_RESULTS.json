@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-08",
+  "study": "H286",
+  "variant": "STANDARD 30-card one-card simultaneous opening",
+  "result_type": "exact adversarial family, not whole-game win probability",
+  "results": {
+    "4": {
+      "hand_sizes": [
+        8,
+        8,
+        7,
+        7
+      ],
+      "worlds": 4,
+      "deterministic_holder_action_codes": 81,
+      "best_first_round_two_rank_worlds": 2,
+      "worst_deal_upper_bound": "1/2",
+      "score_histogram": {
+        "0": 45,
+        "2": 36
+      }
+    },
+    "5": {
+      "hand_sizes": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "worlds": 10,
+      "deterministic_holder_action_codes": 243,
+      "best_first_round_two_rank_worlds": 4,
+      "worst_deal_upper_bound": "2/5",
+      "score_histogram": {
+        "0": 93,
+        "3": 60,
+        "4": 90
+      }
+    },
+    "6": {
+      "hand_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "worlds": 20,
+      "deterministic_holder_action_codes": 729,
+      "best_first_round_two_rank_worlds": 8,
+      "worst_deal_upper_bound": "2/5",
+      "score_histogram": {
+        "0": 189,
+        "4": 90,
+        "6": 360,
+        "8": 90
+      }
+    }
+  },
+  "source": "h286_rainbow_no_talk.py",
+  "independent_tests": "test_h286_rainbow_no_talk.py",
+  "original_engine_replay_cases": 17334,
+  "limitations": "Adversarial worst original deal for simultaneous first-round rank1 and rank2; not average shuffled-deal rate, not eventual success cap, not legal policy."
+}
