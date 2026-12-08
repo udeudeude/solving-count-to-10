@@ -28,10 +28,10 @@ class H301Skeptic(unittest.TestCase):
             rule = H301NoPosteriorContinuation(n, (0,))
             # All three remaining ones privately held; always play one.
             hand = (1, 1, 1, 7, 8)
-            history = ((1, tuple((s, 5) for s in range(n)), 1),)
+            history = ((1, tuple((s, s + 2) for s in range(n)), 1),)
             self.assertEqual(rule(hand, 1, history, n - 1, Random(0)), 1)
             # Two public rank-one plays; last copy is certified uniquely.
-            moves = tuple((s, 1 if s < 2 else 6) for s in range(n))
+            moves = tuple((s, 1 if s < 2 else s + 2) for s in range(n))
             history = ((1, moves, 1),)
             self.assertEqual(rule((1, 6, 9), 1, history, n - 1, Random(0)), 1)
             # No actual opponent hand is an input to the rule.
