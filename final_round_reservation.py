@@ -98,6 +98,11 @@ def cohort(players, start, count, strategies, audit=False):
 def independent_replay(hands, history):
     """Use original hands only in an auditor, not within playable policy."""
     remaining = [list(hand) for hand in hands]
+    if len(remaining) == 4:
+        # Independent auditor must reject the historical invalid 2-seat eighth.
+        assert len(history) <= 7, "FOUR STANDARD ends after seven full rounds"
+        assert all(tuple(p for p, _ in moves) == (0, 1, 2, 3)
+                   for _, moves, _ in history), "FOUR requires all four seats"
     target = 1
     for before, moves, after in history:
         assert before == target
