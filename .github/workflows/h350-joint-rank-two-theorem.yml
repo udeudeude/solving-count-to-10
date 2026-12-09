@@ -4,6 +4,7 @@ on:
     paths:
       - "h350_joint_nominee_geometry.py"
       - "test_h350_joint_nominee_geometry.py"
+      - "h350_independent_slot_census.cpp"
       - ".github/workflows/h350-joint-rank-two-theorem.yml"
   workflow_dispatch:
 jobs:
@@ -17,3 +18,4 @@ jobs:
           python-version: "3.11"
       - run: python -m unittest -v test_standard_four_five_six test_h350_joint_nominee_geometry
       - run: python -u h350_joint_nominee_geometry.py
+      - run: c++ -O3 -std=c++17 h350_independent_slot_census.cpp -o /tmp/h350_slots && /tmp/h350_slots
