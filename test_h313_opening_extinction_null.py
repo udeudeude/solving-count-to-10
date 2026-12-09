@@ -64,10 +64,11 @@ class H313IndependentTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             exact_uniform_opening(3)
 
-    def test_uniform_slot_theorem_unequal_four(self):
-        # Every one of the C(30,4) slot-sets has identical probability:
-        # sum over its physical ownership permutations cancels each seat's
-        # 1/hand_size factor. A FOUR deal has 8,8,7,7 slots.
+    def test_uniform_card_identities_unequal_four(self):
+        # The positions cannot be a uniform four-subset (exactly one position
+        # per seat), but conditional on ANY selected position combination,
+        # a uniform shuffle gives a uniform four-subset of original labeled
+        # card IDENTITIES. A FOUR deal has 8,8,7,7 position counts.
         self.assertEqual([len(x) for x in deal(4,Random(9))],
                          [8,8,7,7])
         self.assertEqual(exact_uniform_opening(4)["future_rank_triple"],
