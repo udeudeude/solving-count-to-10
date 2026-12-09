@@ -46,8 +46,9 @@ class H345FirstRankSkepticalTests(unittest.TestCase):
             _ok,collision,_zero=evaluate(caps,unique,majority)
             self.assertGreater(collision,0)
             safe_a=(1,)+(0,)*(n-1)
-            _win,safe_collision,_zero=evaluate(caps,safe_a,(0,)*n)
-            self.assertEqual(safe_collision,0)
+            safe_result=evaluate(caps,safe_a,safe_a)
+            self.assertEqual(safe_result[1],0)
+            self.assertEqual(safe_result[0],{4:2646,5:2116,6:1810}[n])
             self.assertEqual(optimal_doubles(caps,unique),majority)
 
     def test_six_two_nominees_share_score_but_collide_more(self):
