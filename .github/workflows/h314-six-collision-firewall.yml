@@ -1,0 +1,36 @@
+name: H314 SIX Collision Firewall
+on:
+  push:
+    paths:
+      - 'h314_six_collision_firewall.py'
+      - 'test_h314_six_collision_firewall.py'
+      - 'H314_FROZEN_SIX_COLLISION_FIREWALL.md'
+      - 'exact_public_team_six.py'
+      - '.github/workflows/h314-six-collision-firewall.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Original SIX one-card engine, exact geometry and original posterior skeptics
+        run: python -m unittest -v test_h314_six_collision_firewall test_standard_four_five_six
+  paired-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [low, high]
+        start: [2614140600, 2615140600]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen source SIX complete-game 300 physically replayed deals
+        run: python -u h314_six_collision_firewall.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
