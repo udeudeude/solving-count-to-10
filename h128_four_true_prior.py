@@ -71,11 +71,12 @@ def weight_of_world(prefix, hands, remaining, weighting):
 
 
 def winner(target, h0, h1, h2, h3, action0, action1):
-    after = advance(target, (action0, action1, h2[0], h3[0]))
-    if after > 10:
-        return 1
-    remaining = (sum(h0) - action0, sum(h1) - action1)
-    return int(advance(after, remaining) > 10)
+    """FOUR terminal outcome after round seven; both long-seat leftovers UNUSED.
+
+    The pre-correction payoff improperly credited an eighth, two-seat round.
+    This function is shared by multiple four-player posterior optimizers.
+    """
+    return int(advance(target, (action0, action1, h2[0], h3[0])) > 10)
 
 
 @lru_cache(maxsize=512)
