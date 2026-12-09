@@ -9,7 +9,7 @@ from h333_public_nominee_census import (
 class H333Tests(unittest.TestCase):
     def test_no_hidden_hands_can_enter_live_elector(self):
         for n in P:
-            table=train(n,120)
+            table=train(n,500)
             found=0
             for seed in range(TRAIN_SEEDS[n]+100000,TRAIN_SEEDS[n]+100500):
                 cards=deal(n,Random(seed))
@@ -32,7 +32,7 @@ class H333Tests(unittest.TestCase):
 
     def test_actual_original_physical_holdout_small(self):
         for n in P:
-            table=train(n,150)
+            table=train(n,500)
             report=validate(n,table,TEST_SEEDS[n][0],100)
             self.assertEqual(report["totals"]["games"],100)
             self.assertTrue(report["public_owner_uses_only_public_history"])
@@ -42,7 +42,7 @@ class H333Tests(unittest.TestCase):
             self.assertLessEqual(report["totals"]["private_triple"],report["totals"]["phase_zero"])
 
     def test_reject_invalid_public_and_cohort(self):
-        table=train(6,100)
+        table=train(6,500)
         state=phasezero(deal(6,Random(TRAIN_SEEDS[6]+600)),TRAIN_SEEDS[6]+600)
         if state is None:
             public=(1,tuple((i,i+1) for i in range(6)),1)

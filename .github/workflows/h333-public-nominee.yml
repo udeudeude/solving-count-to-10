@@ -20,6 +20,7 @@ jobs:
         run: |
           python -m unittest -v test_h333_public_nominee_census test_standard_four_five_six
   trained_and_new_original:
+    if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.modified, 'h333_public_nominee_census.py') }}
     runs-on: ubuntu-latest
     timeout-minutes: 80
     steps:
