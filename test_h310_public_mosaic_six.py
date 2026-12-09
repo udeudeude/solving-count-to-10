@@ -47,6 +47,17 @@ class H310Skeptical(unittest.TestCase):
                     hand,1,stalled,seat,Random(0)),
                     H310Opening(mode)(hand,1,stalled,seat,Random(123)))
 
+    def test_public_stall_dispatches_certificate_not_unsupported_posterior(self):
+        from h186_count_certificate_standard import CountCertificateCharter
+        stalled=((1,((0,1),(1,1),(2,5),(3,7),(4,8),(5,9)),1),)
+        for mode in MODES:
+            for seat in range(6):
+                own=(1,2,4,6)
+                self.assertEqual(
+                    H310Opening(mode)(own,1,stalled,seat,Random(0)),
+                    CountCertificateCharter(6,"count_rotate_certificate")(
+                        own,1,stalled,seat,Random(0)))
+
     def test_full_game_physical_and_true_posterior_compatibility(self):
         for mode in MODES:
             for seed in (2508100600,2508100601,2508100602):
