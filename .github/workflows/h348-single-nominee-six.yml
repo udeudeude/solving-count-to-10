@@ -1,0 +1,33 @@
+name: H348 safe-covering one-nominee SIX original full games
+on:
+  push:
+    paths:
+      - "h348_single_nominee_safe_chart_six.py"
+      - "test_h348_single_nominee_safe_chart_six.py"
+      - "exact_public_team_six.py"
+      - "game.py"
+      - ".github/workflows/h348-single-nominee-six.yml"
+  workflow_dispatch:
+jobs:
+  independent_proof_and_rules_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h348_single_nominee_safe_chart_six
+  frozen_original_300_game_pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [13841000000, 13842000000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h348_single_nominee_safe_chart_six.py ${{ matrix.start }} 300
