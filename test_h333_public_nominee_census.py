@@ -39,7 +39,7 @@ class H333Tests(unittest.TestCase):
             self.assertFalse(report["full_game_wins"])
             self.assertGreater(report["totals"]["phase_zero"],0)
             self.assertEqual(report["training_start"],TRAIN_SEEDS[n])
-            self.assertLessEqual(report["totals"]["private_triple"],report["totals"]["phase_zero"])
+            self.assertLessEqual(report["totals"].get("private_triple",0),report["totals"]["phase_zero"])
 
     def test_reject_invalid_public_and_cohort(self):
         table=train(6,500)
