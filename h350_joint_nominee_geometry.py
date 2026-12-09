@@ -8,11 +8,49 @@ decision in H348 promote2. Neither a full game nor a posterior update.
 """
 import json
 from functools import lru_cache
-from itertools import combinations
+from itertools import combinations, combinations_with_replacement
 from math import comb
 
 CAPACITIES = {4:(8,8,7,7), 5:(6,)*5, 6:(5,)*6}
 TOTAL = comb(30,3)*comb(27,3)  # 11,875,500 equiprobable rank-slot placements
+# Literal, constructive H349-compatible safe charts with ONE rank1 AND rank2
+# nominee. All the following guarantee a legal certified first-card play.
+SPARSE_CHARTS = {
+    4: ((0,), (1,), (0,2), (0,3), (1,2),
+        (1,3), (2,3), (1,2), (2,3), (1,3)),
+    5: ((0,), (1,), (2,3), (4,0), (1,2), (3,4), (0,1)),
+    6: ((0,), (1,), (2,5), (3,0), (4,1)),
+}
+
+
+def audit_sparse_charts():
+    """Exhaust all original physical legal own-hand multisets, independently."""
+    result={}
+    for players,chart in SPARSE_CHARTS.items():
+        sizes=CAPACITIES[players]
+        allowed_per_seat=tuple(sum(seat in row for row in chart)
+                               for seat in range(players))
+        required=tuple(max(0,len(chart)-size+1) for size in sizes)
+        assert all(a>=b for a,b in zip(allowed_per_seat,required))
+        assert chart[0]==(0,) and chart[1]==(1,)
+        assert all(1<=len(row)<=2 and len(set(row))==len(row)
+                   for row in chart)
+        checks=0
+        for seat,size in enumerate(sizes):
+            for hand in combinations_with_replacement(range(1,11),size):
+                if any(hand.count(v)>3 for v in set(hand)):
+                    continue
+                legal=tuple(v for v in set(hand)
+                            if v>len(chart) or hand.count(v)>=2 or
+                            seat in chart[v-1])
+                assert legal,(players,seat,hand)
+                checks+=1
+        result[players]=dict(protected_ranks=len(chart),
+                             permissions=allowed_per_seat,
+                             min_required=required,
+                             original_own_hands_exhausted=checks)
+    assert [result[n]["protected_ranks"] for n in (4,5,6)]==[10,7,5]
+    return result
 
 
 def occupancy(seats, copies=3):
@@ -82,7 +120,7 @@ def all_candidates(players):
 
 
 def report():
-    results={}
+    results={"sparse_chart_coverage":audit_sparse_charts()}
     for players in (4,5,6):
         results[str(players)]={}
         trials=all_candidates(players)
