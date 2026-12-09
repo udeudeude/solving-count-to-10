@@ -1,0 +1,230 @@
+{
+  "experiment": "H312",
+  "verified_at": "2026-12-09",
+  "original_source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48228412514",
+  "skeptic_job_id": 148045809963,
+  "all_five_jobs_passed": true,
+  "development_only": true,
+  "cohorts": [
+    {
+      "job_id": 148045810312,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48228412514/job/148045810312",
+      "correct_original_deal_opening_posterior": true,
+      "counts": {
+        "H216_wins": 161,
+        "H302_wins": 151,
+        "H312_wins": 154,
+        "complexity_capped": 0,
+        "eligible_plan": 159,
+        "first_changed_from_H216": 79,
+        "first_stalled": 89,
+        "opening_changed_from_H216": 105,
+        "regression_vs_H216": 24,
+        "regression_vs_H302": 49,
+        "regression_vs_same_opening_weak": 2,
+        "rescue_vs_H216": 17,
+        "rescue_vs_H302": 52,
+        "rescue_vs_same_opening_weak": 85,
+        "same_opening_weak_wins": 71,
+        "strict_expected_gain": 147
+      },
+      "games": 300,
+      "independent_original_physical_replay": true,
+      "mode": "concentrated",
+      "paired_p": {
+        "H216": 0.34888887944907765,
+        "H302": 0.842382098507744,
+        "same_opening_weak": 4.948866508539911e-23
+      },
+      "players": 5,
+      "start": 2601150500,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H216": 2601150513,
+        "regression_vs_H302": 2601150514,
+        "regression_vs_same_opening_weak": 2601150619,
+        "rescue_vs_H216": 2601150508,
+        "rescue_vs_H302": 2601150500,
+        "rescue_vs_same_opening_weak": 2601150500
+      }
+    },
+    {
+      "job_id": 148045810353,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48228412514/job/148045810353",
+      "correct_original_deal_opening_posterior": true,
+      "counts": {
+        "H216_wins": 157,
+        "H302_wins": 161,
+        "H312_wins": 148,
+        "complexity_capped": 0,
+        "eligible_plan": 178,
+        "first_changed_from_H216": 69,
+        "first_stalled": 100,
+        "opening_changed_from_H216": 93,
+        "regression_vs_H216": 27,
+        "regression_vs_H302": 61,
+        "regression_vs_same_opening_weak": 5,
+        "rescue_vs_H216": 18,
+        "rescue_vs_H302": 48,
+        "rescue_vs_same_opening_weak": 91,
+        "same_opening_weak_wins": 62,
+        "strict_expected_gain": 166
+      },
+      "games": 300,
+      "independent_original_physical_replay": true,
+      "mode": "concentrated",
+      "paired_p": {
+        "H216": 0.23269319190831084,
+        "H302": 0.25028200469192174,
+        "same_opening_weak": 1.6305707200610766e-21
+      },
+      "players": 5,
+      "start": 2602150500,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H216": 2602150501,
+        "regression_vs_H302": 2602150501,
+        "regression_vs_same_opening_weak": 2602150570,
+        "rescue_vs_H216": 2602150526,
+        "rescue_vs_H302": 2602150500,
+        "rescue_vs_same_opening_weak": 2602150500
+      }
+    },
+    {
+      "job_id": 148045810324,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48228412514/job/148045810324",
+      "correct_original_deal_opening_posterior": true,
+      "counts": {
+        "H216_wins": 161,
+        "H302_wins": 151,
+        "H312_wins": 141,
+        "complexity_capped": 0,
+        "eligible_plan": 192,
+        "first_changed_from_H216": 246,
+        "first_stalled": 96,
+        "opening_changed_from_H216": 247,
+        "regression_vs_H216": 61,
+        "regression_vs_H302": 26,
+        "regression_vs_same_opening_weak": 4,
+        "rescue_vs_H216": 41,
+        "rescue_vs_H302": 16,
+        "rescue_vs_same_opening_weak": 87,
+        "same_opening_weak_wins": 58,
+        "strict_expected_gain": 185
+      },
+      "games": 300,
+      "independent_original_physical_replay": true,
+      "mode": "dispersed",
+      "paired_p": {
+        "H216": 0.0594005369034335,
+        "H302": 0.16414940178310644,
+        "same_opening_weak": 2.260482665715688e-21
+      },
+      "players": 5,
+      "start": 2601150500,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H216": 2601150500,
+        "regression_vs_H302": 2601150508,
+        "regression_vs_same_opening_weak": 2601150553,
+        "rescue_vs_H216": 2601150514,
+        "rescue_vs_H302": 2601150511,
+        "rescue_vs_same_opening_weak": 2601150511
+      }
+    },
+    {
+      "job_id": 148045810337,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48228412514/job/148045810337",
+      "correct_original_deal_opening_posterior": true,
+      "counts": {
+        "H216_wins": 157,
+        "H302_wins": 161,
+        "H312_wins": 146,
+        "complexity_capped": 1,
+        "eligible_plan": 189,
+        "first_changed_from_H216": 237,
+        "first_stalled": 100,
+        "opening_changed_from_H216": 239,
+        "regression_vs_H216": 64,
+        "regression_vs_H302": 32,
+        "regression_vs_same_opening_weak": 3,
+        "rescue_vs_H216": 53,
+        "rescue_vs_H302": 17,
+        "rescue_vs_same_opening_weak": 96,
+        "same_opening_weak_wins": 53,
+        "strict_expected_gain": 176
+      },
+      "games": 300,
+      "independent_original_physical_replay": true,
+      "mode": "dispersed",
+      "paired_p": {
+        "H216": 0.35527968165224755,
+        "H302": 0.04438416098714981,
+        "same_opening_weak": 5.105507778590388e-25
+      },
+      "players": 5,
+      "start": 2602150500,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H216": 2602150500,
+        "regression_vs_H302": 2602150508,
+        "regression_vs_same_opening_weak": 2602150718,
+        "rescue_vs_H216": 2602150502,
+        "rescue_vs_H302": 2602150516,
+        "rescue_vs_same_opening_weak": 2602150501
+      }
+    }
+  ],
+  "pooled": {
+    "concentrated": {
+      "counts": {
+        "H216_wins": 318,
+        "H302_wins": 312,
+        "H312_wins": 302,
+        "complexity_capped": 0,
+        "eligible_plan": 337,
+        "first_changed_from_H216": 148,
+        "first_stalled": 189,
+        "opening_changed_from_H216": 198,
+        "regression_vs_H216": 51,
+        "regression_vs_H302": 110,
+        "regression_vs_same_opening_weak": 7,
+        "rescue_vs_H216": 35,
+        "rescue_vs_H302": 100,
+        "rescue_vs_same_opening_weak": 176,
+        "same_opening_weak_wins": 133,
+        "strict_expected_gain": 313
+      },
+      "pooled_p_vs_H216": 0.10522535125694396,
+      "pooled_p_vs_H302": 0.5346615413127198,
+      "pooled_p_vs_same_opening_weak": 2.0618027809821276e-43,
+      "n": 600
+    },
+    "dispersed": {
+      "counts": {
+        "H216_wins": 318,
+        "H302_wins": 312,
+        "H312_wins": 287,
+        "complexity_capped": 1,
+        "eligible_plan": 381,
+        "first_changed_from_H216": 483,
+        "first_stalled": 196,
+        "opening_changed_from_H216": 486,
+        "regression_vs_H216": 125,
+        "regression_vs_H302": 58,
+        "regression_vs_same_opening_weak": 7,
+        "rescue_vs_H216": 94,
+        "rescue_vs_H302": 33,
+        "rescue_vs_same_opening_weak": 183,
+        "same_opening_weak_wins": 111,
+        "strict_expected_gain": 361
+      },
+      "pooled_p_vs_H216": 0.04239478963978871,
+      "pooled_p_vs_H302": 0.011456340539425666,
+      "pooled_p_vs_same_opening_weak": 2.100696205768872e-45,
+      "n": 600
+    }
+  },
+  "holdout_seeds_used": false,
+  "champion_promoted": false
+}
