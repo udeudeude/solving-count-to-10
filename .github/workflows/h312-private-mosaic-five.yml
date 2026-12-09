@@ -1,0 +1,35 @@
+name: H312 FIVE Private-Public Mosaic
+on:
+  push:
+    paths:
+      - 'h312_private_mosaic_five.py'
+      - 'test_h312_private_mosaic_five.py'
+      - 'H312_FROZEN_FIVE_MOSAIC.md'
+      - '.github/workflows/h312-private-mosaic-five.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Physical engine and independent exact private-hand posterior replay
+        run: python -m unittest -v test_h312_private_mosaic_five test_standard_four_five_six
+  paired-five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [concentrated, dispersed]
+        start: [2601150500, 2602150500]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Original FIVE paired complete one-card games
+        run: python -u h312_private_mosaic_five.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
