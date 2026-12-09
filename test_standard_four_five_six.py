@@ -32,9 +32,7 @@ class StandardFourFiveSixTests(unittest.TestCase):
                 count = 1
                 for round_index, (before, moves, after) in enumerate(history):
                     self.assertEqual(before,count)
-                    expected_seats = tuple(
-                        seat for seat,hand in enumerate(hands)
-                        if len(hand)>round_index)
+                    expected_seats = tuple(range(players))
                     self.assertEqual(tuple(seat for seat,_ in moves),expected_seats)
                     self.assertEqual(len(moves),len(expected_seats))
                     values = Counter(value for _,value in moves)
@@ -47,21 +45,26 @@ class StandardFourFiveSixTests(unittest.TestCase):
                     self.assertEqual(after,count)
                 self.assertEqual(won,count>10)
                 if not won:
-                    self.assertEqual(len(history),max(len(h) for h in hands))
-                    self.assertTrue(all(not any(qty > 0 for qty in c.values())
-                                        for c in original))
-    def test_four_player_short_hands_go_inactive_without_redeal(self):
-        # Highest-first is a useful high-stall control; choose a verified
-        # nonwinning physical deal instead of assuming one seed is a loss.
-        for seed in range(60):
-            hands=deal(4,Random(521400000+seed))
-            won,history=play(hands,highest,cards_per_turn=1,trace=True)
-            if not won:
-                self.assertEqual(len(history),8)
-                self.assertEqual(tuple(p for p,_ in history[6][1]),(0,1,2,3))
-                self.assertEqual(tuple(p for p,_ in history[7][1]),(0,1))
-                return
-        self.fail("no suitable nonwinning four-player sample")
+                    self.assertEqual(len(history),min(len(h) for h in hands))
+                    left = tuple(sum(c.values()) for c in original)
+                    self.assertEqual(left, (1,1,0,0) if players == 4
+                                     else (0,)*players)
+    def test_four_player_seven_full_rounds_only_and_two_unplayed_cards(self):
+        # A deterministic physical deal on which the invented eighth round
+        # changes a loss into a win under the lowest-card reference policy.
+        hands=deal(4,Random(9))
+        won,history=play(hands,lowest,cards_per_turn=1,trace=True)
+        self.assertFalse(won)
+        self.assertEqual(len(history),7)
+        self.assertTrue(all(tuple(seat for seat,_ in moves)==(0,1,2,3)
+                            for _,moves,_ in history))
+        remaining=[list(hand) for hand in hands]
+        for _,moves,_ in history:
+            for seat,value in moves:
+                remaining[seat].remove(value)
+        self.assertEqual(tuple(map(len,remaining)),(1,1,0,0))
+        self.assertEqual(sorted(v for hand in remaining for v in hand),[7,10])
+        self.assertEqual(history[-1][2],10)
     def test_two_card_policy_is_invalid_in_standard(self):
         for players in (4,5,6):
             hands=deal(players,Random(players))
