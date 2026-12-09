@@ -1,0 +1,33 @@
+name: H340 SIX genuine games learned public target nominee
+on:
+  push:
+    paths:
+      - "h340_learned_public_nominee_six.py"
+      - "test_h340_learned_public_nominee_six.py"
+      - "H340_FROZEN_FULL_GAME_PUBLIC_ELECTION_SIX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h340-real-full-game-public-election-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_new_original_deck_posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h340_learned_public_nominee_six test_standard_four_five_six test_h333_public_nominee_census
+  original_paired_300:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [9341000000, 9342000000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h340_learned_public_nominee_six.py ${{ matrix.start }} 300 --audit 300
