@@ -1,0 +1,137 @@
+{
+  "experiment": "H340",
+  "source_workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48337795999",
+  "skeptical_job_id": 148423536994,
+  "skeptical_tests": "10/10 PASS",
+  "frozen_cohorts": [
+    {
+      "job_id": 148423537518,
+      "cohort": {
+        "counts": {
+          "H196_wins": 72,
+          "H331_wins": 74,
+          "H340_weak_wins": 18,
+          "H340_wins": 68,
+          "capped_plan": 12,
+          "eligible_plan": 95,
+          "games": 300,
+          "phase_0": 190,
+          "phase_2": 110,
+          "regression_vs_H196": 49,
+          "regression_vs_H331": 19,
+          "regression_vs_H340_weak": 1,
+          "rescue_vs_H196": 45,
+          "rescue_vs_H331": 13,
+          "rescue_vs_H340_weak": 51,
+          "second_round_modified": 116,
+          "second_target_claims": 235,
+          "strict_posterior_gain": 93
+        },
+        "full_game_physical_wins": true,
+        "games": 300,
+        "independent_physical_replay": true,
+        "original_deck_policy_conditioned_posterior": true,
+        "paired_p": {
+          "H196": 0.7571890741424051,
+          "H331": 0.37708558747544885,
+          "H340_weak": 2.353672812205332e-14
+        },
+        "players": 6,
+        "separate_20k_pretraining_not_live_validation": true,
+        "start": 9341000000,
+        "witnesses": {
+          "regression_vs_H196": 9341000000,
+          "regression_vs_H331": 9341000016,
+          "regression_vs_H340_weak": 9341000087,
+          "rescue_vs_H196": 9341000001,
+          "rescue_vs_H331": 9341000001,
+          "rescue_vs_H340_weak": 9341000010
+        }
+      }
+    },
+    {
+      "job_id": 148423537586,
+      "cohort": {
+        "counts": {
+          "H196_wins": 71,
+          "H331_wins": 71,
+          "H340_weak_wins": 20,
+          "H340_wins": 78,
+          "capped_plan": 9,
+          "eligible_plan": 118,
+          "games": 300,
+          "phase_0": 206,
+          "phase_2": 94,
+          "regression_vs_H196": 46,
+          "regression_vs_H331": 14,
+          "regression_vs_H340_weak": 2,
+          "rescue_vs_H196": 53,
+          "rescue_vs_H331": 21,
+          "rescue_vs_H340_weak": 60,
+          "second_round_modified": 127,
+          "second_target_claims": 230,
+          "strict_posterior_gain": 115
+        },
+        "full_game_physical_wins": true,
+        "games": 300,
+        "independent_physical_replay": true,
+        "original_deck_policy_conditioned_posterior": true,
+        "paired_p": {
+          "H196": 0.546713483598813,
+          "H331": 0.31050465907901525,
+          "H340_weak": 8.474124180146703e-16
+        },
+        "players": 6,
+        "separate_20k_pretraining_not_live_validation": true,
+        "start": 9342000000,
+        "witnesses": {
+          "regression_vs_H196": 9342000001,
+          "regression_vs_H331": 9342000009,
+          "regression_vs_H340_weak": 9342000088,
+          "rescue_vs_H196": 9342000008,
+          "rescue_vs_H331": 9342000012,
+          "rescue_vs_H340_weak": 9342000008
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "counts": {
+      "H196_wins": 143,
+      "H331_wins": 145,
+      "H340_weak_wins": 38,
+      "H340_wins": 146,
+      "capped_plan": 21,
+      "eligible_plan": 213,
+      "games": 600,
+      "phase_0": 396,
+      "phase_2": 204,
+      "regression_vs_H196": 95,
+      "regression_vs_H331": 33,
+      "regression_vs_H340_weak": 3,
+      "rescue_vs_H196": 98,
+      "rescue_vs_H331": 34,
+      "rescue_vs_H340_weak": 111,
+      "second_round_modified": 243,
+      "second_target_claims": 465,
+      "strict_posterior_gain": 208
+    },
+    "paired": {
+      "H196": {
+        "rescues": 98,
+        "regressions": 95,
+        "exact_two_sided_p": 0.8855779994131147
+      },
+      "H331": {
+        "rescues": 34,
+        "regressions": 33,
+        "exact_two_sided_p": 0.9999999999999996
+      },
+      "H340_weak": {
+        "rescues": 111,
+        "regressions": 3,
+        "exact_two_sided_p": 2.3787160743126753e-29
+      }
+    }
+  }
+}
