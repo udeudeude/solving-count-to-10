@@ -1,0 +1,43 @@
+name: H305 STANDARD Early Certified Veto
+
+on:
+  push:
+    paths:
+      - 'h305_early_certified_veto.py'
+      - 'test_h305_early_certified_veto.py'
+      - 'H305_FROZEN_EARLY_CERTIFICATE_PROTOCOL.md'
+      - '.github/workflows/h305-early-certified-veto.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-original-rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Proof-backed counterexamples and independent original-game replay
+        run: python -m unittest -v test_h305_early_certified_veto test_standard_four_five_six
+
+  paired-original-deals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 2404300400 }
+          - { players: 4, start: 2405300400 }
+          - { players: 5, start: 2404300500 }
+          - { players: 5, start: 2405300500 }
+          - { players: 6, start: 2404300600 }
+          - { players: 6, start: 2405300600 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Genuine original one-card STANDARD champion-veto comparisons
+        run: python -u h305_early_certified_veto.py ${{ matrix.players }} ${{ matrix.start }} 300 --audit 300
