@@ -1,3 +1,17 @@
+## H360 / 2026-12-09: A six-seat *perfect matching* among five protected ranks may beat the locally optimal first-four chart
+
+**Counterintuitive hypothesis:** Sacrifice some immediate first-row rank2..4 progress by forcing every seat to carry exactly one public rank1..5 singleton permission (rank3 has two), plus private 2-copy monopoly certificates. This is a graph-covering/matching idea, NOT simply "maximize first-row rank1..4 count." Rank1 seat0; rank2 seat1; rank3 seats2+3; rank4 seat4; rank5 seat5. The claimed underlying mechanism is reduced premature depletion of ANY protected rank and stronger *round-three viability*, rather than immediate count score.
+
+**Prior evidence against the earlier naive intuition:** H358 protected first rank4 and improved early rank1 versus H196 but got only 107/600 completed SIX wins vs H196 139/600 and H348 promote2 151/600; first-three-round necessary-rank death H358 368/600 vs H196339, H348336. All three independent H358 jobs PASS. Thus the naïve hypothesis that a better first-four event guarantees better global wins is **FALSIFIED**.
+
+**Proof-limited safety result for the new proposal:** For any original 5-card private hand, if it has a rank6..10 it has an unrestricted legal first move; if not and it duplicates one of 1..5, its duplicate count certifies that rank; if it contains all five ranks exactly once, the seat's assigned singleton permission guarantees a move. With at most two rank3 nominees and single nominees for the rest, no rank1..5 can be played three times on the first row. This is exact and prospective, NOT a victory guarantee. [Frozen H360](H360_FROZEN_FIVE_RANK_FULL_COVER_SIX.md).
+
+**Falsifier registered before outcomes:** [H360 actual original game](.github/workflows/h360-five-rank-full-cover-six.yml), 2x300 fresh paired SIX deals, two distinct full-cover opening modes (chart-chain and resource-priority) each with its OWN correctly recalculated original 30-card fourth-round public posterior. Reject victory-improvement if the both-positive and p<.0025 gate fails; compare explicit third-round necessary-rank deaths and old H348 chart. Leave H196 champion untouched. The new research is a six-player graph-matching hypothesis; FOUR/FIVE do not share identical hand capacities or first-round slack.
+
+**Next deliberately dissonant idea:** Instead of prohibiting duplicate rank5 spending altogether, permit ONE preagreed *sacrificial* high-rank duplicate on a sparse public-history branch as an information-bearing bit. Test whether it decreases posterior ambiguity about who owns the last future necessary rank enough to improve wins; rigorously weigh one-copy resource loss against expected Bayesian fourth-round success. It must be truly private-hand-executable, and should NOT be advanced without a precommitted full-game falsifier.
+
+---
+
 # Unorthodox hypotheses ledger: falsifiable ideas, not strategy folklore
 
 Last updated 9 December 2026. The STANDARD 4/5/6 one-card variants receive primary research effort. Three-player two-distinct-card mode is secondary. The entries separate a proven structural claim from a conjecture and from empirical samples.
