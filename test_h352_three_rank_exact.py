@@ -36,6 +36,14 @@ class H352ThreeRankSkeptic(unittest.TestCase):
             self.assertLess(lookup[second]["all3"], DENOMINATOR)
             self.assertEqual(lookup[first]["rank3_triple"], 0)
             self.assertEqual(lookup[second]["rank3_triple"], 0)
+            # Independent H350 first-two-rank sample space C(30,3)C(27,3).
+            # Summing out all third-rank physical placements adds a
+            # constant C(24,3)=2024 multiplier to that earlier census.
+            prior_h350 = {4: 6285300, 5: 5353640, 6: 4449000}
+            self.assertEqual(lookup[first]["first2"],
+                             prior_h350[count] * 2024)
+            self.assertEqual(lookup[second]["first2"],
+                             prior_h350[count] * 2024)
 
     def test_independent_actual_original_deals_match_policy_geometry(self):
         for players in (4, 5, 6):
