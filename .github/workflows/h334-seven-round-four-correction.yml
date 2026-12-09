@@ -1,0 +1,36 @@
+name: H334 corrected seven-round FOUR audit
+on:
+  push:
+    paths:
+      - "h334_seven_round_four_audit.py"
+      - "test_h334_corrected_four_rounds.py"
+      - "test_standard_four_five_six.py"
+      - "game.py"
+      - "h128_four_true_prior.py"
+      - "h134_prefix_ceiling_standard.py"
+      - "final_round_reservation.py"
+      - ".github/workflows/h334-seven-round-four-correction.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_rule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h334_corrected_four_rounds test_h262_public_ten_mutex
+  original_six_hundred_paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [2811400000, 2812400000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h334_seven_round_four_audit.py ${{ matrix.start }} 600
