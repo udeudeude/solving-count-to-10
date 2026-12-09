@@ -1,0 +1,38 @@
+name: H335 independent FOUR FIVE SIX public elector challenge
+on:
+  push:
+    paths:
+      - "h335_independent_elector_crosscount.py"
+      - "test_h335_independent_elector_crosscount.py"
+      - "H335_FROZEN_CROSSCOUNT_ELECTOR.md"
+      - ".github/workflows/h335-crosscount-public-election.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h335_independent_elector_crosscount test_h333_public_nominee_census test_standard_four_five_six
+  fresh_disjoint_original_30k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 5535000000 }
+          - { players: 4, start: 5536000000 }
+          - { players: 5, start: 5536000000 }
+          - { players: 5, start: 5537000000 }
+          - { players: 6, start: 5537000000 }
+          - { players: 6, start: 5538000000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h335_independent_elector_crosscount.py ${{ matrix.players }} ${{ matrix.start }} 30000
