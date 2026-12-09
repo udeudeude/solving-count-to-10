@@ -6,8 +6,8 @@
 
 For the SAME 600 original deals/count, play each **legal** fixed contender separately. Only AFTER each complete game, retrospectively ask whether that contender's first FOUR 6, FIVE 4 or SIX 3 public rounds leave any physically winning two-round suffix, by exhaustive forbidden omniscient enumeration. This is a completed exact conditional **physical feasibility bound for each observed prefix**, NOT a strategy available to the players.
 
-| STANDARD | Genuine complete-game wins, champion / alternative | Prefix still physically solvable, champion / alternative | 2x2 prefix feasibility: both / champion-only / alternative-only / neither | Either prefix physically solvable (forbidden selector) | Either complete policy actually won (forbidden selector) |
-|---|---:|---:|---:|---:|---:|
+| STANDARD players | Compared policies | Genuine wins, champion / alternative | Prefix feasible, champion / alternative | Feasibility overlap: both / champion-only / alternative-only / neither | Feasible with either prefix (forbidden selector) | Actual wins by either whole policy (forbidden selector) |
+|---|---|---:|---:|---:|---:|---:|
 | 4 | H262 vs H295 | 498 / 447 | 500 / 474 | 432 / 68 / 42 / 58 | **542** | **539** |
 | 5 | H216 vs H302 | 309 / 326 | 391 / 404 | 301 / 90 / 103 / 106 | **494** | **438** |
 | 6 | H196 vs H307 | 153 / 154 | 262 / 275 | 173 / 89 / 102 / 236 | **364** | **239** |
