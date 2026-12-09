@@ -7,7 +7,7 @@ from random import Random
 from exact_belief import prior_play_compatible
 from final_round_reservation import independent_replay
 from game import deal, play
-from h317_six_collision_firewall import (
+from h317_six_rank_firewall import (
     MODES, STARTS, GAMES, NOMINATED, CAP, H317Opening,
     H317CoherentSix, h317_plan, first_diagnostics,
     exact_paired_p, cohort,
