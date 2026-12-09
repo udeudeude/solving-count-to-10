@@ -1,0 +1,21 @@
+name: H327 Public Negative Group-Test Theorem
+on:
+  push:
+    paths:
+      - 'h327_no_claim_elimination.py'
+      - 'H327_SILENT_GROUP_TEST_THEOREM.md'
+      - '.github/workflows/h327-silent-group-test.yml'
+  workflow_dispatch:
+jobs:
+  independent-finite-enumeration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 124 independent exact STANDARD geometries and full rules
+        run: |
+          python -u h327_no_claim_elimination.py
+          python -m unittest -v test_standard_four_five_six
