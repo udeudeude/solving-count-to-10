@@ -1,0 +1,38 @@
+name: H336 true original FOUR FIVE SIX terminal headroom
+on:
+  push:
+    paths:
+      - "h336_independent_terminal_feasibility.py"
+      - "test_h336_independent_terminal_feasibility.py"
+      - "H336_FROZEN_CORRECTED_TERMINAL_HEADROOM.md"
+      - ".github/workflows/h336-corrected-terminal-headroom.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_independent_oracle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h336_independent_terminal_feasibility test_h334_corrected_four_rounds test_standard_four_five_six
+  independent_original_600:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 6334000000 }
+          - { players: 4, start: 6334100000 }
+          - { players: 5, start: 6335000000 }
+          - { players: 5, start: 6335100000 }
+          - { players: 6, start: 6336000000 }
+          - { players: 6, start: 6336100000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h336_independent_terminal_feasibility.py ${{ matrix.players }} ${{ matrix.start }} 600
