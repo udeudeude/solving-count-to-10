@@ -28,8 +28,11 @@ def exact_uniform_opening(players):
     """Exactly weighted original 30-card physical rank-slot probabilities.
 
     If each active seat chooses one of its own cards uniformly, the selected
-    physical slots are a uniformly distributed players-subset of the 30 slots,
-    including unequal hands. Inclusion-exclusion counts rank triples.
+    physical CARD IDENTITIES have the law of a uniformly random players-subset
+    of the 30 labeled cards, including unequal hands. Selected POSITION sets
+    are constrained to one position per seat and are NOT uniform. Uniform
+    shuffled card identities conditional on any position selection give the
+    stated exact rank law. Inclusion-exclusion counts rank triples.
     """
     if players not in PLAYERS:
         raise ValueError("STANDARD first-round 4/5/6 only")
