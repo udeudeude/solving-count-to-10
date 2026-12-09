@@ -1,0 +1,38 @@
+name: H310 SIX Private-Public Mosaic
+
+on:
+  push:
+    paths:
+      - 'h310_public_mosaic_six.py'
+      - 'test_h310_public_mosaic_six.py'
+      - 'H310_FROZEN_PUBLIC_MOSAIC_SIX.md'
+      - '.github/workflows/h310-public-mosaic-six.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent physical engine and original posterior audit
+        run: python -m unittest -v test_h310_public_mosaic_six test_standard_four_five_six
+
+  paired-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [concentrated, dispersed]
+        start: [2508100600, 2509100600]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired complete SIX original games
+        run: python -u h310_public_mosaic_six.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
