@@ -1,0 +1,21 @@
+name: H329 Exact H326 Reachable Equivalence
+on:
+  push:
+    paths:
+      - 'h329_h326_equivalence.py'
+      - 'H329_H326_EXACT_EQUIVALENCE_THEOREM.md'
+      - '.github/workflows/h329-h326-equivalence.yml'
+  workflow_dispatch:
+jobs:
+  source-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 4455+450 exact checks and independent original-game mirrors
+        run: |
+          python -u h329_h326_equivalence.py
+          python -m unittest -v test_standard_four_five_six
