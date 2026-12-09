@@ -1,0 +1,201 @@
+{
+  "experiment": "H319",
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48252731507",
+  "skeptical_pass": true,
+  "all_four_source_jobs_pass": true,
+  "all_original_games_independently_replayed": true,
+  "cohorts": [
+    {
+      "all_rank_first_round_triple_firewall": true,
+      "counts": {
+        "H262_wins": 254,
+        "H319_wins": 216,
+        "count1_unique_H262": 222,
+        "count1_unique_H319": 222,
+        "first_changed": 297,
+        "first_six_changed": 297,
+        "regression_vs_H262": 65,
+        "rescue_vs_H262": 27,
+        "rescue_vs_same_opening_weak": 32,
+        "same_opening_weak_wins": 184,
+        "terminal_plans": 208,
+        "triples_H262": 0
+      },
+      "games": 300,
+      "independently_replayed_every_original_game": true,
+      "mode": "duplicate_cyclic",
+      "original_policy_conditioned_posterior": true,
+      "paired_exact_p": {
+        "H262": 0.00009264044600636694,
+        "same_opening_weak": 4.656612873077393e-10
+      },
+      "players": 4,
+      "start": 3201190400,
+      "untouched_championship_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H262": 3201190402,
+        "rescue_vs_H262": 3201190401,
+        "rescue_vs_same_opening_weak": 3201190401
+      },
+      "job_id": 148126848133
+    },
+    {
+      "all_rank_first_round_triple_firewall": true,
+      "counts": {
+        "H262_wins": 247,
+        "H319_wins": 205,
+        "count1_unique_H262": 235,
+        "count1_unique_H319": 235,
+        "first_changed": 289,
+        "first_six_changed": 289,
+        "regression_vs_H262": 65,
+        "rescue_vs_H262": 23,
+        "rescue_vs_same_opening_weak": 31,
+        "same_opening_weak_wins": 174,
+        "terminal_plans": 222,
+        "triples_H262": 0
+      },
+      "games": 300,
+      "independently_replayed_every_original_game": true,
+      "mode": "low",
+      "original_policy_conditioned_posterior": true,
+      "paired_exact_p": {
+        "H262": 0.00000850110761369032,
+        "same_opening_weak": 9.313225746154785e-10
+      },
+      "players": 4,
+      "start": 3202190400,
+      "untouched_championship_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H262": 3202190404,
+        "rescue_vs_H262": 3202190410,
+        "rescue_vs_same_opening_weak": 3202190426
+      },
+      "job_id": 148126848320
+    },
+    {
+      "all_rank_first_round_triple_firewall": true,
+      "counts": {
+        "H262_wins": 254,
+        "H319_wins": 233,
+        "count1_unique_H262": 222,
+        "count1_unique_H319": 222,
+        "first_changed": 285,
+        "first_six_changed": 285,
+        "regression_vs_H262": 48,
+        "rescue_vs_H262": 27,
+        "rescue_vs_same_opening_weak": 26,
+        "same_opening_weak_wins": 207,
+        "terminal_plans": 197,
+        "triples_H262": 0
+      },
+      "games": 300,
+      "independently_replayed_every_original_game": true,
+      "mode": "low",
+      "original_policy_conditioned_posterior": true,
+      "paired_exact_p": {
+        "H262": 0.020298406990107445,
+        "same_opening_weak": 2.9802322387695312e-8
+      },
+      "players": 4,
+      "start": 3201190400,
+      "untouched_championship_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H262": 3201190402,
+        "rescue_vs_H262": 3201190401,
+        "rescue_vs_same_opening_weak": 3201190401
+      },
+      "job_id": 148126848331
+    },
+    {
+      "all_rank_first_round_triple_firewall": true,
+      "counts": {
+        "H262_wins": 247,
+        "H319_wins": 204,
+        "count1_unique_H262": 235,
+        "count1_unique_H319": 235,
+        "first_changed": 300,
+        "first_six_changed": 300,
+        "regression_vs_H262": 72,
+        "rescue_vs_H262": 29,
+        "rescue_vs_same_opening_weak": 45,
+        "same_opening_weak_wins": 159,
+        "terminal_plans": 237,
+        "triples_H262": 0
+      },
+      "games": 300,
+      "independently_replayed_every_original_game": true,
+      "mode": "duplicate_cyclic",
+      "original_policy_conditioned_posterior": true,
+      "paired_exact_p": {
+        "H262": 0.000022369582656172593,
+        "same_opening_weak": 5.684341886080802e-14
+      },
+      "players": 4,
+      "start": 3202190400,
+      "untouched_championship_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H262": 3202190404,
+        "rescue_vs_H262": 3202190410,
+        "rescue_vs_same_opening_weak": 3202190401
+      },
+      "job_id": 148126848376
+    }
+  ],
+  "pooled": {
+    "low": {
+      "counts": {
+        "H262_wins": 501,
+        "H319_wins": 438,
+        "count1_unique_H262": 457,
+        "count1_unique_H319": 457,
+        "first_changed": 574,
+        "first_six_changed": 574,
+        "regression_vs_H262": 113,
+        "rescue_vs_H262": 50,
+        "rescue_vs_same_opening_weak": 57,
+        "same_opening_weak_wins": 381,
+        "terminal_plans": 419,
+        "triples_H262": 0
+      },
+      "paired_exact_p_H262": 8.857891766183444e-7,
+      "win_difference_pp": -10.5,
+      "approx_paired_95pp": [
+        -14.585096952473847,
+        -6.414903047526152
+      ],
+      "both_blocks_positive": false,
+      "passed_gate": false
+    },
+    "duplicate_cyclic": {
+      "counts": {
+        "H262_wins": 501,
+        "H319_wins": 420,
+        "count1_unique_H262": 457,
+        "count1_unique_H319": 457,
+        "first_changed": 597,
+        "first_six_changed": 597,
+        "regression_vs_H262": 137,
+        "rescue_vs_H262": 56,
+        "rescue_vs_same_opening_weak": 77,
+        "same_opening_weak_wins": 343,
+        "terminal_plans": 445,
+        "triples_H262": 0
+      },
+      "paired_exact_p_H262": 5.098103293579798e-9,
+      "win_difference_pp": -13.5,
+      "approx_paired_95pp": [
+        -17.907761160095276,
+        -9.092238839904725
+      ],
+      "both_blocks_positive": false,
+      "passed_gate": false
+    }
+  },
+  "champions_unchanged": {
+    "4": "H262",
+    "5": "H216",
+    "6": "H196"
+  },
+  "untouched_holdouts_consumed": false
+}
