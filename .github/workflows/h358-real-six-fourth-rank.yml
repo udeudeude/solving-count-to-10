@@ -1,0 +1,35 @@
+name: H358 real SIX altered-original-posterior fourth-rank full game
+on:
+  push:
+    paths:
+      - "h358_real_six_rank_four.py"
+      - "test_h358_real_six_rank_four.py"
+      - "exact_public_team_six.py"
+      - "H358_FROZEN_REAL_SIX_FOURTH_RANK_CHART.md"
+      - ".github/workflows/h358-real-six-fourth-rank.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_exact_private_legality_and_original_posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h358_real_six_rank_four
+  prospective_actual_full_original_three_hundred:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 15236000000, games: 300}
+          - {start: 15237000000, games: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h358_real_six_rank_four.py ${{ matrix.start }} ${{ matrix.games }} --audit ${{ matrix.games }}
