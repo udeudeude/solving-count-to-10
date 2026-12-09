@@ -1,0 +1,37 @@
+name: H303 STANDARD 4/5/6 Exact Two-Round Oracle Gap
+on:
+  push:
+    paths:
+      - 'h303_terminal_oracle_gap.py'
+      - 'test_h303_terminal_oracle_gap.py'
+      - '.github/workflows/h303-terminal-oracle-gap.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-original-rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h303_terminal_oracle_gap
+  original-cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2304300400}
+          - {players: 4, start: 2305300400}
+          - {players: 5, start: 2304300500}
+          - {players: 5, start: 2305300500}
+          - {players: 6, start: 2304300600}
+          - {players: 6, start: 2305300600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python h303_terminal_oracle_gap.py ${{ matrix.players }} ${{ matrix.start }} 300 --audit 300
