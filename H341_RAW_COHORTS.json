@@ -1,0 +1,87 @@
+{
+  "status": "Source-verified, independent GitHub Actions jobs, completed 2026-12-09",
+  "workflow_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48339166799",
+  "literal_result_lines": [
+    {
+      "job_id": 148428495774,
+      "cohort_name": "10411000000",
+      "result": {
+        "changed_original_deck_terminal_posterior": true,
+        "counts": {
+          "H216_wins": 118,
+          "H341_card_wins": 110,
+          "H341_seat_wins": 108,
+          "H341_weak_wins": 45,
+          "card_vs_H216_regression": 28,
+          "card_vs_H216_rescue": 20,
+          "card_vs_H341_seat_regression": 15,
+          "card_vs_H341_seat_rescue": 17,
+          "card_vs_H341_weak_regression": 2,
+          "card_vs_H341_weak_rescue": 67,
+          "games": 220,
+          "round2_changed_vs_H216": 129,
+          "terminal_eligible": 139,
+          "terminal_strict_improvement": 132
+        },
+        "games": 1,
+        "paired_p": {
+          "H216": 0.31232680747326924,
+          "H341_seat": 0.860050065908581,
+          "H341_weak": 8.185726402265558e-18
+        },
+        "physical_original_replay": true,
+        "players": 5,
+        "start": 10411000000,
+        "witnesses": {
+          "card_vs_H216_regression": 10411000007,
+          "card_vs_H216_rescue": 10411000005,
+          "card_vs_H341_seat_regression": 10411000007,
+          "card_vs_H341_seat_rescue": 10411000003,
+          "card_vs_H341_weak_regression": 10411000163,
+          "card_vs_H341_weak_rescue": 10411000000
+        }
+      }
+    },
+    {
+      "job_id": 148428495486,
+      "cohort_name": "10412000000",
+      "result": {
+        "changed_original_deck_terminal_posterior": true,
+        "counts": {
+          "H216_wins": 101,
+          "H341_card_wins": 105,
+          "H341_seat_wins": 103,
+          "H341_weak_wins": 40,
+          "card_vs_H216_regression": 23,
+          "card_vs_H216_rescue": 27,
+          "card_vs_H341_seat_regression": 15,
+          "card_vs_H341_seat_rescue": 17,
+          "card_vs_H341_weak_regression": 3,
+          "card_vs_H341_weak_rescue": 68,
+          "games": 220,
+          "round2_changed_vs_H216": 130,
+          "terminal_eligible": 148,
+          "terminal_strict_improvement": 135
+        },
+        "games": 1,
+        "paired_p": {
+          "H216": 0.6718110337653656,
+          "H341_seat": 0.860050065908581,
+          "H341_weak": 5.057803134644878e-17
+        },
+        "physical_original_replay": true,
+        "players": 5,
+        "start": 10412000000,
+        "witnesses": {
+          "card_vs_H216_regression": 10412000001,
+          "card_vs_H216_rescue": 10412000000,
+          "card_vs_H341_seat_regression": 10412000001,
+          "card_vs_H341_seat_rescue": 10412000056,
+          "card_vs_H341_weak_regression": 10412000067,
+          "card_vs_H341_weak_rescue": 10412000007
+        }
+      }
+    }
+  ],
+  "notes": "Top-level result.games is 1 due to local-variable shadowing; result.counts.games=220 is the actual number of games, confirmed by 220 progress and independent replay. Source record preserved verbatim."
+}
