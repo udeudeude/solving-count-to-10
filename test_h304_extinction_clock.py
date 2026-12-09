@@ -16,7 +16,7 @@ def adversarial_public_last(hand, target, history, seat, rng):
         return {0: 1, 1: 1, 2: 3, 3: 2, 4: 2, 5: 4}[seat]
     if len(history) == 1 and seat == 5:
         return 2
-    return min(v for v in hand if v not in (1, 2))
+    return min((v for v in hand if v not in (1, 2)), default=min(hand))
 
 
 class H304SkepticalTests(unittest.TestCase):
