@@ -1,0 +1,32 @@
+name: H341 FIVE genuine original public learned target nomination
+on:
+  push:
+    paths:
+      - "h341_five_public_nominee_full_game.py"
+      - "test_h341_five_public_nominee_full_game.py"
+      - "H341_FROZEN_FIVE_REAL_PUBLIC_ELECTION.md"
+      - ".github/workflows/h341-real-five-public-election.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_true_private_posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h341_five_public_nominee_full_game test_standard_four_five_six
+  original_full_game_development_220:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [10411000000,10412000000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h341_five_public_nominee_full_game.py ${{ matrix.start }} 220
