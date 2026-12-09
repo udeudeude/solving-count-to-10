@@ -18,6 +18,22 @@ from h360_five_rank_full_cover_six import H360Opening
 SLOTS = comb(30, 5)
 
 
+def cycle_only_bridge(hand, seat):
+    """Control: old four-rank charter, but NEW high-rank cycle, rank5 unguarded.
+
+    This separates the changed high fallback from the rank5 safety/priority.
+    An exact counterfactual first-row comparison, NOT a full-game policy.
+    """
+    from h355_rank_four_firebreak import ROLES
+    a, b, c, d = ROLES[6]
+    nominees = ((a,), (b,), c, (d,))
+    for rank in range(1, 5):
+        if hand.count(rank) >= 2 or (rank in hand and seat in nominees[rank-1]):
+            return rank
+    available = (v for v in hand if v >= 5)
+    return min(available, key=lambda v: ((v - 6 - seat) % 5, v))
+
+
 def census():
     old = H358Opening("idle_cycle5")
     new = H360Opening("chain")
@@ -33,11 +49,16 @@ def census():
             mass = prod(comb(3, counts[v]) for v in range(1, 11))
             b = old(hand, 1, (), seat, Random(0))
             a = new(hand, 1, (), seat, Random(0))
-            assert a in hand and b in hand
+            middle = cycle_only_bridge(hand, seat)
+            assert a in hand and b in hand and middle in hand
             assert (a <= 4) == (b <= 4), ("lower-rank authorization changed", seat, hand)
             if a <= 4:
                 assert a == b, ("lower-rank action changed", seat, hand, a, b)
             data["rank_multisets"] += 1
+            data["old_to_cycle_only_weight"] += mass * (b != middle)
+            data["cycle_only_to_protected5_weight"] += mass * (middle != a)
+            data["old_rank5_weight"] += mass * (b == 5)
+            data["new_rank5_weight"] += mass * (a == 5)
             data["physical_deal_weight"] += mass
             if a != b:
                 data["changed_multisets"] += 1
@@ -52,7 +73,14 @@ def census():
                 examples=examples,
                 expected_number_of_changed_first_row_seat_actions=dict(
                     numerator=sum(x["changed_physical_weight"] for x in by_seat),
-                    denominator=SLOTS))
+                    denominator=SLOTS),
+                decomposition={
+                    "old_to_cycle_only":sum(x["old_to_cycle_only_weight"] for x in by_seat),
+                    "cycle_only_to_protected_rank5":sum(x["cycle_only_to_protected5_weight"] for x in by_seat),
+                    "total_old_to_new":sum(x["changed_physical_weight"] for x in by_seat),
+                    "denominator_per_expected_seat_changes":SLOTS,
+                    "warning":"NOT additive: the two interventions can cancel or interact; first four ranks invariant throughout",
+                })
 
 
 if __name__ == "__main__":
