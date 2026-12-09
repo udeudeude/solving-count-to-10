@@ -2,7 +2,10 @@
 
 For experiment reproducibility, baseline_standard preserves the unguarded
 policies used in earlier tests. champion_standard returns the latest policies
-validated on independent untouched physical-deal holdouts.
+validated on independent untouched physical-deal holdouts for FIVE and SIX.
+FOUR H262 is retained only as a provisional historical candidate: its old
+confirmation allowed an ILLEGAL eighth two-player round. New legal FOUR
+seven-round results have not yet qualified a champion.
 Neither interface reveals opponents' unplayed cards to the policy.
 """
 from dual_late_four import DualLateFour
@@ -121,7 +124,7 @@ def pre_h218_five():
 
 
 def champion_standard(players):
-    """Latest champion on untouched, paired, original-engine STANDARD deals."""
+    """FIVE/SIX qualified champions; FOUR provisional H262 (old evidence invalid)."""
     if players == 4:
         from h262_public_ten_mutex import H262CoherentFour
         return H262CoherentFour()
@@ -135,7 +138,7 @@ def champion_standard(players):
 
 
 CHAMPION_EVIDENCE = {
-    4: ("H262 original-deal Bayesian public round-five ten mutex vs frozen H220; H262 two independent 1200-game development blocks +12 rescues/0 regressions; H263 source-pinned untouched two 3000-game holdouts BOTH positive, 36 rescues/1 regression, exact paired p=5.529727786779404e-10",
+    4: ("WITHDRAWN for actual legal FOUR: historical H262/H263 82.217% used the illegal eighth two-seat round. Seven full rounds leave two cards unused; H262 is a provisional candidate only, awaiting corrected H334 independent games. Historical data retained solely for audit.",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47995756727"),
     5: ("H216 FIVE multistart exact original-deal Bayesian terminal vs frozen H188, H218 2 x 4000 independent positive, 508 rescues/297 regressions, paired p=9.78423e-14",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051"),
