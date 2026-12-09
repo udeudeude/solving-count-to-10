@@ -1,0 +1,11 @@
+# H323 frozen SIX middle-round coadaptation: prospective experiment
+
+Frozen December 9, 2026 before new experiment outcomes. Hypothesis: H317's first-round resource advantage fails mostly in rounds TWO and THREE, as H322 measured. This experiment changes both these middle-round prescriptions and reconditions its entire final-round posterior.
+
+Original game: 30 physical cards, exactly three copies of ranks 1 through 10. Six players, five cards apiece, one simultaneous publicly attributable card per player per round, no after-deal talking or showing hands. Policies see own remaining cards and public history only.
+
+Both arms inherit the H317 duplicate/cyclic opening, protecting ranks 1 through 6 against first-round triple exhaustion. Both use H186 private numerical certificates and rotating first-rank claimant roles in subsequent two rounds. Mode certificate uses the H186 prescription directly. Mode mutex adds a public target-rank collision guard when target is between 2 and 10 and exactly one copy has appeared previously. A deterministic cyclic owner gets first right to target; nonowners who would play target substitute an available obsolete/duplicated card. Both arms use genuinely new H323 original-30-card policy-conditioned public Bayesian endgame, with 10,000 hypothetical-world cap, two optimization passes, forward/reverse portfolio. Reusing H196 or H317 posterior would be invalid.
+
+Independently registered development start seeds 3521060000 and 3522060000, 300 original physical deals each, BOTH modes, paired with H196, H317 duplicate/cyclic and a same-opening weak-continuation control. Four full-game jobs, plus independent skeptical job. Measures: actual wins, exact paired two-sided discordant tests, rescues/regressions and witness seeds, per-round necessary-rank physical survival through round three, and posterior eligibility. Independently replay all physical games and check true own private pairs are supported by the new public likelihood.
+
+No candidate promotion unless BOTH 300-deal blocks improve over H196 and multiplicity-adjusted exact paired p<0.005. Only then would two untouched 3,000-deal holdouts be justified. No virgin champion holdouts or THREE variant computation here. FOUR H262 and FIVE H216 remain frozen champions and primary-program comparators.

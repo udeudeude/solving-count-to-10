@@ -1,0 +1,36 @@
+name: H323 SIX Co-Designed Middle Rounds
+on:
+  push:
+    paths:
+      - 'h323_middle_round_codesign.py'
+      - 'test_h323_middle_round_codesign.py'
+      - 'exact_public_team_six.py'
+      - 'H323_FROZEN_MIDDLE_ROUND_COADAPTATION.md'
+      - '.github/workflows/h323-middle-round-codesign.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: All-count original rules and H323 exact prior checks
+        run: python -m unittest -v test_h323_middle_round_codesign test_standard_four_five_six
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [certificate, mutex]
+        start: [3521060000, 3522060000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Two paired 300-original-deal audited blocks per mode
+        run: python -u h323_middle_round_codesign.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
