@@ -1,0 +1,79 @@
+{
+  "H310": "completed 2026-12-09; original 30-card SIX one-card, all four n=300 source jobs pass",
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48220419397",
+  "blocks": [
+    {
+      "mode": "concentrated",
+      "start": 2508100600,
+      "games": 300,
+      "H196": 78,
+      "H307": 72,
+      "weak": 52,
+      "H310": 72,
+      "rescue_H196": 16,
+      "regress_H196": 22
+    },
+    {
+      "mode": "concentrated",
+      "start": 2509100600,
+      "games": 300,
+      "H196": 64,
+      "H307": 79,
+      "weak": 43,
+      "H310": 64,
+      "rescue_H196": 14,
+      "regress_H196": 14
+    },
+    {
+      "mode": "dispersed",
+      "start": 2508100600,
+      "games": 300,
+      "H196": 78,
+      "H307": 72,
+      "weak": 43,
+      "H310": 81,
+      "rescue_H196": 41,
+      "regress_H196": 38
+    },
+    {
+      "mode": "dispersed",
+      "start": 2509100600,
+      "games": 300,
+      "H196": 64,
+      "H307": 79,
+      "weak": 33,
+      "H310": 66,
+      "rescue_H196": 30,
+      "regress_H196": 28
+    }
+  ],
+  "pooled": [
+    {
+      "mode": "concentrated",
+      "n": 600,
+      "H196": 142,
+      "H307": 151,
+      "weak": 95,
+      "H310": 136,
+      "rescue_H196": 30,
+      "regress_H196": 36,
+      "exact_p_H196": 0.5385827752459466,
+      "weak_rescue": 55,
+      "weak_regress": 14
+    },
+    {
+      "mode": "dispersed",
+      "n": 600,
+      "H196": 142,
+      "H307": 151,
+      "weak": 76,
+      "H310": 147,
+      "rescue_H196": 71,
+      "regress_H196": 66,
+      "exact_p_H196": 0.7326840935910408,
+      "weak_rescue": 83,
+      "weak_regress": 12
+    }
+  ],
+  "virgin_holdouts_used": false
+}
