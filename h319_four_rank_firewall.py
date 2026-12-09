@@ -16,6 +16,7 @@ from h128_four_true_prior import compatible, subtract, weight_of_world, winner
 from h219_last_copy_guard import LastCopyGuard
 from h262_public_ten_mutex import H262Opening as FrozenH262Opening
 from h256_terminal_ten_public_lottery import paired_exact_p
+from standard_champions import champion_standard
 
 SEEDS = (3201190400, 3202190400)
 GAMES = 300
