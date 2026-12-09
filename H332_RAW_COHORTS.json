@@ -1,0 +1,185 @@
+{
+  "study": "H332",
+  "source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48324624947",
+  "source_commit": "750e1be2fd95db749eabdb94534ca8094741eaee",
+  "exact_checks": "all owners, physical 3-slot brute and formula plus all 4^n thresholds passed",
+  "cohorts": [
+    {
+      "first_row": "qualified_champion",
+      "full_game_wins": false,
+      "games": 10000,
+      "one_card_standard": true,
+      "original_deck": true,
+      "players": 4,
+      "start": 4324100000,
+      "totals": {
+        "both": 3075,
+        "majority_claims": 4849,
+        "majority_only": 1774,
+        "neither": 309,
+        "nominee_claims": 6076,
+        "nominee_only": 3001,
+        "phase_0": 8159,
+        "phase_2": 1835,
+        "phase_3": 6
+      },
+      "witness_seeds": {
+        "majority_only": 4324100003,
+        "nominee_only": 4324100010
+      }
+    },
+    {
+      "first_row": "qualified_champion",
+      "full_game_wins": false,
+      "games": 10000,
+      "one_card_standard": true,
+      "original_deck": true,
+      "players": 4,
+      "start": 4324200000,
+      "totals": {
+        "both": 3136,
+        "majority_claims": 4943,
+        "majority_only": 1807,
+        "neither": 279,
+        "nominee_claims": 6082,
+        "nominee_only": 2946,
+        "phase_0": 8168,
+        "phase_2": 1830,
+        "phase_3": 2
+      },
+      "witness_seeds": {
+        "majority_only": 4324200005,
+        "nominee_only": 4324200004
+      }
+    },
+    {
+      "first_row": "qualified_champion",
+      "full_game_wins": false,
+      "games": 10000,
+      "one_card_standard": true,
+      "original_deck": true,
+      "players": 5,
+      "start": 4325100000,
+      "totals": {
+        "both": 1533,
+        "majority_claims": 2981,
+        "majority_only": 1448,
+        "neither": 1327,
+        "nominee_claims": 5151,
+        "nominee_only": 3618,
+        "phase_0": 7926,
+        "phase_2": 2038,
+        "phase_3": 36
+      },
+      "witness_seeds": {
+        "majority_only": 4325100002,
+        "nominee_only": 4325100003
+      }
+    },
+    {
+      "first_row": "qualified_champion",
+      "full_game_wins": false,
+      "games": 10000,
+      "one_card_standard": true,
+      "original_deck": true,
+      "players": 5,
+      "start": 4325200000,
+      "totals": {
+        "both": 1537,
+        "majority_claims": 3068,
+        "majority_only": 1531,
+        "neither": 1311,
+        "nominee_claims": 5107,
+        "nominee_only": 3570,
+        "phase_0": 7949,
+        "phase_2": 2019,
+        "phase_3": 32
+      },
+      "witness_seeds": {
+        "majority_only": 4325200006,
+        "nominee_only": 4325200004
+      }
+    },
+    {
+      "first_row": "H317_duplicate_cyclic",
+      "full_game_wins": false,
+      "games": 10000,
+      "one_card_standard": true,
+      "original_deck": true,
+      "players": 6,
+      "start": 4326100000,
+      "totals": {
+        "both": 665,
+        "majority_claims": 1588,
+        "majority_only": 923,
+        "neither": 2005,
+        "nominee_claims": 4147,
+        "nominee_only": 3482,
+        "phase_0": 7075,
+        "phase_2": 2925
+      },
+      "witness_seeds": {
+        "majority_only": 4326100002,
+        "nominee_only": 4326100001
+      }
+    },
+    {
+      "first_row": "H317_duplicate_cyclic",
+      "full_game_wins": false,
+      "games": 10000,
+      "one_card_standard": true,
+      "original_deck": true,
+      "players": 6,
+      "start": 4326200000,
+      "totals": {
+        "both": 674,
+        "majority_claims": 1576,
+        "majority_only": 902,
+        "neither": 2066,
+        "nominee_claims": 4036,
+        "nominee_only": 3362,
+        "phase_0": 7004,
+        "phase_2": 2996
+      },
+      "witness_seeds": {
+        "majority_only": 4326200017,
+        "nominee_only": 4326200001
+      }
+    }
+  ],
+  "pooled": {
+    "4": {
+      "both": 6211,
+      "majority_claims": 9792,
+      "majority_only": 3581,
+      "neither": 588,
+      "nominee_claims": 12158,
+      "nominee_only": 5947,
+      "phase_0": 16327,
+      "phase_2": 3665,
+      "phase_3": 8
+    },
+    "5": {
+      "both": 3070,
+      "majority_claims": 6049,
+      "majority_only": 2979,
+      "neither": 2638,
+      "nominee_claims": 10258,
+      "nominee_only": 7188,
+      "phase_0": 15875,
+      "phase_2": 4057,
+      "phase_3": 68
+    },
+    "6": {
+      "both": 1339,
+      "majority_claims": 3164,
+      "majority_only": 1825,
+      "neither": 4071,
+      "nominee_claims": 8183,
+      "nominee_only": 6844,
+      "phase_0": 14079,
+      "phase_2": 5921
+    }
+  },
+  "full_game_wins": false
+}
