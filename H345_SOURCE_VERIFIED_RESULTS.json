@@ -1,0 +1,145 @@
+{
+  "verification": "H345 9/9 independent skeptical and corrected 4/5/6 rules tests PASSED 2026-12-09",
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48362153939",
+  "job_id": 148511338585,
+  "literal_source_results": [
+    {
+      "best_count_per_4060": 3108,
+      "best_single_round_rank1_count": 3108,
+      "candidate_collisions": 560,
+      "candidate_zero_claims": 392,
+      "capacities": [
+        8,
+        8,
+        7,
+        7
+      ],
+      "immediate_gain_vs_collision_free_nominee": 462,
+      "independent_methods": [
+        "symbolic 3-copy allocations and conditional thresholds",
+        "all 4060 physical slot placements; all 2^(2n) action tables"
+      ],
+      "maximizing_occupancy_policies": 2,
+      "physical_rank_copy_placements": 4060,
+      "players": 4,
+      "probability_exact": "111/145",
+      "safe_nominee_plus_monopoly": 2646,
+      "sample_optimal_doubles": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample_optimal_singles": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "sample_optimal_triples": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scope": "First simultaneous play only; local rank-1 occupancy rules only; not complete-game wins",
+      "two_copy_majority_safe": 2380
+    },
+    {
+      "best_count_per_4060": 2836,
+      "best_single_round_rank1_count": 2836,
+      "candidate_collisions": 360,
+      "candidate_zero_claims": 864,
+      "capacities": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "immediate_gain_vs_collision_free_nominee": 720,
+      "independent_methods": [
+        "symbolic 3-copy allocations and conditional thresholds",
+        "all 4060 physical slot placements; all 2^(2n) action tables"
+      ],
+      "maximizing_occupancy_policies": 5,
+      "physical_rank_copy_placements": 4060,
+      "players": 5,
+      "probability_exact": "709/1015",
+      "safe_nominee_plus_monopoly": 2116,
+      "sample_optimal_doubles": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample_optimal_singles": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sample_optimal_triples": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scope": "First simultaneous play only; local rank-1 occupancy rules only; not complete-game wins",
+      "two_copy_majority_safe": 1900
+    },
+    {
+      "best_count_per_4060": 2560,
+      "best_single_round_rank1_count": 2560,
+      "candidate_collisions": 250,
+      "candidate_zero_claims": 1250,
+      "capacities": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "immediate_gain_vs_collision_free_nominee": 750,
+      "independent_methods": [
+        "symbolic 3-copy allocations and conditional thresholds",
+        "all 4060 physical slot placements; all 2^(2n) action tables"
+      ],
+      "maximizing_occupancy_policies": 21,
+      "physical_rank_copy_placements": 4060,
+      "players": 6,
+      "probability_exact": "128/203",
+      "safe_nominee_plus_monopoly": 1810,
+      "sample_optimal_doubles": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sample_optimal_singles": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sample_optimal_triples": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scope": "First simultaneous play only; local rank-1 occupancy rules only; not complete-game wins",
+      "two_copy_majority_safe": 1560
+    }
+  ]
+}
