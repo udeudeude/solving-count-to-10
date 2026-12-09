@@ -1,0 +1,40 @@
+name: H352 exact three-rank original-deck geometry and cross-count openings
+on:
+  push:
+    paths:
+      - "h352_three_rank_exact.py"
+      - "test_h352_three_rank_exact.py"
+      - "h352_first_three_rank_opening_census.py"
+      - "H352_FIRST_THREE_RANK_THEOREM.md"
+      - ".github/workflows/h352-three-rank-original.yml"
+  workflow_dispatch:
+jobs:
+  independent_three_rank_exact_and_legality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h352_three_rank_exact
+      - run: python -u h352_three_rank_exact.py
+  six_paired_original_opening_cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 14162000000, games: 5000 }
+          - { players: 4, start: 14163000000, games: 5000 }
+          - { players: 5, start: 14172000000, games: 5000 }
+          - { players: 5, start: 14173000000, games: 5000 }
+          - { players: 6, start: 14182000000, games: 5000 }
+          - { players: 6, start: 14183000000, games: 5000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h352_first_three_rank_opening_census.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }}
