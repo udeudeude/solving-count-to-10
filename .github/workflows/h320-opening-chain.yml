@@ -1,0 +1,41 @@
+name: H320 Original Opening Chain and Momentum Study
+on:
+  push:
+    paths:
+      - 'h320_opening_chain_audit.py'
+      - 'test_h320_opening_chain_audit.py'
+      - 'H320_FROZEN_OPENING_CHAIN_DIAGNOSTIC.md'
+      - '.github/workflows/h320-opening-chain.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent skeptical opening and original-game tests
+        run: python -m unittest -v test_h320_opening_chain_audit test_standard_four_five_six
+  original-openings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+        block: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Prospectively frozen original 10000-deal all-count opening diagnostic
+        run: |
+          if [ "${{ matrix.block }}" = 1 ]; then
+            start=$((3321000000 + ${{ matrix.players }} * 10000))
+          else
+            start=$((3322000000 + ${{ matrix.players }} * 10000))
+          fi
+          python -u h320_opening_chain_audit.py ${{ matrix.players }} "$start" 10000
