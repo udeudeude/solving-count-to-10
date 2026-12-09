@@ -1,0 +1,32 @@
+name: H337 6000 genuine seven-round FOUR paired development
+on:
+  push:
+    paths:
+      - "h337_corrected_four_larger_paired.py"
+      - "test_h337_corrected_four_larger_paired.py"
+      - "H337_FROZEN_LARGER_CORRECTED_FOUR.md"
+      - ".github/workflows/h337-frozen-legal-four-larger-paired.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h337_corrected_four_larger_paired test_h334_corrected_four_rounds test_standard_four_five_six
+  paired_new_original_3000:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [7331000000, 7332000000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h337_corrected_four_larger_paired.py ${{ matrix.start }} 3000
