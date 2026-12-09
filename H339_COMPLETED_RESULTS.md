@@ -14,7 +14,7 @@ This is completely distinct from the discarded historical H263 82.217% number th
 | Start 8332000000 (3000 deals) | **2271** | **2292** | **23 / 2** | 0.0000194311 |
 | **Pooled 6000 original legal games** | **4577/6000 = 76.2833%** | **4608/6000 = 76.8000%** | **33 / 2** | **3.6729034 × 10⁻⁸** |
 
-The paired improvement is **+31/6000 = +0.5167 percentage points**. Both separate frozen confirmation blocks are positive and pooled two-sided paired binomial p is far below the prespecified 0.01 threshold. This strongly confirms a small *comparative legal game* improvement against H220, not the globally optimal strategy or a guaranteed win. Very few deals distinguish the two policies, so improvements must be measured on large truly paired decks rather than comparing marginal percentages from different studies.
+The paired improvement is **+31/6000 = +0.5167 percentage points** (approximate two-sided 95% paired normal interval **+0.324 to +0.709 percentage points**; the exact paired discordance p-value above is used for the preregistered promotion gate). Both separate frozen confirmation blocks are positive and pooled two-sided paired binomial p is far below the prespecified 0.01 threshold. This strongly confirms a small *comparative legal game* improvement against H220, not the globally optimal strategy or a guaranteed win. Very few deals distinguish the two policies, so improvements must be measured on large truly paired decks rather than comparing marginal percentages from different studies.
 
 ## Verification and status
 
