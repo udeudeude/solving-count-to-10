@@ -57,3 +57,8 @@ The 2–8 December pilot is already over; subsequent hours **do not retroactivel
 3. [H314 prospective SIX coherent changed-opening trial](H314_FROZEN_SIX_COLLISION_FIREWALL.md) was frozen *before outcome* to test whether eliminating the rank1 triple death at opening can improve actual legally playable complete-game wins. Do not prejudge outcomes. If not a winner, inspect how collisions shift into ranks2/10 and whether the first three rounds alter informativeness.
 
 **Updated judgment:** mathematical and explanatory progress is real, but the central shortcoming persists: sustainable postpilot gains in *actual FIVE and SIX win probability* are not yet independently established. The scientifically distinctive contribution is now diagnosis of precisely *which round and rank* makes some SIX defeats certain, with a directly testable legal mechanism. A green job, opening success rate, or retrospective oracle will not substitute for correct full-game wins.
+
+
+### 2026-12-09 post-pilot scientific checkpoint
+
+H314 zeroed the SIX rank1 triple loss in every physical opening yet failed to outperform H196 across 1,200 development game trajectories (low157 vs148 with paired p=.504; high150 vs148 with p=.930 on each same 600). The correct evidence-based outcome is negative, even with more local progress. H316 proved a new full-rank first-round covering-design theorem across 4/5/6 (FOUR10, FIVE8, SIX6 protected), with many independent private-hand vectors and 130,000 original physical opening diagnostics, not new confirmed wins. The next H317 coherent whole-game trial is prospective and unverified. Favor these actual proofs/defeats and subsequent true held-out wins over counts of workflow jobs.
