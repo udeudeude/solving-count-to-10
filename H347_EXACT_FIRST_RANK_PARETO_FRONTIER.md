@@ -1,3 +1,5 @@
+> **Independent source verification COMPLETE, 9 December 2026:** [H347 all-count physical and marginal-risk mathematical tests 12/12 PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/48362951297); [literal three source frontier records](H347_SOURCE_VERIFIED_RESULTS.json). Every nondominated pair below was source-verified by exhaustive original physical allocation and the full restricted action-table search. Still no complete-game win claim.
+
 # H347: exact FIRST-ROUND success-versus-collision Pareto frontier for FOUR/FIVE/SIX
 
 **9 December 2026 mathematical theorem, not game-win research.** [Full 4^n-policy enumerator](h347_first_rank_collision_frontier.py) · [skeptical independent combinatorial checks](test_h347_first_rank_collision_frontier.py) · [H345 exact underlying 4060 placements](H345_FIRST_RANK_OCCUPANCY_THEOREM.md).
