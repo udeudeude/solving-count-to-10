@@ -1,0 +1,13 @@
+# H308: exact paired-prefix physical feasibility crossover (FOUR/FIVE/SIX STANDARD)
+
+**Frozen 2026-12-08 before running H308.** Research question: Does H307's H295 opening tie SIX H196 because the same deals remain physically solvable, or because different openings preserve complementary opportunities? Also test FOUR H262 versus H295 and FIVE H216 versus H302.
+
+## Registered paired design
+
+Two independent 300-deal blocks per count, **previously consumed** for diagnostic research, not independent promotion or virgin holdouts: FOUR starts 2304300400, 2305300400; FIVE 2304300500, 2305300500; SIX 2406300600, 2407300600. Original 30-card game, three copies each rank, exactly one simultaneous attributable move per active player, no postdeal discussion, FOUR 8/8/7/7, FIVE six each, SIX five each. Source `game.play`; independently physically replay all policy traces.
+
+Compare H262/H216/H196 champion against H295 FOUR, H302 FIVE, H307 SIX. AFTER playing complete actual live private/public-information games, and NEVER during live choices, run H303's exact forbidden full-information final-two-round oracle after FOUR 6, FIVE 4, SIX 3 public rounds. Record matched physical feasibility 2x2: both, champion only, alternative only, neither; exact union ceiling and feasible-but-lost suffix gap. Distinguish actual policy rescues where champion's opening is already impossible (genuine physical opening opportunity) from rescues where champion's opening remains physically feasible but its late private-information play loses. Do the symmetric classification for regressions. Record first concrete witness seed per category, paired exact p (exploratory; prior seeds reused), independent replays and conservation checks.
+
+**Unexpected hypothesis:** A weaker-looking opening may generate a different and partly complementary set of physically feasible states, even if its naive full-game strategy loses badly. A larger *oracle union* would suggest a potential value of public or private coordination, **not** a legal selector: the hindsight oracle knows all opponents' cards and cannot be used to choose an opening in play. The opposite hypothesis is that differences are almost exclusively terminal posterior efficiency.
+
+Any oracle is an exact conditional physical feasibility bound, NOT a playable strategy or universal theorem. The observed two-by-two frequencies are finite matched empirical observations, not proof. No promotions, no virgin holdouts. Four-, five-, six-player STANDARD only. Run six source jobs plus independent skeptic; archive literal `H308_COMPLETE` records and raw workflow links before interpreting.
