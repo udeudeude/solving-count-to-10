@@ -22,6 +22,7 @@ jobs:
           python -u h330_rank_phase_geometry.py 12000
           python -m unittest -v test_h331_second_round_phase_six test_standard_four_five_six
   paired:
+    if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.modified, 'h331_second_round_phase_six.py') }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:

@@ -3,7 +3,7 @@ import unittest
 from collections import Counter
 from random import Random
 from game import deal, play
-from h331_minimal_mutation_six import (
+from h331_second_round_phase_six import (
     H331Opening, H331CoherentSix, cohort, STARTS,
     h331_plan, exact_paired_p)
 from h326_middle_round_pair_cert import H326Opening

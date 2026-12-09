@@ -1,0 +1,25 @@
+# H332: Exact zero-error three-copy majority quorums and silence certificates
+
+**Pointwise theorem, all FOUR/FIVE/SIX original STANDARD variants.** At the start of round two in H330's phase-zero state, NONE of the three physical copies of the current target has been played. Active hand capacities are FOUR (7,7,6,6), FIVE (5,5,5,5,5), SIX (4,4,4,4,4,4), all greater than the target's three physical copies, so each seat has at least one non-target alternative.
+
+Consider only a publicly preagreed *monotone private target-copy-count threshold* charter: seat i is authorized to claim if and only if it holds at least τ_i copies of the target (τ_i=4 means never). Then **there are never two simultaneously authorized target claimants for any physical allocation if and only if τ_i+τ_j>3 for every distinct pair of seats**.
+
+Proof: Two authorized seats would jointly hold ≥τ_i+τ_j copies, impossible if that sum exceeds three. If some pair sums ≤3, assign τ_i and τ_j copies to these distinct seats and the rest arbitrarily; both are authorized, a collision witness. All hands have enough capacity for these allocations. A separate independent exhaustive verifier evaluates all 4^4 + 4^5 + 4^6 threshold vectors against every three-copy occupancy multiset, and independently sums distinct-card position triples for each possible owner.
+
+**Only two inclusion-maximal charter families within this narrow class** follow: (A) a public seat nominated with threshold 1 and every other seat using a **private all-three-copy monopoly certificate**; (B) all seats using a **private two-of-three majority certificate**. The majority authorizes at most one seat because two disjoint holders of two copies would require four physical copies. When majority-authorized target plays are absent, the whole group learns with certainty that the three copies belong to **three distinct one-copy holders**, without anybody revealing a hand. Repeating majority alone thereafter must be silent again while those target copies remain unplayed. A public-history rotation into nominee mode is necessary if progress is to resume without forced target discards.
+
+The result does **not** prove that these are the only useful legal strategies: dependence on other privately held ranks, prior public actions, probabilistic action tables, or joint downstream victory can enlarge the design space. It is an exact restricted-class characterization and a counterintuitive information result.
+
+## Exact UNIFORM residual-slot null (not actual policy-conditioned posterior)
+
+Let N=sum(s_i), with three surviving target copies uniformly assigned to three distinct physical residual *slots*. The nominee o plus nonowner triple-monopoly claim probability has numerator C(N,3)-C(N-s_o,3)+sum_{i≠o}C(s_i,3). The all-seat majority numerator is C(N,3)-sum_{i<j<k}s_i s_j s_k. A silent first nomination of o also means o owns none and nobody else holds all three. Given that event, the conditional null probability that a *different* seat j owns a copy is the quotient of [C(N,3)-C(N-s_o,3)+sum other C(s_i,3)]'s complement minus [C(N-s_o-s_j,3)-sum_{i≠o,j}C(s_i,3)], divided by the silence count. This ignores potentially informative other-card public plays and is *not* a true observed-history posterior.
+
+| STANDARD players | Nominee+monopoly first claim | Universal private majority first claim | Majority silence, revealing 3 distinct holders | Next nominee after initial silence |
+|---|---:|---:|---:|---:|
+| FOUR (7/7/6/6), nominee seven-slot seat0 | 1706/2600 = **65.62%** | 1508/2600 = **58.00%** | 1092/2600 | 714/894 = **79.87%** |
+| FIVE (5×5) | 1200/2300 = **52.17%** | 1050/2300 = **45.65%** | 1250/2300 | 675/1100 = **61.36%** |
+| SIX (6×4) | 904/2024 = **44.66%** | 744/2024 = **36.76%** | 1280/2024 | 576/1120 = **51.43%** |
+
+The original 30-card first-turn actions are strongly rank- and strategy-dependent, so these remain **hypothetical uniform-slot combinatorial fractions**, not measured success rates. [Executable independent all-owner formula and brute-force](h332_quorum_geometry.py). The new [original-deck first-opening census](.github/workflows/h332-quorum-geometry.yml) checks 20,000 distinct deals separately per primary player count, with FOUR/FIVE champion first rounds and SIX's H317 first round; results are pending. The census observes rank ownership, **not completed game wins**. It does not use or reveal hidden hands in a playable policy.
+
+**Counterintuitive cross-disciplinary hypothesis:** For some original game states, deliberately sacrificing immediate claim probability in exchange for a public silence certificate could increase eventual victory, analogously to a sequential group test or communication-efficient distributed protocol. That remains speculative; a complete-game hybrid requires privately executable fallback choices, correct public-history-conditioned original-deck posterior and fresh matched victory cohorts. A silent round also spends one card from every seat, potentially destroying necessary other ranks.

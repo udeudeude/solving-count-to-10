@@ -1,0 +1,19 @@
+name: H332 All-Count Quorum and Original Opening Census
+on:
+  push:
+    paths:
+      - 'h332_quorum_geometry.py'
+      - 'H332_PHASE_ZERO_QUORUM_THEOREM.md'
+      - '.github/workflows/h332-quorum-geometry.yml'
+  workflow_dispatch:
+jobs:
+  exact_and_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: All seat/quorum exact proof and 60000 fresh physical openings
+        run: python -u h332_quorum_geometry.py 10000
