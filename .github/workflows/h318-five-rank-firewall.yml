@@ -1,0 +1,35 @@
+name: H318 Five Rank Firewall
+on:
+  push:
+    paths:
+      - 'h318_five_rank_firewall.py'
+      - 'test_h318_five_rank_firewall.py'
+      - 'H318_FROZEN_FIVE_RANK_FIREWALL.md'
+      - '.github/workflows/h318-five-rank-firewall.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: H318 no-talk FIVE original-source skeptical engine and posterior tests
+        run: python -m unittest -v test_h318_five_rank_firewall test_standard_four_five_six
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [duplicate_cyclic, low]
+        start: [3101150500, 3102150500]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen FIVE 300 original physically replayed matches and reconditioned posterior
+        run: python -u h318_five_rank_firewall.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
