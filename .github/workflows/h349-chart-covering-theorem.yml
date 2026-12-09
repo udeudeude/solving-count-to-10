@@ -1,0 +1,19 @@
+name: H349 exact all-count chart covering theorem
+on:
+  push:
+    paths:
+      - "h349_universal_chart_covering.py"
+      - "test_h349_universal_chart_covering.py"
+      - ".github/workflows/h349-chart-covering-theorem.yml"
+  workflow_dispatch:
+jobs:
+  independent_all_count_covering:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h349_universal_chart_covering
+      - run: python -u h349_universal_chart_covering.py
