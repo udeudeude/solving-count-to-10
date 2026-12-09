@@ -1,5 +1,9 @@
 # Seven-day research pilot: substantive outcome evaluation (2–8 December 2026)
 
+> **FOUNDATIONAL RULES CORRECTION, 9 December 2026 (supersedes historical FOUR claims below):** The seven-day pilot's FOUR engine accidentally permitted an eighth two-seat round after seven full rounds. The authentic 8/8/7/7 game ends after exactly **seven complete four-player rounds**, leaving two unused cards. Therefore the H262/H263 claimed FOUR +35/6000 untouched improvement and 82.217% victory rate were measured for a **nonexistent rules variant**, and must NOT count as seven-day pilot legal-four champion success. Genuine FOUR H334/H337 seven-round replication occurred **after the pilot**, so it cannot retroactively rescue the 2–8 December claims. Pilot still produced legal independently confirmed FIVE H216 and SIX H196 results and structural proofs, but its strongest purported FOUR success failed the criterion of a correct game model. The pilot verdict is revised to **substantive mathematical and FIVE/SIX empirical successes; failure to validate FOUR legal-game victory rates during the pilot**. [H334 corrected rule/results](H334_COMPLETED_RESULTS.md) · [H337 legal development](H337_COMPLETED_RESULTS.md) · [H339 first genuine seven-round untouched confirmation](H339_FROZEN_LEGAL_FOUR_HOLDOUT.md). Preserve the older paragraphs below as dated historical audit trails, not current facts.
+
+---
+
 **Evaluation standard:** Did autonomous work produce correct, independently reproduced results and better actual no-talk original STANDARD win rates, not merely run jobs or maintain a plan? Count only legal original one-card policy wins toward champion improvement. Mathematical hindsight schedules are explicitly not champion evidence.
 
 ## Evidence meeting the original pilot criteria
