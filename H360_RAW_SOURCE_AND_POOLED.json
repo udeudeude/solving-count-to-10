@@ -1,0 +1,485 @@
+{
+  "note": "Literal full source H360_COMPLETE JSON records from two separate passing GitHub Action jobs and independently computed pooled integers",
+  "run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48419966389",
+  "cohorts": [
+    {
+      "actual_opponent_cards_not_live_policy_inputs": true,
+      "games": 300,
+      "independent_physical_replay_all": true,
+      "new_reference_ids": [
+        "h360_chain",
+        "h360_resource"
+      ],
+      "original_rules": "30 original cards, six seats, five full rounds",
+      "paired": {
+        "H360_chain": {
+          "H196": {
+            "exact_two_sided_p": 0.8408215252256425,
+            "regressions": 48,
+            "rescues": 51
+          },
+          "H348_promote2": {
+            "exact_two_sided_p": 0.9151865048428769,
+            "regressions": 43,
+            "rescues": 45
+          },
+          "H358_idle_cycle5": {
+            "exact_two_sided_p": 0.15240777196147803,
+            "regressions": 19,
+            "rescues": 30
+          },
+          "H360_resource": {
+            "exact_two_sided_p": 0.8221442424521855,
+            "regressions": 41,
+            "rescues": 38
+          },
+          "H360_resource_weak": {
+            "exact_two_sided_p": 4.102799046681871e-12,
+            "regressions": 7,
+            "rescues": 62
+          }
+        },
+        "H360_resource": {
+          "H196": {
+            "exact_two_sided_p": 0.5811144541766469,
+            "regressions": 38,
+            "rescues": 44
+          },
+          "H348_promote2": {
+            "exact_two_sided_p": 0.644463913894226,
+            "regressions": 35,
+            "rescues": 40
+          },
+          "H358_idle_cycle5": {
+            "exact_two_sided_p": 0.14053828626952244,
+            "regressions": 32,
+            "rescues": 46
+          },
+          "H360_chain": {
+            "exact_two_sided_p": 0.8221442424521855,
+            "regressions": 38,
+            "rescues": 41
+          },
+          "H360_resource_weak": {
+            "exact_two_sided_p": 2.0835438409305684e-14,
+            "regressions": 4,
+            "rescues": 62
+          }
+        }
+      },
+      "players": 6,
+      "seed_start": 16176000000,
+      "stats": {
+        "H196_first_high_triple": 0,
+        "H196_first_rank1_unique": 123,
+        "H196_first_rank5_triple": 0,
+        "H196_first_through3": 31,
+        "H196_first_through4": 17,
+        "H196_round3_necessary_rank_dead": 175,
+        "H196_round3_necessary_rank_viable": 122,
+        "H196_wins": 62,
+        "H348_promote2_first_high_triple": 1,
+        "H348_promote2_first_rank1_unique": 187,
+        "H348_promote2_first_rank5_triple": 0,
+        "H348_promote2_first_through3": 62,
+        "H348_promote2_first_through4": 21,
+        "H348_promote2_round3_necessary_rank_dead": 182,
+        "H348_promote2_round3_necessary_rank_viable": 117,
+        "H348_promote2_wins": 63,
+        "H358_idle_cycle5_first_high_triple": 1,
+        "H358_idle_cycle5_first_rank1_unique": 187,
+        "H358_idle_cycle5_first_rank5_triple": 0,
+        "H358_idle_cycle5_first_through3": 66,
+        "H358_idle_cycle5_first_through4": 35,
+        "H358_idle_cycle5_round3_necessary_rank_dead": 194,
+        "H358_idle_cycle5_round3_necessary_rank_viable": 105,
+        "H358_idle_cycle5_wins": 54,
+        "H360_chain_first_high_triple": 0,
+        "H360_chain_first_rank1_unique": 187,
+        "H360_chain_first_rank5_triple": 0,
+        "H360_chain_first_through3": 66,
+        "H360_chain_first_through4": 35,
+        "H360_chain_posterior_capped": 5,
+        "H360_chain_posterior_eligible": 104,
+        "H360_chain_posterior_strict_gain": 103,
+        "H360_chain_round3_necessary_rank_dead": 190,
+        "H360_chain_round3_necessary_rank_viable": 109,
+        "H360_chain_vs_H196_regressions": 48,
+        "H360_chain_vs_H196_rescues": 51,
+        "H360_chain_vs_H348_promote2_regressions": 43,
+        "H360_chain_vs_H348_promote2_rescues": 45,
+        "H360_chain_vs_H358_idle_cycle5_regressions": 19,
+        "H360_chain_vs_H358_idle_cycle5_rescues": 30,
+        "H360_chain_vs_H360_resource_regressions": 41,
+        "H360_chain_vs_H360_resource_rescues": 38,
+        "H360_chain_vs_H360_resource_weak_regressions": 7,
+        "H360_chain_vs_H360_resource_weak_rescues": 62,
+        "H360_chain_wins": 65,
+        "H360_resource_first_high_triple": 7,
+        "H360_resource_first_rank1_unique": 187,
+        "H360_resource_first_rank5_triple": 0,
+        "H360_resource_first_through3": 52,
+        "H360_resource_first_through4": 10,
+        "H360_resource_posterior_capped": 7,
+        "H360_resource_posterior_eligible": 117,
+        "H360_resource_posterior_strict_gain": 117,
+        "H360_resource_round3_necessary_rank_dead": 176,
+        "H360_resource_round3_necessary_rank_viable": 124,
+        "H360_resource_vs_H196_regressions": 38,
+        "H360_resource_vs_H196_rescues": 44,
+        "H360_resource_vs_H348_promote2_regressions": 35,
+        "H360_resource_vs_H348_promote2_rescues": 40,
+        "H360_resource_vs_H358_idle_cycle5_regressions": 32,
+        "H360_resource_vs_H358_idle_cycle5_rescues": 46,
+        "H360_resource_vs_H360_chain_regressions": 38,
+        "H360_resource_vs_H360_chain_rescues": 41,
+        "H360_resource_vs_H360_resource_weak_regressions": 4,
+        "H360_resource_vs_H360_resource_weak_rescues": 62,
+        "H360_resource_weak_first_high_triple": 7,
+        "H360_resource_weak_first_rank1_unique": 187,
+        "H360_resource_weak_first_rank5_triple": 0,
+        "H360_resource_weak_first_through3": 52,
+        "H360_resource_weak_first_through4": 10,
+        "H360_resource_weak_round3_necessary_rank_dead": 176,
+        "H360_resource_weak_round3_necessary_rank_viable": 124,
+        "H360_resource_weak_wins": 10,
+        "H360_resource_wins": 68,
+        "games": 300
+      },
+      "untouched_championship_holdouts_consumed": false,
+      "witnesses": {
+        "H360_chain_vs_H196_regression": 16176000000,
+        "H360_chain_vs_H196_rescue": 16176000004,
+        "H360_chain_vs_H348_promote2_regression": 16176000001,
+        "H360_chain_vs_H348_promote2_rescue": 16176000004,
+        "H360_chain_vs_H358_idle_cycle5_regression": 16176000030,
+        "H360_chain_vs_H358_idle_cycle5_rescue": 16176000006,
+        "H360_chain_vs_H360_resource_regression": 16176000002,
+        "H360_chain_vs_H360_resource_rescue": 16176000004,
+        "H360_chain_vs_H360_resource_weak_regression": 16176000015,
+        "H360_chain_vs_H360_resource_weak_rescue": 16176000004,
+        "H360_resource_vs_H196_regression": 16176000000,
+        "H360_resource_vs_H196_rescue": 16176000007,
+        "H360_resource_vs_H348_promote2_regression": 16176000001,
+        "H360_resource_vs_H348_promote2_rescue": 16176000024,
+        "H360_resource_vs_H358_idle_cycle5_regression": 16176000004,
+        "H360_resource_vs_H358_idle_cycle5_rescue": 16176000002,
+        "H360_resource_vs_H360_chain_regression": 16176000004,
+        "H360_resource_vs_H360_chain_rescue": 16176000002,
+        "H360_resource_vs_H360_resource_weak_regression": 16176000022,
+        "H360_resource_vs_H360_resource_weak_rescue": 16176000002
+      },
+      "source_job_id": 148718227002
+    },
+    {
+      "actual_opponent_cards_not_live_policy_inputs": true,
+      "games": 300,
+      "independent_physical_replay_all": true,
+      "new_reference_ids": [
+        "h360_chain",
+        "h360_resource"
+      ],
+      "original_rules": "30 original cards, six seats, five full rounds",
+      "paired": {
+        "H360_chain": {
+          "H196": {
+            "exact_two_sided_p": 0.8303730096857538,
+            "regressions": 45,
+            "rescues": 42
+          },
+          "H348_promote2": {
+            "exact_two_sided_p": 0.379999396411918,
+            "regressions": 46,
+            "rescues": 37
+          },
+          "H358_idle_cycle5": {
+            "exact_two_sided_p": 0.11747735024505848,
+            "regressions": 23,
+            "rescues": 36
+          },
+          "H360_resource": {
+            "exact_two_sided_p": 0.6353076420876662,
+            "regressions": 38,
+            "rescues": 33
+          },
+          "H360_resource_weak": {
+            "exact_two_sided_p": 7.077378683106872e-10,
+            "regressions": 5,
+            "rescues": 48
+          }
+        },
+        "H360_resource": {
+          "H196": {
+            "exact_two_sided_p": 0.918778035364537,
+            "regressions": 47,
+            "rescues": 49
+          },
+          "H348_promote2": {
+            "exact_two_sided_p": 0.7163007601543369,
+            "regressions": 36,
+            "rescues": 32
+          },
+          "H358_idle_cycle5": {
+            "exact_two_sided_p": 0.05980833833431617,
+            "regressions": 32,
+            "rescues": 50
+          },
+          "H360_chain": {
+            "exact_two_sided_p": 0.6353076420876662,
+            "regressions": 33,
+            "rescues": 38
+          },
+          "H360_resource_weak": {
+            "exact_two_sided_p": 6.123990203832363e-13,
+            "regressions": 2,
+            "rescues": 50
+          }
+        }
+      },
+      "players": 6,
+      "seed_start": 16177000000,
+      "stats": {
+        "H196_first_high_triple": 0,
+        "H196_first_rank1_unique": 142,
+        "H196_first_rank5_triple": 0,
+        "H196_first_through3": 40,
+        "H196_first_through4": 21,
+        "H196_round3_necessary_rank_dead": 184,
+        "H196_round3_necessary_rank_viable": 106,
+        "H196_wins": 60,
+        "H348_promote2_first_high_triple": 2,
+        "H348_promote2_first_rank1_unique": 193,
+        "H348_promote2_first_rank5_triple": 0,
+        "H348_promote2_first_through3": 69,
+        "H348_promote2_first_through4": 23,
+        "H348_promote2_round3_necessary_rank_dead": 174,
+        "H348_promote2_round3_necessary_rank_viable": 120,
+        "H348_promote2_wins": 66,
+        "H358_idle_cycle5_first_high_triple": 0,
+        "H358_idle_cycle5_first_rank1_unique": 193,
+        "H358_idle_cycle5_first_rank5_triple": 0,
+        "H358_idle_cycle5_first_through3": 75,
+        "H358_idle_cycle5_first_through4": 32,
+        "H358_idle_cycle5_round3_necessary_rank_dead": 176,
+        "H358_idle_cycle5_round3_necessary_rank_viable": 121,
+        "H358_idle_cycle5_wins": 44,
+        "H360_chain_first_high_triple": 0,
+        "H360_chain_first_rank1_unique": 193,
+        "H360_chain_first_rank5_triple": 0,
+        "H360_chain_first_through3": 75,
+        "H360_chain_first_through4": 32,
+        "H360_chain_posterior_capped": 13,
+        "H360_chain_posterior_eligible": 93,
+        "H360_chain_posterior_strict_gain": 91,
+        "H360_chain_round3_necessary_rank_dead": 188,
+        "H360_chain_round3_necessary_rank_viable": 106,
+        "H360_chain_vs_H196_regressions": 45,
+        "H360_chain_vs_H196_rescues": 42,
+        "H360_chain_vs_H348_promote2_regressions": 46,
+        "H360_chain_vs_H348_promote2_rescues": 37,
+        "H360_chain_vs_H358_idle_cycle5_regressions": 23,
+        "H360_chain_vs_H358_idle_cycle5_rescues": 36,
+        "H360_chain_vs_H360_resource_regressions": 38,
+        "H360_chain_vs_H360_resource_rescues": 33,
+        "H360_chain_vs_H360_resource_weak_regressions": 5,
+        "H360_chain_vs_H360_resource_weak_rescues": 48,
+        "H360_chain_wins": 57,
+        "H360_resource_first_high_triple": 4,
+        "H360_resource_first_rank1_unique": 193,
+        "H360_resource_first_rank5_triple": 0,
+        "H360_resource_first_through3": 62,
+        "H360_resource_first_through4": 12,
+        "H360_resource_posterior_capped": 8,
+        "H360_resource_posterior_eligible": 115,
+        "H360_resource_posterior_strict_gain": 111,
+        "H360_resource_round3_necessary_rank_dead": 171,
+        "H360_resource_round3_necessary_rank_viable": 123,
+        "H360_resource_vs_H196_regressions": 47,
+        "H360_resource_vs_H196_rescues": 49,
+        "H360_resource_vs_H348_promote2_regressions": 36,
+        "H360_resource_vs_H348_promote2_rescues": 32,
+        "H360_resource_vs_H358_idle_cycle5_regressions": 32,
+        "H360_resource_vs_H358_idle_cycle5_rescues": 50,
+        "H360_resource_vs_H360_chain_regressions": 33,
+        "H360_resource_vs_H360_chain_rescues": 38,
+        "H360_resource_vs_H360_resource_weak_regressions": 2,
+        "H360_resource_vs_H360_resource_weak_rescues": 50,
+        "H360_resource_weak_first_high_triple": 4,
+        "H360_resource_weak_first_rank1_unique": 193,
+        "H360_resource_weak_first_rank5_triple": 0,
+        "H360_resource_weak_first_through3": 62,
+        "H360_resource_weak_first_through4": 12,
+        "H360_resource_weak_round3_necessary_rank_dead": 171,
+        "H360_resource_weak_round3_necessary_rank_viable": 123,
+        "H360_resource_weak_wins": 14,
+        "H360_resource_wins": 62,
+        "games": 300
+      },
+      "untouched_championship_holdouts_consumed": false,
+      "witnesses": {
+        "H360_chain_vs_H196_regression": 16177000000,
+        "H360_chain_vs_H196_rescue": 16177000006,
+        "H360_chain_vs_H348_promote2_regression": 16177000000,
+        "H360_chain_vs_H348_promote2_rescue": 16177000006,
+        "H360_chain_vs_H358_idle_cycle5_regression": 16177000001,
+        "H360_chain_vs_H358_idle_cycle5_rescue": 16177000012,
+        "H360_chain_vs_H360_resource_regression": 16177000005,
+        "H360_chain_vs_H360_resource_rescue": 16177000008,
+        "H360_chain_vs_H360_resource_weak_regression": 16177000072,
+        "H360_chain_vs_H360_resource_weak_rescue": 16177000008,
+        "H360_resource_vs_H196_regression": 16177000000,
+        "H360_resource_vs_H196_rescue": 16177000005,
+        "H360_resource_vs_H348_promote2_regression": 16177000000,
+        "H360_resource_vs_H348_promote2_rescue": 16177000006,
+        "H360_resource_vs_H358_idle_cycle5_regression": 16177000001,
+        "H360_resource_vs_H358_idle_cycle5_rescue": 16177000005,
+        "H360_resource_vs_H360_chain_regression": 16177000008,
+        "H360_resource_vs_H360_chain_rescue": 16177000005,
+        "H360_resource_vs_H360_resource_weak_regression": 16177000101,
+        "H360_resource_vs_H360_resource_weak_rescue": 16177000005
+      },
+      "source_job_id": 148718227026
+    }
+  ],
+  "pool": {
+    "games": 600,
+    "source_run_id": 48419966389,
+    "all_source_jobs_passed": true,
+    "independent_replay_all": true,
+    "stats": {
+      "H196_first_high_triple": 0,
+      "H196_first_rank1_unique": 265,
+      "H196_first_rank5_triple": 0,
+      "H196_first_through3": 71,
+      "H196_first_through4": 38,
+      "H196_round3_necessary_rank_dead": 359,
+      "H196_round3_necessary_rank_viable": 228,
+      "H196_wins": 122,
+      "H348_promote2_first_high_triple": 3,
+      "H348_promote2_first_rank1_unique": 380,
+      "H348_promote2_first_rank5_triple": 0,
+      "H348_promote2_first_through3": 131,
+      "H348_promote2_first_through4": 44,
+      "H348_promote2_round3_necessary_rank_dead": 356,
+      "H348_promote2_round3_necessary_rank_viable": 237,
+      "H348_promote2_wins": 129,
+      "H358_idle_cycle5_first_high_triple": 1,
+      "H358_idle_cycle5_first_rank1_unique": 380,
+      "H358_idle_cycle5_first_rank5_triple": 0,
+      "H358_idle_cycle5_first_through3": 141,
+      "H358_idle_cycle5_first_through4": 67,
+      "H358_idle_cycle5_round3_necessary_rank_dead": 370,
+      "H358_idle_cycle5_round3_necessary_rank_viable": 226,
+      "H358_idle_cycle5_wins": 98,
+      "H360_chain_first_high_triple": 0,
+      "H360_chain_first_rank1_unique": 380,
+      "H360_chain_first_rank5_triple": 0,
+      "H360_chain_first_through3": 141,
+      "H360_chain_first_through4": 67,
+      "H360_chain_posterior_capped": 18,
+      "H360_chain_posterior_eligible": 197,
+      "H360_chain_posterior_strict_gain": 194,
+      "H360_chain_round3_necessary_rank_dead": 378,
+      "H360_chain_round3_necessary_rank_viable": 215,
+      "H360_chain_vs_H196_regressions": 93,
+      "H360_chain_vs_H196_rescues": 93,
+      "H360_chain_vs_H348_promote2_regressions": 89,
+      "H360_chain_vs_H348_promote2_rescues": 82,
+      "H360_chain_vs_H358_idle_cycle5_regressions": 42,
+      "H360_chain_vs_H358_idle_cycle5_rescues": 66,
+      "H360_chain_vs_H360_resource_regressions": 79,
+      "H360_chain_vs_H360_resource_rescues": 71,
+      "H360_chain_vs_H360_resource_weak_regressions": 12,
+      "H360_chain_vs_H360_resource_weak_rescues": 110,
+      "H360_chain_wins": 122,
+      "H360_resource_first_high_triple": 11,
+      "H360_resource_first_rank1_unique": 380,
+      "H360_resource_first_rank5_triple": 0,
+      "H360_resource_first_through3": 114,
+      "H360_resource_first_through4": 22,
+      "H360_resource_posterior_capped": 15,
+      "H360_resource_posterior_eligible": 232,
+      "H360_resource_posterior_strict_gain": 228,
+      "H360_resource_round3_necessary_rank_dead": 347,
+      "H360_resource_round3_necessary_rank_viable": 247,
+      "H360_resource_vs_H196_regressions": 85,
+      "H360_resource_vs_H196_rescues": 93,
+      "H360_resource_vs_H348_promote2_regressions": 71,
+      "H360_resource_vs_H348_promote2_rescues": 72,
+      "H360_resource_vs_H358_idle_cycle5_regressions": 64,
+      "H360_resource_vs_H358_idle_cycle5_rescues": 96,
+      "H360_resource_vs_H360_chain_regressions": 71,
+      "H360_resource_vs_H360_chain_rescues": 79,
+      "H360_resource_vs_H360_resource_weak_regressions": 6,
+      "H360_resource_vs_H360_resource_weak_rescues": 112,
+      "H360_resource_weak_first_high_triple": 11,
+      "H360_resource_weak_first_rank1_unique": 380,
+      "H360_resource_weak_first_rank5_triple": 0,
+      "H360_resource_weak_first_through3": 114,
+      "H360_resource_weak_first_through4": 22,
+      "H360_resource_weak_round3_necessary_rank_dead": 347,
+      "H360_resource_weak_round3_necessary_rank_viable": 247,
+      "H360_resource_weak_wins": 24,
+      "H360_resource_wins": 130,
+      "games": 600
+    },
+    "paired": {
+      "H360_chain": {
+        "H196": {
+          "rescues": 93,
+          "regressions": 93,
+          "exact_two_sided_p": 1
+        },
+        "H348_promote2": {
+          "rescues": 82,
+          "regressions": 89,
+          "exact_two_sided_p": 0.6464833446153448
+        },
+        "H358_idle_cycle5": {
+          "rescues": 66,
+          "regressions": 42,
+          "exact_two_sided_p": 0.02642352027714783
+        },
+        "H360_resource": {
+          "rescues": 71,
+          "regressions": 79,
+          "exact_two_sided_p": 0.5677754876753285
+        },
+        "H360_resource_weak": {
+          "rescues": 110,
+          "regressions": 12,
+          "exact_two_sided_p": 5.4673157860812885e-21
+        }
+      },
+      "H360_resource": {
+        "H196": {
+          "rescues": 93,
+          "regressions": 85,
+          "exact_two_sided_p": 0.5999362771492717
+        },
+        "H348_promote2": {
+          "rescues": 72,
+          "regressions": 71,
+          "exact_two_sided_p": 1
+        },
+        "H358_idle_cycle5": {
+          "rescues": 96,
+          "regressions": 64,
+          "exact_two_sided_p": 0.014001016159629526
+        },
+        "H360_chain": {
+          "rescues": 79,
+          "regressions": 71,
+          "exact_two_sided_p": 0.5677754876753285
+        },
+        "H360_resource_weak": {
+          "rescues": 112,
+          "regressions": 6,
+          "exact_two_sided_p": 2.0932787880057794e-26
+        }
+      }
+    },
+    "development_only": true,
+    "champion_not_promoted": true
+  }
+}
