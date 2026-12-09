@@ -1,0 +1,19 @@
+name: H347 exact first rank collision Pareto frontier 4 5 6
+on:
+  push:
+    paths:
+      - "h347_first_rank_collision_frontier.py"
+      - "test_h347_first_rank_collision_frontier.py"
+      - ".github/workflows/h347-first-rank-frontier.yml"
+  workflow_dispatch:
+jobs:
+  all_original_placements_and_independent_marginal_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h347_first_rank_collision_frontier.py
+      - run: python -m unittest -v test_h347_first_rank_collision_frontier test_h345_first_rank_occupancy_optimum test_standard_four_five_six
