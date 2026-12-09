@@ -1,0 +1,31 @@
+name: H333 All-Count Public History Election and New Original Cohorts
+on:
+  push:
+    paths:
+      - 'h333_public_nominee_census.py'
+      - 'test_h333_public_nominee_census.py'
+      - 'H333_FROZEN_PUBLIC_NOMINEE.md'
+      - '.github/workflows/h333-public-nominee.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent legal public owner and primary engine tests
+        run: |
+          python -m unittest -v test_h333_public_nominee_census test_standard_four_five_six
+  trained_and_new_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen offline fit and two unseen 10000-deal original validation blocks EACH 4/5/6
+        run: python -u h333_public_nominee_census.py --train 20000 --test 10000
