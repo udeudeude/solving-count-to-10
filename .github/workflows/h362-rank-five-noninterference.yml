@@ -1,0 +1,19 @@
+name: H362 exact first-four rank noninterference original deal
+on:
+  push:
+    paths:
+      - "h362_rank_five_noninterference.py"
+      - "test_h362_rank_five_noninterference.py"
+      - ".github/workflows/h362-rank-five-noninterference.yml"
+  workflow_dispatch:
+jobs:
+  independent_original_physical_census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h362_rank_five_noninterference
+      - run: python -u h362_rank_five_noninterference.py
