@@ -1,3 +1,15 @@
+# RULES CORRECTION: FOUR STANDARD plays SEVEN complete rounds, not eight (2026-12-09)
+
+**User-confirmed original rule:** the 30-card FOUR deal is 8/8/7/7, four players each make exactly seven simultaneous one-card plays, and the two remaining eighth cards are **never played**. The earlier `game.play` permitted an illegal eighth two-seat round; `h128_four_true_prior.winner` and the FOUR branch of `h134_prefix_ceiling_standard.omniscient_two_rounds` also incorrectly awarded that nonexistent round. These are now corrected, with an independent false-win witness in `test_standard_four_five_six.py` and `test_h334_corrected_four_rounds.py`.
+
+**Reclassification:** All historical FOUR *complete-game* percentages and holdout promotions, including H262/H263's reported **82.217%**, were measured under the WRONG stopping rule and are **not validated for the real game**. Historic H262 remains a candidate protocol, *not a confirmed seven-round champion*. Mathematical opening-only statements and the rank-10 immediate-win mutex theorem can remain valid; FOUR offline two-round feasibility ceilings must be recomputed for a SINGLE seventh round. Five/Six STANDARD games still use six/five full rounds respectively, all cards exhausted. See pending/new [H334 rule correction and corrected-game audit](H334_SEVEN_ROUND_CORRECTION.md) for tests and new empirical results. Do not reuse historic FOUR final-stage policy posteriors or invoke historical FOUR win rates as current.
+
+---
+
+**Priority handoff:** Verify new rule-specific tests; run new seven-round FOUR paired H262 vs H220 development on disjoint seeds, independent replay and hypothetical-eighth false-win count, separately validate before any champion promotion. All historical FOUR completed-game holdouts are historical records of an illegal variant. Continue FIVE/SIX research unaffected. No virgin confirmation holds consumed.
+
+---
+
 # 2026-12-09 H333 finished positive all-count PUBLIC NOMINEE experiment; transform into genuine whole-game policy next
 
 At start read README, RECURRING, RESEARCH_LOG, original game.py + test_standard_four_five_six, champions, H332 and H333 finished papers/code/source jobs, H309 common-information coordinator. This run priority 4/5/6 original one-card STANDARD, no 3-player compute, no virgin game holdouts. FOUR (8,8,7,7) unequal and inactive short seats, FIVE (6 each), SIX (5 each), three physical copies each rank1..10; legal decisions own hand plus public attributable moves only, no postdeal talk or hidden opponent reveal.
