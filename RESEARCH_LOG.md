@@ -1,3 +1,9 @@
+## H334 first corrected original block: SOURCE-VERIFIED 600 games, not a champion promotion
+
+[Verified first H334 job](https://github.com/udeudeude/solving-count-to-10/actions/runs/48328358444) ran frozen seed start 2811400000, n=600, on the corrected original four-seat seven-round engine with independent physical replay of **every** game. H220 corrected original-posterior **468/600 (78.00%)** actual wins; H262 corrected original-posterior **472/600 (78.67%)**. Paired H262 4 rescues / 0 regressions, exact two-sided p=0.125: **inconclusive**. Among losses at legal seventh-round end, an illegal eighth turn would have invented another **13/600** wins for H220 and **13/600** for H262. H262 source witness first rescue seed2811400074; first ghost win seed2811400007. This does not reuse H263 historical holds. Second disjoint 600 cohort and independent new skeptical CI remained QUEUED at inspection; no pooled result claimed.
+
+---
+
 # RULES CORRECTION: FOUR STANDARD plays SEVEN complete rounds, not eight (2026-12-09)
 
 **User-confirmed original rule:** the 30-card FOUR deal is 8/8/7/7, four players each make exactly seven simultaneous one-card plays, and the two remaining eighth cards are **never played**. The earlier `game.play` permitted an illegal eighth two-seat round; `h128_four_true_prior.winner` and the FOUR branch of `h134_prefix_ceiling_standard.omniscient_two_rounds` also incorrectly awarded that nonexistent round. These are now corrected, with an independent false-win witness in `test_standard_four_five_six.py` and `test_h334_corrected_four_rounds.py`.
