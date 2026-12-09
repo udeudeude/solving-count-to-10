@@ -1,0 +1,20 @@
+name: H344 original 30-slot 4/5/6 exact claimant bias
+on:
+  push:
+    paths:
+      - "h344_original_seat_bias.py"
+      - "test_h344_original_seat_bias.py"
+      - "H344_EXACT_ORIGINAL_SEAT_BIAS.md"
+      - ".github/workflows/h344-original-seat-bias.yml"
+  workflow_dispatch:
+jobs:
+  independent_original_slots_and_collision_certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h344_original_seat_bias test_standard_four_five_six
+      - run: python -u h344_original_seat_bias.py
