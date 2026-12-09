@@ -1,0 +1,623 @@
+{
+  "study": "H346",
+  "scope": "first reveal rank1 original physical shuffled decks; NOT whole-game wins",
+  "validation": "all seven independent source jobs passed",
+  "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48362376761",
+  "records": [
+    {
+      "correct_original_seat_sizes": [
+        8,
+        8,
+        7,
+        7
+      ],
+      "counts": {
+        "H344_safe_nominee_rank1_counted": 3256,
+        "H344_safe_nominee_rank1_double": 0,
+        "H344_safe_nominee_rank1_triple_doom": 0,
+        "H344_safe_nominee_rank1_zero": 1744,
+        "H344_safe_nominee_vs_champion_regression": 1254,
+        "H344_safe_nominee_vs_champion_rescue": 681,
+        "H345_nominee_majority_rank1_counted": 3829,
+        "H345_nominee_majority_rank1_double": 681,
+        "H345_nominee_majority_rank1_triple_doom": 0,
+        "H345_nominee_majority_rank1_zero": 490,
+        "H345_nominee_majority_vs_champion_regression": 0,
+        "H345_nominee_majority_vs_champion_rescue": 0,
+        "all_private_majority_rank1_counted": 2890,
+        "all_private_majority_rank1_double": 0,
+        "all_private_majority_rank1_triple_doom": 0,
+        "all_private_majority_rank1_zero": 2110,
+        "all_private_majority_vs_champion_regression": 1620,
+        "all_private_majority_vs_champion_rescue": 681,
+        "champion_rank1_counted": 3829,
+        "champion_rank1_double": 681,
+        "champion_rank1_triple_doom": 0,
+        "champion_rank1_zero": 490,
+        "physical_original_deals": 5000
+      },
+      "deals": 5000,
+      "first_witnesses": {
+        "H344_safe_nominee_vs_champion_regression": 13461000000,
+        "H344_safe_nominee_vs_champion_rescue": 13461000012,
+        "all_private_majority_vs_champion_regression": 13461000001,
+        "all_private_majority_vs_champion_rescue": 13461000012
+      },
+      "no_hidden_opponent_cards": true,
+      "only_first_simultaneous_reveal": true,
+      "paired_vs_champion": {
+        "H344_safe_nominee": {
+          "approx_95_halfwidth_pp": 1.69501277834468,
+          "difference_pp": -11.46,
+          "regressions": 1254,
+          "rescues": 681
+        },
+        "H345_nominee_majority": {
+          "approx_95_halfwidth_pp": 0,
+          "difference_pp": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "all_private_majority": {
+          "approx_95_halfwidth_pp": 1.8070650750177952,
+          "difference_pp": -18.78,
+          "regressions": 1620,
+          "rescues": 681
+        }
+      },
+      "players": 4,
+      "predeal_target": 1,
+      "real_complete_game_wins": false,
+      "start": 13461000000,
+      "job_id": 148512144013
+    },
+    {
+      "correct_original_seat_sizes": [
+        8,
+        8,
+        7,
+        7
+      ],
+      "counts": {
+        "H344_safe_nominee_rank1_counted": 3183,
+        "H344_safe_nominee_rank1_double": 0,
+        "H344_safe_nominee_rank1_triple_doom": 0,
+        "H344_safe_nominee_rank1_zero": 1817,
+        "H344_safe_nominee_vs_champion_regression": 1303,
+        "H344_safe_nominee_vs_champion_rescue": 697,
+        "H345_nominee_majority_rank1_counted": 3789,
+        "H345_nominee_majority_rank1_double": 697,
+        "H345_nominee_majority_rank1_triple_doom": 0,
+        "H345_nominee_majority_rank1_zero": 514,
+        "H345_nominee_majority_vs_champion_regression": 0,
+        "H345_nominee_majority_vs_champion_rescue": 0,
+        "all_private_majority_rank1_counted": 2959,
+        "all_private_majority_rank1_double": 0,
+        "all_private_majority_rank1_triple_doom": 0,
+        "all_private_majority_rank1_zero": 2041,
+        "all_private_majority_vs_champion_regression": 1527,
+        "all_private_majority_vs_champion_rescue": 697,
+        "champion_rank1_counted": 3789,
+        "champion_rank1_double": 697,
+        "champion_rank1_triple_doom": 0,
+        "champion_rank1_zero": 514,
+        "physical_original_deals": 5000
+      },
+      "deals": 5000,
+      "first_witnesses": {
+        "H344_safe_nominee_vs_champion_regression": 13462000008,
+        "H344_safe_nominee_vs_champion_rescue": 13462000004,
+        "all_private_majority_vs_champion_regression": 13462000006,
+        "all_private_majority_vs_champion_rescue": 13462000004
+      },
+      "no_hidden_opponent_cards": true,
+      "only_first_simultaneous_reveal": true,
+      "paired_vs_champion": {
+        "H344_safe_nominee": {
+          "approx_95_halfwidth_pp": 1.7207586398595622,
+          "difference_pp": -12.12,
+          "regressions": 1303,
+          "rescues": 697
+        },
+        "H345_nominee_majority": {
+          "approx_95_halfwidth_pp": 0,
+          "difference_pp": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "all_private_majority": {
+          "approx_95_halfwidth_pp": 1.7906452420500758,
+          "difference_pp": -16.6,
+          "regressions": 1527,
+          "rescues": 697
+        }
+      },
+      "players": 4,
+      "predeal_target": 1,
+      "real_complete_game_wins": false,
+      "start": 13462000000,
+      "job_id": 148512144510
+    },
+    {
+      "correct_original_seat_sizes": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "counts": {
+        "H344_safe_nominee_rank1_counted": 2615,
+        "H344_safe_nominee_rank1_double": 0,
+        "H344_safe_nominee_rank1_triple_doom": 0,
+        "H344_safe_nominee_rank1_zero": 2385,
+        "H344_safe_nominee_vs_champion_regression": 1299,
+        "H344_safe_nominee_vs_champion_rescue": 480,
+        "H345_nominee_majority_rank1_counted": 3434,
+        "H345_nominee_majority_rank1_double": 480,
+        "H345_nominee_majority_rank1_triple_doom": 0,
+        "H345_nominee_majority_rank1_zero": 1086,
+        "H345_nominee_majority_vs_champion_regression": 0,
+        "H345_nominee_majority_vs_champion_rescue": 0,
+        "all_private_majority_rank1_counted": 2324,
+        "all_private_majority_rank1_double": 0,
+        "all_private_majority_rank1_triple_doom": 0,
+        "all_private_majority_rank1_zero": 2676,
+        "all_private_majority_vs_champion_regression": 1590,
+        "all_private_majority_vs_champion_rescue": 480,
+        "champion_rank1_counted": 3434,
+        "champion_rank1_double": 480,
+        "champion_rank1_triple_doom": 0,
+        "champion_rank1_zero": 1086,
+        "physical_original_deals": 5000
+      },
+      "deals": 5000,
+      "first_witnesses": {
+        "H344_safe_nominee_vs_champion_regression": 13561000006,
+        "H344_safe_nominee_vs_champion_rescue": 13561000016,
+        "all_private_majority_vs_champion_regression": 13561000000,
+        "all_private_majority_vs_champion_rescue": 13561000016
+      },
+      "no_hidden_opponent_cards": true,
+      "only_first_simultaneous_reveal": true,
+      "paired_vs_champion": {
+        "H344_safe_nominee": {
+          "approx_95_halfwidth_pp": 1.5899825572308834,
+          "difference_pp": -16.38,
+          "regressions": 1299,
+          "rescues": 480
+        },
+        "H345_nominee_majority": {
+          "approx_95_halfwidth_pp": 0,
+          "difference_pp": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "all_private_majority": {
+          "approx_95_halfwidth_pp": 1.6741405318861677,
+          "difference_pp": -22.2,
+          "regressions": 1590,
+          "rescues": 480
+        }
+      },
+      "players": 5,
+      "predeal_target": 1,
+      "real_complete_game_wins": false,
+      "start": 13561000000,
+      "job_id": 148512143927
+    },
+    {
+      "correct_original_seat_sizes": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "counts": {
+        "H344_safe_nominee_rank1_counted": 2566,
+        "H344_safe_nominee_rank1_double": 0,
+        "H344_safe_nominee_rank1_triple_doom": 0,
+        "H344_safe_nominee_rank1_zero": 2434,
+        "H344_safe_nominee_vs_champion_regression": 1402,
+        "H344_safe_nominee_vs_champion_rescue": 420,
+        "H345_nominee_majority_rank1_counted": 3548,
+        "H345_nominee_majority_rank1_double": 420,
+        "H345_nominee_majority_rank1_triple_doom": 0,
+        "H345_nominee_majority_rank1_zero": 1032,
+        "H345_nominee_majority_vs_champion_regression": 0,
+        "H345_nominee_majority_vs_champion_rescue": 0,
+        "all_private_majority_rank1_counted": 2372,
+        "all_private_majority_rank1_double": 0,
+        "all_private_majority_rank1_triple_doom": 0,
+        "all_private_majority_rank1_zero": 2628,
+        "all_private_majority_vs_champion_regression": 1596,
+        "all_private_majority_vs_champion_rescue": 420,
+        "champion_rank1_counted": 3548,
+        "champion_rank1_double": 420,
+        "champion_rank1_triple_doom": 0,
+        "champion_rank1_zero": 1032,
+        "physical_original_deals": 5000
+      },
+      "deals": 5000,
+      "first_witnesses": {
+        "H344_safe_nominee_vs_champion_regression": 13562000000,
+        "H344_safe_nominee_vs_champion_rescue": 13562000012,
+        "all_private_majority_vs_champion_regression": 13562000003,
+        "all_private_majority_vs_champion_rescue": 13562000012
+      },
+      "no_hidden_opponent_cards": true,
+      "only_first_simultaneous_reveal": true,
+      "paired_vs_champion": {
+        "H344_safe_nominee": {
+          "approx_95_halfwidth_pp": 1.5823700871624657,
+          "difference_pp": -19.64,
+          "regressions": 1402,
+          "rescues": 420
+        },
+        "H345_nominee_majority": {
+          "approx_95_halfwidth_pp": 0,
+          "difference_pp": 0,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "all_private_majority": {
+          "approx_95_halfwidth_pp": 1.635045463161597,
+          "difference_pp": -23.52,
+          "regressions": 1596,
+          "rescues": 420
+        }
+      },
+      "players": 5,
+      "predeal_target": 1,
+      "real_complete_game_wins": false,
+      "start": 13562000000,
+      "job_id": 148512144177
+    },
+    {
+      "correct_original_seat_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "counts": {
+        "H344_safe_nominee_rank1_counted": 2242,
+        "H344_safe_nominee_rank1_double": 0,
+        "H344_safe_nominee_rank1_triple_doom": 0,
+        "H344_safe_nominee_rank1_zero": 2758,
+        "H344_safe_nominee_vs_champion_regression": 1279,
+        "H344_safe_nominee_vs_champion_rescue": 1316,
+        "H345_nominee_majority_rank1_counted": 3180,
+        "H345_nominee_majority_rank1_double": 312,
+        "H345_nominee_majority_rank1_triple_doom": 0,
+        "H345_nominee_majority_rank1_zero": 1508,
+        "H345_nominee_majority_vs_champion_regression": 788,
+        "H345_nominee_majority_vs_champion_rescue": 1763,
+        "SIX_two_nominees_rank1_counted": 3189,
+        "SIX_two_nominees_rank1_double": 1224,
+        "SIX_two_nominees_rank1_triple_doom": 0,
+        "SIX_two_nominees_rank1_zero": 587,
+        "SIX_two_nominees_vs_champion_regression": 711,
+        "SIX_two_nominees_vs_champion_rescue": 1695,
+        "all_private_majority_rank1_counted": 1962,
+        "all_private_majority_rank1_double": 0,
+        "all_private_majority_rank1_triple_doom": 0,
+        "all_private_majority_rank1_zero": 3038,
+        "all_private_majority_vs_champion_regression": 1155,
+        "all_private_majority_vs_champion_rescue": 912,
+        "champion_rank1_counted": 2205,
+        "champion_rank1_double": 1739,
+        "champion_rank1_triple_doom": 381,
+        "champion_rank1_zero": 675,
+        "physical_original_deals": 5000
+      },
+      "deals": 5000,
+      "first_witnesses": {
+        "H344_safe_nominee_vs_champion_regression": 13661000004,
+        "H344_safe_nominee_vs_champion_rescue": 13661000001,
+        "H345_nominee_majority_vs_champion_regression": 13661000008,
+        "H345_nominee_majority_vs_champion_rescue": 13661000001,
+        "SIX_two_nominees_vs_champion_regression": 13661000003,
+        "SIX_two_nominees_vs_champion_rescue": 13661000000,
+        "all_private_majority_vs_champion_regression": 13661000008,
+        "all_private_majority_vs_champion_rescue": 13661000014,
+        "champion_first_irreversible_rank1_doom": 13661000015
+      },
+      "no_hidden_opponent_cards": true,
+      "only_first_simultaneous_reveal": true,
+      "paired_vs_champion": {
+        "H344_safe_nominee": {
+          "approx_95_halfwidth_pp": 1.9969871455519939,
+          "difference_pp": 0.74,
+          "regressions": 1279,
+          "rescues": 1316
+        },
+        "H345_nominee_majority": {
+          "approx_95_halfwidth_pp": 1.904872874533528,
+          "difference_pp": 19.5,
+          "regressions": 788,
+          "rescues": 1763
+        },
+        "SIX_two_nominees": {
+          "approx_95_halfwidth_pp": 1.8439803992381685,
+          "difference_pp": 19.68,
+          "regressions": 711,
+          "rescues": 1695
+        },
+        "all_private_majority": {
+          "approx_95_halfwidth_pp": 1.7772785973984364,
+          "difference_pp": -4.86,
+          "regressions": 1155,
+          "rescues": 912
+        }
+      },
+      "players": 6,
+      "predeal_target": 1,
+      "real_complete_game_wins": false,
+      "start": 13661000000,
+      "job_id": 148512143900
+    },
+    {
+      "correct_original_seat_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "counts": {
+        "H344_safe_nominee_rank1_counted": 2257,
+        "H344_safe_nominee_rank1_double": 0,
+        "H344_safe_nominee_rank1_triple_doom": 0,
+        "H344_safe_nominee_rank1_zero": 2743,
+        "H344_safe_nominee_vs_champion_regression": 1278,
+        "H344_safe_nominee_vs_champion_rescue": 1320,
+        "H345_nominee_majority_rank1_counted": 3132,
+        "H345_nominee_majority_rank1_double": 329,
+        "H345_nominee_majority_rank1_triple_doom": 0,
+        "H345_nominee_majority_rank1_zero": 1539,
+        "H345_nominee_majority_vs_champion_regression": 831,
+        "H345_nominee_majority_vs_champion_rescue": 1748,
+        "SIX_two_nominees_rank1_counted": 3122,
+        "SIX_two_nominees_rank1_double": 1239,
+        "SIX_two_nominees_rank1_triple_doom": 0,
+        "SIX_two_nominees_rank1_zero": 639,
+        "SIX_two_nominees_vs_champion_regression": 727,
+        "SIX_two_nominees_vs_champion_rescue": 1634,
+        "all_private_majority_rank1_counted": 1925,
+        "all_private_majority_rank1_double": 0,
+        "all_private_majority_rank1_triple_doom": 0,
+        "all_private_majority_rank1_zero": 3075,
+        "all_private_majority_vs_champion_regression": 1181,
+        "all_private_majority_vs_champion_rescue": 891,
+        "champion_rank1_counted": 2215,
+        "champion_rank1_double": 1732,
+        "champion_rank1_triple_doom": 386,
+        "champion_rank1_zero": 667,
+        "physical_original_deals": 5000
+      },
+      "deals": 5000,
+      "first_witnesses": {
+        "H344_safe_nominee_vs_champion_regression": 13662000010,
+        "H344_safe_nominee_vs_champion_rescue": 13662000000,
+        "H345_nominee_majority_vs_champion_regression": 13662000018,
+        "H345_nominee_majority_vs_champion_rescue": 13662000000,
+        "SIX_two_nominees_vs_champion_regression": 13662000005,
+        "SIX_two_nominees_vs_champion_rescue": 13662000000,
+        "all_private_majority_vs_champion_regression": 13662000002,
+        "all_private_majority_vs_champion_rescue": 13662000001,
+        "champion_first_irreversible_rank1_doom": 13662000000
+      },
+      "no_hidden_opponent_cards": true,
+      "only_first_simultaneous_reveal": true,
+      "paired_vs_champion": {
+        "H344_safe_nominee": {
+          "approx_95_halfwidth_pp": 1.9981108785111414,
+          "difference_pp": 0.84,
+          "regressions": 1278,
+          "rescues": 1320
+        },
+        "H345_nominee_majority": {
+          "approx_95_halfwidth_pp": 1.92491737141763,
+          "difference_pp": 18.34,
+          "regressions": 831,
+          "rescues": 1748
+        },
+        "SIX_two_nominees": {
+          "approx_95_halfwidth_pp": 1.8373511204873147,
+          "difference_pp": 18.14,
+          "regressions": 727,
+          "rescues": 1634
+        },
+        "all_private_majority": {
+          "approx_95_halfwidth_pp": 1.7772741870367617,
+          "difference_pp": -5.8,
+          "regressions": 1181,
+          "rescues": 891
+        }
+      },
+      "players": 6,
+      "predeal_target": 1,
+      "real_complete_game_wins": false,
+      "start": 13662000000,
+      "job_id": 148512144010
+    }
+  ],
+  "pooled": {
+    "4": {
+      "blocks": [
+        13461000000,
+        13462000000
+      ],
+      "deals": 10000,
+      "scores": {
+        "champion": {
+          "count": 7618,
+          "collision": 1378,
+          "doom": 0,
+          "zero": 1004
+        },
+        "H345_nominee_majority": {
+          "count": 7618,
+          "collision": 1378,
+          "doom": 0,
+          "zero": 1004
+        },
+        "H344_safe_nominee": {
+          "count": 6439,
+          "collision": 0,
+          "doom": 0,
+          "zero": 3561
+        },
+        "all_private_majority": {
+          "count": 5849,
+          "collision": 0,
+          "doom": 0,
+          "zero": 4151
+        }
+      },
+      "paired": {
+        "H345_nominee_majority": {
+          "rescues": 0,
+          "regressions": 0,
+          "delta_pp": 0,
+          "approx95half_pp": 0
+        },
+        "H344_safe_nominee": {
+          "rescues": 1378,
+          "regressions": 2557,
+          "delta_pp": -11.79,
+          "approx95half_pp": 1.208
+        },
+        "all_private_majority": {
+          "rescues": 1378,
+          "regressions": 3147,
+          "delta_pp": -17.69,
+          "approx95half_pp": 1.272
+        }
+      }
+    },
+    "5": {
+      "blocks": [
+        13561000000,
+        13562000000
+      ],
+      "deals": 10000,
+      "scores": {
+        "champion": {
+          "count": 6982,
+          "collision": 900,
+          "doom": 0,
+          "zero": 2118
+        },
+        "H345_nominee_majority": {
+          "count": 6982,
+          "collision": 900,
+          "doom": 0,
+          "zero": 2118
+        },
+        "H344_safe_nominee": {
+          "count": 5181,
+          "collision": 0,
+          "doom": 0,
+          "zero": 4819
+        },
+        "all_private_majority": {
+          "count": 4696,
+          "collision": 0,
+          "doom": 0,
+          "zero": 5304
+        }
+      },
+      "paired": {
+        "H345_nominee_majority": {
+          "rescues": 0,
+          "regressions": 0,
+          "delta_pp": 0,
+          "approx95half_pp": 0
+        },
+        "H344_safe_nominee": {
+          "rescues": 900,
+          "regressions": 2701,
+          "delta_pp": -18.01,
+          "approx95half_pp": 1.122
+        },
+        "all_private_majority": {
+          "rescues": 900,
+          "regressions": 3186,
+          "delta_pp": -22.86,
+          "approx95half_pp": 1.17
+        }
+      }
+    },
+    "6": {
+      "blocks": [
+        13661000000,
+        13662000000
+      ],
+      "deals": 10000,
+      "scores": {
+        "champion": {
+          "count": 4420,
+          "collision": 3471,
+          "doom": 767,
+          "zero": 1342
+        },
+        "H345_nominee_majority": {
+          "count": 6312,
+          "collision": 641,
+          "doom": 0,
+          "zero": 3047
+        },
+        "H344_safe_nominee": {
+          "count": 4499,
+          "collision": 0,
+          "doom": 0,
+          "zero": 5501
+        },
+        "all_private_majority": {
+          "count": 3887,
+          "collision": 0,
+          "doom": 0,
+          "zero": 6113
+        },
+        "SIX_two_nominees": {
+          "count": 6311,
+          "collision": 2463,
+          "doom": 0,
+          "zero": 1226
+        }
+      },
+      "paired": {
+        "H345_nominee_majority": {
+          "rescues": 3511,
+          "regressions": 1619,
+          "delta_pp": 18.92,
+          "approx95half_pp": 1.354
+        },
+        "H344_safe_nominee": {
+          "rescues": 2636,
+          "regressions": 2557,
+          "delta_pp": 0.79,
+          "approx95half_pp": 1.412
+        },
+        "all_private_majority": {
+          "rescues": 1803,
+          "regressions": 2336,
+          "delta_pp": -5.33,
+          "approx95half_pp": 1.257
+        },
+        "SIX_two_nominees": {
+          "rescues": 3329,
+          "regressions": 1438,
+          "delta_pp": 18.91,
+          "approx95half_pp": 1.302
+        }
+      }
+    }
+  }
+}
