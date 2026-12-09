@@ -1,0 +1,19 @@
+name: H350 exact FOUR FIVE SIX joint rank1-rank2 geometry
+on:
+  push:
+    paths:
+      - "h350_joint_nominee_geometry.py"
+      - "test_h350_joint_nominee_geometry.py"
+      - ".github/workflows/h350-joint-rank-two-theorem.yml"
+  workflow_dispatch:
+jobs:
+  independent_exact_and_physical_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h350_joint_nominee_geometry
+      - run: python -u h350_joint_nominee_geometry.py
