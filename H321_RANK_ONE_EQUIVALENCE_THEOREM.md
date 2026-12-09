@@ -1,6 +1,6 @@
 # H321: Pointwise rank-one equivalence theorem for FOUR and FIVE
 
-**Proposed and frozen before checking all possible private-hand types, 2026-12-09.** This supplements the H320 opening-chain observations and H317–H319 full-game studies.
+**PROVED and independently source-verified, 2026-12-09.** Proposed and frozen before inspecting all possible private-hand types. [GitHub Actions PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48260363592). This supplements H320 and earlier full-game studies.
 
 ## Theorem, scope and proof
 
@@ -14,4 +14,4 @@ Therefore, for **every original physical deal** the first-round number of rank-o
 
 `h321_rank_one_equivalence.py` exhaustively enumerates all legal first-round local private **rank multisets** with at most three copies per rank and the correct initial seat hand sizes; checks the actual incumbent and both new implementations on every type; and independently counts those types using coefficients of `(1+x+x^2+x^3)^10` and `(1+x+x^2+x^3)^9`. The polynomial method provides a separate, non-enumerative integer cross-check.
 
-This theorem is restricted to rank-one plays in the **first** round. It says nothing about other played ranks, higher immediate chains, subsequent policy-conditioned public beliefs, or complete-game victories. The SIX incumbent H196 follows a different first-round charter, and the theorem deliberately does **not** extend to SIX. The source execution must pass before assigning proved status. No holdouts or THREE work used.
+This theorem is restricted to rank-one plays in the **first** round. It says nothing about other played ranks, higher immediate chains, subsequent policy-conditioned public beliefs, or complete-game victories. The SIX incumbent H196 follows a different first-round charter, and the theorem deliberately does **not** extend to SIX. **Completed exhaustive source result:** FOUR **52,890** legal seat/private multiset types (seat counts 17,205, 17,205, 9,240, 9,240) and FIVE **22,275** (4,455 per seat); every incumbent and both alternative policies agreed with the mathematical claimant condition. All resulting exact counts independently matched the generating-function coefficients. [Passing job](https://github.com/udeudeude/solving-count-to-10/actions/runs/48260363592). No holdouts or THREE work used.
