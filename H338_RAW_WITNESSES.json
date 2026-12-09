@@ -1,0 +1,795 @@
+{
+  "experiment": "H338",
+  "verified_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48336655853",
+  "witnesses": [
+    {
+      "arms": {
+        "H220": {
+          "invalid_eighth_would_win": false,
+          "rounds": [
+            {
+              "after": 2,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "before": 1,
+              "round": 1
+            },
+            {
+              "after": 4,
+              "attributed_plays": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "before": 2,
+              "round": 2
+            },
+            {
+              "after": 5,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "before": 4,
+              "round": 3
+            },
+            {
+              "after": 6,
+              "attributed_plays": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "before": 5,
+              "round": 4
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "before": 6,
+              "round": 5
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "before": 10,
+              "round": 6
+            },
+            {
+              "after": 11,
+              "attributed_plays": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "before": 10,
+              "round": 7
+            }
+          ],
+          "unused_cards": [
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [],
+            []
+          ],
+          "won": true
+        },
+        "H262": {
+          "invalid_eighth_would_win": false,
+          "rounds": [
+            {
+              "after": 2,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "before": 1,
+              "round": 1
+            },
+            {
+              "after": 4,
+              "attributed_plays": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  5
+                ]
+              ],
+              "before": 2,
+              "round": 2
+            },
+            {
+              "after": 5,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "before": 4,
+              "round": 3
+            },
+            {
+              "after": 6,
+              "attributed_plays": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "before": 5,
+              "round": 4
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "before": 6,
+              "round": 5
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "before": 10,
+              "round": 6
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "before": 10,
+              "round": 7
+            }
+          ],
+          "unused_cards": [
+            [
+              9
+            ],
+            [
+              8
+            ],
+            [],
+            []
+          ],
+          "won": false
+        }
+      },
+      "common_first_five_rounds": true,
+      "fifth_round_target": 10,
+      "fifth_round_ten_spent": 1,
+      "first_different_round": 7,
+      "original_hands_postgame_auditor_only": [
+        [
+          1,
+          1,
+          1,
+          2,
+          4,
+          5,
+          9,
+          9
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8,
+          10
+        ],
+        [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          10
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "original_seed": 7331002303
+    },
+    {
+      "arms": {
+        "H220": {
+          "invalid_eighth_would_win": false,
+          "rounds": [
+            {
+              "after": 1,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "before": 1,
+              "round": 1
+            },
+            {
+              "after": 3,
+              "attributed_plays": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  9
+                ]
+              ],
+              "before": 1,
+              "round": 2
+            },
+            {
+              "after": 4,
+              "attributed_plays": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "before": 3,
+              "round": 3
+            },
+            {
+              "after": 7,
+              "attributed_plays": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "before": 4,
+              "round": 4
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "before": 7,
+              "round": 5
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "before": 10,
+              "round": 6
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  10
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "before": 10,
+              "round": 7
+            }
+          ],
+          "unused_cards": [
+            [
+              6
+            ],
+            [
+              9
+            ],
+            [],
+            []
+          ],
+          "won": false
+        },
+        "H262": {
+          "invalid_eighth_would_win": false,
+          "rounds": [
+            {
+              "after": 1,
+              "attributed_plays": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "before": 1,
+              "round": 1
+            },
+            {
+              "after": 3,
+              "attributed_plays": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  9
+                ]
+              ],
+              "before": 1,
+              "round": 2
+            },
+            {
+              "after": 4,
+              "attributed_plays": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "before": 3,
+              "round": 3
+            },
+            {
+              "after": 7,
+              "attributed_plays": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "before": 4,
+              "round": 4
+            },
+            {
+              "after": 10,
+              "attributed_plays": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "before": 7,
+              "round": 5
+            },
+            {
+              "after": 11,
+              "attributed_plays": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  8
+                ],
+                [
+                  3,
+                  10
+                ]
+              ],
+              "before": 10,
+              "round": 6
+            }
+          ],
+          "unused_cards": [
+            [
+              5,
+              6
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10
+            ],
+            [
+              3
+            ]
+          ],
+          "won": true
+        }
+      },
+      "common_first_five_rounds": true,
+      "fifth_round_target": 10,
+      "fifth_round_ten_spent": 1,
+      "first_different_round": 6,
+      "original_hands_postgame_auditor_only": [
+        [
+          1,
+          2,
+          2,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          5,
+          7,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          6,
+          8,
+          10
+        ],
+        [
+          3,
+          4,
+          4,
+          8,
+          9,
+          10,
+          10
+        ]
+      ],
+      "original_seed": 7331000075
+    }
+  ]
+}
