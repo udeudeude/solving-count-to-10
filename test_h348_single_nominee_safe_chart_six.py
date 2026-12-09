@@ -107,7 +107,7 @@ class H348SourceSkeptic(unittest.TestCase):
             cohort(STARTS[0],GAMES+1)
         with self.assertRaises(ValueError):
             h348_plan((),MODES[0])
-        tiny=cohort(STARTS[0],2)
+        tiny=cohort(STARTS[0],2,audit=2)
         self.assertEqual(tiny["games"],2)
         self.assertTrue(tiny["full_independent_replay"])
 
