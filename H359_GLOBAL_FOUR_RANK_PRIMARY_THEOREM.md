@@ -1,3 +1,5 @@
+> **Repository source verification PASSED (9 December 2026):** [H359 dedicated GitHub Actions run](https://github.com/udeudeude/solving-count-to-10/actions/runs/48411319492) completed successfully. Its independent C++17 exact census reproduced all FOUR/FIVE/SIX maxima, denominator 31,967,895,960,000, canonical chart counts and H355 fixed-chart checks. This upgrades the earlier "pending" verification statements below; it remains a restricted FIRST-REVEAL theorem, not a new whole-game champion.
+
 # H359: exact GLOBAL optimal first-four nomination in FOUR/FIVE/SIX physical STANDARD
 
 **9 December 2026.** [Independent source](h359_global_four_rank_all_count.cpp) · [dedicated independent exact repository workflow](.github/workflows/h359-global-rank-four-primary.yml) · [prior exact and 60,000 original physical validations](H355_COMPLETED_RESULTS.md) · [pointwise FOUR rank4 slack theorem](H356_ORIGINAL_FIRST_FOUR_SLACK_THEOREM.md).
