@@ -1,0 +1,40 @@
+name: H313 Standard Opening Extinction Null
+on:
+  push:
+    paths:
+      - 'h313_opening_extinction_null.py'
+      - 'test_h313_opening_extinction_null.py'
+      - 'H313_FROZEN_OPENING_EXTINCTION_NULL.md'
+      - '.github/workflows/h313-opening-extinction-null.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent rank polynomial proof and original game skeptics
+        run: python -m unittest -v test_h313_opening_extinction_null test_standard_four_five_six
+  opening-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - players: 4
+            start: 2613130400
+          - players: 5
+            start: 2613130500
+          - players: 6
+            start: 2613130600
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Original STANDARD 10000-deal first-round paired physical census
+        run: python -u h313_opening_extinction_null.py ${{ matrix.players }} ${{ matrix.start }} 10000 --audit 12
