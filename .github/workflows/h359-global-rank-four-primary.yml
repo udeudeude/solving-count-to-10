@@ -1,0 +1,41 @@
+name: H359 independent exact global four-rank charts for all primary counts
+on:
+  push:
+    paths:
+      - "h359_global_four_rank_all_count.cpp"
+      - "H359_GLOBAL_FOUR_RANK_PRIMARY_THEOREM.md"
+      - ".github/workflows/h359-global-rank-four-primary.yml"
+  workflow_dispatch:
+jobs:
+  all_count_exact_global_physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic -o /tmp/h359 h359_global_four_rank_all_count.cpp
+      - run: /tmp/h359 > /tmp/h359.txt
+      - run: cat /tmp/h359.txt
+      - name: Verify original slot denominator, all-count maxima and seat symmetry
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          records={}
+          fixed={}
+          for line in Path('/tmp/h359.txt').read_text().splitlines():
+              s=line.split()
+              if s[0]=='H359_COUNT':
+                  records[int(s[1])]={'charts':int(s[3]),
+                    'denom':int(s[5]),'max':int(s[7]),'ties':int(s[11])}
+              if s[0]=='H359_H355_FIXED':
+                  fixed[int(s[1])]=int(s[2])
+          D=31967895960000
+          expected={4:(640,5104120891520,4),
+                    5:(375,4462723920000,12),
+                    6:(756,3613787620000,60)}
+          assert set(records)==set(expected)
+          for count,(charts,best,ties) in expected.items():
+              r=records[count]
+              assert r=={'charts':charts,'denom':D,'max':best,'ties':ties},(count,r)
+              assert fixed[count]==best,(count,fixed)
+          print('H359 4/5/6 original physical symmetry-reduced global optima verified independently')
+          PY
