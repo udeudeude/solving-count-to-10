@@ -1,3 +1,11 @@
+# 2026-12-09 H326 CLOSED negative; independent source outcomes and a new H328 falsifier
+
+[H326 complete source-verified report](H326_COMPLETED_RESULTS.md) · [literal 4 x 300 original-job records](H326_RAW_COHORTS.json) · [all five passing jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/48292556624). SIX H196 won **154/600** against both H326 variants **144/600**, rescues94/regressions104, exact paired p=0.522536. Two disjoint blocks H326 vs H196 79/77 and65/77; preregistered both-block promotion gate failed. H326 physical viability at terminal cutoff **265/600 vs H196 246**, but its actual victory rate was worse: resource conservation alone insufficient. Correct changed-original-deck Bayesian continuation won **144/600 vs34/600 identical-early weak continuation**, 114 rescues/4 regressions, p=4.783e-29. H326 obsolete and duplicate had identical *observed aggregate metrics*, not mathematically identical policies (independent exhaustive local 4-card witness target2 hand (2,1,3,3) distinguishes fillers). H327 [source theorem](https://github.com/udeudeude/solving-count-to-10/actions/runs/48293139244) independently PASSED. [Research log](RESEARCH_LOG.md) · [next handoff](RECURRING_RESEARCH.md).
+
+**Next falsifier H328:** pre-register minimal-mutation certificate: replace a singleton nonowner's old action ONLY when it was the needed target, otherwise preserve it. Must register **new original-deck posterior reference** and 2 fresh 300-deal blocks; compare actual SIX wins to H196/H326/H323. FOUR H262 / FIVE H216 / SIX H196 unchanged, zero THREE, zero virgin holdouts.
+
+---
+
 # 2026-12-09 H323 closed negative; H326 SIX registered; H327 proves no-target play is public information
 
 **H323's five independent source jobs PASSED** [complete report](H323_COMPLETED_RESULTS.md) · [original literal cohorts](H323_RAW_COHORTS.json) · [run](https://github.com/udeudeude/solving-count-to-10/actions/runs/48280324457). On two matched 300-deal SIX blocks (600 each mode), incumbent H196 won **130**, H323 certificate **125** (81 rescues/86 regressions, p=.757), and H323 mutex **126** (84/88, p=.819). None qualifies. Stage-three viable deals: H196 **234**, H317 **232**, H323 certificate **233**, mutex **234**. Earlier protected advantages vanish, once again, by middle rounds.

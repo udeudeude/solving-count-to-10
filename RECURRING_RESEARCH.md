@@ -1,3 +1,11 @@
+# 2026-12-09 H326 CLOSED negative; independent source outcomes and a new H328 falsifier
+
+[H326 complete source-verified report](H326_COMPLETED_RESULTS.md) · [literal 4 x 300 original-job records](H326_RAW_COHORTS.json) · [all five passing jobs](https://github.com/udeudeude/solving-count-to-10/actions/runs/48292556624). SIX H196 won **154/600** against both H326 variants **144/600**, rescues94/regressions104, exact paired p=0.522536. Two disjoint blocks H326 vs H196 79/77 and65/77; preregistered both-block promotion gate failed. H326 physical viability at terminal cutoff **265/600 vs H196 246**, but its actual victory rate was worse: resource conservation alone insufficient. Correct changed-original-deck Bayesian continuation won **144/600 vs34/600 identical-early weak continuation**, 114 rescues/4 regressions, p=4.783e-29. H326 obsolete and duplicate had identical *observed aggregate metrics*, not mathematically identical policies (independent exhaustive local 4-card witness target2 hand (2,1,3,3) distinguishes fillers). H327 [source theorem](https://github.com/udeudeude/solving-count-to-10/actions/runs/48293139244) independently PASSED. [Research log](RESEARCH_LOG.md) · [next handoff](RECURRING_RESEARCH.md).
+
+**Next falsifier H328:** pre-register minimal-mutation certificate: replace a singleton nonowner's old action ONLY when it was the needed target, otherwise preserve it. Must register **new original-deck posterior reference** and 2 fresh 300-deal blocks; compare actual SIX wins to H196/H326/H323. FOUR H262 / FIVE H216 / SIX H196 unchanged, zero THREE, zero virgin holdouts.
+
+---
+
 ## H327 exact silent public group test; H326 source-pinned SIX challenge; H323 closeout (2026-12-09)
 
 **At start:** READ README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md, original game.py, independent STANDARD one-card tests, current champion registry, H323/H317 policies, H325 exact theorem, H326 code and exact_public_team_six posterior registry. FOUR has original unequal (8,8,7,7) cards, FIVE 6x5, SIX 5x6; three physical copies each rank 1..10, simultaneous publicly attributable one-card plays, no postdeal talk or disclosure. ZERO THREE computation. All championship holdouts untouched.
