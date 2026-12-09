@@ -1,0 +1,657 @@
+{
+  "source_workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48398057856",
+  "source_status": "all 7 source jobs SUCCESS",
+  "experiment": "OPENING ONLY: 2 disjoint 5000-original-deal blocks per FOUR/FIVE/SIX; 30000 total",
+  "records": [
+    {
+      "job_id": 148639843346,
+      "charts": {
+        "H352_collocated_rank3": [
+          1
+        ],
+        "H352_one_rank3": [
+          2
+        ],
+        "H352_two_rank3": [
+          0,
+          2
+        ]
+      },
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 3912,
+        "H352_collocated_rank3_rank2_double": 405,
+        "H352_collocated_rank3_rank2_unique": 3441,
+        "H352_collocated_rank3_rank3_double": 123,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 2181,
+        "H352_collocated_rank3_regression": 795,
+        "H352_collocated_rank3_rescue": 775,
+        "H352_collocated_rank3_through3": 1111,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 3912,
+        "H352_one_rank3_rank2_double": 405,
+        "H352_one_rank3_rank2_unique": 3441,
+        "H352_one_rank3_rank3_double": 242,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 2905,
+        "H352_one_rank3_regression": 236,
+        "H352_one_rank3_rescue": 704,
+        "H352_one_rank3_through3": 1599,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 3912,
+        "H352_two_rank3_rank2_double": 405,
+        "H352_two_rank3_rank2_unique": 3441,
+        "H352_two_rank3_rank3_double": 598,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 2913,
+        "H352_two_rank3_regression": 299,
+        "H352_two_rank3_rescue": 853,
+        "H352_two_rank3_through3": 1685,
+        "champion_any_rank1_to3_triple": 2,
+        "champion_rank1_unique": 3912,
+        "champion_rank2_double": 262,
+        "champion_rank2_unique": 2839,
+        "champion_rank3_double": 78,
+        "champion_rank3_triple": 0,
+        "champion_rank3_unique": 2569,
+        "champion_through3": 1131,
+        "one_beats_two": 132,
+        "two_beats_one": 218
+      },
+      "focus": "first simultaneous rank1-through-rank3 only",
+      "full_game_wins": "NOT MEASURED",
+      "games": 5000,
+      "hidden_hand_leak": false,
+      "physical_deck": "three of each rank 1..10",
+      "players": 4,
+      "start": 14162000000,
+      "witnesses": {
+        "H352_collocated_rank3_regression": 14162000009,
+        "H352_collocated_rank3_rescue": 14162000002,
+        "H352_one_rank3_regression": 14162000017,
+        "H352_one_rank3_rescue": 14162000004,
+        "H352_two_rank3_regression": 14162000017,
+        "H352_two_rank3_rescue": 14162000004,
+        "one_beats_two": 14162000018,
+        "two_beats_one": 14162000042
+      }
+    },
+    {
+      "job_id": 148639842990,
+      "charts": {
+        "H352_collocated_rank3": [
+          1
+        ],
+        "H352_one_rank3": [
+          2
+        ],
+        "H352_two_rank3": [
+          0,
+          2
+        ]
+      },
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 3800,
+        "H352_collocated_rank3_rank2_double": 389,
+        "H352_collocated_rank3_rank2_unique": 3483,
+        "H352_collocated_rank3_rank3_double": 135,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 2234,
+        "H352_collocated_rank3_regression": 798,
+        "H352_collocated_rank3_rescue": 740,
+        "H352_collocated_rank3_through3": 1125,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 3800,
+        "H352_one_rank3_rank2_double": 389,
+        "H352_one_rank3_rank2_unique": 3483,
+        "H352_one_rank3_rank3_double": 283,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 2906,
+        "H352_one_rank3_regression": 277,
+        "H352_one_rank3_rescue": 647,
+        "H352_one_rank3_through3": 1553,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 3800,
+        "H352_two_rank3_rank2_double": 389,
+        "H352_two_rank3_rank2_unique": 3483,
+        "H352_two_rank3_rank3_double": 598,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 2927,
+        "H352_two_rank3_regression": 328,
+        "H352_two_rank3_rescue": 808,
+        "H352_two_rank3_through3": 1663,
+        "champion_any_rank1_to3_triple": 4,
+        "champion_rank1_unique": 3800,
+        "champion_rank2_double": 258,
+        "champion_rank2_unique": 2929,
+        "champion_rank3_double": 66,
+        "champion_rank3_triple": 0,
+        "champion_rank3_unique": 2619,
+        "champion_through3": 1183,
+        "one_beats_two": 98,
+        "two_beats_one": 208
+      },
+      "focus": "first simultaneous rank1-through-rank3 only",
+      "full_game_wins": "NOT MEASURED",
+      "games": 5000,
+      "hidden_hand_leak": false,
+      "physical_deck": "three of each rank 1..10",
+      "players": 4,
+      "start": 14163000000,
+      "witnesses": {
+        "H352_collocated_rank3_regression": 14163000000,
+        "H352_collocated_rank3_rescue": 14163000008,
+        "H352_one_rank3_regression": 14163000011,
+        "H352_one_rank3_rescue": 14163000014,
+        "H352_two_rank3_regression": 14163000011,
+        "H352_two_rank3_rescue": 14163000014,
+        "one_beats_two": 14163000032,
+        "two_beats_one": 14163000035
+      }
+    },
+    {
+      "job_id": 148639842980,
+      "charts": {
+        "H352_collocated_rank3": [
+          1
+        ],
+        "H352_one_rank3": [
+          2
+        ],
+        "H352_two_rank3": [
+          2,
+          3
+        ]
+      },
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 3444,
+        "H352_collocated_rank3_rank2_double": 350,
+        "H352_collocated_rank3_rank2_unique": 3263,
+        "H352_collocated_rank3_rank3_double": 166,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 2487,
+        "H352_collocated_rank3_regression": 662,
+        "H352_collocated_rank3_rescue": 677,
+        "H352_collocated_rank3_through3": 986,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 3444,
+        "H352_one_rank3_rank2_double": 350,
+        "H352_one_rank3_rank2_unique": 3263,
+        "H352_one_rank3_rank3_double": 289,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 3009,
+        "H352_one_rank3_regression": 340,
+        "H352_one_rank3_rescue": 647,
+        "H352_one_rank3_through3": 1278,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 3444,
+        "H352_two_rank3_rank2_double": 350,
+        "H352_two_rank3_rank2_unique": 3263,
+        "H352_two_rank3_rank3_double": 1169,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 2986,
+        "H352_two_rank3_regression": 524,
+        "H352_two_rank3_rescue": 856,
+        "H352_two_rank3_through3": 1303,
+        "champion_any_rank1_to3_triple": 39,
+        "champion_rank1_unique": 3444,
+        "champion_rank2_double": 637,
+        "champion_rank2_unique": 2736,
+        "champion_rank3_double": 356,
+        "champion_rank3_triple": 4,
+        "champion_rank3_unique": 2663,
+        "champion_through3": 971,
+        "one_beats_two": 361,
+        "two_beats_one": 386
+      },
+      "focus": "first simultaneous rank1-through-rank3 only",
+      "full_game_wins": "NOT MEASURED",
+      "games": 5000,
+      "hidden_hand_leak": false,
+      "physical_deck": "three of each rank 1..10",
+      "players": 5,
+      "start": 14172000000,
+      "witnesses": {
+        "H352_collocated_rank3_regression": 14172000013,
+        "H352_collocated_rank3_rescue": 14172000002,
+        "H352_one_rank3_regression": 14172000044,
+        "H352_one_rank3_rescue": 14172000006,
+        "H352_two_rank3_regression": 14172000028,
+        "H352_two_rank3_rescue": 14172000001,
+        "one_beats_two": 14172000019,
+        "two_beats_one": 14172000001
+      }
+    },
+    {
+      "job_id": 148639842805,
+      "charts": {
+        "H352_collocated_rank3": [
+          1
+        ],
+        "H352_one_rank3": [
+          2
+        ],
+        "H352_two_rank3": [
+          2,
+          3
+        ]
+      },
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 3474,
+        "H352_collocated_rank3_rank2_double": 375,
+        "H352_collocated_rank3_rank2_unique": 3187,
+        "H352_collocated_rank3_rank3_double": 173,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 2471,
+        "H352_collocated_rank3_regression": 706,
+        "H352_collocated_rank3_rescue": 665,
+        "H352_collocated_rank3_through3": 987,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 3474,
+        "H352_one_rank3_rank2_double": 375,
+        "H352_one_rank3_rank2_unique": 3187,
+        "H352_one_rank3_rank3_double": 270,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 3033,
+        "H352_one_rank3_regression": 377,
+        "H352_one_rank3_rescue": 649,
+        "H352_one_rank3_through3": 1300,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 3474,
+        "H352_two_rank3_rank2_double": 375,
+        "H352_two_rank3_rank2_unique": 3187,
+        "H352_two_rank3_rank3_double": 1128,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 3039,
+        "H352_two_rank3_regression": 550,
+        "H352_two_rank3_rescue": 845,
+        "H352_two_rank3_through3": 1323,
+        "champion_any_rank1_to3_triple": 32,
+        "champion_rank1_unique": 3474,
+        "champion_rank2_double": 647,
+        "champion_rank2_unique": 2749,
+        "champion_rank3_double": 350,
+        "champion_rank3_triple": 3,
+        "champion_rank3_unique": 2688,
+        "champion_through3": 1028,
+        "one_beats_two": 349,
+        "two_beats_one": 372
+      },
+      "focus": "first simultaneous rank1-through-rank3 only",
+      "full_game_wins": "NOT MEASURED",
+      "games": 5000,
+      "hidden_hand_leak": false,
+      "physical_deck": "three of each rank 1..10",
+      "players": 5,
+      "start": 14173000000,
+      "witnesses": {
+        "H352_collocated_rank3_regression": 14173000002,
+        "H352_collocated_rank3_rescue": 14173000013,
+        "H352_one_rank3_regression": 14173000002,
+        "H352_one_rank3_rescue": 14173000013,
+        "H352_two_rank3_regression": 14173000002,
+        "H352_two_rank3_rescue": 14173000008,
+        "one_beats_two": 14173000007,
+        "two_beats_one": 14173000008
+      }
+    },
+    {
+      "job_id": 148639842919,
+      "charts": {
+        "H352_collocated_rank3": [
+          1
+        ],
+        "H352_one_rank3": [
+          2
+        ],
+        "H352_two_rank3": [
+          2,
+          3
+        ]
+      },
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 3141,
+        "H352_collocated_rank3_rank2_double": 261,
+        "H352_collocated_rank3_rank2_unique": 3004,
+        "H352_collocated_rank3_rank3_double": 151,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 2372,
+        "H352_collocated_rank3_regression": 607,
+        "H352_collocated_rank3_rescue": 645,
+        "H352_collocated_rank3_through3": 745,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 3141,
+        "H352_one_rank3_rank2_double": 261,
+        "H352_one_rank3_rank2_unique": 3004,
+        "H352_one_rank3_rank3_double": 247,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 2873,
+        "H352_one_rank3_regression": 494,
+        "H352_one_rank3_rescue": 826,
+        "H352_one_rank3_through3": 1039,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 3141,
+        "H352_two_rank3_rank2_double": 261,
+        "H352_two_rank3_rank2_unique": 3004,
+        "H352_two_rank3_rank3_double": 947,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 3127,
+        "H352_two_rank3_regression": 527,
+        "H352_two_rank3_rescue": 958,
+        "H352_two_rank3_through3": 1138,
+        "champion_any_rank1_to3_triple": 505,
+        "champion_rank1_unique": 2253,
+        "champion_rank2_double": 1187,
+        "champion_rank2_unique": 2625,
+        "champion_rank3_double": 799,
+        "champion_rank3_triple": 37,
+        "champion_rank3_unique": 2646,
+        "champion_through3": 707,
+        "one_beats_two": 255,
+        "two_beats_one": 354
+      },
+      "focus": "first simultaneous rank1-through-rank3 only",
+      "full_game_wins": "NOT MEASURED",
+      "games": 5000,
+      "hidden_hand_leak": false,
+      "physical_deck": "three of each rank 1..10",
+      "players": 6,
+      "start": 14182000000,
+      "witnesses": {
+        "H352_collocated_rank3_regression": 14182000004,
+        "H352_collocated_rank3_rescue": 14182000007,
+        "H352_one_rank3_regression": 14182000004,
+        "H352_one_rank3_rescue": 14182000007,
+        "H352_two_rank3_regression": 14182000004,
+        "H352_two_rank3_rescue": 14182000002,
+        "one_beats_two": 14182000019,
+        "two_beats_one": 14182000002
+      }
+    },
+    {
+      "job_id": 148639843238,
+      "charts": {
+        "H352_collocated_rank3": [
+          1
+        ],
+        "H352_one_rank3": [
+          2
+        ],
+        "H352_two_rank3": [
+          2,
+          3
+        ]
+      },
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 3129,
+        "H352_collocated_rank3_rank2_double": 287,
+        "H352_collocated_rank3_rank2_unique": 2968,
+        "H352_collocated_rank3_rank3_double": 153,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 2450,
+        "H352_collocated_rank3_regression": 590,
+        "H352_collocated_rank3_rescue": 669,
+        "H352_collocated_rank3_through3": 789,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 3129,
+        "H352_one_rank3_rank2_double": 287,
+        "H352_one_rank3_rank2_unique": 2968,
+        "H352_one_rank3_rank3_double": 222,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 2935,
+        "H352_one_rank3_regression": 494,
+        "H352_one_rank3_rescue": 794,
+        "H352_one_rank3_through3": 1010,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 3129,
+        "H352_two_rank3_rank2_double": 287,
+        "H352_two_rank3_rank2_unique": 2968,
+        "H352_two_rank3_rank3_double": 967,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 3126,
+        "H352_two_rank3_regression": 518,
+        "H352_two_rank3_rescue": 959,
+        "H352_two_rank3_through3": 1151,
+        "champion_any_rank1_to3_triple": 564,
+        "champion_rank1_unique": 2193,
+        "champion_rank2_double": 1164,
+        "champion_rank2_unique": 2604,
+        "champion_rank3_double": 796,
+        "champion_rank3_triple": 40,
+        "champion_rank3_unique": 2725,
+        "champion_through3": 710,
+        "one_beats_two": 225,
+        "two_beats_one": 366
+      },
+      "focus": "first simultaneous rank1-through-rank3 only",
+      "full_game_wins": "NOT MEASURED",
+      "games": 5000,
+      "hidden_hand_leak": false,
+      "physical_deck": "three of each rank 1..10",
+      "players": 6,
+      "start": 14183000000,
+      "witnesses": {
+        "H352_collocated_rank3_regression": 14183000006,
+        "H352_collocated_rank3_rescue": 14183000004,
+        "H352_one_rank3_regression": 14183000006,
+        "H352_one_rank3_rescue": 14183000004,
+        "H352_two_rank3_regression": 14183000006,
+        "H352_two_rank3_rescue": 14183000004,
+        "one_beats_two": 14183000005,
+        "two_beats_one": 14183000018
+      }
+    }
+  ],
+  "pooled": {
+    "4": {
+      "games": 10000,
+      "start": [
+        14162000000,
+        14163000000
+      ],
+      "job_ids": [
+        148639843346,
+        148639842990
+      ],
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 7712,
+        "H352_collocated_rank3_rank2_double": 794,
+        "H352_collocated_rank3_rank2_unique": 6924,
+        "H352_collocated_rank3_rank3_double": 258,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 4415,
+        "H352_collocated_rank3_regression": 1593,
+        "H352_collocated_rank3_rescue": 1515,
+        "H352_collocated_rank3_through3": 2236,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 7712,
+        "H352_one_rank3_rank2_double": 794,
+        "H352_one_rank3_rank2_unique": 6924,
+        "H352_one_rank3_rank3_double": 525,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 5811,
+        "H352_one_rank3_regression": 513,
+        "H352_one_rank3_rescue": 1351,
+        "H352_one_rank3_through3": 3152,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 7712,
+        "H352_two_rank3_rank2_double": 794,
+        "H352_two_rank3_rank2_unique": 6924,
+        "H352_two_rank3_rank3_double": 1196,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 5840,
+        "H352_two_rank3_regression": 627,
+        "H352_two_rank3_rescue": 1661,
+        "H352_two_rank3_through3": 3348,
+        "champion_any_rank1_to3_triple": 6,
+        "champion_rank1_unique": 7712,
+        "champion_rank2_double": 520,
+        "champion_rank2_unique": 5768,
+        "champion_rank3_double": 144,
+        "champion_rank3_triple": 0,
+        "champion_rank3_unique": 5188,
+        "champion_through3": 2314,
+        "one_beats_two": 230,
+        "two_beats_one": 426
+      },
+      "two_vs_one_paired": {
+        "two_better": 426,
+        "one_better": 230,
+        "p_exact_two_sided": 1.714577312091834e-14
+      },
+      "H352_one_rank3_versus_champion_paired": {
+        "rescues": 1351,
+        "regressions": 513,
+        "p_exact_two_sided": 1.0213059901224617e-86
+      },
+      "H352_two_rank3_versus_champion_paired": {
+        "rescues": 1661,
+        "regressions": 627,
+        "p_exact_two_sided": 3.436883445546629e-107
+      }
+    },
+    "5": {
+      "games": 10000,
+      "start": [
+        14172000000,
+        14173000000
+      ],
+      "job_ids": [
+        148639842980,
+        148639842805
+      ],
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 6918,
+        "H352_collocated_rank3_rank2_double": 725,
+        "H352_collocated_rank3_rank2_unique": 6450,
+        "H352_collocated_rank3_rank3_double": 339,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 4958,
+        "H352_collocated_rank3_regression": 1368,
+        "H352_collocated_rank3_rescue": 1342,
+        "H352_collocated_rank3_through3": 1973,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 6918,
+        "H352_one_rank3_rank2_double": 725,
+        "H352_one_rank3_rank2_unique": 6450,
+        "H352_one_rank3_rank3_double": 559,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 6042,
+        "H352_one_rank3_regression": 717,
+        "H352_one_rank3_rescue": 1296,
+        "H352_one_rank3_through3": 2578,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 6918,
+        "H352_two_rank3_rank2_double": 725,
+        "H352_two_rank3_rank2_unique": 6450,
+        "H352_two_rank3_rank3_double": 2297,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 6025,
+        "H352_two_rank3_regression": 1074,
+        "H352_two_rank3_rescue": 1701,
+        "H352_two_rank3_through3": 2626,
+        "champion_any_rank1_to3_triple": 71,
+        "champion_rank1_unique": 6918,
+        "champion_rank2_double": 1284,
+        "champion_rank2_unique": 5485,
+        "champion_rank3_double": 706,
+        "champion_rank3_triple": 7,
+        "champion_rank3_unique": 5351,
+        "champion_through3": 1999,
+        "one_beats_two": 710,
+        "two_beats_one": 758
+      },
+      "two_vs_one_paired": {
+        "two_better": 758,
+        "one_better": 710,
+        "p_exact_two_sided": 0.21992592350439633
+      },
+      "H352_one_rank3_versus_champion_paired": {
+        "rescues": 1296,
+        "regressions": 717,
+        "p_exact_two_sided": 1.7324384861263628e-38
+      },
+      "H352_two_rank3_versus_champion_paired": {
+        "rescues": 1701,
+        "regressions": 1074,
+        "p_exact_two_sided": 7.828852202097383e-33
+      }
+    },
+    "6": {
+      "games": 10000,
+      "start": [
+        14182000000,
+        14183000000
+      ],
+      "job_ids": [
+        148639842919,
+        148639843238
+      ],
+      "counts": {
+        "H352_collocated_rank3_any_rank1_to3_triple": 0,
+        "H352_collocated_rank3_rank1_unique": 6270,
+        "H352_collocated_rank3_rank2_double": 548,
+        "H352_collocated_rank3_rank2_unique": 5972,
+        "H352_collocated_rank3_rank3_double": 304,
+        "H352_collocated_rank3_rank3_triple": 0,
+        "H352_collocated_rank3_rank3_unique": 4822,
+        "H352_collocated_rank3_regression": 1197,
+        "H352_collocated_rank3_rescue": 1314,
+        "H352_collocated_rank3_through3": 1534,
+        "H352_one_rank3_any_rank1_to3_triple": 0,
+        "H352_one_rank3_rank1_unique": 6270,
+        "H352_one_rank3_rank2_double": 548,
+        "H352_one_rank3_rank2_unique": 5972,
+        "H352_one_rank3_rank3_double": 469,
+        "H352_one_rank3_rank3_triple": 0,
+        "H352_one_rank3_rank3_unique": 5808,
+        "H352_one_rank3_regression": 988,
+        "H352_one_rank3_rescue": 1620,
+        "H352_one_rank3_through3": 2049,
+        "H352_two_rank3_any_rank1_to3_triple": 0,
+        "H352_two_rank3_rank1_unique": 6270,
+        "H352_two_rank3_rank2_double": 548,
+        "H352_two_rank3_rank2_unique": 5972,
+        "H352_two_rank3_rank3_double": 1914,
+        "H352_two_rank3_rank3_triple": 0,
+        "H352_two_rank3_rank3_unique": 6253,
+        "H352_two_rank3_regression": 1045,
+        "H352_two_rank3_rescue": 1917,
+        "H352_two_rank3_through3": 2289,
+        "champion_any_rank1_to3_triple": 1069,
+        "champion_rank1_unique": 4446,
+        "champion_rank2_double": 2351,
+        "champion_rank2_unique": 5229,
+        "champion_rank3_double": 1595,
+        "champion_rank3_triple": 77,
+        "champion_rank3_unique": 5371,
+        "champion_through3": 1417,
+        "one_beats_two": 480,
+        "two_beats_one": 720
+      },
+      "two_vs_one_paired": {
+        "two_better": 720,
+        "one_better": 480,
+        "p_exact_two_sided": 4.453459038126647e-12
+      },
+      "H352_one_rank3_versus_champion_paired": {
+        "rescues": 1620,
+        "regressions": 988,
+        "p_exact_two_sided": 2.1104322136672373e-35
+      },
+      "H352_two_rank3_versus_champion_paired": {
+        "rescues": 1917,
+        "regressions": 1045,
+        "p_exact_two_sided": 1.7730277486225372e-58
+      }
+    }
+  }
+}
