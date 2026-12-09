@@ -6,6 +6,8 @@
 
 **H336 real legal-cutoff physical bound:** [independent original finite-state oracle](H336_FROZEN_CORRECTED_TERMINAL_HEADROOM.md) and tests. Two 600-game FOUR blocks: H262 **920 legal wins vs922 centrally omniscient after-round-six opportunities**, only **2** salvageable late losses; optimize EARLIER rounds, not more terminal lookup search. FIVE 1,200 deals H216 **614 wins vs766 physically possible after round four** (152 salvageable). BOTH source-verified SIX 600 blocks pooled: H196 **287 real wins vs506 physically possible after round three** out of1,200 (219 salvageable), with **682 of 694** physically doomed cutoffs certified by necessary-rank exhaustion. [Full H336 completed evidence](H336_COMPLETED_RESULTS.md) · [raw six cohorts](H336_RAW_COHORTS.json). Offline omniscience is NOT a legal decision policy.
 
+**H341 additionally implements the public elector as a true FIVE complete-game strategy**, separately comparing public-card election, seat-only election and qualified H216, with a completely new correct original-30-card Bayesian posterior after changed first four rounds. [H341 frozen 2×220 source jobs](H341_FROZEN_FIVE_REAL_PUBLIC_ELECTION.md); results were not yet verified at last inspection.
+
 **H340 actually implements H335's learned public elector as a complete-game SIX strategy**, with fresh original-30-card posterior reconditioned under the changed second-round rule; [frozen two NEW 300-deal actual-game jobs](H340_FROZEN_FULL_GAME_PUBLIC_ELECTION_SIX.md) registered, no verified outcomes at snapshot. No THREE computation or historical holdout reuse. FIVE H216/SIX H196 remain independently confirmed incumbents; FOUR qualification remains pending.
 
 ---
