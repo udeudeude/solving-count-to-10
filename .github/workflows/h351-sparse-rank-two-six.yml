@@ -1,0 +1,32 @@
+name: H351 sparse rank-two SIX original full-game research
+on:
+  push:
+    paths:
+      - "h351_sparse_rank_two_six.py"
+      - "test_h351_sparse_rank_two_six.py"
+      - ".github/workflows/h351-sparse-rank-two-six.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_coverage_and_posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h350_joint_nominee_geometry test_h351_sparse_rank_two_six
+  original_300_game_paired:
+    if: ${{ github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[tests-only]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [13951000000, 13952000000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h351_sparse_rank_two_six.py ${{ matrix.start }} 300
