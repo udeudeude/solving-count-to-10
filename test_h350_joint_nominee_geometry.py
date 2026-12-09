@@ -3,7 +3,8 @@ import unittest
 from collections import Counter
 from random import Random
 from h350_joint_nominee_geometry import (
-    CAPACITIES, TOTAL, physical_worlds, exact_joint, all_candidates, report)
+    CAPACITIES, TOTAL, SPARSE_CHARTS, audit_sparse_charts,
+    physical_worlds, exact_joint, all_candidates, report)
 from game import deal
 
 
@@ -68,6 +69,17 @@ class H350Skeptic(unittest.TestCase):
                                     theory["both_unique"]/TOTAL),0.045)
                 self.assertLess(abs(counted["r2double"]/2000-
                                     theory["rank2_double"]/TOTAL),0.045)
+
+    def test_all_original_private_hands_have_sparse_certified_move(self):
+        exact=audit_sparse_charts()
+        self.assertEqual(tuple(exact[n]["protected_ranks"]
+                               for n in (4,5,6)),(10,7,5))
+        self.assertEqual(tuple(exact[n]["original_own_hands_exhausted"]
+                               for n in (4,5,6)),(52890,22275,11412))
+        self.assertEqual(SPARSE_CHARTS[6][1],(1,))
+        # Necessary H349 budget obstruction: FIVE cannot keep rank 8
+        # protected with just one nominee apiece for ranks 1 and 2.
+        self.assertGreater(5*(8-6+1),2+2*(8-2))
 
     def test_invalid_inputs_and_reporting(self):
         for args in ((6,6,(1,)),(6,0,(1,1)),
