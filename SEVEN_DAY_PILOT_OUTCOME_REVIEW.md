@@ -91,3 +91,8 @@ The latest [seven source-verified original-game jobs](https://github.com/udeudeu
 ## December 9 H323 assessment (pending actual outcomes)
 
 H322's independently replayed 5,400-game all-count experiment established a temporal mechanism, not a new winning champion. Reanalysis of its source-verbatim SIX counts finds conditional third-round essential-rank death 118/367 for H196, 165/412 for H317 low, 184/448 for duplicate/cyclic. This guided new H323 altered round-two/three full-game code with an exact corrected original-deck posterior and an independently reproducible five-job prospective experiment. H323 is **not a success yet**; pending tests or victory data do not count as improved win probability. The pilot's success is assessed by H262/H216/H196 independently confirmed gains and exact structural results, with a conspicuous continuing deficit of independently promoted successors in recent cycles.
+
+
+### H325 exact new result, December 9
+
+New 4/5/6 structural theorem: when a needed current target has exactly two surviving copies, a publicly nominated sole claimant can safely be supplemented by any privately double-holding nonowner without creating two voluntary designated claimants, in every physical allocation. Exact original-size uniform-slot benefits and independent exhaustive checks are in [H325](H325_PRIVATE_PAIR_CERTIFICATE_THEOREM.md). This counts as mathematical progress; it is not an actual-game win-rate improvement. H323's skeptical tests passed; full-game outcome cohorts are still queued, therefore no recent champion promotion is claimed.
