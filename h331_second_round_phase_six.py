@@ -4,7 +4,8 @@ Every playable move depends on the seat's own hand and public attributed
 history, never hidden opponent cards. H317 first round, new rank-exposure
 coordination in round TWO, H323 reference round THREE, and a correctly
 reconstructed original-30-card posterior for final rounds.
-"""\nfrom collections import Counter
+"""
+from collections import Counter
 from dataclasses import dataclass
 from functools import lru_cache
 from math import comb
