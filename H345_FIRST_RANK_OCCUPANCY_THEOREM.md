@@ -1,3 +1,5 @@
+> **Independent source verification COMPLETE, 9 December 2026:** [H345 executable + skeptical original-deck tests 9/9 PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/48362153939); [literal three exact source records](H345_SOURCE_VERIFIED_RESULTS.json). The claimed 3108/2836/2560 maxima, 2646/2116/1810 safe comparator and SIX collision asymmetry were all confirmed on original physical 4060-slot placements. This is an exact restricted first-reveal theorem only.
+
 # H345: exact optimum for counting rank 1 on the first simultaneous reveal
 
 **New original-deck mathematical result, 9 December 2026.** [Executable symbolic and independent 4,060-slot enumeration](h345_first_rank_occupancy_optimum.py) · [skeptical tests](test_h345_first_rank_occupancy_optimum.py). This is a **first-round-only** result for the primary FOUR/FIVE/SIX one-card STANDARD variants, **not** an upper bound on arbitrary private-hand-dependent strategies, collision-free protocol, or proof of complete-game wins.
