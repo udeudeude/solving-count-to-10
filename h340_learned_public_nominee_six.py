@@ -23,7 +23,7 @@ from game import deal, play
 from h317_six_rank_firewall import H317Opening
 from h323_middle_round_codesign import H323Opening
 from h331_second_round_phase_six import H331CoherentSix
-from h333_public_nominee_census import TRAIN_N, train, public_owner
+from h333_public_nominee_census import TRAIN_N, TRAIN_SEEDS, TEST_SEEDS, train, public_owner
 from exact_public_team_six import exact_public_team_plan_six
 from exact_belief import prior_play_compatible
 from final_round_reservation import independent_replay
@@ -37,6 +37,10 @@ CAP=10000
 @lru_cache(maxsize=1)
 def frozen_training_table():
     """Fixed offline PREDEAL codebook; never train on evaluated deals."""
+    # A source-level hard guard against even accidental training/validation
+    # seed crossover, not a statistical assumption about exchangeability.
+    assert TRAIN_SEEDS[6]+TRAIN_N < min(STARTS)
+    assert max(TEST_SEEDS[6])+10000 < min(STARTS)
     return train(6,TRAIN_N)
 
 
