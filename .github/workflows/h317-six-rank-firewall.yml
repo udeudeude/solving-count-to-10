@@ -1,0 +1,36 @@
+name: H317 Six Rank Firewall
+on:
+  push:
+    paths:
+      - 'h317_six_rank_firewall.py'
+      - 'test_h317_six_rank_firewall.py'
+      - 'h316_protected_rank_charters.py'
+      - 'H317_FROZEN_WHOLEGAME_SIX.md'
+      - '.github/workflows/h317-six-rank-firewall.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact all-count chart and SIX original posterior skeptics
+        run: python -m unittest -v test_h316_protected_rank_charters test_h317_six_rank_firewall test_standard_four_five_six
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [duplicate_cyclic, low]
+        start: [2917170600, 2918170600]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen 300 original SIX whole games with every original physical replay
+        run: python -u h317_six_rank_firewall.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
