@@ -1,0 +1,43 @@
+{
+  "experiment": "H341 FIVE real complete game",
+  "cohort_status": "First of two frozen paired source blocks; DO NOT PROMOTE",
+  "source_workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48339166799",
+  "source_job_id": 148428495486,
+  "source_result_verbatim": {
+    "changed_original_deck_terminal_posterior": true,
+    "counts": {
+      "H216_wins": 101,
+      "H341_card_wins": 105,
+      "H341_seat_wins": 103,
+      "H341_weak_wins": 40,
+      "card_vs_H216_regression": 23,
+      "card_vs_H216_rescue": 27,
+      "card_vs_H341_seat_regression": 15,
+      "card_vs_H341_seat_rescue": 17,
+      "card_vs_H341_weak_regression": 3,
+      "card_vs_H341_weak_rescue": 68,
+      "games": 220,
+      "round2_changed_vs_H216": 130,
+      "terminal_eligible": 148,
+      "terminal_strict_improvement": 135
+    },
+    "games": 1,
+    "paired_p": {
+      "H216": 0.6718110337653656,
+      "H341_seat": 0.860050065908581,
+      "H341_weak": 5.057803134644878e-17
+    },
+    "physical_original_replay": true,
+    "players": 5,
+    "start": 10412000000,
+    "witnesses": {
+      "card_vs_H216_regression": 10412000001,
+      "card_vs_H216_rescue": 10412000000,
+      "card_vs_H341_seat_regression": 10412000001,
+      "card_vs_H341_seat_rescue": 10412000056,
+      "card_vs_H341_weak_regression": 10412000067,
+      "card_vs_H341_weak_rescue": 10412000007
+    }
+  },
+  "source_metadata_bug": "The top-level games is overwritten by a round-two local `count` variable; actual deals 220 verified from counts.games, H341_PROGRESS 220, physical replay and source command. Preserve raw metadata as emitted; do not alter score or retroactively rewrite outcomes."
+}
