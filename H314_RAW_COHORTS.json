@@ -1,0 +1,178 @@
+{
+  "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48236095739",
+  "all_five_jobs_passed": true,
+  "original_source_cohorts": [
+    {
+      "job_id": 148071444014,
+      "counts": {
+        "H196_any_triple": 32,
+        "H196_count_rank1": 121,
+        "H196_future_triple": 9,
+        "H196_rank1_all_lost": 23,
+        "H196_wins": 71,
+        "H314_any_triple": 7,
+        "H314_count_rank1": 192,
+        "H314_future_triple": 7,
+        "H314_rank1_all_lost": 0,
+        "H314_wins": 69,
+        "complexity_capped": 17,
+        "opening_changed_from_H196": 205,
+        "plan_eligible": 112,
+        "regression_vs_H196": 37,
+        "regression_vs_same_opening_weak": 6,
+        "rescue_vs_H196": 35,
+        "rescue_vs_same_opening_weak": 34,
+        "round1_changed_from_H196": 205,
+        "same_opening_weak_wins": 41,
+        "strict_posterior_gain": 109
+      },
+      "every_original_game_independently_replayed": true,
+      "games": 300,
+      "initial_original_deck_posterior": true,
+      "mode": "high",
+      "paired_exact_p": {
+        "H196": 0.9062943247030809,
+        "same_opening_weak": 0.000008364584573428147
+      },
+      "players": 6,
+      "rank_one_triple_firewall_exact_pointwise": true,
+      "start": 2614140600,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H196": 2614140604,
+        "regression_vs_same_opening_weak": 2614140638,
+        "rescue_vs_H196": 2614140611,
+        "rescue_vs_same_opening_weak": 2614140611
+      }
+    },
+    {
+      "job_id": 148071444079,
+      "counts": {
+        "H196_any_triple": 30,
+        "H196_count_rank1": 116,
+        "H196_future_triple": 7,
+        "H196_rank1_all_lost": 23,
+        "H196_wins": 77,
+        "H314_any_triple": 8,
+        "H314_count_rank1": 184,
+        "H314_future_triple": 8,
+        "H314_rank1_all_lost": 0,
+        "H314_wins": 81,
+        "complexity_capped": 17,
+        "opening_changed_from_H196": 199,
+        "plan_eligible": 113,
+        "regression_vs_H196": 27,
+        "regression_vs_same_opening_weak": 8,
+        "rescue_vs_H196": 31,
+        "rescue_vs_same_opening_weak": 35,
+        "round1_changed_from_H196": 199,
+        "same_opening_weak_wins": 54,
+        "strict_posterior_gain": 106
+      },
+      "every_original_game_independently_replayed": true,
+      "games": 300,
+      "initial_original_deck_posterior": true,
+      "mode": "high",
+      "paired_exact_p": {
+        "H196": 0.6940040940761316,
+        "same_opening_weak": 0.000041934157934520044
+      },
+      "players": 6,
+      "rank_one_triple_firewall_exact_pointwise": true,
+      "start": 2615140600,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H196": 2615140605,
+        "regression_vs_same_opening_weak": 2615140605,
+        "rescue_vs_H196": 2615140601,
+        "rescue_vs_same_opening_weak": 2615140601
+      }
+    },
+    {
+      "job_id": 148071443624,
+      "counts": {
+        "H196_any_triple": 32,
+        "H196_count_rank1": 121,
+        "H196_future_triple": 9,
+        "H196_rank1_all_lost": 23,
+        "H196_wins": 71,
+        "H314_any_triple": 20,
+        "H314_count_rank1": 192,
+        "H314_future_triple": 20,
+        "H314_rank1_all_lost": 0,
+        "H314_wins": 70,
+        "complexity_capped": 11,
+        "opening_changed_from_H196": 205,
+        "plan_eligible": 109,
+        "regression_vs_H196": 37,
+        "regression_vs_same_opening_weak": 7,
+        "rescue_vs_H196": 36,
+        "rescue_vs_same_opening_weak": 36,
+        "round1_changed_from_H196": 205,
+        "same_opening_weak_wins": 41,
+        "strict_posterior_gain": 106
+      },
+      "every_original_game_independently_replayed": true,
+      "games": 300,
+      "initial_original_deck_posterior": true,
+      "mode": "low",
+      "paired_exact_p": {
+        "H196": 1,
+        "same_opening_weak": 0.000008963039363152348
+      },
+      "players": 6,
+      "rank_one_triple_firewall_exact_pointwise": true,
+      "start": 2614140600,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H196": 2614140606,
+        "regression_vs_same_opening_weak": 2614140631,
+        "rescue_vs_H196": 2614140603,
+        "rescue_vs_same_opening_weak": 2614140603
+      }
+    },
+    {
+      "job_id": 148071444054,
+      "counts": {
+        "H196_any_triple": 30,
+        "H196_count_rank1": 116,
+        "H196_future_triple": 7,
+        "H196_rank1_all_lost": 23,
+        "H196_wins": 77,
+        "H314_any_triple": 23,
+        "H314_count_rank1": 184,
+        "H314_future_triple": 23,
+        "H314_rank1_all_lost": 0,
+        "H314_wins": 87,
+        "complexity_capped": 21,
+        "opening_changed_from_H196": 199,
+        "plan_eligible": 105,
+        "regression_vs_H196": 30,
+        "regression_vs_same_opening_weak": 9,
+        "rescue_vs_H196": 40,
+        "rescue_vs_same_opening_weak": 41,
+        "round1_changed_from_H196": 199,
+        "same_opening_weak_wins": 55,
+        "strict_posterior_gain": 98
+      },
+      "every_original_game_independently_replayed": true,
+      "games": 300,
+      "initial_original_deck_posterior": true,
+      "mode": "low",
+      "paired_exact_p": {
+        "H196": 0.2819789217936561,
+        "same_opening_weak": 0.000005614100093254137
+      },
+      "players": 6,
+      "rank_one_triple_firewall_exact_pointwise": true,
+      "start": 2615140600,
+      "untouched_holdouts_used": false,
+      "witness_seeds": {
+        "regression_vs_H196": 2615140605,
+        "regression_vs_same_opening_weak": 2615140605,
+        "rescue_vs_H196": 2615140600,
+        "rescue_vs_same_opening_weak": 2615140600
+      }
+    }
+  ]
+}

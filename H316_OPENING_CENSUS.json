@@ -1,0 +1,103 @@
+{
+  "local_research_label": "H316 original deck opening only, H315-independent first round BookSix mirror checked exact frozen H314 source",
+  "championship_holdouts_used": false,
+  "all_rank_first_round_firewall_proved": true,
+  "cohorts": [
+    {
+      "players": 6,
+      "start": 2815160000,
+      "n": 50000,
+      "protected": 6,
+      "modes": {
+        "duplicate_cyclic": {
+          "unique1": 31537,
+          "unique1and2": 17215,
+          "future_triple": 282
+        },
+        "low": {
+          "unique1": 31537,
+          "unique1and2": 17937,
+          "future_triple": 383
+        },
+        "high": {
+          "unique1": 31537,
+          "unique1and2": 16280,
+          "future_triple": 3224
+        }
+      },
+      "original_H196_BookSix": {
+        "unique1": 22268,
+        "rank1_triple": 3692,
+        "future_triple": 1690
+      },
+      "paired_H314_same_deals": {
+        "high": {
+          "future_triple": 1723,
+          "H316_zero_H314_one": 1701,
+          "H316_one_H314_zero": 260,
+          "both_one": 22,
+          "p_two_sided": 5.067125212728514e-259
+        },
+        "low": {
+          "future_triple": 3477,
+          "H316_zero_H314_one": 3437,
+          "H316_one_H314_zero": 242,
+          "both_one": 40
+        }
+      }
+    },
+    {
+      "players": 5,
+      "start": 2815250000,
+      "n": 40000,
+      "protected": 8,
+      "modes": {
+        "duplicate_cyclic": {
+          "unique1": 28020,
+          "unique1and2": 10779,
+          "future_triple": 105
+        },
+        "low": {
+          "unique1": 28020,
+          "unique1and2": 14992,
+          "future_triple": 23
+        },
+        "high": {
+          "unique1": 28020,
+          "unique1and2": 7329,
+          "future_triple": 4482
+        }
+      },
+      "comparison_caveat": "nonchampion five opening only"
+    },
+    {
+      "players": 4,
+      "start": 2815350000,
+      "n": 40000,
+      "protected": 10,
+      "modes": {
+        "duplicate_cyclic": {
+          "unique1": 30439,
+          "unique1and2": 10675,
+          "future_triple": 0
+        },
+        "low": {
+          "unique1": 30439,
+          "unique1and2": 14553,
+          "future_triple": 0
+        },
+        "high": {
+          "unique1": 30439,
+          "unique1and2": 7627,
+          "future_triple": 0
+        }
+      },
+      "comparison_caveat": "nonchampion four opening only"
+    }
+  ],
+  "exhaustive_private_hand_vectors": {
+    "4": 52890,
+    "5": 22275,
+    "6": 11412
+  }
+}
