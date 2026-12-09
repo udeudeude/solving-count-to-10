@@ -1,0 +1,1145 @@
+{
+  "source": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48409805554",
+  "verified": "7 of 7 H355 jobs completed successfully",
+  "records": [
+    {
+      "job_id": 148681990594,
+      "counts": {
+        "baseline_min4_any_rank_triple": 30,
+        "baseline_min4_naive_full_wins": 218,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 29,
+        "baseline_min4_rank5_triple": 1,
+        "baseline_min4_rank6_triple": 0,
+        "baseline_min4_rank7_triple": 0,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 7566,
+        "baseline_min4_through2": 5273,
+        "baseline_min4_through3": 3329,
+        "baseline_min4_through4": 2159,
+        "busy_cycle5_any_rank_triple": 0,
+        "busy_cycle5_naive_full_wins": 185,
+        "busy_cycle5_rank10_triple": 0,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 0,
+        "busy_cycle5_rank6_triple": 0,
+        "busy_cycle5_rank7_triple": 0,
+        "busy_cycle5_rank8_triple": 0,
+        "busy_cycle5_rank9_triple": 0,
+        "busy_cycle5_through1": 7566,
+        "busy_cycle5_through2": 5273,
+        "busy_cycle5_through3": 3329,
+        "busy_cycle5_through4": 783,
+        "busy_cycle5_vs_baseline_naive_full_regression": 94,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 61,
+        "busy_cycle5_vs_baseline_through4_regression": 1376,
+        "busy_cycle5_vs_baseline_through4_rescue": 0,
+        "games": 10000,
+        "idle_cycle5_any_rank_triple": 0,
+        "idle_cycle5_naive_full_wins": 204,
+        "idle_cycle5_rank10_triple": 0,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 0,
+        "idle_cycle5_rank6_triple": 0,
+        "idle_cycle5_rank7_triple": 0,
+        "idle_cycle5_rank8_triple": 0,
+        "idle_cycle5_rank9_triple": 0,
+        "idle_cycle5_through1": 7566,
+        "idle_cycle5_through2": 5273,
+        "idle_cycle5_through3": 3329,
+        "idle_cycle5_through4": 1565,
+        "idle_cycle5_vs_baseline_naive_full_regression": 57,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 43,
+        "idle_cycle5_vs_baseline_through4_regression": 594,
+        "idle_cycle5_vs_baseline_through4_rescue": 0,
+        "idle_min5_any_rank_triple": 6,
+        "idle_min5_naive_full_wins": 196,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 6,
+        "idle_min5_rank6_triple": 0,
+        "idle_min5_rank7_triple": 0,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 7566,
+        "idle_min5_through2": 5273,
+        "idle_min5_through3": 3329,
+        "idle_min5_through4": 1565,
+        "idle_min5_vs_baseline_naive_full_regression": 31,
+        "idle_min5_vs_baseline_naive_full_rescue": 9,
+        "idle_min5_vs_baseline_through4_regression": 594,
+        "idle_min5_vs_baseline_through4_rescue": 0
+      },
+      "first_row_only_metrics": true,
+      "full_game_continuation": "same weak lowest-useful, no Bayesian posterior",
+      "full_games": 2000,
+      "full_physical_replay": true,
+      "games": 10000,
+      "hidden_hand_leak": false,
+      "paired": {
+        "busy_cycle5": {
+          "naive_full": {
+            "exact_p": 0.009932668383372013,
+            "regression": 94,
+            "rescue": 61
+          },
+          "through4": {
+            "exact_p": 0,
+            "regression": 1376,
+            "rescue": 0
+          }
+        },
+        "idle_cycle5": {
+          "naive_full": {
+            "exact_p": 0.19334790449564246,
+            "regression": 57,
+            "rescue": 43
+          },
+          "through4": {
+            "exact_p": 3.084697427331692e-179,
+            "regression": 594,
+            "rescue": 0
+          }
+        },
+        "idle_min5": {
+          "naive_full": {
+            "exact_p": 0.0006795482549932785,
+            "regression": 31,
+            "rescue": 9
+          },
+          "through4": {
+            "exact_p": 3.084697427331692e-179,
+            "regression": 594,
+            "rescue": 0
+          }
+        }
+      },
+      "players": 4,
+      "rules": "original 30 cards; 4/5/6 full seats and 7/6/5 rounds",
+      "start": 14984000000,
+      "witnesses": {
+        "baseline_min4_rank4_triple": 14984000040,
+        "busy_cycle5_vs_baseline_naive_full_regression": 14984000020,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 14984000018,
+        "busy_cycle5_vs_baseline_through4_regression": 14984000009,
+        "idle_cycle5_vs_baseline_naive_full_regression": 14984000038,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 14984000030,
+        "idle_cycle5_vs_baseline_through4_regression": 14984000009,
+        "idle_min5_vs_baseline_naive_full_regression": 14984000038,
+        "idle_min5_vs_baseline_naive_full_rescue": 14984000013,
+        "idle_min5_vs_baseline_through4_regression": 14984000009
+      }
+    },
+    {
+      "job_id": 148681990938,
+      "counts": {
+        "baseline_min4_any_rank_triple": 41,
+        "baseline_min4_naive_full_wins": 235,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 41,
+        "baseline_min4_rank5_triple": 0,
+        "baseline_min4_rank6_triple": 0,
+        "baseline_min4_rank7_triple": 0,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 7544,
+        "baseline_min4_through2": 5145,
+        "baseline_min4_through3": 3289,
+        "baseline_min4_through4": 2147,
+        "busy_cycle5_any_rank_triple": 0,
+        "busy_cycle5_naive_full_wins": 205,
+        "busy_cycle5_rank10_triple": 0,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 0,
+        "busy_cycle5_rank6_triple": 0,
+        "busy_cycle5_rank7_triple": 0,
+        "busy_cycle5_rank8_triple": 0,
+        "busy_cycle5_rank9_triple": 0,
+        "busy_cycle5_through1": 7544,
+        "busy_cycle5_through2": 5145,
+        "busy_cycle5_through3": 3289,
+        "busy_cycle5_through4": 751,
+        "busy_cycle5_vs_baseline_naive_full_regression": 106,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 76,
+        "busy_cycle5_vs_baseline_through4_regression": 1396,
+        "busy_cycle5_vs_baseline_through4_rescue": 0,
+        "games": 10000,
+        "idle_cycle5_any_rank_triple": 0,
+        "idle_cycle5_naive_full_wins": 224,
+        "idle_cycle5_rank10_triple": 0,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 0,
+        "idle_cycle5_rank6_triple": 0,
+        "idle_cycle5_rank7_triple": 0,
+        "idle_cycle5_rank8_triple": 0,
+        "idle_cycle5_rank9_triple": 0,
+        "idle_cycle5_through1": 7544,
+        "idle_cycle5_through2": 5145,
+        "idle_cycle5_through3": 3289,
+        "idle_cycle5_through4": 1554,
+        "idle_cycle5_vs_baseline_naive_full_regression": 66,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 55,
+        "idle_cycle5_vs_baseline_through4_regression": 593,
+        "idle_cycle5_vs_baseline_through4_rescue": 0,
+        "idle_min5_any_rank_triple": 12,
+        "idle_min5_naive_full_wins": 208,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 12,
+        "idle_min5_rank6_triple": 0,
+        "idle_min5_rank7_triple": 0,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 7544,
+        "idle_min5_through2": 5145,
+        "idle_min5_through3": 3289,
+        "idle_min5_through4": 1554,
+        "idle_min5_vs_baseline_naive_full_regression": 35,
+        "idle_min5_vs_baseline_naive_full_rescue": 8,
+        "idle_min5_vs_baseline_through4_regression": 593,
+        "idle_min5_vs_baseline_through4_rescue": 0
+      },
+      "first_row_only_metrics": true,
+      "full_game_continuation": "same weak lowest-useful, no Bayesian posterior",
+      "full_games": 2000,
+      "full_physical_replay": true,
+      "games": 10000,
+      "hidden_hand_leak": false,
+      "paired": {
+        "busy_cycle5": {
+          "naive_full": {
+            "exact_p": 0.031301783942613494,
+            "regression": 106,
+            "rescue": 76
+          },
+          "through4": {
+            "exact_p": 0,
+            "regression": 1396,
+            "rescue": 0
+          }
+        },
+        "idle_cycle5": {
+          "naive_full": {
+            "exact_p": 0.3633632605480977,
+            "regression": 66,
+            "rescue": 55
+          },
+          "through4": {
+            "exact_p": 6.169394854663383e-179,
+            "regression": 593,
+            "rescue": 0
+          }
+        },
+        "idle_min5": {
+          "naive_full": {
+            "exact_p": 0.000041934157934520044,
+            "regression": 35,
+            "rescue": 8
+          },
+          "through4": {
+            "exact_p": 6.169394854663383e-179,
+            "regression": 593,
+            "rescue": 0
+          }
+        }
+      },
+      "players": 4,
+      "rules": "original 30 cards; 4/5/6 full seats and 7/6/5 rounds",
+      "start": 14985000000,
+      "witnesses": {
+        "baseline_min4_rank4_triple": 14985000191,
+        "busy_cycle5_vs_baseline_naive_full_regression": 14985000024,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 14985000004,
+        "busy_cycle5_vs_baseline_through4_regression": 14985000016,
+        "idle_cycle5_vs_baseline_naive_full_regression": 14985000024,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 14985000006,
+        "idle_cycle5_vs_baseline_through4_regression": 14985000018,
+        "idle_min5_vs_baseline_naive_full_regression": 14985000024,
+        "idle_min5_vs_baseline_naive_full_rescue": 14985000126,
+        "idle_min5_vs_baseline_through4_regression": 14985000018
+      }
+    },
+    {
+      "job_id": 148681990883,
+      "counts": {
+        "baseline_min4_any_rank_triple": 490,
+        "baseline_min4_naive_full_wins": 94,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 473,
+        "baseline_min4_rank5_triple": 17,
+        "baseline_min4_rank6_triple": 0,
+        "baseline_min4_rank7_triple": 0,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 7003,
+        "baseline_min4_through2": 4524,
+        "baseline_min4_through3": 2772,
+        "baseline_min4_through4": 1668,
+        "busy_cycle5_any_rank_triple": 4,
+        "busy_cycle5_naive_full_wins": 61,
+        "busy_cycle5_rank10_triple": 0,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 0,
+        "busy_cycle5_rank6_triple": 0,
+        "busy_cycle5_rank7_triple": 2,
+        "busy_cycle5_rank8_triple": 0,
+        "busy_cycle5_rank9_triple": 2,
+        "busy_cycle5_through1": 7003,
+        "busy_cycle5_through2": 4524,
+        "busy_cycle5_through3": 2772,
+        "busy_cycle5_through4": 999,
+        "busy_cycle5_vs_baseline_naive_full_regression": 71,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 38,
+        "busy_cycle5_vs_baseline_through4_regression": 991,
+        "busy_cycle5_vs_baseline_through4_rescue": 322,
+        "games": 10000,
+        "idle_cycle5_any_rank_triple": 4,
+        "idle_cycle5_naive_full_wins": 70,
+        "idle_cycle5_rank10_triple": 0,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 0,
+        "idle_cycle5_rank6_triple": 0,
+        "idle_cycle5_rank7_triple": 3,
+        "idle_cycle5_rank8_triple": 0,
+        "idle_cycle5_rank9_triple": 1,
+        "idle_cycle5_through1": 7003,
+        "idle_cycle5_through2": 4524,
+        "idle_cycle5_through3": 2772,
+        "idle_cycle5_through4": 1412,
+        "idle_cycle5_vs_baseline_naive_full_regression": 60,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 36,
+        "idle_cycle5_vs_baseline_through4_regression": 764,
+        "idle_cycle5_vs_baseline_through4_rescue": 508,
+        "idle_min5_any_rank_triple": 188,
+        "idle_min5_naive_full_wins": 69,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 179,
+        "idle_min5_rank6_triple": 9,
+        "idle_min5_rank7_triple": 0,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 7003,
+        "idle_min5_through2": 4524,
+        "idle_min5_through3": 2772,
+        "idle_min5_through4": 1412,
+        "idle_min5_vs_baseline_naive_full_regression": 42,
+        "idle_min5_vs_baseline_naive_full_rescue": 17,
+        "idle_min5_vs_baseline_through4_regression": 764,
+        "idle_min5_vs_baseline_through4_rescue": 508
+      },
+      "first_row_only_metrics": true,
+      "full_game_continuation": "same weak lowest-useful, no Bayesian posterior",
+      "full_games": 2000,
+      "full_physical_replay": true,
+      "games": 10000,
+      "hidden_hand_leak": false,
+      "paired": {
+        "busy_cycle5": {
+          "naive_full": {
+            "exact_p": 0.0020331695313091317,
+            "regression": 71,
+            "rescue": 38
+          },
+          "through4": {
+            "exact_p": 1.860512898700124e-79,
+            "regression": 991,
+            "rescue": 322
+          }
+        },
+        "idle_cycle5": {
+          "naive_full": {
+            "exact_p": 0.018433352931462543,
+            "regression": 60,
+            "rescue": 36
+          },
+          "through4": {
+            "exact_p": 7.301399618436385e-13,
+            "regression": 764,
+            "rescue": 508
+          }
+        },
+        "idle_min5": {
+          "naive_full": {
+            "exact_p": 0.0015471669302425245,
+            "regression": 42,
+            "rescue": 17
+          },
+          "through4": {
+            "exact_p": 7.301399618436385e-13,
+            "regression": 764,
+            "rescue": 508
+          }
+        }
+      },
+      "players": 5,
+      "rules": "original 30 cards; 4/5/6 full seats and 7/6/5 rounds",
+      "start": 14994000000,
+      "witnesses": {
+        "baseline_min4_rank4_triple": 14994000051,
+        "busy_cycle5_vs_baseline_naive_full_regression": 14994000031,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 14994000059,
+        "busy_cycle5_vs_baseline_through4_regression": 14994000002,
+        "busy_cycle5_vs_baseline_through4_rescue": 14994000073,
+        "idle_cycle5_vs_baseline_naive_full_regression": 14994000031,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 14994000059,
+        "idle_cycle5_vs_baseline_through4_regression": 14994000002,
+        "idle_cycle5_vs_baseline_through4_rescue": 14994000018,
+        "idle_min5_vs_baseline_naive_full_regression": 14994000031,
+        "idle_min5_vs_baseline_naive_full_rescue": 14994000138,
+        "idle_min5_vs_baseline_through4_regression": 14994000002,
+        "idle_min5_vs_baseline_through4_rescue": 14994000018
+      }
+    },
+    {
+      "job_id": 148681991058,
+      "counts": {
+        "baseline_min4_any_rank_triple": 480,
+        "baseline_min4_naive_full_wins": 111,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 459,
+        "baseline_min4_rank5_triple": 20,
+        "baseline_min4_rank6_triple": 1,
+        "baseline_min4_rank7_triple": 0,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 6910,
+        "baseline_min4_through2": 4461,
+        "baseline_min4_through3": 2771,
+        "baseline_min4_through4": 1653,
+        "busy_cycle5_any_rank_triple": 7,
+        "busy_cycle5_naive_full_wins": 54,
+        "busy_cycle5_rank10_triple": 0,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 0,
+        "busy_cycle5_rank6_triple": 2,
+        "busy_cycle5_rank7_triple": 1,
+        "busy_cycle5_rank8_triple": 0,
+        "busy_cycle5_rank9_triple": 4,
+        "busy_cycle5_through1": 6910,
+        "busy_cycle5_through2": 4461,
+        "busy_cycle5_through3": 2771,
+        "busy_cycle5_through4": 1007,
+        "busy_cycle5_vs_baseline_naive_full_regression": 89,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 32,
+        "busy_cycle5_vs_baseline_through4_regression": 990,
+        "busy_cycle5_vs_baseline_through4_rescue": 344,
+        "games": 10000,
+        "idle_cycle5_any_rank_triple": 5,
+        "idle_cycle5_naive_full_wins": 66,
+        "idle_cycle5_rank10_triple": 0,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 0,
+        "idle_cycle5_rank6_triple": 1,
+        "idle_cycle5_rank7_triple": 2,
+        "idle_cycle5_rank8_triple": 1,
+        "idle_cycle5_rank9_triple": 1,
+        "idle_cycle5_through1": 6910,
+        "idle_cycle5_through2": 4461,
+        "idle_cycle5_through3": 2771,
+        "idle_cycle5_through4": 1426,
+        "idle_cycle5_vs_baseline_naive_full_regression": 77,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 32,
+        "idle_cycle5_vs_baseline_through4_regression": 735,
+        "idle_cycle5_vs_baseline_through4_rescue": 508,
+        "idle_min5_any_rank_triple": 186,
+        "idle_min5_naive_full_wins": 83,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 178,
+        "idle_min5_rank6_triple": 8,
+        "idle_min5_rank7_triple": 0,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 6910,
+        "idle_min5_through2": 4461,
+        "idle_min5_through3": 2771,
+        "idle_min5_through4": 1426,
+        "idle_min5_vs_baseline_naive_full_regression": 47,
+        "idle_min5_vs_baseline_naive_full_rescue": 19,
+        "idle_min5_vs_baseline_through4_regression": 735,
+        "idle_min5_vs_baseline_through4_rescue": 508
+      },
+      "first_row_only_metrics": true,
+      "full_game_continuation": "same weak lowest-useful, no Bayesian posterior",
+      "full_games": 2000,
+      "full_physical_replay": true,
+      "games": 10000,
+      "hidden_hand_leak": false,
+      "paired": {
+        "busy_cycle5": {
+          "naive_full": {
+            "exact_p": 2.149916251790228e-7,
+            "regression": 89,
+            "rescue": 32
+          },
+          "through4": {
+            "exact_p": 1.027814972911665e-72,
+            "regression": 990,
+            "rescue": 344
+          }
+        },
+        "idle_cycle5": {
+          "naive_full": {
+            "exact_p": 0.000019380484093664115,
+            "regression": 77,
+            "rescue": 32
+          },
+          "through4": {
+            "exact_p": 1.2958547148897538e-10,
+            "regression": 735,
+            "rescue": 508
+          }
+        },
+        "idle_min5": {
+          "naive_full": {
+            "exact_p": 0.0007561070639613921,
+            "regression": 47,
+            "rescue": 19
+          },
+          "through4": {
+            "exact_p": 1.2958547148897538e-10,
+            "regression": 735,
+            "rescue": 508
+          }
+        }
+      },
+      "players": 5,
+      "rules": "original 30 cards; 4/5/6 full seats and 7/6/5 rounds",
+      "start": 14995000000,
+      "witnesses": {
+        "baseline_min4_rank4_triple": 14995000052,
+        "busy_cycle5_vs_baseline_naive_full_regression": 14995000013,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 14995000090,
+        "busy_cycle5_vs_baseline_through4_regression": 14995000013,
+        "busy_cycle5_vs_baseline_through4_rescue": 14995000005,
+        "idle_cycle5_vs_baseline_naive_full_regression": 14995000059,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 14995000090,
+        "idle_cycle5_vs_baseline_through4_regression": 14995000001,
+        "idle_cycle5_vs_baseline_through4_rescue": 14995000005,
+        "idle_min5_vs_baseline_naive_full_regression": 14995000057,
+        "idle_min5_vs_baseline_naive_full_rescue": 14995000213,
+        "idle_min5_vs_baseline_through4_regression": 14995000001,
+        "idle_min5_vs_baseline_through4_rescue": 14995000005
+      }
+    },
+    {
+      "job_id": 148681990920,
+      "counts": {
+        "baseline_min4_any_rank_triple": 1611,
+        "baseline_min4_naive_full_wins": 43,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 1424,
+        "baseline_min4_rank5_triple": 175,
+        "baseline_min4_rank6_triple": 12,
+        "baseline_min4_rank7_triple": 1,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 6317,
+        "baseline_min4_through2": 3727,
+        "baseline_min4_through3": 2254,
+        "baseline_min4_through4": 1003,
+        "busy_cycle5_any_rank_triple": 79,
+        "busy_cycle5_naive_full_wins": 21,
+        "busy_cycle5_rank10_triple": 17,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 20,
+        "busy_cycle5_rank6_triple": 11,
+        "busy_cycle5_rank7_triple": 11,
+        "busy_cycle5_rank8_triple": 6,
+        "busy_cycle5_rank9_triple": 14,
+        "busy_cycle5_through1": 6317,
+        "busy_cycle5_through2": 3727,
+        "busy_cycle5_through3": 2254,
+        "busy_cycle5_through4": 803,
+        "busy_cycle5_vs_baseline_naive_full_regression": 40,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 18,
+        "busy_cycle5_vs_baseline_through4_regression": 634,
+        "busy_cycle5_vs_baseline_through4_rescue": 434,
+        "games": 10000,
+        "idle_cycle5_any_rank_triple": 74,
+        "idle_cycle5_naive_full_wins": 31,
+        "idle_cycle5_rank10_triple": 11,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 21,
+        "idle_cycle5_rank6_triple": 13,
+        "idle_cycle5_rank7_triple": 11,
+        "idle_cycle5_rank8_triple": 8,
+        "idle_cycle5_rank9_triple": 10,
+        "idle_cycle5_through1": 6317,
+        "idle_cycle5_through2": 3727,
+        "idle_cycle5_through3": 2254,
+        "idle_cycle5_through4": 1143,
+        "idle_cycle5_vs_baseline_naive_full_regression": 38,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 26,
+        "idle_cycle5_vs_baseline_through4_regression": 519,
+        "idle_cycle5_vs_baseline_through4_rescue": 659,
+        "idle_min5_any_rank_triple": 985,
+        "idle_min5_naive_full_wins": 33,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 895,
+        "idle_min5_rank6_triple": 87,
+        "idle_min5_rank7_triple": 4,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 6317,
+        "idle_min5_through2": 3727,
+        "idle_min5_through3": 2254,
+        "idle_min5_through4": 1143,
+        "idle_min5_vs_baseline_naive_full_regression": 26,
+        "idle_min5_vs_baseline_naive_full_rescue": 16,
+        "idle_min5_vs_baseline_through4_regression": 519,
+        "idle_min5_vs_baseline_through4_rescue": 659
+      },
+      "first_row_only_metrics": true,
+      "full_game_continuation": "same weak lowest-useful, no Bayesian posterior",
+      "full_games": 2000,
+      "full_physical_replay": true,
+      "games": 10000,
+      "hidden_hand_leak": false,
+      "paired": {
+        "busy_cycle5": {
+          "naive_full": {
+            "exact_p": 0.005354859650800292,
+            "regression": 40,
+            "rescue": 18
+          },
+          "through4": {
+            "exact_p": 1.0173616926450862e-9,
+            "regression": 634,
+            "rescue": 434
+          }
+        },
+        "idle_cycle5": {
+          "naive_full": {
+            "exact_p": 0.16864291143970336,
+            "regression": 38,
+            "rescue": 26
+          },
+          "through4": {
+            "exact_p": 0.000050281473721433325,
+            "regression": 519,
+            "rescue": 659
+          }
+        },
+        "idle_min5": {
+          "naive_full": {
+            "exact_p": 0.16414940178310644,
+            "regression": 26,
+            "rescue": 16
+          },
+          "through4": {
+            "exact_p": 0.000050281473721433325,
+            "regression": 519,
+            "rescue": 659
+          }
+        }
+      },
+      "players": 6,
+      "rules": "original 30 cards; 4/5/6 full seats and 7/6/5 rounds",
+      "start": 15004000000,
+      "witnesses": {
+        "baseline_min4_rank4_triple": 15004000000,
+        "busy_cycle5_vs_baseline_naive_full_regression": 15004000025,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 15004000119,
+        "busy_cycle5_vs_baseline_through4_regression": 15004000009,
+        "busy_cycle5_vs_baseline_through4_rescue": 15004000003,
+        "idle_cycle5_vs_baseline_naive_full_regression": 15004000025,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 15004000119,
+        "idle_cycle5_vs_baseline_through4_regression": 15004000009,
+        "idle_cycle5_vs_baseline_through4_rescue": 15004000003,
+        "idle_min5_vs_baseline_naive_full_regression": 15004000025,
+        "idle_min5_vs_baseline_naive_full_rescue": 15004000008,
+        "idle_min5_vs_baseline_through4_regression": 15004000009,
+        "idle_min5_vs_baseline_through4_rescue": 15004000003
+      }
+    },
+    {
+      "job_id": 148681990999,
+      "counts": {
+        "baseline_min4_any_rank_triple": 1599,
+        "baseline_min4_naive_full_wins": 48,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 1443,
+        "baseline_min4_rank5_triple": 151,
+        "baseline_min4_rank6_triple": 9,
+        "baseline_min4_rank7_triple": 0,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 6229,
+        "baseline_min4_through2": 3669,
+        "baseline_min4_through3": 2223,
+        "baseline_min4_through4": 1021,
+        "busy_cycle5_any_rank_triple": 55,
+        "busy_cycle5_naive_full_wins": 31,
+        "busy_cycle5_rank10_triple": 11,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 16,
+        "busy_cycle5_rank6_triple": 12,
+        "busy_cycle5_rank7_triple": 5,
+        "busy_cycle5_rank8_triple": 3,
+        "busy_cycle5_rank9_triple": 8,
+        "busy_cycle5_through1": 6229,
+        "busy_cycle5_through2": 3669,
+        "busy_cycle5_through3": 2223,
+        "busy_cycle5_through4": 791,
+        "busy_cycle5_vs_baseline_naive_full_regression": 38,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 21,
+        "busy_cycle5_vs_baseline_through4_regression": 641,
+        "busy_cycle5_vs_baseline_through4_rescue": 411,
+        "games": 10000,
+        "idle_cycle5_any_rank_triple": 49,
+        "idle_cycle5_naive_full_wins": 37,
+        "idle_cycle5_rank10_triple": 8,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 18,
+        "idle_cycle5_rank6_triple": 14,
+        "idle_cycle5_rank7_triple": 3,
+        "idle_cycle5_rank8_triple": 3,
+        "idle_cycle5_rank9_triple": 3,
+        "idle_cycle5_through1": 6229,
+        "idle_cycle5_through2": 3669,
+        "idle_cycle5_through3": 2223,
+        "idle_cycle5_through4": 1122,
+        "idle_cycle5_vs_baseline_naive_full_regression": 39,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 28,
+        "idle_cycle5_vs_baseline_through4_regression": 541,
+        "idle_cycle5_vs_baseline_through4_rescue": 642,
+        "idle_min5_any_rank_triple": 977,
+        "idle_min5_naive_full_wins": 39,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 874,
+        "idle_min5_rank6_triple": 100,
+        "idle_min5_rank7_triple": 3,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 6229,
+        "idle_min5_through2": 3669,
+        "idle_min5_through3": 2223,
+        "idle_min5_through4": 1122,
+        "idle_min5_vs_baseline_naive_full_regression": 29,
+        "idle_min5_vs_baseline_naive_full_rescue": 20,
+        "idle_min5_vs_baseline_through4_regression": 541,
+        "idle_min5_vs_baseline_through4_rescue": 642
+      },
+      "first_row_only_metrics": true,
+      "full_game_continuation": "same weak lowest-useful, no Bayesian posterior",
+      "full_games": 2000,
+      "full_physical_replay": true,
+      "games": 10000,
+      "hidden_hand_leak": false,
+      "paired": {
+        "busy_cycle5": {
+          "naive_full": {
+            "exact_p": 0.036343179957053884,
+            "regression": 38,
+            "rescue": 21
+          },
+          "through4": {
+            "exact_p": 1.3589610446556064e-12,
+            "regression": 641,
+            "rescue": 411
+          }
+        },
+        "idle_cycle5": {
+          "naive_full": {
+            "exact_p": 0.22154872964481115,
+            "regression": 39,
+            "rescue": 28
+          },
+          "through4": {
+            "exact_p": 0.0036264564935243188,
+            "regression": 541,
+            "rescue": 642
+          }
+        },
+        "idle_min5": {
+          "naive_full": {
+            "exact_p": 0.2528697301676033,
+            "regression": 29,
+            "rescue": 20
+          },
+          "through4": {
+            "exact_p": 0.0036264564935243188,
+            "regression": 541,
+            "rescue": 642
+          }
+        }
+      },
+      "players": 6,
+      "rules": "original 30 cards; 4/5/6 full seats and 7/6/5 rounds",
+      "start": 15005000000,
+      "witnesses": {
+        "baseline_min4_rank4_triple": 15005000003,
+        "busy_cycle5_vs_baseline_naive_full_regression": 15005000037,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 15005000078,
+        "busy_cycle5_vs_baseline_through4_regression": 15005000000,
+        "busy_cycle5_vs_baseline_through4_rescue": 15005000018,
+        "idle_cycle5_vs_baseline_naive_full_regression": 15005000037,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 15005000010,
+        "idle_cycle5_vs_baseline_through4_regression": 15005000008,
+        "idle_cycle5_vs_baseline_through4_rescue": 15005000010,
+        "idle_min5_vs_baseline_naive_full_regression": 15005000037,
+        "idle_min5_vs_baseline_naive_full_rescue": 15005000010,
+        "idle_min5_vs_baseline_through4_regression": 15005000008,
+        "idle_min5_vs_baseline_through4_rescue": 15005000010
+      }
+    }
+  ],
+  "pooled": {
+    "4": {
+      "games": 20000,
+      "full_games": 4000,
+      "starts": [
+        14984000000,
+        14985000000
+      ],
+      "jobs": [
+        148681990594,
+        148681990938
+      ],
+      "counts": {
+        "baseline_min4_any_rank_triple": 71,
+        "baseline_min4_naive_full_wins": 453,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 70,
+        "baseline_min4_rank5_triple": 1,
+        "baseline_min4_rank6_triple": 0,
+        "baseline_min4_rank7_triple": 0,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 15110,
+        "baseline_min4_through2": 10418,
+        "baseline_min4_through3": 6618,
+        "baseline_min4_through4": 4306,
+        "busy_cycle5_any_rank_triple": 0,
+        "busy_cycle5_naive_full_wins": 390,
+        "busy_cycle5_rank10_triple": 0,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 0,
+        "busy_cycle5_rank6_triple": 0,
+        "busy_cycle5_rank7_triple": 0,
+        "busy_cycle5_rank8_triple": 0,
+        "busy_cycle5_rank9_triple": 0,
+        "busy_cycle5_through1": 15110,
+        "busy_cycle5_through2": 10418,
+        "busy_cycle5_through3": 6618,
+        "busy_cycle5_through4": 1534,
+        "busy_cycle5_vs_baseline_naive_full_regression": 200,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 137,
+        "busy_cycle5_vs_baseline_through4_regression": 2772,
+        "busy_cycle5_vs_baseline_through4_rescue": 0,
+        "games": 20000,
+        "idle_cycle5_any_rank_triple": 0,
+        "idle_cycle5_naive_full_wins": 428,
+        "idle_cycle5_rank10_triple": 0,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 0,
+        "idle_cycle5_rank6_triple": 0,
+        "idle_cycle5_rank7_triple": 0,
+        "idle_cycle5_rank8_triple": 0,
+        "idle_cycle5_rank9_triple": 0,
+        "idle_cycle5_through1": 15110,
+        "idle_cycle5_through2": 10418,
+        "idle_cycle5_through3": 6618,
+        "idle_cycle5_through4": 3119,
+        "idle_cycle5_vs_baseline_naive_full_regression": 123,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 98,
+        "idle_cycle5_vs_baseline_through4_regression": 1187,
+        "idle_cycle5_vs_baseline_through4_rescue": 0,
+        "idle_min5_any_rank_triple": 18,
+        "idle_min5_naive_full_wins": 404,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 18,
+        "idle_min5_rank6_triple": 0,
+        "idle_min5_rank7_triple": 0,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 15110,
+        "idle_min5_through2": 10418,
+        "idle_min5_through3": 6618,
+        "idle_min5_through4": 3119,
+        "idle_min5_vs_baseline_naive_full_regression": 66,
+        "idle_min5_vs_baseline_naive_full_rescue": 17,
+        "idle_min5_vs_baseline_through4_regression": 1187,
+        "idle_min5_vs_baseline_through4_rescue": 0
+      },
+      "paired": {
+        "idle_min5": {
+          "through4": {
+            "rescue": 0,
+            "regression": 1187,
+            "p_exact": 0
+          },
+          "naive_full": {
+            "rescue": 17,
+            "regression": 66,
+            "p_exact": 5.602931385053243e-8
+          }
+        },
+        "idle_cycle5": {
+          "through4": {
+            "rescue": 0,
+            "regression": 1187,
+            "p_exact": 0
+          },
+          "naive_full": {
+            "rescue": 98,
+            "regression": 123,
+            "p_exact": 0.10622547237437059
+          }
+        },
+        "busy_cycle5": {
+          "through4": {
+            "rescue": 0,
+            "regression": 2772,
+            "p_exact": 0
+          },
+          "naive_full": {
+            "rescue": 137,
+            "regression": 200,
+            "p_exact": 0.0007087973284212065
+          }
+        }
+      }
+    },
+    "5": {
+      "games": 20000,
+      "full_games": 4000,
+      "starts": [
+        14994000000,
+        14995000000
+      ],
+      "jobs": [
+        148681990883,
+        148681991058
+      ],
+      "counts": {
+        "baseline_min4_any_rank_triple": 970,
+        "baseline_min4_naive_full_wins": 205,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 932,
+        "baseline_min4_rank5_triple": 37,
+        "baseline_min4_rank6_triple": 1,
+        "baseline_min4_rank7_triple": 0,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 13913,
+        "baseline_min4_through2": 8985,
+        "baseline_min4_through3": 5543,
+        "baseline_min4_through4": 3321,
+        "busy_cycle5_any_rank_triple": 11,
+        "busy_cycle5_naive_full_wins": 115,
+        "busy_cycle5_rank10_triple": 0,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 0,
+        "busy_cycle5_rank6_triple": 2,
+        "busy_cycle5_rank7_triple": 3,
+        "busy_cycle5_rank8_triple": 0,
+        "busy_cycle5_rank9_triple": 6,
+        "busy_cycle5_through1": 13913,
+        "busy_cycle5_through2": 8985,
+        "busy_cycle5_through3": 5543,
+        "busy_cycle5_through4": 2006,
+        "busy_cycle5_vs_baseline_naive_full_regression": 160,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 70,
+        "busy_cycle5_vs_baseline_through4_regression": 1981,
+        "busy_cycle5_vs_baseline_through4_rescue": 666,
+        "games": 20000,
+        "idle_cycle5_any_rank_triple": 9,
+        "idle_cycle5_naive_full_wins": 136,
+        "idle_cycle5_rank10_triple": 0,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 0,
+        "idle_cycle5_rank6_triple": 1,
+        "idle_cycle5_rank7_triple": 5,
+        "idle_cycle5_rank8_triple": 1,
+        "idle_cycle5_rank9_triple": 2,
+        "idle_cycle5_through1": 13913,
+        "idle_cycle5_through2": 8985,
+        "idle_cycle5_through3": 5543,
+        "idle_cycle5_through4": 2838,
+        "idle_cycle5_vs_baseline_naive_full_regression": 137,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 68,
+        "idle_cycle5_vs_baseline_through4_regression": 1499,
+        "idle_cycle5_vs_baseline_through4_rescue": 1016,
+        "idle_min5_any_rank_triple": 374,
+        "idle_min5_naive_full_wins": 152,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 357,
+        "idle_min5_rank6_triple": 17,
+        "idle_min5_rank7_triple": 0,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 13913,
+        "idle_min5_through2": 8985,
+        "idle_min5_through3": 5543,
+        "idle_min5_through4": 2838,
+        "idle_min5_vs_baseline_naive_full_regression": 89,
+        "idle_min5_vs_baseline_naive_full_rescue": 36,
+        "idle_min5_vs_baseline_through4_regression": 1499,
+        "idle_min5_vs_baseline_through4_rescue": 1016
+      },
+      "paired": {
+        "idle_min5": {
+          "through4": {
+            "rescue": 1016,
+            "regression": 1499,
+            "p_exact": 5.38192555680423e-22
+          },
+          "naive_full": {
+            "rescue": 36,
+            "regression": 89,
+            "p_exact": 0.0000023655419809310703
+          }
+        },
+        "idle_cycle5": {
+          "through4": {
+            "rescue": 1016,
+            "regression": 1499,
+            "p_exact": 5.38192555680423e-22
+          },
+          "naive_full": {
+            "rescue": 68,
+            "regression": 137,
+            "p_exact": 0.0000016455457800432902
+          }
+        },
+        "busy_cycle5": {
+          "through4": {
+            "rescue": 666,
+            "regression": 1981,
+            "p_exact": 2.355080536751479e-150
+          },
+          "naive_full": {
+            "rescue": 70,
+            "regression": 160,
+            "p_exact": 2.7856840908301345e-9
+          }
+        }
+      }
+    },
+    "6": {
+      "games": 20000,
+      "full_games": 4000,
+      "starts": [
+        15004000000,
+        15005000000
+      ],
+      "jobs": [
+        148681990920,
+        148681990999
+      ],
+      "counts": {
+        "baseline_min4_any_rank_triple": 3210,
+        "baseline_min4_naive_full_wins": 91,
+        "baseline_min4_rank10_triple": 0,
+        "baseline_min4_rank4_triple": 2867,
+        "baseline_min4_rank5_triple": 326,
+        "baseline_min4_rank6_triple": 21,
+        "baseline_min4_rank7_triple": 1,
+        "baseline_min4_rank8_triple": 0,
+        "baseline_min4_rank9_triple": 0,
+        "baseline_min4_through1": 12546,
+        "baseline_min4_through2": 7396,
+        "baseline_min4_through3": 4477,
+        "baseline_min4_through4": 2024,
+        "busy_cycle5_any_rank_triple": 134,
+        "busy_cycle5_naive_full_wins": 52,
+        "busy_cycle5_rank10_triple": 28,
+        "busy_cycle5_rank4_triple": 0,
+        "busy_cycle5_rank5_triple": 36,
+        "busy_cycle5_rank6_triple": 23,
+        "busy_cycle5_rank7_triple": 16,
+        "busy_cycle5_rank8_triple": 9,
+        "busy_cycle5_rank9_triple": 22,
+        "busy_cycle5_through1": 12546,
+        "busy_cycle5_through2": 7396,
+        "busy_cycle5_through3": 4477,
+        "busy_cycle5_through4": 1594,
+        "busy_cycle5_vs_baseline_naive_full_regression": 78,
+        "busy_cycle5_vs_baseline_naive_full_rescue": 39,
+        "busy_cycle5_vs_baseline_through4_regression": 1275,
+        "busy_cycle5_vs_baseline_through4_rescue": 845,
+        "games": 20000,
+        "idle_cycle5_any_rank_triple": 123,
+        "idle_cycle5_naive_full_wins": 68,
+        "idle_cycle5_rank10_triple": 19,
+        "idle_cycle5_rank4_triple": 0,
+        "idle_cycle5_rank5_triple": 39,
+        "idle_cycle5_rank6_triple": 27,
+        "idle_cycle5_rank7_triple": 14,
+        "idle_cycle5_rank8_triple": 11,
+        "idle_cycle5_rank9_triple": 13,
+        "idle_cycle5_through1": 12546,
+        "idle_cycle5_through2": 7396,
+        "idle_cycle5_through3": 4477,
+        "idle_cycle5_through4": 2265,
+        "idle_cycle5_vs_baseline_naive_full_regression": 77,
+        "idle_cycle5_vs_baseline_naive_full_rescue": 54,
+        "idle_cycle5_vs_baseline_through4_regression": 1060,
+        "idle_cycle5_vs_baseline_through4_rescue": 1301,
+        "idle_min5_any_rank_triple": 1962,
+        "idle_min5_naive_full_wins": 72,
+        "idle_min5_rank10_triple": 0,
+        "idle_min5_rank4_triple": 0,
+        "idle_min5_rank5_triple": 1769,
+        "idle_min5_rank6_triple": 187,
+        "idle_min5_rank7_triple": 7,
+        "idle_min5_rank8_triple": 0,
+        "idle_min5_rank9_triple": 0,
+        "idle_min5_through1": 12546,
+        "idle_min5_through2": 7396,
+        "idle_min5_through3": 4477,
+        "idle_min5_through4": 2265,
+        "idle_min5_vs_baseline_naive_full_regression": 55,
+        "idle_min5_vs_baseline_naive_full_rescue": 36,
+        "idle_min5_vs_baseline_through4_regression": 1060,
+        "idle_min5_vs_baseline_through4_rescue": 1301
+      },
+      "paired": {
+        "idle_min5": {
+          "through4": {
+            "rescue": 1301,
+            "regression": 1060,
+            "p_exact": 7.678371271036481e-7
+          },
+          "naive_full": {
+            "rescue": 36,
+            "regression": 55,
+            "p_exact": 0.058573528410189105
+          }
+        },
+        "idle_cycle5": {
+          "through4": {
+            "rescue": 1301,
+            "regression": 1060,
+            "p_exact": 7.678371271036481e-7
+          },
+          "naive_full": {
+            "rescue": 54,
+            "regression": 77,
+            "p_exact": 0.05417080038723903
+          }
+        },
+        "busy_cycle5": {
+          "through4": {
+            "rescue": 845,
+            "regression": 1275,
+            "p_exact": 8.832519446408666e-21
+          },
+          "naive_full": {
+            "rescue": 39,
+            "regression": 78,
+            "p_exact": 0.000396177818792332
+          }
+        }
+      }
+    }
+  }
+}
