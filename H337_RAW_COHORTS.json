@@ -1,0 +1,60 @@
+{
+  "experiment": "H337",
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48336145456",
+  "cohorts": [
+    {
+      "games": 3000,
+      "independent_all_game_replay": true,
+      "paired_exact_p": 0.0009765625,
+      "players": 4,
+      "start": 7331000000,
+      "stats": {
+        "H220_ghost_would_false_win": 65,
+        "H220_wins": 2333,
+        "H262_ghost_would_false_win": 65,
+        "H262_wins": 2346,
+        "complete_traces_differ": 137,
+        "first_five_rounds_identical": 3000,
+        "games": 3000,
+        "regressions": 1,
+        "rescues": 14,
+        "sixth_round_differs": 136
+      },
+      "true_seven_full_rounds": true,
+      "witnesses": {
+        "H220_ghost_would_false_win": 7331000017,
+        "H262_ghost_would_false_win": 7331000017,
+        "H262_regression": 7331002303,
+        "H262_rescue": 7331000075
+      },
+      "job_id": 148417619796
+    },
+    {
+      "games": 3000,
+      "independent_all_game_replay": true,
+      "paired_exact_p": 0.00738525390625,
+      "players": 4,
+      "start": 7332000000,
+      "stats": {
+        "H220_ghost_would_false_win": 100,
+        "H220_wins": 2329,
+        "H262_ghost_would_false_win": 100,
+        "H262_wins": 2340,
+        "complete_traces_differ": 146,
+        "first_five_rounds_identical": 3000,
+        "games": 3000,
+        "regressions": 2,
+        "rescues": 13,
+        "sixth_round_differs": 146
+      },
+      "true_seven_full_rounds": true,
+      "witnesses": {
+        "H220_ghost_would_false_win": 7332000005,
+        "H262_ghost_would_false_win": 7332000005,
+        "H262_regression": 7332001710,
+        "H262_rescue": 7332000154
+      },
+      "job_id": 148417620454
+    }
+  ]
+}
