@@ -1,0 +1,37 @@
+name: H331 SIX Reachable Round-Two Phase Charter
+on:
+  push:
+    paths:
+      - 'h331_second_round_phase_six.py'
+      - 'test_h331_second_round_phase_six.py'
+      - 'H331_FROZEN_SECOND_ROUND_PHASE.md'
+      - 'h330_rank_phase_geometry.py'
+      - '.github/workflows/h331-round-two-phase.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact all-count phase geometry and independent physical own-hand tests
+        run: |
+          python -u h330_rank_phase_geometry.py 12000
+          python -m unittest -v test_h331_second_round_phase_six test_standard_four_five_six
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [3921060000, 3922060000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen complete original SIX paired games with independent replay
+        run: python -u h331_second_round_phase_six.py ${{ matrix.start }} 300 --audit 300
