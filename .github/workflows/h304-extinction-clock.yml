@@ -1,0 +1,43 @@
+name: H304 STANDARD First Extinction Clock
+
+on:
+  push:
+    paths:
+      - 'h304_extinction_clock.py'
+      - 'test_h304_extinction_clock.py'
+      - 'H304_FROZEN_EXTINCTION_CLOCK_PROTOCOL.md'
+      - '.github/workflows/h304-extinction-clock.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-original-rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Skeptical H304 and independent FOUR/FIVE/SIX engine
+        run: python -m unittest -v test_h304_extinction_clock test_standard_four_five_six
+
+  original-cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 2304300400 }
+          - { players: 4, start: 2305300400 }
+          - { players: 5, start: 2304300500 }
+          - { players: 5, start: 2305300500 }
+          - { players: 6, start: 2304300600 }
+          - { players: 6, start: 2305300600 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Source ORIGINAL STANDARD physical 300-game cohort and death clock
+        run: python h304_extinction_clock.py ${{ matrix.players }} ${{ matrix.start }} 300 --audit 300
