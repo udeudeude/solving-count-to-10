@@ -1,0 +1,90 @@
+{
+  "status": "First independently verified H346 original SIX first-round source block; NOT pooled or full-game result",
+  "run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48362376761",
+  "job_id": 148512144010,
+  "raw_result": {
+    "correct_original_seat_sizes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "counts": {
+      "H344_safe_nominee_rank1_counted": 2257,
+      "H344_safe_nominee_rank1_double": 0,
+      "H344_safe_nominee_rank1_triple_doom": 0,
+      "H344_safe_nominee_rank1_zero": 2743,
+      "H344_safe_nominee_vs_champion_regression": 1278,
+      "H344_safe_nominee_vs_champion_rescue": 1320,
+      "H345_nominee_majority_rank1_counted": 3132,
+      "H345_nominee_majority_rank1_double": 329,
+      "H345_nominee_majority_rank1_triple_doom": 0,
+      "H345_nominee_majority_rank1_zero": 1539,
+      "H345_nominee_majority_vs_champion_regression": 831,
+      "H345_nominee_majority_vs_champion_rescue": 1748,
+      "SIX_two_nominees_rank1_counted": 3122,
+      "SIX_two_nominees_rank1_double": 1239,
+      "SIX_two_nominees_rank1_triple_doom": 0,
+      "SIX_two_nominees_rank1_zero": 639,
+      "SIX_two_nominees_vs_champion_regression": 727,
+      "SIX_two_nominees_vs_champion_rescue": 1634,
+      "all_private_majority_rank1_counted": 1925,
+      "all_private_majority_rank1_double": 0,
+      "all_private_majority_rank1_triple_doom": 0,
+      "all_private_majority_rank1_zero": 3075,
+      "all_private_majority_vs_champion_regression": 1181,
+      "all_private_majority_vs_champion_rescue": 891,
+      "champion_rank1_counted": 2215,
+      "champion_rank1_double": 1732,
+      "champion_rank1_triple_doom": 386,
+      "champion_rank1_zero": 667,
+      "physical_original_deals": 5000
+    },
+    "deals": 5000,
+    "first_witnesses": {
+      "H344_safe_nominee_vs_champion_regression": 13662000010,
+      "H344_safe_nominee_vs_champion_rescue": 13662000000,
+      "H345_nominee_majority_vs_champion_regression": 13662000018,
+      "H345_nominee_majority_vs_champion_rescue": 13662000000,
+      "SIX_two_nominees_vs_champion_regression": 13662000005,
+      "SIX_two_nominees_vs_champion_rescue": 13662000000,
+      "all_private_majority_vs_champion_regression": 13662000002,
+      "all_private_majority_vs_champion_rescue": 13662000001,
+      "champion_first_irreversible_rank1_doom": 13662000000
+    },
+    "no_hidden_opponent_cards": true,
+    "only_first_simultaneous_reveal": true,
+    "paired_vs_champion": {
+      "H344_safe_nominee": {
+        "approx_95_halfwidth_pp": 1.9981108785111414,
+        "difference_pp": 0.84,
+        "regressions": 1278,
+        "rescues": 1320
+      },
+      "H345_nominee_majority": {
+        "approx_95_halfwidth_pp": 1.92491737141763,
+        "difference_pp": 18.34,
+        "regressions": 831,
+        "rescues": 1748
+      },
+      "SIX_two_nominees": {
+        "approx_95_halfwidth_pp": 1.8373511204873147,
+        "difference_pp": 18.14,
+        "regressions": 727,
+        "rescues": 1634
+      },
+      "all_private_majority": {
+        "approx_95_halfwidth_pp": 1.7772741870367617,
+        "difference_pp": -5.8,
+        "regressions": 1181,
+        "rescues": 891
+      }
+    },
+    "players": 6,
+    "predeal_target": 1,
+    "real_complete_game_wins": false,
+    "start": 13662000000
+  }
+}
