@@ -6,7 +6,7 @@
 
 Preagree a **single rank-1 singleton nominee**, seat 0. Privately holding >=2 copies also authorizes playing 1. Every seat that does not claim 1 then plays rank 2 if it privately holds >=2 copies or is an appointed rank-2 singleton nominee. All other seats fill with a safe rank >=3. We measure whether exactly one 1 and exactly one 2 appear **simultaneously** on the first reveal. If so, the count advances through rank 2. This is the two-rank subsystem of H348's \`promote2\`, with varying rank-2 public permissions, **not** H348 conserve, and assumes a permitted non-1/non-2 filler exists when needed.
 
-Every physical position assignment of three 1s and three 2s in the original **30 physical slots** has equal probability. The exactly weighted sample space has \`C(30,3) C(27,3)=11,875,500\` placements, including the genuine uneven FOUR (8,8,7,7) and equal FIVE/SIX hands. Enumerate seat occupancies \`a_i,b_i\` with \`sum a=sum b=3\` and weight \`product C(K_i,a_i) C(K_i-a_i,b_i)\`. This is exact, not Monte Carlo. Each play depends only on its own rank multiplicities and preagreed public nominees, not hidden opponent cards.
+Every physical position assignment of three 1s and three 2s in the original **30 physical slots** has equal probability. The exactly weighted sample space has \`C(30,3) C(27,3)=11,875,500\` placements, including the genuine uneven FOUR (8,8,7,7) and equal FIVE/SIX hands. Enumerate seat occupancies \`a_i,b_i\` with \`sum a=sum b=3\` and weight \`product C(K_i,a_i) C(K_i-a_i,b_i)\`. This is exact, not Monte Carlo. A **separate [C++17 direct physical-slot enumerator](h350_independent_slot_census.cpp)** iterates all 11,875,500 actual 30-card rank placements without importing any Python formula, reproducing EVERY stated one-versus-two-nominee joint-count and duplicate-rank2 count in FOUR/FIVE/SIX; the [independent source-verification workflow](.github/workflows/h350-joint-rank-two-theorem.yml) compiles and runs both implementations. Each play depends only on its own rank multiplicities and preagreed public nominees, not hidden opponent cards.
 
 | Original player count | Best ONE rank-2 nominee: both uniquely played | Best TWO rank-2 nominees: both uniquely played | Change with second nominee |
 |---|---:|---:|---:|
@@ -31,6 +31,8 @@ Retaining unconditional safe legal first moves while protecting ranks requires s
 * SIX can **still protect ranks 1..5**: \`(0),(1),(2,5),(3,0),(4,1)\` covers every physical five-card hand, while protecting a sixth rank is prohibited by H349's stronger incidence obstruction.
 
 These are structural feasibility guarantees, not good play guarantees.
+
+**Independent direct C++ check (all variants):** FOUR one-vs-two joint counts **6,285,300 / 6,145,300**, rank2 double counts **976,864 / 2,255,456**; FIVE **5,353,640 / 5,346,440**, doubles **831,600 / 2,226,960**; SIX **4,449,000 / 4,644,750**, doubles **637,000 / 2,594,500**. All denominators are **11,875,500**. Independent direct slot enumeration passed locally; repository Actions verification remains separate and pending until independently completed.
 
 ## Proposed decisive falsifier, prospective H351
 
