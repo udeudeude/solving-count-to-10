@@ -1,0 +1,43 @@
+name: H308 All STANDARD Opening Feasibility Crossover
+
+on:
+  push:
+    paths:
+      - 'h308_opening_crossover.py'
+      - 'test_h308_opening_crossover.py'
+      - 'H308_FROZEN_OPENING_CROSSOVER.md'
+      - '.github/workflows/h308-opening-crossover.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent oracle crossover and original one-card STANDARD
+        run: python -m unittest -v test_h308_opening_crossover test_standard_four_five_six
+
+  paired-standard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 2304300400}
+          - {players: 4, start: 2305300400}
+          - {players: 5, start: 2304300500}
+          - {players: 5, start: 2305300500}
+          - {players: 6, start: 2406300600}
+          - {players: 6, start: 2407300600}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paired original STANDARD physically verified H308 counterfactual prefixes
+        run: python -u h308_opening_crossover.py ${{ matrix.players }} ${{ matrix.start }} 300 --audit 300
