@@ -4,7 +4,7 @@
 
 ## Exact mathematical result (theorem, independent of any champion)
 
-When each active player uniformly discards one private physical card in the original 30-card uniformly shuffled deck, the union of selected slots is a uniformly random subset of `n` positions from 30, even with FOUR's unequal 8/8/7/7 hand sizes. Inclusion-exclusion on complete rank triples gives exact future-rank destruction probability:
+When each active player uniformly discards one private physical card in the original 30-card uniformly shuffled deck, the selected **labeled physical cards** form a uniformly random `n`-subset of the 30 original card identities, even with FOUR's unequal 8/8/7/7 hands. Importantly, the *position indices* selected are NOT a uniform subset of positions: exactly one index belongs to each seat. Conditional on any such permitted position selection, the shuffled card identities are exchangeable and uniform, which proves the stated card-rank law. Inclusion-exclusion on complete rank triples gives exact future-rank destruction probability:
 
 ```
 P(any rank 2..10 wholly exhausted in opening)
