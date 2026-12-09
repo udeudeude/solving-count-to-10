@@ -26,3 +26,10 @@ This experiment will describe the new current baseline. No winner promotion on d
 ## Research pilot assessment
 
 Finding and correcting a foundational game-definition error is more consequential than a large number of simulation runs. The old seven-day FOUR improvement assessments require re-evaluation against legal rules. This does not retroactively falsify valid first-round theorems, but it withdraws end-to-end winning percentages. Status: source correction committed, fresh H334 audit registered; results not asserted until independent jobs finish.
+
+## H334 first corrected original block: SOURCE-VERIFIED 600 games, not a champion promotion
+
+[Verified first H334 job](https://github.com/udeudeude/solving-count-to-10/actions/runs/48328358444) ran frozen seed start 2811400000, n=600, on the corrected original four-seat seven-round engine with independent physical replay of **every** game. H220 corrected original-posterior **468/600 (78.00%)** actual wins; H262 corrected original-posterior **472/600 (78.67%)**. Paired H262 4 rescues / 0 regressions, exact two-sided p=0.125: **inconclusive**. Among losses at legal seventh-round end, an illegal eighth turn would have invented another **13/600** wins for H220 and **13/600** for H262. H262 source witness first rescue seed2811400074; first ghost win seed2811400007. This does not reuse H263 historical holds. Second disjoint 600 cohort and independent new skeptical CI remained QUEUED at inspection; no pooled result claimed.
+
+---
+
