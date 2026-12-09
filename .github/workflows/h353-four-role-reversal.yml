@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - "h353_four_role_reversal.py"
+      - "h353_independent_physical_shuffle.py"
       - "test_h353_four_role_reversal.py"
       - "H353_FOUR_ROLE_REVERSAL_THEOREM.md"
       - ".github/workflows/h353-four-role-reversal.yml"
@@ -18,3 +19,4 @@ jobs:
           python-version: "3.11"
       - run: python -m unittest -v test_standard_four_five_six test_h353_four_role_reversal
       - run: python -u h353_four_role_reversal.py
+      - run: python -u h353_independent_physical_shuffle.py --games 40000
