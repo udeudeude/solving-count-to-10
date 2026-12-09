@@ -1,0 +1,38 @@
+name: H346 prospective original first rank census 4 5 6
+on:
+  push:
+    paths:
+      - "h346_original_first_rank_census.py"
+      - "test_h346_original_first_rank_census.py"
+      - "H346_FROZEN_ORIGINAL_RANK_ONE_CENSUS.md"
+      - ".github/workflows/h346-first-rank-original-census.yml"
+  workflow_dispatch:
+jobs:
+  independent_own_hand_and_physical_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h346_original_first_rank_census test_standard_four_five_six
+  original_first_row:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 13461000000 }
+          - { players: 4, start: 13462000000 }
+          - { players: 5, start: 13561000000 }
+          - { players: 5, start: 13562000000 }
+          - { players: 6, start: 13661000000 }
+          - { players: 6, start: 13662000000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h346_original_first_rank_census.py ${{ matrix.players }} ${{ matrix.start }} 5000
