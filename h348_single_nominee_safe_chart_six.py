@@ -176,10 +176,12 @@ def cohort(start,games=GAMES,audit=GAMES):
                 trace[0]!=transcripts["H317_duplicate"][0])
             assert trace[:3]==transcripts["H348_conserve_weak"][:3] if (
                 label=="H348_conserve") else True
-            for base in ("H196","H317_duplicate",
-                         "H348_conserve_weak",
-                         *("H348_conserve",) if label=="H348_promote2" else ()):
-                if base==label:continue
+            baselines=["H196","H317_duplicate"]
+            if label=="H348_conserve":
+                baselines.append("H348_conserve_weak")
+            else:
+                baselines.append("H348_conserve")
+            for base in baselines:
                 pref=label+"_vs_"+base
                 stats[pref+"_rescue"]+=int(outcomes[label] and not outcomes[base])
                 stats[pref+"_regression"]+=int(outcomes[base] and not outcomes[label])
@@ -213,8 +215,10 @@ def cohort(start,games=GAMES,audit=GAMES):
     paired={}
     for label in ("H348_conserve","H348_promote2"):
         paired[label]={}
-        for base in ("H196","H317_duplicate","H348_conserve_weak",
-                     *("H348_conserve",) if label=="H348_promote2" else ()):
+        baselines=["H196","H317_duplicate"]
+        baselines.append("H348_conserve_weak" if label=="H348_conserve"
+                         else "H348_conserve")
+        for base in baselines:
             pref=label+"_vs_"+base
             a,b=stats[pref+"_rescue"],stats[pref+"_regression"]
             paired[label][base]={"rescues":a,"regressions":b,
