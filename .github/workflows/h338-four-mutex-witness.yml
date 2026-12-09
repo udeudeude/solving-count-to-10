@@ -1,0 +1,19 @@
+name: H338 corrected FOUR rare mutex regression evidence
+on:
+  push:
+    paths:
+      - "h338_four_mutex_regression_witness.py"
+      - "test_h338_four_mutex_regression_witness.py"
+      - ".github/workflows/h338-four-mutex-witness.yml"
+  workflow_dispatch:
+jobs:
+  independent_witness_replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h338_four_mutex_regression_witness test_h334_corrected_four_rounds
+      - run: python -u h338_four_mutex_regression_witness.py
