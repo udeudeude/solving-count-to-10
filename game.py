@@ -21,8 +21,14 @@ def play(hands, policy, rng=None, trace=False, cards_per_turn=1):
         raise ValueError("hands must be a partition of the 30-card deck")
     if cards_per_turn not in (1, 2):
         raise ValueError("only one-card and two-card modes implemented")
+    # FOUR STANDARD is exactly seven simultaneous four-player rounds.
+    # The original 8/8/7/7 deal leaves one unused card in each long hand.
+    # Do not let the two long hands play an invented eighth round.
+    four_standard_limit = (min(map(len, hands))
+                           if cards_per_turn == 1 and len(hands) == 4 else None)
     target, history = 1, []
-    while any(hands) and target <= 10:
+    while (any(hands) and target <= 10
+           and (four_standard_limit is None or len(history) < four_standard_limit)):
         choices = []
         for player, hand in enumerate(hands):
             if not hand:
