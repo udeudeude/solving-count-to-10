@@ -1,0 +1,160 @@
+{
+  "experiment": "H336",
+  "verification": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48335940732",
+  "source_successful_jobs": 7,
+  "cohorts": [
+    {
+      "cutoff_complete_rounds": 6,
+      "games": 600,
+      "offline_oracle_not_playable": true,
+      "players": 4,
+      "policy_reference": "H262 provisional corrected",
+      "remaining_full_rounds": 1,
+      "start": 6334000000,
+      "stats": {
+        "already_won_by_cutoff": 268,
+        "examined_cutoff": 332,
+        "games": 600,
+        "illegal_eighth_would_win": 21,
+        "incumbent_wins": 461,
+        "missing_rank_impossible": 91,
+        "oracle_impossible": 137,
+        "oracle_possible": 463,
+        "oracle_possible_and_incumbent_won": 193,
+        "oracle_possible_but_incumbent_lost": 2
+      },
+      "witnesses": {
+        "illegal_eighth_false_win": 6334000069,
+        "physically_doomed_by_cutoff": 6334000003,
+        "salvageable_loss": 6334000032
+      },
+      "source_job_id": 148416897123
+    },
+    {
+      "cutoff_complete_rounds": 6,
+      "games": 600,
+      "offline_oracle_not_playable": true,
+      "players": 4,
+      "policy_reference": "H262 provisional corrected",
+      "remaining_full_rounds": 1,
+      "start": 6334100000,
+      "stats": {
+        "already_won_by_cutoff": 264,
+        "examined_cutoff": 336,
+        "games": 600,
+        "illegal_eighth_would_win": 16,
+        "incumbent_wins": 459,
+        "missing_rank_impossible": 87,
+        "oracle_impossible": 141,
+        "oracle_possible": 459,
+        "oracle_possible_and_incumbent_won": 195,
+        "oracle_possible_but_incumbent_lost": 0
+      },
+      "witnesses": {
+        "illegal_eighth_false_win": 6334100025,
+        "physically_doomed_by_cutoff": 6334100002
+      },
+      "source_job_id": 148416897180
+    },
+    {
+      "cutoff_complete_rounds": 4,
+      "games": 600,
+      "offline_oracle_not_playable": true,
+      "players": 5,
+      "policy_reference": "H216",
+      "remaining_full_rounds": 2,
+      "start": 6335000000,
+      "stats": {
+        "already_won_by_cutoff": 55,
+        "examined_cutoff": 545,
+        "games": 600,
+        "incumbent_wins": 317,
+        "missing_rank_impossible": 166,
+        "oracle_impossible": 209,
+        "oracle_possible": 391,
+        "oracle_possible_and_incumbent_won": 262,
+        "oracle_possible_but_incumbent_lost": 74
+      },
+      "witnesses": {
+        "physically_doomed_by_cutoff": 6335000005,
+        "salvageable_loss": 6335000000
+      },
+      "source_job_id": 148416897282
+    },
+    {
+      "cutoff_complete_rounds": 4,
+      "games": 600,
+      "offline_oracle_not_playable": true,
+      "players": 5,
+      "policy_reference": "H216",
+      "remaining_full_rounds": 2,
+      "start": 6335100000,
+      "stats": {
+        "already_won_by_cutoff": 45,
+        "examined_cutoff": 555,
+        "games": 600,
+        "incumbent_wins": 297,
+        "missing_rank_impossible": 184,
+        "oracle_impossible": 225,
+        "oracle_possible": 375,
+        "oracle_possible_and_incumbent_won": 252,
+        "oracle_possible_but_incumbent_lost": 78
+      },
+      "witnesses": {
+        "physically_doomed_by_cutoff": 6335100000,
+        "salvageable_loss": 6335100005
+      },
+      "source_job_id": 148416897102
+    },
+    {
+      "cutoff_complete_rounds": 3,
+      "games": 600,
+      "offline_oracle_not_playable": true,
+      "players": 6,
+      "policy_reference": "H196",
+      "remaining_full_rounds": 2,
+      "start": 6336000000,
+      "stats": {
+        "already_won_by_cutoff": 8,
+        "examined_cutoff": 592,
+        "games": 600,
+        "incumbent_wins": 140,
+        "missing_rank_impossible": 351,
+        "oracle_impossible": 355,
+        "oracle_possible": 245,
+        "oracle_possible_and_incumbent_won": 132,
+        "oracle_possible_but_incumbent_lost": 105
+      },
+      "witnesses": {
+        "physically_doomed_by_cutoff": 6336000000,
+        "salvageable_loss": 6336000003
+      },
+      "source_job_id": 148416897124
+    },
+    {
+      "cutoff_complete_rounds": 3,
+      "games": 600,
+      "offline_oracle_not_playable": true,
+      "players": 6,
+      "policy_reference": "H196",
+      "remaining_full_rounds": 2,
+      "start": 6336100000,
+      "stats": {
+        "already_won_by_cutoff": 10,
+        "examined_cutoff": 590,
+        "games": 600,
+        "incumbent_wins": 147,
+        "missing_rank_impossible": 331,
+        "oracle_impossible": 339,
+        "oracle_possible": 261,
+        "oracle_possible_and_incumbent_won": 137,
+        "oracle_possible_but_incumbent_lost": 114
+      },
+      "witnesses": {
+        "physically_doomed_by_cutoff": 6336100001,
+        "salvageable_loss": 6336100002
+      },
+      "source_job_id": 148416897554
+    }
+  ]
+}
