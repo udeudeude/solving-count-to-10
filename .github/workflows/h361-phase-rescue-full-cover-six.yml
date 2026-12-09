@@ -1,0 +1,35 @@
+name: H361 SIX phase-rescue full-cover complete original game
+on:
+  push:
+    paths:
+      - "h361_phase_rescue_full_cover_six.py"
+      - "test_h361_phase_rescue_full_cover_six.py"
+      - "H361_FROZEN_PHASE_RESCUE_FULL_COVER_SIX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h361-phase-rescue-full-cover-six.yml"
+  workflow_dispatch:
+jobs:
+  independent_phase_proof_and_posterior_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h361_phase_rescue_full_cover_six
+  independent_original_six_paired_300:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 17141000000, games: 300}
+          - {start: 17142000000, games: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h361_phase_rescue_full_cover_six.py ${{ matrix.start }} ${{ matrix.games }} --audit ${{ matrix.games }}
