@@ -8,7 +8,7 @@ One frozen ORIGINAL 30-card STANDARD physical-deal cohort of **10,000 entirely n
 
 ## Exact theorem, before looking at empirical outcomes
 
-For `n` equal to FOUR/FIVE/SIX, independent uniformly random one-card selections conditional on a uniformly shuffled original deck are unconditionally a uniformly sampled `n`-subset of the 30 *physical* card slots, **even in FOUR where hands have unequal sizes**. Because card placement is exchangeable across fixed physical slots, symmetry implies each selected n-subset has the same probability. Hence the exact chance some not-yet-counted future rank2..10 is totally lost in the opening is:
+For `n` equal to FOUR/FIVE/SIX, independent uniformly random one-card selections conditional on a uniformly shuffled original deck yield an unconditionally uniform `n`-subset of the 30 *labeled physical card identities*, **even in FOUR where hands have unequal sizes**. Positions are constrained to one selected position per seat and are **not** a uniform subset of the thirty position indices. Conditional on ANY permitted positions chosen independently of card labels, uniformly shuffled card identities occupy them exchangeably, proving the uniform rank-sample law. *(Post-outcome editorial precision correction on 2026-12-09; the pre-outcome seeds, tests, theorem formula, decision rules, and outcome gates were unchanged.)* Hence the exact chance some not-yet-counted future rank2..10 is totally lost in the opening is:
 
 ```
 sum_{j=1}^{floor(n/3)} (-1)^(j+1) C(9,j) C(30-3j,n-3j) / C(30,n).
