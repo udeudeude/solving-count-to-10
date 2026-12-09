@@ -35,14 +35,14 @@ Columns uniquely count rank 1, consecutively count ranks 1 and 2, consecutively 
 | 6 | low | 6940 | 8535 / 4803 | 6574 / 2992 |
 | 6 | duplicate_cyclic | 5641 | 8418 / 4725 | 6574 / 2992 |
 
-For FOUR/FIVE, the exact 20,000/20,000 per-deal rank-one agreement motivates the separate **H321 pointwise theorem**: the current champion and charter rank-one claimant maps are identical on all legal initial local hands. The H320 auditor independently verifies the integer tail-sum identity: immediate progress equals the sum of the indicators for contiguous unique chains through ranks 1–10, on every sample. All rows are physical, one-card, attributable and use the same source-dealt 30-card distribution; no real opponent hand enters any actual policy decision.
+For FOUR/FIVE, the exact 20,000/20,000 per-deal rank-one agreement is now strengthened to the **independently verified H321 pointwise theorem**: current champion and charter rank-one claimant maps are identical on all legal initial local hands. All [H321 exhaustive Actions verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/48260363592) passed: 52,890 distinct legal FOUR seat-hand rank multisets and 22,275 FIVE, cross-checked independently by generating-function coefficients. See [H321 proof](H321_RANK_ONE_EQUIVALENCE_THEOREM.md). The H320 auditor independently verifies the integer tail-sum identity: immediate progress equals the sum of the indicators for contiguous unique chains through ranks 1–10, on every sample. All rows are physical, one-card, attributable and use the same source-dealt 30-card distribution; no real opponent hand enters any actual policy decision.
 
 **Witnesses:** A FOUR low opening on seed **3321040001** changed the first move from champion cards (5,2,1,4), counting through rank 2, to (3,5,1,4), counting only 1. A FIVE low seed **3322050002** changed (3,2,1,4,5), counting 1–5, to (5,2,1,4,10), counting only 1–2. These are independently reproducible *opening* counterexamples, not assertions about full-game wins.
 
 ### Interpretation, scope and follow-up
 
 1. **Empirical:** The two separately frozen 10,000-deal blocks for each count show consistent directional momentum differences. Matching the count-one frequency is a dangerously incomplete opening metric.
-2. **Mathematical:** The chain tail-sum identity is exact; the proposed H321 claimant-map equivalence requires its separate all-hand verification before being called exhaustively checked. These opening samples themselves are not a proof about all possible hands.
+2. **Mathematical:** The chain tail-sum identity is exact; H321 has separately proved and source-verified exact rank-one claimant-map equivalence for FOUR/FIVE. The 20,000 opening samples alone would not have proved the all-hand statement.
 3. **Next experiment:** Optimize a small public-history-dependent prescription that preserves H262/H216's **contiguous multi-rank chain** while conditionally reducing later unavoidable extinction; SIX instead needs to test why better first-round progress is offset by later failures. Full-game comparisons need new paired seeds, original-policy-conditioned final posterior, independent replay and untouched promotion holdouts.
 
 Champions remain FOUR H262, FIVE H216, SIX H196; no THREE computation; zero new championship promotions in this diagnostic.
