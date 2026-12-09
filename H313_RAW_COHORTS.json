@@ -1,0 +1,208 @@
+{
+  "experiment": "H313",
+  "date": "2026-12-09",
+  "code_ref": "9a6656629d812d0f31e4dd137774c30d42701795",
+  "original_source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48235797002",
+  "all_four_jobs_passed": true,
+  "independent_skeptic_job": 148070449783,
+  "source_development_cohorts": [
+    {
+      "job_id": 148070450027,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48235797002/job/148070450027",
+      "exact_uniform": {
+        "any_rank_triple": {
+          "denominator": 203,
+          "numerator": 2,
+          "probability": 0.009852216748768473
+        },
+        "future_rank_triple": {
+          "denominator": 1015,
+          "numerator": 9,
+          "probability": 0.008866995073891626
+        },
+        "uniquely_count_one_without_future_triple": {
+          "denominator": 1015,
+          "numerator": 324,
+          "probability": 0.3192118226600985
+        },
+        "uniquely_count_rank_one": {
+          "denominator": 203,
+          "numerator": 65,
+          "probability": 0.32019704433497537
+        }
+      },
+      "full_game_victories_measured": false,
+      "games": 10000,
+      "independent_original_engine_first_round_audits": 12,
+      "observed_first_round": {
+        "champion": {
+          "any_rank_triple": 3,
+          "future_rank_triple": 3,
+          "future_triples_count": 3,
+          "rank_one_all_lost": 0,
+          "rank_one_collision": 1387,
+          "rank_one_unique": 7627,
+          "rank_one_unique_and_future_safe": 7624
+        },
+        "uniform": {
+          "any_rank_triple": 100,
+          "future_rank_triple": 92,
+          "future_triples_count": 92,
+          "rank_one_all_lost": 8,
+          "rank_one_collision": 359,
+          "rank_one_unique": 3250,
+          "rank_one_unique_and_future_safe": 3239
+        }
+      },
+      "one_card_private_hands_public_attributable_plays": true,
+      "paired_discordance": {
+        "future_rank_triple_champion_yes_uniform_no": 3,
+        "future_rank_triple_uniform_yes_champion_no": 92,
+        "rank_one_unique_champion_yes_uniform_no": 5164,
+        "rank_one_unique_uniform_yes_champion_no": 787
+      },
+      "players": 4,
+      "start": 2613130400,
+      "untouched_championship_holdouts_used": false,
+      "witness_seeds": {
+        "future_rank_triple_champion_yes_uniform_no": 2613131308,
+        "future_rank_triple_uniform_yes_champion_no": 2613130625,
+        "rank_one_unique_champion_yes_uniform_no": 2613130402,
+        "rank_one_unique_uniform_yes_champion_no": 2613130422
+      }
+    },
+    {
+      "job_id": 148070450067,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48235797002/job/148070450067",
+      "exact_uniform": {
+        "any_rank_triple": {
+          "denominator": 203,
+          "numerator": 5,
+          "probability": 0.024630541871921183
+        },
+        "future_rank_triple": {
+          "denominator": 406,
+          "numerator": 9,
+          "probability": 0.022167487684729065
+        },
+        "uniquely_count_one_without_future_triple": {
+          "denominator": 2639,
+          "numerator": 963,
+          "probability": 0.36491095111784766
+        },
+        "uniquely_count_rank_one": {
+          "denominator": 203,
+          "numerator": 75,
+          "probability": 0.3694581280788177
+        }
+      },
+      "full_game_victories_measured": false,
+      "games": 10000,
+      "independent_original_engine_first_round_audits": 12,
+      "observed_first_round": {
+        "champion": {
+          "any_rank_triple": 76,
+          "future_rank_triple": 76,
+          "future_triples_count": 76,
+          "rank_one_all_lost": 0,
+          "rank_one_collision": 862,
+          "rank_one_unique": 6999,
+          "rank_one_unique_and_future_safe": 6950
+        },
+        "uniform": {
+          "any_rank_triple": 260,
+          "future_rank_triple": 232,
+          "future_triples_count": 232,
+          "rank_one_all_lost": 28,
+          "rank_one_collision": 631,
+          "rank_one_unique": 3689,
+          "rank_one_unique_and_future_safe": 3635
+        }
+      },
+      "one_card_private_hands_public_attributable_plays": true,
+      "paired_discordance": {
+        "future_rank_triple_champion_yes_uniform_no": 73,
+        "future_rank_triple_uniform_yes_champion_no": 229,
+        "rank_one_unique_champion_yes_uniform_no": 4353,
+        "rank_one_unique_uniform_yes_champion_no": 1043
+      },
+      "players": 5,
+      "start": 2613130500,
+      "untouched_championship_holdouts_used": false,
+      "witness_seeds": {
+        "future_rank_triple_champion_yes_uniform_no": 2613131074,
+        "future_rank_triple_uniform_yes_champion_no": 2613130581,
+        "rank_one_unique_champion_yes_uniform_no": 2613130501,
+        "rank_one_unique_uniform_yes_champion_no": 2613130512
+      }
+    },
+    {
+      "job_id": 148070450166,
+      "job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48235797002/job/148070450166",
+      "exact_uniform": {
+        "any_rank_triple": {
+          "denominator": 13195,
+          "numerator": 649,
+          "probability": 0.04918529746115953
+        },
+        "future_rank_triple": {
+          "denominator": 65975,
+          "numerator": 2921,
+          "probability": 0.04427434634331186
+        },
+        "uniquely_count_one_without_future_triple": {
+          "denominator": 9425,
+          "numerator": 3726,
+          "probability": 0.3953315649867374
+        },
+        "uniquely_count_rank_one": {
+          "denominator": 1015,
+          "numerator": 414,
+          "probability": 0.40788177339901477
+        }
+      },
+      "full_game_victories_measured": false,
+      "games": 10000,
+      "independent_original_engine_first_round_audits": 12,
+      "observed_first_round": {
+        "champion": {
+          "any_rank_triple": 1050,
+          "future_rank_triple": 319,
+          "future_triples_count": 319,
+          "rank_one_all_lost": 734,
+          "rank_one_collision": 4261,
+          "rank_one_unique": 4402,
+          "rank_one_unique_and_future_safe": 4254
+        },
+        "uniform": {
+          "any_rank_triple": 514,
+          "future_rank_triple": 458,
+          "future_triples_count": 459,
+          "rank_one_all_lost": 56,
+          "rank_one_collision": 937,
+          "rank_one_unique": 4063,
+          "rank_one_unique_and_future_safe": 3931
+        }
+      },
+      "one_card_private_hands_public_attributable_plays": true,
+      "paired_discordance": {
+        "future_rank_triple_champion_yes_uniform_no": 302,
+        "future_rank_triple_uniform_yes_champion_no": 441,
+        "rank_one_unique_champion_yes_uniform_no": 2568,
+        "rank_one_unique_uniform_yes_champion_no": 2229
+      },
+      "players": 6,
+      "start": 2613130600,
+      "untouched_championship_holdouts_used": false,
+      "witness_seeds": {
+        "future_rank_triple_champion_yes_uniform_no": 2613130610,
+        "future_rank_triple_uniform_yes_champion_no": 2613130607,
+        "rank_one_unique_champion_yes_uniform_no": 2613130605,
+        "rank_one_unique_uniform_yes_champion_no": 2613130600
+      }
+    }
+  ],
+  "analysis_scope": "first round only; NO victory claims",
+  "three_player_computation": 0,
+  "untouched_championship_holdouts_used": false
+}
