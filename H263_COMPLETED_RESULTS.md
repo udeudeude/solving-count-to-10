@@ -1,3 +1,7 @@
+> **H334 RULES-CORRECTION NOTICE (9 December 2026):** This historical H263 result and its 82.217% statistic used the incorrect FOUR engine allowing an eighth two-seat round. The real game has exactly seven **four-player** rounds and leaves two cards unplayed. The original 6000-deal raw data remain preserved as historical measurements of an *invalid variant*, but the claim of a validated legal-game champion is withdrawn pending fresh corrected-rule experiments. See [H334](H334_SEVEN_ROUND_CORRECTION.md).
+
+---
+
 # H263 COMPLETE: H262 definitively promoted as new FOUR STANDARD champion
 
 8 December 2026. [Frozen pre-outcome untouched protocol](H263_FROZEN_H262_HOLDOUT.md) | [source-pinned original-deck replay](h263_h262_untouched_holdout.py) | [H262 original unchanged source](h262_public_ten_mutex.py) | [six thousand full-game raw results](H263_RAW_HOLDOUT.json) | [ALL THREE skeptical and independent 3000-game original holdout jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/47995756727).
