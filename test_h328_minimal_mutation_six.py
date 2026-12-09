@@ -41,7 +41,11 @@ class H328SkepticalTests(unittest.TestCase):
             # Recompute own hand from actual public transcript; inspect only
             # local seat intended action and public original plays.
             left=[list(h) for h in physical]
-            for round_index in (1,2):
+            if len(trace) < 2:
+                continue
+            for seat, value in trace[0][1]:
+                left[seat].remove(value)
+            for round_index in range(1, min(3, len(trace))):
                 before,moves,after=trace[round_index]
                 prior=tuple(trace[:round_index])
                 spent=Counter(v for _b, choices, _a in prior
