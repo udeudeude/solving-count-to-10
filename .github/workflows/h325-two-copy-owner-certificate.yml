@@ -1,0 +1,25 @@
+name: H324 H325 Exact All-Count Two-Copy Certificates
+on:
+  push:
+    paths:
+      - 'h324_two_copy_owner_geometry.py'
+      - 'h325_pair_certificate_geometry.py'
+      - 'H324_TWO_COPY_OWNER_NULL_THEOREM.md'
+      - 'H325_PRIVATE_PAIR_CERTIFICATE_THEOREM.md'
+      - '.github/workflows/h325-two-copy-owner-certificate.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exhaustive pair-slot enumeration and independent original engine controls
+        run: |
+          python -m compileall -q h324_two_copy_owner_geometry.py h325_pair_certificate_geometry.py
+          python -u h324_two_copy_owner_geometry.py
+          python -u h325_pair_certificate_geometry.py
+          python -m unittest -v test_standard_four_five_six
