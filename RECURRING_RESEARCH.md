@@ -1,3 +1,15 @@
+# NEW SOURCE STATUS ADDENDUM 2026-12-09: H342 FOUR, H341 first block, H343/H344 exact
+
+**H342 first TWO source-verified FOUR 600-game blocks completed**, [verbatim original 1200 games](H342_FOUR_TWO_VERIFIED_BLOCKS.json) · [workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/48349064732): legal four-player champion H262 **919/1200 (76.58%)** versus experimental modular rotations **step1 34/1200 (2.83%)**, **coprime-fast-step 24/1200 (2.00%)**, **locked 34/1200 (2.83%)**. These are dramatically inferior and cause many first fatal future-rank extinctions, e.g champion 162/1200 initially impossible from rank already exhausted vs step1 812/1200, coprime872/1200 and lock845/1200. All exact physical replay checks passed in those two source jobs. **Do NOT infer modular step alone caused loss**, because all challengers share a far inferior filler strategy to H262. Remaining FOUR is complete; FIVE and SIX separately frozen cohorts still queued/running, independent H342 skeptical math/physical job PASSED. Check all H342 source results before final all-count verdict. Refrain from rerunning negative source jobs.
+
+**H341 FIVE first of two 220-game source jobs PASSED**: H216101, learned-card105, seat-only103, same-opening weak40; learned-card vs H216 27 rescues/23 regressions, exact p=.6718, not significant. [Raw original with documented top-level `games` metadata shadow bug](H341_VERIFIED_FIRST_BLOCK.json). The source real experiment is 220 games as counters, progress and independent replay attest; second cohort queued. Do not silently change first cohort's original source, premature result, or score.
+
+**H343 EXACT generalized public-step theorem** [proof](H343_GENERAL_PROGRESS_RESONANCE_THEOREM.md): when actual target increases k ranks per round, rotation owner period `n/gcd(n,k+s)`; fixing FOUR/SIX +1-progression resonance with s=2/s=4 locks owner COMPLETELY for +2 progression. This clarifies H342's null plausibility without changing frozen experiments.
+
+**H344 EXACT original seat-size probability** [proof](H344_EXACT_ORIGINAL_SEAT_BIAS.md) · [exhaustive source](h344_original_seat_bias.py): original 30 physical card positions imply target claim nominee+monopoly rates FOUR long seat2646/4060 vs short2436/4060, **exact +5.17pp seat advantage**, FIVE all2116/4060, SIX all1810/4060, BEFORE any plays. Mathematical proof and separate exhaustive enumeration done; GitHub independent workflow pending. Don't mistake this unconditional number for H335's conditional election or actual game victories.
+
+---
+
 # IMMEDIATE HOURLY HANDOFF: H342 modular resonance, H341 FIVE results and H339/H340 completed (2026-12-09)
 
 **Mandatory start:** read README, this file and END of RESEARCH_LOG; game.py, test_standard_four_five_six.py, H342 new source/tests/freeze, H341 frozen five-player real-game source, H340 completed six-player source and all-count original champions. FOUR = 8/8/7/7 and EXACTLY seven FULL four-seat one-card rounds, last two unused; FIVE six rounds, SIX five rounds. No postdeal talk, hand disclosure, or actual opponent private-card inputs.
