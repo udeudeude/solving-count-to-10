@@ -1,0 +1,21 @@
+name: H328 Exact Filler-Action Geometry
+on:
+  push:
+    paths:
+      - 'h328_filler_action_geometry.py'
+      - 'H328_FILLER_ACTION_GEOMETRY.md'
+      - '.github/workflows/h328-filler-geometry.yml'
+  workflow_dispatch:
+jobs:
+  independent-enumerations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Two all-count exact enumerators and original one-card rules
+        run: |
+          python -u h328_filler_action_geometry.py
+          python -m unittest -v test_standard_four_five_six
