@@ -1,0 +1,35 @@
+name: H319 Four Universal Rank Firewall
+on:
+  push:
+    paths:
+      - 'h319_four_rank_firewall.py'
+      - 'test_h319_four_rank_firewall.py'
+      - 'H319_FROZEN_FOUR_RANK_FIREWALL.md'
+      - '.github/workflows/h319-four-rank-firewall.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Skeptical original FOUR unequal-hand and self-consistent prior verification
+        run: python -m unittest -v test_h319_four_rank_firewall test_standard_four_five_six
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [duplicate_cyclic, low]
+        start: [3201190400, 3202190400]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Preregistered FOUR original 300 paired physical games with exact changed-opening prior
+        run: python -u h319_four_rank_firewall.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
