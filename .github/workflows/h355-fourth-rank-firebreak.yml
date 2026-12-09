@@ -1,0 +1,67 @@
+name: H355 exact all-count fourth-rank and original physical game falsifier
+on:
+  push:
+    paths:
+      - "h355_fourth_nominee_exact.cpp"
+      - "h355_rank_four_firebreak.py"
+      - "test_h355_rank_four_firebreak.py"
+      - "H355_FROZEN_FOURTH_RANK_FIREBREAK.md"
+      - ".github/workflows/h355-fourth-rank-firebreak.yml"
+  workflow_dispatch:
+jobs:
+  exact_independent_four_rank_and_skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h355_rank_four_firebreak
+      - run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic -o /tmp/h355 h355_fourth_nominee_exact.cpp
+      - run: /tmp/h355 > /tmp/h355_counts.txt
+      - run: cat /tmp/h355_counts.txt
+      - name: Assert independent physical exact optima
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          data=Path('/tmp/h355_counts.txt').read_text().splitlines()
+          masses={}
+          scores={}
+          for line in data:
+              t=line.split()
+              if t[0]=='H355_COUNT':
+                  masses[int(t[1])]=int(t[t.index('MASS')+1])
+              if t[0]=='H355_SEAT':
+                  scores[(int(t[1]),int(t[2]))]=int(t[t.index('THROUGH4')+1])
+                  assert int(t[t.index('FOUR_TRIPLE')+1])==0
+          assert masses=={4:31967895960000,5:31967895960000,6:31967895960000}
+          assert len(scores)==15
+          for players,seat,expected in ((4,3,5104120891520),
+                                        (5,4,4462723920000),
+                                        (6,4,3613787620000),
+                                        (6,5,3613787620000)):
+              assert scores[(players,seat)]==expected,(players,seat,scores)
+              assert scores[(players,seat)]==max(
+                  v for (p,s),v in scores.items() if p==players)
+          print('H355 all exact original slot, best role and forbidden-triple checks PASSED')
+          PY
+  six_disjoint_original_ten_thousand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 14984000000, games: 10000}
+          - {players: 4, start: 14985000000, games: 10000}
+          - {players: 5, start: 14994000000, games: 10000}
+          - {players: 5, start: 14995000000, games: 10000}
+          - {players: 6, start: 15004000000, games: 10000}
+          - {players: 6, start: 15005000000, games: 10000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h355_rank_four_firebreak.py ${{ matrix.players }} ${{ matrix.start }} ${{ matrix.games }} --full-games 2000
