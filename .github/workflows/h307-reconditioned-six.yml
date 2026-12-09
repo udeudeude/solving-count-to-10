@@ -1,0 +1,38 @@
+name: H307 SIX Correct H295 Opening Posterior
+
+on:
+  push:
+    paths:
+      - 'h307_reconditioned_six.py'
+      - 'test_h307_reconditioned_six.py'
+      - 'H307_FROZEN_RECONDITIONED_SIX_PROTOCOL.md'
+      - 'exact_public_team_six.py'
+      - '.github/workflows/h307-reconditioned-six.yml'
+  workflow_dispatch:
+
+jobs:
+  skeptical-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent original-deck posterior compatibility and SIX rules
+        run: python -m unittest -v test_h307_reconditioned_six test_standard_four_five_six
+
+  paired-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [2406300600, 2407300600]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fresh paired original SIX H196/H295/H307 whole games
+        run: python -u h307_reconditioned_six.py ${{ matrix.start }} 300 --audit 300
