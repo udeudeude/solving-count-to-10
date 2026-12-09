@@ -1,0 +1,27 @@
+name: H357 independent global FOUR four-rank first-row search
+on:
+  push:
+    paths:
+      - "h357_four_rank_global_four.cpp"
+      - ".github/workflows/h357-four-rank-global-four.yml"
+  workflow_dispatch:
+jobs:
+  exact_global_four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic -o /tmp/h357 h357_four_rank_global_four.cpp
+      - run: /tmp/h357 > /tmp/h357_results.txt
+      - run: cat /tmp/h357_results.txt
+      - name: Assert exhaustive 640 chart optimum against separate H355 source
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          lines=Path('/tmp/h357_results.txt').read_text().splitlines()
+          assert lines[0]=='H357_EXACT_D 31967895960000 CHARTS 640'
+          assert lines[1]=='H357_BEST_SCORE 5104120891520 TIED 4'
+          assert 'H357_TOP 1 NOMINEES 2 0 6 3 ALL3 10740621075520 ALL4 5104120891520' in lines[2]
+          assert 'H357_H353_BASE 10740621075520 5104120891520' in lines
+          print('H357 independently exact global FOUR optimum PASSED')
+          PY
