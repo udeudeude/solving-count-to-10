@@ -1,0 +1,2511 @@
+{
+  "experiment": "H320",
+  "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48260140801",
+  "cohorts": [
+    {
+      "games": 10000,
+      "holdouts_consumed": false,
+      "measures": {
+        "champion": {
+          "any_triple": 3,
+          "chain_1_to_1": 7697,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 4363,
+          "chain_1_to_3": 2243,
+          "chain_1_to_4": 1101,
+          "chain_1_to_5": 0,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 3,
+          "immediate_progress_cards": 15404,
+          "post_target_1": 2303,
+          "post_target_2": 3334,
+          "post_target_3": 2120,
+          "post_target_4": 1142,
+          "post_target_5": 1101,
+          "rank1_triple": 0,
+          "rank1_unique": 7697,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 3,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 7697,
+          "unique_rank_10": 961,
+          "unique_rank_2": 5611,
+          "unique_rank_3": 5185,
+          "unique_rank_4": 5194,
+          "unique_rank_5": 2678,
+          "unique_rank_6": 2264,
+          "unique_rank_7": 2462,
+          "unique_rank_8": 2416,
+          "unique_rank_9": 1109
+        },
+        "duplicate_cyclic": {
+          "any_triple": 0,
+          "chain_1_to_1": 7697,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 2702,
+          "chain_1_to_3": 392,
+          "chain_1_to_4": 58,
+          "chain_1_to_5": 0,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 0,
+          "immediate_progress_cards": 10849,
+          "post_target_1": 2303,
+          "post_target_2": 4995,
+          "post_target_3": 2310,
+          "post_target_4": 334,
+          "post_target_5": 58,
+          "rank1_triple": 0,
+          "rank1_unique": 7697,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 7697,
+          "unique_rank_10": 2028,
+          "unique_rank_2": 3532,
+          "unique_rank_3": 1970,
+          "unique_rank_4": 2847,
+          "unique_rank_5": 3557,
+          "unique_rank_6": 2942,
+          "unique_rank_7": 3466,
+          "unique_rank_8": 3489,
+          "unique_rank_9": 3674
+        },
+        "low": {
+          "any_triple": 0,
+          "chain_1_to_1": 7697,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3735,
+          "chain_1_to_3": 1128,
+          "chain_1_to_4": 269,
+          "chain_1_to_5": 0,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 0,
+          "immediate_progress_cards": 12829,
+          "post_target_1": 2303,
+          "post_target_2": 3962,
+          "post_target_3": 2607,
+          "post_target_4": 859,
+          "post_target_5": 269,
+          "rank1_triple": 0,
+          "rank1_unique": 7697,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 7697,
+          "unique_rank_10": 1008,
+          "unique_rank_2": 4677,
+          "unique_rank_3": 3227,
+          "unique_rank_4": 3377,
+          "unique_rank_5": 3543,
+          "unique_rank_6": 2653,
+          "unique_rank_7": 2916,
+          "unique_rank_8": 2216,
+          "unique_rank_9": 2600
+        }
+      },
+      "original_physical_deck": true,
+      "paired": {
+        "duplicate_cyclic": {
+          "any_card_changed": 9936,
+          "first_rank_tied_but_progress_candidate_more": 1599,
+          "first_rank_tied_but_progress_champion_more": 3575,
+          "progress_candidate_only": 1599,
+          "progress_champion_only": 3575,
+          "progress_tied": 4826,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        },
+        "low": {
+          "any_card_changed": 9569,
+          "first_rank_tied_but_progress_candidate_more": 1829,
+          "first_rank_tied_but_progress_champion_more": 2969,
+          "progress_candidate_only": 1829,
+          "progress_champion_only": 2969,
+          "progress_tied": 5202,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        }
+      },
+      "players": 4,
+      "scope": "OPENING ONLY: no game-winning or champion inference",
+      "standard_one_card_simultaneous": true,
+      "start": 3321040000,
+      "witnesses": {
+        "duplicate_cyclic": {
+          "candidate_avoids_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              4,
+              8,
+              9
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              1,
+              2,
+              2,
+              2
+            ],
+            "seed": 3321040943
+          },
+          "candidate_more": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              1,
+              8,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              5,
+              1,
+              3,
+              4
+            ],
+            "seed": 3321040000
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              3,
+              5,
+              1,
+              4
+            ],
+            "champion_after": 3,
+            "champion_cards": [
+              5,
+              2,
+              1,
+              4
+            ],
+            "seed": 3321040001
+          },
+          "first_divergence": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              1,
+              8,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              5,
+              1,
+              3,
+              4
+            ],
+            "seed": 3321040000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              3,
+              5,
+              1,
+              4
+            ],
+            "champion_after": 3,
+            "champion_cards": [
+              5,
+              2,
+              1,
+              4
+            ],
+            "seed": 3321040001
+          }
+        },
+        "low": {
+          "candidate_avoids_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              4,
+              8,
+              9
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              1,
+              2,
+              2,
+              2
+            ],
+            "seed": 3321040943
+          },
+          "candidate_more": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              2,
+              1,
+              3,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              5,
+              1,
+              3,
+              4
+            ],
+            "seed": 3321040000
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              3,
+              5,
+              1,
+              4
+            ],
+            "champion_after": 3,
+            "champion_cards": [
+              5,
+              2,
+              1,
+              4
+            ],
+            "seed": 3321040001
+          },
+          "first_divergence": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              2,
+              1,
+              3,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              5,
+              1,
+              3,
+              4
+            ],
+            "seed": 3321040000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              3,
+              5,
+              1,
+              4
+            ],
+            "champion_after": 3,
+            "champion_cards": [
+              5,
+              2,
+              1,
+              4
+            ],
+            "seed": 3321040001
+          }
+        }
+      },
+      "source_job_id": 148151656350
+    },
+    {
+      "games": 10000,
+      "holdouts_consumed": false,
+      "measures": {
+        "champion": {
+          "any_triple": 7,
+          "chain_1_to_1": 7633,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 4298,
+          "chain_1_to_3": 2259,
+          "chain_1_to_4": 1109,
+          "chain_1_to_5": 0,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 7,
+          "immediate_progress_cards": 15299,
+          "post_target_1": 2367,
+          "post_target_2": 3335,
+          "post_target_3": 2039,
+          "post_target_4": 1150,
+          "post_target_5": 1109,
+          "rank1_triple": 0,
+          "rank1_unique": 7633,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 7,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 7633,
+          "unique_rank_10": 903,
+          "unique_rank_2": 5572,
+          "unique_rank_3": 5282,
+          "unique_rank_4": 5102,
+          "unique_rank_5": 2763,
+          "unique_rank_6": 2221,
+          "unique_rank_7": 2289,
+          "unique_rank_8": 2445,
+          "unique_rank_9": 1127
+        },
+        "duplicate_cyclic": {
+          "any_triple": 0,
+          "chain_1_to_1": 7633,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 2752,
+          "chain_1_to_3": 444,
+          "chain_1_to_4": 73,
+          "chain_1_to_5": 0,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 0,
+          "immediate_progress_cards": 10902,
+          "post_target_1": 2367,
+          "post_target_2": 4881,
+          "post_target_3": 2308,
+          "post_target_4": 371,
+          "post_target_5": 73,
+          "rank1_triple": 0,
+          "rank1_unique": 7633,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 7633,
+          "unique_rank_10": 2022,
+          "unique_rank_2": 3596,
+          "unique_rank_3": 2064,
+          "unique_rank_4": 2958,
+          "unique_rank_5": 3614,
+          "unique_rank_6": 2939,
+          "unique_rank_7": 3277,
+          "unique_rank_8": 3509,
+          "unique_rank_9": 3708
+        },
+        "low": {
+          "any_triple": 0,
+          "chain_1_to_1": 7633,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3654,
+          "chain_1_to_3": 1186,
+          "chain_1_to_4": 281,
+          "chain_1_to_5": 0,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 0,
+          "immediate_progress_cards": 12754,
+          "post_target_1": 2367,
+          "post_target_2": 3979,
+          "post_target_3": 2468,
+          "post_target_4": 905,
+          "post_target_5": 281,
+          "rank1_triple": 0,
+          "rank1_unique": 7633,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 7633,
+          "unique_rank_10": 1043,
+          "unique_rank_2": 4682,
+          "unique_rank_3": 3382,
+          "unique_rank_4": 3489,
+          "unique_rank_5": 3550,
+          "unique_rank_6": 2600,
+          "unique_rank_7": 2780,
+          "unique_rank_8": 2181,
+          "unique_rank_9": 2634
+        }
+      },
+      "original_physical_deck": true,
+      "paired": {
+        "duplicate_cyclic": {
+          "any_card_changed": 9935,
+          "first_rank_tied_but_progress_candidate_more": 1648,
+          "first_rank_tied_but_progress_champion_more": 3488,
+          "progress_candidate_only": 1648,
+          "progress_champion_only": 3488,
+          "progress_tied": 4864,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        },
+        "low": {
+          "any_card_changed": 9557,
+          "first_rank_tied_but_progress_candidate_more": 1856,
+          "first_rank_tied_but_progress_champion_more": 2994,
+          "progress_candidate_only": 1856,
+          "progress_champion_only": 2994,
+          "progress_tied": 5150,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        }
+      },
+      "players": 4,
+      "scope": "OPENING ONLY: no game-winning or champion inference",
+      "standard_one_card_simultaneous": true,
+      "start": 3322040000,
+      "witnesses": {
+        "duplicate_cyclic": {
+          "candidate_avoids_triple": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              5,
+              9,
+              1
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              2,
+              2,
+              2,
+              1
+            ],
+            "seed": 3322040630
+          },
+          "candidate_more": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              6,
+              8,
+              1
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              2,
+              2,
+              3,
+              1
+            ],
+            "seed": 3322040006
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              6,
+              7,
+              1
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              5,
+              2,
+              3,
+              1
+            ],
+            "seed": 3322040000
+          },
+          "first_divergence": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              6,
+              7,
+              1
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              5,
+              2,
+              3,
+              1
+            ],
+            "seed": 3322040000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              6,
+              7,
+              1
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              5,
+              2,
+              3,
+              1
+            ],
+            "seed": 3322040000
+          }
+        },
+        "low": {
+          "candidate_avoids_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              2,
+              2,
+              9,
+              1
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              2,
+              2,
+              2,
+              1
+            ],
+            "seed": 3322040630
+          },
+          "candidate_more": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              3,
+              2,
+              6,
+              1
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              5,
+              2,
+              2,
+              1
+            ],
+            "seed": 3322040004
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              6,
+              7,
+              1
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              5,
+              2,
+              3,
+              1
+            ],
+            "seed": 3322040000
+          },
+          "first_divergence": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              6,
+              7,
+              1
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              5,
+              2,
+              3,
+              1
+            ],
+            "seed": 3322040000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              6,
+              7,
+              1
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              5,
+              2,
+              3,
+              1
+            ],
+            "seed": 3322040000
+          }
+        }
+      },
+      "source_job_id": 148151656102
+    },
+    {
+      "games": 10000,
+      "holdouts_consumed": false,
+      "measures": {
+        "champion": {
+          "any_triple": 63,
+          "chain_1_to_1": 6958,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3833,
+          "chain_1_to_3": 2061,
+          "chain_1_to_4": 1020,
+          "chain_1_to_5": 446,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 63,
+          "immediate_progress_cards": 14318,
+          "post_target_1": 3042,
+          "post_target_2": 3125,
+          "post_target_3": 1772,
+          "post_target_4": 1041,
+          "post_target_5": 574,
+          "post_target_6": 446,
+          "rank1_triple": 0,
+          "rank1_unique": 6958,
+          "triple_rank_1": 0,
+          "triple_rank_10": 3,
+          "triple_rank_2": 50,
+          "triple_rank_3": 7,
+          "triple_rank_4": 1,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 2,
+          "unique_rank_1": 6958,
+          "unique_rank_10": 2941,
+          "unique_rank_2": 5519,
+          "unique_rank_3": 5369,
+          "unique_rank_4": 5125,
+          "unique_rank_5": 4875,
+          "unique_rank_6": 3015,
+          "unique_rank_7": 2726,
+          "unique_rank_8": 2691,
+          "unique_rank_9": 2830
+        },
+        "duplicate_cyclic": {
+          "any_triple": 24,
+          "chain_1_to_1": 6958,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 2738,
+          "chain_1_to_3": 511,
+          "chain_1_to_4": 95,
+          "chain_1_to_5": 6,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 24,
+          "immediate_progress_cards": 10308,
+          "post_target_1": 3042,
+          "post_target_2": 4220,
+          "post_target_3": 2227,
+          "post_target_4": 416,
+          "post_target_5": 89,
+          "post_target_6": 6,
+          "rank1_triple": 0,
+          "rank1_unique": 6958,
+          "triple_rank_1": 0,
+          "triple_rank_10": 13,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 11,
+          "unique_rank_1": 6958,
+          "unique_rank_10": 5813,
+          "unique_rank_2": 4294,
+          "unique_rank_3": 2256,
+          "unique_rank_4": 3072,
+          "unique_rank_5": 3206,
+          "unique_rank_6": 3162,
+          "unique_rank_7": 4029,
+          "unique_rank_8": 4580,
+          "unique_rank_9": 4838
+        },
+        "low": {
+          "any_triple": 3,
+          "chain_1_to_1": 6958,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3787,
+          "chain_1_to_3": 1692,
+          "chain_1_to_4": 545,
+          "chain_1_to_5": 110,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 3,
+          "immediate_progress_cards": 13092,
+          "post_target_1": 3042,
+          "post_target_2": 3171,
+          "post_target_3": 2095,
+          "post_target_4": 1147,
+          "post_target_5": 435,
+          "post_target_6": 110,
+          "rank1_triple": 0,
+          "rank1_unique": 6958,
+          "triple_rank_1": 0,
+          "triple_rank_10": 1,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 2,
+          "unique_rank_1": 6958,
+          "unique_rank_10": 5152,
+          "unique_rank_2": 5446,
+          "unique_rank_3": 4564,
+          "unique_rank_4": 4070,
+          "unique_rank_5": 3369,
+          "unique_rank_6": 2923,
+          "unique_rank_7": 2333,
+          "unique_rank_8": 2861,
+          "unique_rank_9": 3431
+        }
+      },
+      "original_physical_deck": true,
+      "paired": {
+        "duplicate_cyclic": {
+          "any_card_changed": 9810,
+          "first_rank_tied_but_progress_candidate_more": 1351,
+          "first_rank_tied_but_progress_champion_more": 2996,
+          "progress_candidate_only": 1351,
+          "progress_champion_only": 2996,
+          "progress_tied": 5653,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        },
+        "low": {
+          "any_card_changed": 9265,
+          "first_rank_tied_but_progress_candidate_more": 1629,
+          "first_rank_tied_but_progress_champion_more": 2143,
+          "progress_candidate_only": 1629,
+          "progress_champion_only": 2143,
+          "progress_tied": 6228,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        }
+      },
+      "players": 5,
+      "scope": "OPENING ONLY: no game-winning or champion inference",
+      "standard_one_card_simultaneous": true,
+      "start": 3321050000,
+      "witnesses": {
+        "duplicate_cyclic": {
+          "candidate_avoids_triple": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              7,
+              8,
+              1,
+              6
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              2,
+              2,
+              8,
+              1,
+              2
+            ],
+            "seed": 3321050137
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              9,
+              9,
+              9,
+              10
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              9,
+              10
+            ],
+            "seed": 3321050624
+          },
+          "candidate_more": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              7,
+              1,
+              10,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              6,
+              7,
+              1,
+              10,
+              5
+            ],
+            "seed": 3321050000
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              7,
+              9,
+              9,
+              5
+            ],
+            "champion_after": 6,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "seed": 3321050006
+          },
+          "first_divergence": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              7,
+              1,
+              10,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              6,
+              7,
+              1,
+              10,
+              5
+            ],
+            "seed": 3321050000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              7,
+              9,
+              9,
+              5
+            ],
+            "champion_after": 6,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "seed": 3321050006
+          }
+        },
+        "low": {
+          "candidate_avoids_triple": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              2,
+              7,
+              8,
+              1,
+              3
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              2,
+              2,
+              8,
+              1,
+              2
+            ],
+            "seed": 3321050137
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              10,
+              2,
+              3,
+              10,
+              10
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              3,
+              2,
+              3,
+              6,
+              10
+            ],
+            "seed": 3321051163
+          },
+          "candidate_more": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              2,
+              3,
+              1,
+              10,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              6,
+              7,
+              1,
+              10,
+              5
+            ],
+            "seed": 3321050000
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              2,
+              8,
+              2,
+              6
+            ],
+            "champion_after": 3,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              4,
+              3
+            ],
+            "seed": 3321050004
+          },
+          "first_divergence": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              2,
+              3,
+              1,
+              10,
+              10
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              6,
+              7,
+              1,
+              10,
+              5
+            ],
+            "seed": 3321050000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              2,
+              8,
+              2,
+              6
+            ],
+            "champion_after": 3,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              4,
+              3
+            ],
+            "seed": 3321050004
+          }
+        }
+      },
+      "source_job_id": 148151656283
+    },
+    {
+      "games": 10000,
+      "holdouts_consumed": false,
+      "measures": {
+        "champion": {
+          "any_triple": 56,
+          "chain_1_to_1": 6957,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3825,
+          "chain_1_to_3": 2084,
+          "chain_1_to_4": 1059,
+          "chain_1_to_5": 457,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 56,
+          "immediate_progress_cards": 14382,
+          "post_target_1": 3043,
+          "post_target_2": 3132,
+          "post_target_3": 1741,
+          "post_target_4": 1025,
+          "post_target_5": 602,
+          "post_target_6": 457,
+          "rank1_triple": 0,
+          "rank1_unique": 6957,
+          "triple_rank_1": 0,
+          "triple_rank_10": 2,
+          "triple_rank_2": 45,
+          "triple_rank_3": 8,
+          "triple_rank_4": 1,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 6957,
+          "unique_rank_10": 2879,
+          "unique_rank_2": 5491,
+          "unique_rank_3": 5441,
+          "unique_rank_4": 5067,
+          "unique_rank_5": 4939,
+          "unique_rank_6": 3114,
+          "unique_rank_7": 2744,
+          "unique_rank_8": 2709,
+          "unique_rank_9": 2731
+        },
+        "duplicate_cyclic": {
+          "any_triple": 32,
+          "chain_1_to_1": 6957,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 2785,
+          "chain_1_to_3": 536,
+          "chain_1_to_4": 113,
+          "chain_1_to_5": 15,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 32,
+          "immediate_progress_cards": 10406,
+          "post_target_1": 3043,
+          "post_target_2": 4172,
+          "post_target_3": 2249,
+          "post_target_4": 423,
+          "post_target_5": 98,
+          "post_target_6": 15,
+          "rank1_triple": 0,
+          "rank1_unique": 6957,
+          "triple_rank_1": 0,
+          "triple_rank_10": 18,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 14,
+          "unique_rank_1": 6957,
+          "unique_rank_10": 5712,
+          "unique_rank_2": 4306,
+          "unique_rank_3": 2239,
+          "unique_rank_4": 3106,
+          "unique_rank_5": 3247,
+          "unique_rank_6": 3172,
+          "unique_rank_7": 3954,
+          "unique_rank_8": 4591,
+          "unique_rank_9": 4714
+        },
+        "low": {
+          "any_triple": 2,
+          "chain_1_to_1": 6957,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3793,
+          "chain_1_to_3": 1704,
+          "chain_1_to_4": 580,
+          "chain_1_to_5": 114,
+          "chain_1_to_6": 0,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 2,
+          "immediate_progress_cards": 13148,
+          "post_target_1": 3043,
+          "post_target_2": 3164,
+          "post_target_3": 2089,
+          "post_target_4": 1124,
+          "post_target_5": 466,
+          "post_target_6": 114,
+          "rank1_triple": 0,
+          "rank1_unique": 6957,
+          "triple_rank_1": 0,
+          "triple_rank_10": 1,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 1,
+          "unique_rank_1": 6957,
+          "unique_rank_10": 5039,
+          "unique_rank_2": 5437,
+          "unique_rank_3": 4624,
+          "unique_rank_4": 4017,
+          "unique_rank_5": 3364,
+          "unique_rank_6": 2963,
+          "unique_rank_7": 2275,
+          "unique_rank_8": 2900,
+          "unique_rank_9": 3298
+        }
+      },
+      "original_physical_deck": true,
+      "paired": {
+        "duplicate_cyclic": {
+          "any_card_changed": 9842,
+          "first_rank_tied_but_progress_candidate_more": 1396,
+          "first_rank_tied_but_progress_champion_more": 2997,
+          "progress_candidate_only": 1396,
+          "progress_champion_only": 2997,
+          "progress_tied": 5607,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        },
+        "low": {
+          "any_card_changed": 9282,
+          "first_rank_tied_but_progress_candidate_more": 1639,
+          "first_rank_tied_but_progress_champion_more": 2150,
+          "progress_candidate_only": 1639,
+          "progress_champion_only": 2150,
+          "progress_tied": 6211,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 10000
+        }
+      },
+      "players": 5,
+      "scope": "OPENING ONLY: no game-winning or champion inference",
+      "standard_one_card_simultaneous": true,
+      "start": 3322050000,
+      "witnesses": {
+        "duplicate_cyclic": {
+          "candidate_avoids_triple": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              4,
+              6,
+              2,
+              7,
+              1
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              3,
+              3,
+              3,
+              9,
+              1
+            ],
+            "seed": 3322050203
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              10,
+              9,
+              10,
+              10
+            ],
+            "champion_after": 6,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "seed": 3322050014
+          },
+          "candidate_more": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              2,
+              10,
+              9,
+              1,
+              4
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              6,
+              7,
+              9,
+              1,
+              5
+            ],
+            "seed": 3322050007
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              5,
+              8,
+              1,
+              4,
+              10
+            ],
+            "champion_after": 6,
+            "champion_cards": [
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "seed": 3322050002
+          },
+          "first_divergence": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              2,
+              6,
+              10,
+              5,
+              5
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              2,
+              6,
+              3,
+              8,
+              5
+            ],
+            "seed": 3322050000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              5,
+              8,
+              1,
+              4,
+              10
+            ],
+            "champion_after": 6,
+            "champion_cards": [
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "seed": 3322050002
+          }
+        },
+        "low": {
+          "candidate_avoids_triple": {
+            "alternative_after": 5,
+            "alternative_cards": [
+              4,
+              3,
+              2,
+              7,
+              1
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              3,
+              3,
+              3,
+              9,
+              1
+            ],
+            "seed": 3322050203
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              2,
+              10,
+              2,
+              10,
+              10
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              6,
+              10,
+              3,
+              4,
+              5
+            ],
+            "seed": 3322050447
+          },
+          "candidate_more": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              2,
+              3,
+              4,
+              1,
+              4
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              6,
+              7,
+              9,
+              1,
+              5
+            ],
+            "seed": 3322050007
+          },
+          "champion_more": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              5,
+              2,
+              1,
+              4,
+              10
+            ],
+            "champion_after": 6,
+            "champion_cards": [
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "seed": 3322050002
+          },
+          "first_divergence": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              2,
+              6,
+              10,
+              5,
+              5
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              2,
+              6,
+              3,
+              8,
+              5
+            ],
+            "seed": 3322050000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 3,
+            "alternative_cards": [
+              5,
+              2,
+              1,
+              4,
+              10
+            ],
+            "champion_after": 6,
+            "champion_cards": [
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "seed": 3322050002
+          }
+        }
+      },
+      "source_job_id": 148151656460
+    },
+    {
+      "games": 10000,
+      "holdouts_consumed": false,
+      "measures": {
+        "champion": {
+          "any_triple": 1012,
+          "chain_1_to_1": 4488,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 2445,
+          "chain_1_to_3": 1403,
+          "chain_1_to_4": 775,
+          "chain_1_to_5": 432,
+          "chain_1_to_6": 46,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 337,
+          "immediate_progress_cards": 9589,
+          "post_target_1": 5512,
+          "post_target_2": 2043,
+          "post_target_3": 1042,
+          "post_target_4": 628,
+          "post_target_5": 343,
+          "post_target_6": 386,
+          "post_target_7": 46,
+          "rank1_triple": 677,
+          "rank1_unique": 4488,
+          "triple_rank_1": 677,
+          "triple_rank_10": 0,
+          "triple_rank_2": 224,
+          "triple_rank_3": 80,
+          "triple_rank_4": 32,
+          "triple_rank_5": 1,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 4488,
+          "unique_rank_10": 4265,
+          "unique_rank_2": 5225,
+          "unique_rank_3": 5404,
+          "unique_rank_4": 4957,
+          "unique_rank_5": 4764,
+          "unique_rank_6": 2956,
+          "unique_rank_7": 2845,
+          "unique_rank_8": 1553,
+          "unique_rank_9": 2639
+        },
+        "duplicate_cyclic": {
+          "any_triple": 63,
+          "chain_1_to_1": 6250,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3388,
+          "chain_1_to_3": 1743,
+          "chain_1_to_4": 669,
+          "chain_1_to_5": 319,
+          "chain_1_to_6": 25,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 63,
+          "immediate_progress_cards": 12394,
+          "post_target_1": 3750,
+          "post_target_2": 2862,
+          "post_target_3": 1645,
+          "post_target_4": 1074,
+          "post_target_5": 350,
+          "post_target_6": 294,
+          "post_target_7": 25,
+          "rank1_triple": 0,
+          "rank1_unique": 6250,
+          "triple_rank_1": 0,
+          "triple_rank_10": 3,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 40,
+          "triple_rank_8": 17,
+          "triple_rank_9": 3,
+          "unique_rank_1": 6250,
+          "unique_rank_10": 3974,
+          "unique_rank_2": 5436,
+          "unique_rank_3": 5296,
+          "unique_rank_4": 4027,
+          "unique_rank_5": 5432,
+          "unique_rank_6": 1999,
+          "unique_rank_7": 4666,
+          "unique_rank_8": 4259,
+          "unique_rank_9": 4142
+        },
+        "low": {
+          "any_triple": 80,
+          "chain_1_to_1": 6250,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3540,
+          "chain_1_to_3": 1946,
+          "chain_1_to_4": 857,
+          "chain_1_to_5": 445,
+          "chain_1_to_6": 75,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 80,
+          "immediate_progress_cards": 13113,
+          "post_target_1": 3750,
+          "post_target_2": 2710,
+          "post_target_3": 1594,
+          "post_target_4": 1089,
+          "post_target_5": 412,
+          "post_target_6": 370,
+          "post_target_7": 75,
+          "rank1_triple": 0,
+          "rank1_unique": 6250,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 75,
+          "triple_rank_8": 3,
+          "triple_rank_9": 2,
+          "unique_rank_1": 6250,
+          "unique_rank_10": 2693,
+          "unique_rank_2": 5684,
+          "unique_rank_3": 5459,
+          "unique_rank_4": 4425,
+          "unique_rank_5": 5441,
+          "unique_rank_6": 2975,
+          "unique_rank_7": 4786,
+          "unique_rank_8": 3056,
+          "unique_rank_9": 2965
+        }
+      },
+      "original_physical_deck": true,
+      "paired": {
+        "duplicate_cyclic": {
+          "any_card_changed": 9507,
+          "first_rank_tied_but_progress_candidate_more": 943,
+          "first_rank_tied_but_progress_champion_more": 853,
+          "progress_candidate_only": 4213,
+          "progress_champion_only": 2361,
+          "progress_tied": 3426,
+          "rank1_unique_candidate_only": 3270,
+          "rank1_unique_champion_only": 1508,
+          "rank1_unique_same": 5222
+        },
+        "low": {
+          "any_card_changed": 9507,
+          "first_rank_tied_but_progress_candidate_more": 989,
+          "first_rank_tied_but_progress_champion_more": 882,
+          "progress_candidate_only": 4259,
+          "progress_champion_only": 2390,
+          "progress_tied": 3351,
+          "rank1_unique_candidate_only": 3270,
+          "rank1_unique_champion_only": 1508,
+          "rank1_unique_same": 5222
+        }
+      },
+      "players": 6,
+      "scope": "OPENING ONLY: no game-winning or champion inference",
+      "standard_one_card_simultaneous": true,
+      "start": 3321060000,
+      "witnesses": {
+        "duplicate_cyclic": {
+          "candidate_avoids_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              5,
+              1,
+              3,
+              7,
+              8,
+              8
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              3,
+              2,
+              3,
+              2,
+              3,
+              4
+            ],
+            "seed": 3321060025
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              8,
+              10,
+              1,
+              8,
+              8
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              4,
+              3,
+              1,
+              1,
+              6,
+              8
+            ],
+            "seed": 3321060324
+          },
+          "candidate_more": {
+            "alternative_after": 5,
+            "alternative_cards": [
+              4,
+              2,
+              8,
+              1,
+              3,
+              6
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              4,
+              2,
+              1,
+              10,
+              3,
+              2
+            ],
+            "seed": 3321060001
+          },
+          "champion_more": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              1,
+              9,
+              8
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              10,
+              6,
+              8
+            ],
+            "seed": 3321060000
+          },
+          "first_divergence": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              1,
+              9,
+              8
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              10,
+              6,
+              8
+            ],
+            "seed": 3321060000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              7,
+              8,
+              3,
+              5,
+              9
+            ],
+            "champion_after": 5,
+            "champion_cards": [
+              1,
+              3,
+              5,
+              2,
+              5,
+              4
+            ],
+            "seed": 3321060014
+          }
+        },
+        "low": {
+          "candidate_avoids_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              5,
+              1,
+              3,
+              7,
+              4,
+              6
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              3,
+              2,
+              3,
+              2,
+              3,
+              4
+            ],
+            "seed": 3321060025
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              3,
+              2,
+              6,
+              7,
+              7,
+              7
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              3,
+              2,
+              1,
+              2,
+              1,
+              7
+            ],
+            "seed": 3321060099
+          },
+          "candidate_more": {
+            "alternative_after": 5,
+            "alternative_cards": [
+              4,
+              2,
+              7,
+              1,
+              3,
+              6
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              4,
+              2,
+              1,
+              10,
+              3,
+              2
+            ],
+            "seed": 3321060001
+          },
+          "champion_more": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              1,
+              2,
+              8
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              10,
+              6,
+              8
+            ],
+            "seed": 3321060000
+          },
+          "first_divergence": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              1,
+              2,
+              8
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              10,
+              6,
+              8
+            ],
+            "seed": 3321060000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              5,
+              6,
+              3,
+              5,
+              6
+            ],
+            "champion_after": 5,
+            "champion_cards": [
+              1,
+              3,
+              5,
+              2,
+              5,
+              4
+            ],
+            "seed": 3321060014
+          }
+        }
+      },
+      "source_job_id": 148151656477
+    },
+    {
+      "games": 10000,
+      "holdouts_consumed": false,
+      "measures": {
+        "champion": {
+          "any_triple": 1082,
+          "chain_1_to_1": 4416,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 2427,
+          "chain_1_to_3": 1452,
+          "chain_1_to_4": 810,
+          "chain_1_to_5": 475,
+          "chain_1_to_6": 56,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 355,
+          "immediate_progress_cards": 9636,
+          "post_target_1": 5584,
+          "post_target_2": 1989,
+          "post_target_3": 975,
+          "post_target_4": 642,
+          "post_target_5": 335,
+          "post_target_6": 419,
+          "post_target_7": 56,
+          "rank1_triple": 728,
+          "rank1_unique": 4416,
+          "triple_rank_1": 728,
+          "triple_rank_10": 0,
+          "triple_rank_2": 230,
+          "triple_rank_3": 107,
+          "triple_rank_4": 16,
+          "triple_rank_5": 2,
+          "triple_rank_6": 0,
+          "triple_rank_7": 0,
+          "triple_rank_8": 0,
+          "triple_rank_9": 0,
+          "unique_rank_1": 4416,
+          "unique_rank_10": 4353,
+          "unique_rank_2": 5234,
+          "unique_rank_3": 5379,
+          "unique_rank_4": 5117,
+          "unique_rank_5": 4748,
+          "unique_rank_6": 2889,
+          "unique_rank_7": 2768,
+          "unique_rank_8": 1586,
+          "unique_rank_9": 2613
+        },
+        "duplicate_cyclic": {
+          "any_triple": 55,
+          "chain_1_to_1": 6236,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3382,
+          "chain_1_to_3": 1775,
+          "chain_1_to_4": 730,
+          "chain_1_to_5": 329,
+          "chain_1_to_6": 20,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 55,
+          "immediate_progress_cards": 12472,
+          "post_target_1": 3764,
+          "post_target_2": 2854,
+          "post_target_3": 1607,
+          "post_target_4": 1045,
+          "post_target_5": 401,
+          "post_target_6": 309,
+          "post_target_7": 20,
+          "rank1_triple": 0,
+          "rank1_unique": 6236,
+          "triple_rank_1": 0,
+          "triple_rank_10": 3,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 31,
+          "triple_rank_8": 15,
+          "triple_rank_9": 6,
+          "unique_rank_1": 6236,
+          "unique_rank_10": 4040,
+          "unique_rank_2": 5375,
+          "unique_rank_3": 5373,
+          "unique_rank_4": 4031,
+          "unique_rank_5": 5281,
+          "unique_rank_6": 1952,
+          "unique_rank_7": 4672,
+          "unique_rank_8": 4413,
+          "unique_rank_9": 4014
+        },
+        "low": {
+          "any_triple": 86,
+          "chain_1_to_1": 6236,
+          "chain_1_to_10": 0,
+          "chain_1_to_2": 3511,
+          "chain_1_to_3": 1901,
+          "chain_1_to_4": 883,
+          "chain_1_to_5": 445,
+          "chain_1_to_6": 76,
+          "chain_1_to_7": 0,
+          "chain_1_to_8": 0,
+          "chain_1_to_9": 0,
+          "future_triple": 86,
+          "immediate_progress_cards": 13052,
+          "post_target_1": 3764,
+          "post_target_2": 2725,
+          "post_target_3": 1610,
+          "post_target_4": 1018,
+          "post_target_5": 438,
+          "post_target_6": 369,
+          "post_target_7": 76,
+          "rank1_triple": 0,
+          "rank1_unique": 6236,
+          "triple_rank_1": 0,
+          "triple_rank_10": 0,
+          "triple_rank_2": 0,
+          "triple_rank_3": 0,
+          "triple_rank_4": 0,
+          "triple_rank_5": 0,
+          "triple_rank_6": 0,
+          "triple_rank_7": 72,
+          "triple_rank_8": 13,
+          "triple_rank_9": 1,
+          "unique_rank_1": 6236,
+          "unique_rank_10": 2789,
+          "unique_rank_2": 5620,
+          "unique_rank_3": 5591,
+          "unique_rank_4": 4390,
+          "unique_rank_5": 5272,
+          "unique_rank_6": 2889,
+          "unique_rank_7": 4758,
+          "unique_rank_8": 3176,
+          "unique_rank_9": 2985
+        }
+      },
+      "original_physical_deck": true,
+      "paired": {
+        "duplicate_cyclic": {
+          "any_card_changed": 9549,
+          "first_rank_tied_but_progress_candidate_more": 901,
+          "first_rank_tied_but_progress_champion_more": 880,
+          "progress_candidate_only": 4205,
+          "progress_champion_only": 2364,
+          "progress_tied": 3431,
+          "rank1_unique_candidate_only": 3304,
+          "rank1_unique_champion_only": 1484,
+          "rank1_unique_same": 5212
+        },
+        "low": {
+          "any_card_changed": 9549,
+          "first_rank_tied_but_progress_candidate_more": 972,
+          "first_rank_tied_but_progress_champion_more": 929,
+          "progress_candidate_only": 4276,
+          "progress_champion_only": 2413,
+          "progress_tied": 3311,
+          "rank1_unique_candidate_only": 3304,
+          "rank1_unique_champion_only": 1484,
+          "rank1_unique_same": 5212
+        }
+      },
+      "players": 6,
+      "scope": "OPENING ONLY: no game-winning or champion inference",
+      "standard_one_card_simultaneous": true,
+      "start": 3322060000,
+      "witnesses": {
+        "duplicate_cyclic": {
+          "candidate_avoids_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              5,
+              10,
+              4,
+              5,
+              7
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              1,
+              1,
+              1,
+              2,
+              5,
+              7
+            ],
+            "seed": 3322060012
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              7,
+              8,
+              7,
+              5,
+              7
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              1,
+              1,
+              2,
+              2,
+              5,
+              7
+            ],
+            "seed": 3322060078
+          },
+          "candidate_more": {
+            "alternative_after": 5,
+            "alternative_cards": [
+              4,
+              1,
+              5,
+              3,
+              5,
+              2
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              4,
+              1,
+              2,
+              3,
+              5,
+              1
+            ],
+            "seed": 3322060001
+          },
+          "champion_more": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              3,
+              2,
+              9,
+              1,
+              8,
+              9
+            ],
+            "champion_after": 5,
+            "champion_cards": [
+              3,
+              2,
+              9,
+              10,
+              1,
+              4
+            ],
+            "seed": 3322060011
+          },
+          "first_divergence": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              1,
+              5,
+              10
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              1,
+              5,
+              4
+            ],
+            "seed": 3322060000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 4,
+            "alternative_cards": [
+              3,
+              2,
+              9,
+              1,
+              8,
+              9
+            ],
+            "champion_after": 5,
+            "champion_cards": [
+              3,
+              2,
+              9,
+              10,
+              1,
+              4
+            ],
+            "seed": 3322060011
+          }
+        },
+        "low": {
+          "candidate_avoids_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              5,
+              6,
+              4,
+              5,
+              7
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              1,
+              1,
+              1,
+              2,
+              5,
+              7
+            ],
+            "seed": 3322060012
+          },
+          "candidate_introduces_triple": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              4,
+              7,
+              9,
+              1,
+              7,
+              7
+            ],
+            "champion_after": 2,
+            "champion_cards": [
+              4,
+              1,
+              9,
+              10,
+              6,
+              7
+            ],
+            "seed": 3322060009
+          },
+          "candidate_more": {
+            "alternative_after": 5,
+            "alternative_cards": [
+              4,
+              1,
+              5,
+              3,
+              5,
+              2
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              4,
+              1,
+              2,
+              3,
+              5,
+              1
+            ],
+            "seed": 3322060001
+          },
+          "champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              10,
+              2,
+              7
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              10,
+              6,
+              7
+            ],
+            "seed": 3322060005
+          },
+          "first_divergence": {
+            "alternative_after": 1,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              1,
+              5,
+              3
+            ],
+            "champion_after": 1,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              1,
+              5,
+              4
+            ],
+            "seed": 3322060000
+          },
+          "same_one_but_champion_more": {
+            "alternative_after": 2,
+            "alternative_cards": [
+              1,
+              2,
+              3,
+              10,
+              2,
+              7
+            ],
+            "champion_after": 4,
+            "champion_cards": [
+              1,
+              2,
+              3,
+              10,
+              6,
+              7
+            ],
+            "seed": 3322060005
+          }
+        }
+      },
+      "source_job_id": 148151656174
+    }
+  ],
+  "pooled": {
+    "4": {
+      "games": 20000,
+      "entries": {
+        "champion": {
+          "rank1": 15330,
+          "chain2": 8661,
+          "chain3": 4502,
+          "counted": 30703,
+          "mean_counted": 1.53515,
+          "any_triple": 10,
+          "future_triple": 10,
+          "rank1_triple": 0
+        },
+        "low": {
+          "rank1": 15330,
+          "chain2": 7389,
+          "chain3": 2314,
+          "counted": 25583,
+          "mean_counted": 1.27915,
+          "any_triple": 0,
+          "future_triple": 0,
+          "rank1_triple": 0
+        },
+        "duplicate_cyclic": {
+          "rank1": 15330,
+          "chain2": 5454,
+          "chain3": 836,
+          "counted": 21751,
+          "mean_counted": 1.08755,
+          "any_triple": 0,
+          "future_triple": 0,
+          "rank1_triple": 0
+        }
+      },
+      "pairs": {
+        "low": {
+          "any_card_changed": 19126,
+          "first_rank_tied_but_progress_candidate_more": 3685,
+          "first_rank_tied_but_progress_champion_more": 5963,
+          "progress_candidate_only": 3685,
+          "progress_champion_only": 5963,
+          "progress_tied": 10352,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 20000
+        },
+        "duplicate_cyclic": {
+          "any_card_changed": 19871,
+          "first_rank_tied_but_progress_candidate_more": 3247,
+          "first_rank_tied_but_progress_champion_more": 7063,
+          "progress_candidate_only": 3247,
+          "progress_champion_only": 7063,
+          "progress_tied": 9690,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 20000
+        }
+      }
+    },
+    "5": {
+      "games": 20000,
+      "entries": {
+        "champion": {
+          "rank1": 13915,
+          "chain2": 7658,
+          "chain3": 4145,
+          "counted": 28700,
+          "mean_counted": 1.435,
+          "any_triple": 119,
+          "future_triple": 119,
+          "rank1_triple": 0
+        },
+        "low": {
+          "rank1": 13915,
+          "chain2": 7580,
+          "chain3": 3396,
+          "counted": 26240,
+          "mean_counted": 1.312,
+          "any_triple": 5,
+          "future_triple": 5,
+          "rank1_triple": 0
+        },
+        "duplicate_cyclic": {
+          "rank1": 13915,
+          "chain2": 5523,
+          "chain3": 1047,
+          "counted": 20714,
+          "mean_counted": 1.0357,
+          "any_triple": 56,
+          "future_triple": 56,
+          "rank1_triple": 0
+        }
+      },
+      "pairs": {
+        "low": {
+          "any_card_changed": 18547,
+          "first_rank_tied_but_progress_candidate_more": 3268,
+          "first_rank_tied_but_progress_champion_more": 4293,
+          "progress_candidate_only": 3268,
+          "progress_champion_only": 4293,
+          "progress_tied": 12439,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 20000
+        },
+        "duplicate_cyclic": {
+          "any_card_changed": 19652,
+          "first_rank_tied_but_progress_candidate_more": 2747,
+          "first_rank_tied_but_progress_champion_more": 5993,
+          "progress_candidate_only": 2747,
+          "progress_champion_only": 5993,
+          "progress_tied": 11260,
+          "rank1_unique_candidate_only": 0,
+          "rank1_unique_champion_only": 0,
+          "rank1_unique_same": 20000
+        }
+      }
+    },
+    "6": {
+      "games": 20000,
+      "entries": {
+        "champion": {
+          "rank1": 8904,
+          "chain2": 4872,
+          "chain3": 2855,
+          "counted": 19225,
+          "mean_counted": 0.96125,
+          "any_triple": 2094,
+          "future_triple": 692,
+          "rank1_triple": 1405
+        },
+        "low": {
+          "rank1": 12486,
+          "chain2": 7051,
+          "chain3": 3847,
+          "counted": 26165,
+          "mean_counted": 1.30825,
+          "any_triple": 166,
+          "future_triple": 166,
+          "rank1_triple": 0
+        },
+        "duplicate_cyclic": {
+          "rank1": 12486,
+          "chain2": 6770,
+          "chain3": 3518,
+          "counted": 24866,
+          "mean_counted": 1.2433,
+          "any_triple": 118,
+          "future_triple": 118,
+          "rank1_triple": 0
+        }
+      },
+      "pairs": {
+        "low": {
+          "any_card_changed": 19056,
+          "first_rank_tied_but_progress_candidate_more": 1961,
+          "first_rank_tied_but_progress_champion_more": 1811,
+          "progress_candidate_only": 8535,
+          "progress_champion_only": 4803,
+          "progress_tied": 6662,
+          "rank1_unique_candidate_only": 6574,
+          "rank1_unique_champion_only": 2992,
+          "rank1_unique_same": 10434
+        },
+        "duplicate_cyclic": {
+          "any_card_changed": 19056,
+          "first_rank_tied_but_progress_candidate_more": 1844,
+          "first_rank_tied_but_progress_champion_more": 1733,
+          "progress_candidate_only": 8418,
+          "progress_champion_only": 4725,
+          "progress_tied": 6857,
+          "rank1_unique_candidate_only": 6574,
+          "rank1_unique_champion_only": 2992,
+          "rank1_unique_same": 10434
+        }
+      }
+    }
+  }
+}
