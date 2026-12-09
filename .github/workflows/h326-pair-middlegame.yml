@@ -1,0 +1,38 @@
+name: H326 SIX Private Pair-Certificate Middle Rounds
+on:
+  push:
+    paths:
+      - 'h326_middle_round_pair_cert.py'
+      - 'test_h326_middle_round_pair_cert.py'
+      - 'h326_guard_geometry.py'
+      - 'H326_FROZEN_PAIR_MIDDLEGAME.md'
+      - '.github/workflows/h326-pair-middlegame.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent all-count theorem and original STANDARD rules
+        run: python -m unittest -v test_h326_middle_round_pair_cert test_standard_four_five_six
+      - name: Independent all-count exact slot geometry
+        run: python -u h326_guard_geometry.py
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [obsolete, duplicate]
+        start: [3621060000, 3622060000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen 300 original physical games with complete independent replay
+        run: python -u h326_middle_round_pair_cert.py ${{ matrix.mode }} ${{ matrix.start }} 300 --audit 300
