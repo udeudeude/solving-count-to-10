@@ -72,6 +72,11 @@ def omniscient_two_rounds(target, residual):
     active = [p for p, hand in enumerate(residual) if hand]
     if not active:
         return False
+    # After the six-round FOUR cutoff, only the seventh FULL round is legal.
+    # Each of the first two players has two cards but must leave one unplayed.
+    if len(residual) == 4:
+        return any(advance(target, actions) > 10 for actions in
+                   product(*(sorted(set(residual[p])) for p in active)))
     for actions in product(*(sorted(set(residual[p])) for p in active)):
         after = advance(target, actions)
         if after > 10:
