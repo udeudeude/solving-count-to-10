@@ -1,0 +1,19 @@
+name: H321 Exact Four Five Rank One Equivalence
+on:
+  push:
+    paths:
+      - 'h321_rank_one_equivalence.py'
+      - 'H321_RANK_ONE_EQUIVALENCE_THEOREM.md'
+      - '.github/workflows/h321-rank-one-equivalence.yml'
+  workflow_dispatch:
+jobs:
+  exhaustive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exhaust every legal private hand and verify independent polynomial counts
+        run: python -u h321_rank_one_equivalence.py
