@@ -130,7 +130,8 @@ def exact_optimum(players):
     # Collision-free nominee + private monopoly, from H344.
     safe=max(
         evaluate(sizes,tuple(int(i==nominee) for i in range(n)),
-                 (0,)*n,profiles=physical)[0] for nominee in range(n))
+                 tuple(int(i==nominee) for i in range(n)),
+                 profiles=physical)[0] for nominee in range(n))
     assert best==success and collision>=0 and safe<best
     result={
         "players":players,"capacities":sizes,"physical_rank_copy_placements":DENOM,
