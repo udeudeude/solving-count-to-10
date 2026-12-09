@@ -1,3 +1,17 @@
+# RULES CORRECTION: FOUR STANDARD plays SEVEN complete rounds, not eight (2026-12-09)
+
+**User-confirmed original rule:** the 30-card FOUR deal is 8/8/7/7, four players each make exactly seven simultaneous one-card plays, and the two remaining eighth cards are **never played**. The earlier `game.play` permitted an illegal eighth two-seat round; `h128_four_true_prior.winner` and the FOUR branch of `h134_prefix_ceiling_standard.omniscient_two_rounds` also incorrectly awarded that nonexistent round. These are now corrected, with an independent false-win witness in `test_standard_four_five_six.py` and `test_h334_corrected_four_rounds.py`.
+
+**Reclassification:** All historical FOUR *complete-game* percentages and holdout promotions, including H262/H263's reported **82.217%**, were measured under the WRONG stopping rule and are **not validated for the real game**. Historic H262 remains a candidate protocol, *not a confirmed seven-round champion*. Mathematical opening-only statements and the rank-10 immediate-win mutex theorem can remain valid; FOUR offline two-round feasibility ceilings must be recomputed for a SINGLE seventh round. Five/Six STANDARD games still use six/five full rounds respectively, all cards exhausted. See pending/new [H334 rule correction and corrected-game audit](H334_SEVEN_ROUND_CORRECTION.md) for tests and new empirical results. Do not reuse historic FOUR final-stage policy posteriors or invoke historical FOUR win rates as current.
+
+---
+
+## H334 immediate audit
+
+Exact local deterministic counterexample: FOUR deal `deal(4, Random(9))` with `lowest` policy reaches target 10 after seven full rounds with the two leftover cards [7,10]. The correct result is a **loss**; an illegal eighth two-seat round would uniquely play 10 and falsely report a **win**. Commit history corrects the source engine, terminal payoff, omniscient physical ceiling, and independent skeptical replay. Fresh matched real-game validation is pending and must not be replaced by historical H263 numbers.
+
+---
+
 ## CURRENT HANDOFF 2026-12-07 H252/H254/H255 COMPLETE: see newest full evidence entry at END of this log
 
 [H252 genuine 400-game SIX paired actual-win result](H252_COMPLETED_RESULTS.md) **H196 91 vs H252 90**, 1 rescue/2 regressions, p=1; diagnosed and repaired altered-original-posterior cap fallback; [3/3 verification passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47977708615). [H254 1,500 original FOUR/FIVE/SIX observation](H254_COMPLETED_RESULTS.md): H253 new true obsolete markers FOUR22/FIVE15/SIX5, but new markers in only **1/90, 6/236, 2/399 incumbent losses**; SIX rank1 truth only 30/69; [7/7 passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47977806845). These are NOT actual new challenger wins. [H255 exact 4/5/6 original-deck theorem](H255_COMPLETED_RESULTS.md): extra true rank1 can erase one full bit of sender-observation information under one legal hidden-world prior and add one bit under another; [1/1 passed](https://github.com/udeudeude/solving-count-to-10/actions/runs/47978004060). **Champions FOUR H220, FIVE H216, SIX H196 unchanged.** No THREE computation. Next: meaningful public-conditioned receiver decisions and earlier SIX group anti-collision; freeze new policies, distinct paired seeds, independent untouched holdouts. [Detailed latest handoff appended below](#2026-12-07-h252-correction--h254-completed-1500-physical-fourfivesix-games--h255-exact-information-reversal).
