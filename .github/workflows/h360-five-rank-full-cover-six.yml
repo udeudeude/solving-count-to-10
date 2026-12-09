@@ -1,0 +1,35 @@
+name: H360 original SIX safe five-rank full-cover actual game
+on:
+  push:
+    paths:
+      - "h360_five_rank_full_cover_six.py"
+      - "test_h360_five_rank_full_cover_six.py"
+      - "H360_FROZEN_FIVE_RANK_FULL_COVER_SIX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h360-five-rank-full-cover-six.yml"
+  workflow_dispatch:
+jobs:
+  independent_full_cover_and_original_posterior_skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h360_five_rank_full_cover_six
+  original_six_paired_three_hundred:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 16176000000, games: 300}
+          - {start: 16177000000, games: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h360_five_rank_full_cover_six.py ${{ matrix.start }} ${{ matrix.games }} --audit ${{ matrix.games }}
