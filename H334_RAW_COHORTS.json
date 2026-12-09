@@ -1,0 +1,55 @@
+{
+  "experiment": "H334",
+  "source": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48328358444",
+  "source_job_count": 2,
+  "cohorts": [
+    {
+      "games": 600,
+      "paired_exact_p": 0.125,
+      "rules": "FOUR seven full rounds, 8/8/7/7, two unused cards",
+      "seed_start": 2811400000,
+      "stats": {
+        "H220_corrected_defeats": 132,
+        "H220_corrected_illegal_eighth_would_rescue": 13,
+        "H220_corrected_played_all_seven": 308,
+        "H220_corrected_victories": 468,
+        "H262_corrected_defeats": 128,
+        "H262_corrected_illegal_eighth_would_rescue": 13,
+        "H262_corrected_played_all_seven": 323,
+        "H262_corrected_victories": 472,
+        "H262_rescues": 4,
+        "games": 600
+      },
+      "witnesses": {
+        "H220_corrected_false_eighth_win": 2811400007,
+        "H262_corrected_false_eighth_win": 2811400007,
+        "H262_rescue": 2811400074
+      },
+      "source_job_id": 148389591146
+    },
+    {
+      "games": 600,
+      "paired_exact_p": 1,
+      "rules": "FOUR seven full rounds, 8/8/7/7, two unused cards",
+      "seed_start": 2812400000,
+      "stats": {
+        "H220_corrected_defeats": 136,
+        "H220_corrected_illegal_eighth_would_rescue": 24,
+        "H220_corrected_played_all_seven": 337,
+        "H220_corrected_victories": 464,
+        "H262_corrected_defeats": 135,
+        "H262_corrected_illegal_eighth_would_rescue": 24,
+        "H262_corrected_played_all_seven": 347,
+        "H262_corrected_victories": 465,
+        "H262_rescues": 1,
+        "games": 600
+      },
+      "witnesses": {
+        "H220_corrected_false_eighth_win": 2812400002,
+        "H262_corrected_false_eighth_win": 2812400002,
+        "H262_rescue": 2812400478
+      },
+      "source_job_id": 148389591323
+    }
+  ]
+}
