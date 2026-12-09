@@ -50,7 +50,7 @@ class H361SkepticalTests(unittest.TestCase):
         self.assertEqual(authorization(
             (2, 2, 2), 2, (first, second), 0, 5, "phase23"), 2)
         self.assertEqual(authorization(
-            (2, 2, 2), 2, (first, second), 0, 5, "phase2"), 5)
+            (2, 4, 5), 2, (first, second), 0, 4, "phase2"), 4)
         # Pointwise: with all three copies unspent, one private triple
         # holder and a distinct public nominee can never both hold it.
         for owners in combinations_with_replacement(range(6), 3):
