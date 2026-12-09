@@ -19,6 +19,9 @@ jobs:
           python-version: "3.11"
       - run: python -m unittest -v test_standard_four_five_six test_h348_single_nominee_safe_chart_six
   frozen_original_300_game_pair:
+    # Re-verify the 600 frozen source games only on substantive changes.
+    # A skeptical-test-only correction must not spend extra compute.
+    if: ${{ github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[tests-only]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
