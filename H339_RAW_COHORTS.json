@@ -1,0 +1,60 @@
+{
+  "experiment": "H339",
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48337065665",
+  "original_frozen_seed_cohorts": [
+    {
+      "counts": {
+        "H220_wins": 2306,
+        "H262_regressions": 0,
+        "H262_rescues": 10,
+        "H262_wins": 2316,
+        "games": 3000,
+        "sixth_round_differences": 145
+      },
+      "full_game_complete_wins": true,
+      "games": 3000,
+      "legal_rounds_maximum": 7,
+      "original_deals_replayed_independently": 3000,
+      "paired_exact_p": 0.001953125,
+      "players": 4,
+      "seed_start": 8331000000,
+      "source_original_deck": true,
+      "witnesses": {
+        "H262_rescue": 8331000453
+      },
+      "source_job_id": 148420944622
+    },
+    {
+      "counts": {
+        "H220_wins": 2271,
+        "H262_regressions": 2,
+        "H262_rescues": 23,
+        "H262_wins": 2292,
+        "games": 3000,
+        "sixth_round_differences": 161
+      },
+      "full_game_complete_wins": true,
+      "games": 3000,
+      "legal_rounds_maximum": 7,
+      "original_deals_replayed_independently": 3000,
+      "paired_exact_p": 0.000019431114196777344,
+      "players": 4,
+      "seed_start": 8332000000,
+      "source_original_deck": true,
+      "witnesses": {
+        "H262_regression": 8332000778,
+        "H262_rescue": 8332000211
+      },
+      "source_job_id": 148420943889
+    }
+  ],
+  "pooled": {
+    "H220_wins": 4577,
+    "H262_wins": 4608,
+    "H262_rescues": 33,
+    "H262_regressions": 2,
+    "sixth_round_differences": 306,
+    "games": 6000
+  },
+  "pooled_exact_two_sided_p": 3.6729034036397934e-8
+}
