@@ -1,0 +1,374 @@
+{
+  "verification": "H347 source script and independent skeptical tests PASSED 2026-12-09",
+  "run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48362951297",
+  "job_id": 148514171549,
+  "source_results": [
+    {
+      "all_action_tables": 256,
+      "nondominated_points": [
+        {
+          "collision_placements": 0,
+          "counted_rank1_placements": 2646,
+          "doubles": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 168,
+          "counted_rank1_placements": 2793,
+          "doubles": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 224,
+          "counted_rank1_placements": 2814,
+          "doubles": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 336,
+          "counted_rank1_placements": 2940,
+          "doubles": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 392,
+          "counted_rank1_placements": 2961,
+          "doubles": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 539,
+          "counted_rank1_placements": 3073,
+          "doubles": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "singles": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 560,
+          "counted_rank1_placements": 3108,
+          "doubles": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        }
+      ],
+      "not_full_game_victories": true,
+      "physical_placements": 4060,
+      "players": 4,
+      "scope": "first reveal only, rank1 multiplicity and seat-index rules"
+    },
+    {
+      "all_action_tables": 1024,
+      "nondominated_points": [
+        {
+          "collision_placements": 0,
+          "counted_rank1_placements": 2116,
+          "doubles": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 90,
+          "counted_rank1_placements": 2296,
+          "doubles": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 180,
+          "counted_rank1_placements": 2476,
+          "doubles": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 270,
+          "counted_rank1_placements": 2656,
+          "doubles": [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 360,
+          "counted_rank1_placements": 2836,
+          "doubles": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        }
+      ],
+      "not_full_game_victories": true,
+      "physical_placements": 4060,
+      "players": 5,
+      "scope": "first reveal only, rank1 multiplicity and seat-index rules"
+    },
+    {
+      "all_action_tables": 4096,
+      "nondominated_points": [
+        {
+          "collision_placements": 0,
+          "counted_rank1_placements": 1810,
+          "doubles": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 50,
+          "counted_rank1_placements": 1960,
+          "doubles": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 100,
+          "counted_rank1_placements": 2110,
+          "doubles": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 150,
+          "counted_rank1_placements": 2260,
+          "doubles": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 200,
+          "counted_rank1_placements": 2410,
+          "doubles": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        },
+        {
+          "collision_placements": 250,
+          "counted_rank1_placements": 2560,
+          "doubles": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "singles": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "three_copy_rank1_doom_placements": 0
+        }
+      ],
+      "not_full_game_victories": true,
+      "physical_placements": 4060,
+      "players": 6,
+      "scope": "first reveal only, rank1 multiplicity and seat-index rules"
+    }
+  ]
+}
