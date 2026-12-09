@@ -1,0 +1,32 @@
+name: H339 first untouched legal seven-round FOUR confirmation
+on:
+  push:
+    paths:
+      - "h339_untouched_legal_four_confirmation.py"
+      - "test_h339_untouched_legal_four_confirmation.py"
+      - "H339_FROZEN_LEGAL_FOUR_HOLDOUT.md"
+      - ".github/workflows/h339-genuine-seven-round-four-holdout.yml"
+  workflow_dispatch:
+jobs:
+  independent_skeptical_nonholdout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h339_untouched_legal_four_confirmation test_h334_corrected_four_rounds test_standard_four_five_six
+  untouched_original_3000:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [8331000000, 8332000000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h339_untouched_legal_four_confirmation.py ${{ matrix.start }} 3000
