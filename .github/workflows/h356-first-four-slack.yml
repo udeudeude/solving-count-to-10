@@ -1,0 +1,57 @@
+name: H356 exact original free-seat threshold and first-four rank reversal
+on:
+  push:
+    paths:
+      - "h356_first_four_rank_slack_exact.cpp"
+      - "H356_ORIGINAL_FIRST_FOUR_SLACK_THEOREM.md"
+      - ".github/workflows/h356-first-four-slack.yml"
+  workflow_dispatch:
+jobs:
+  independent_full_physical_exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h355_rank_four_firebreak
+      - run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic -o /tmp/h356 h356_first_four_rank_slack_exact.cpp
+      - run: /tmp/h356 > /tmp/h356_counts.txt
+      - run: cat /tmp/h356_counts.txt
+      - name: Independently assert the exact original physical frontier
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          rows={}
+          mass={}
+          for line in Path('/tmp/h356_counts.txt').read_text().splitlines():
+              t=line.split()
+              if t[0]=='H355_COUNT':
+                  mass[int(t[1])]=int(t[t.index('MASS')+1])
+              if t[0]=='H355_SEAT':
+                  row={(t[k],t[k+1]) for k in range(3,len(t)-1,2)}
+                  rows[(int(t[1]),int(t[2]))]=dict((key,int(value)) for key,value in row)
+          D=31967895960000
+          assert mass=={4:D,5:D,6:D}, mass
+          assert len(rows)==15
+          expectations={
+              4:(3,7003272989440,5104120891520,125142832640,0,1899152097920),
+              5:(4,5226927816000,4462723920000,1485846806400,1638457675200,2402661571200),
+              6:(4,3251967810000,3613787620000,4562955780000,2056214812500,1694395002500),
+          }
+          for n,(seat,base,protected,triple,rescue,regression) in expectations.items():
+              r=rows[(n,seat)]
+              assert r['BASELINE_THROUGH4']==base,(n,r)
+              assert r['THROUGH4']==protected,(n,r)
+              assert r['BASELINE_RANK4TRIPLE']==triple,(n,r)
+              assert r['FOUR_TRIPLE']==0,(n,r)
+              assert r['RESCUE']==rescue,(n,r)
+              assert r['REGRESSION']==regression,(n,r)
+              assert protected-base==rescue-regression,(n,r)
+          assert all(r['RESCUE']==0 for (n,seat),r in rows.items() if n==4)
+          assert expectations[4][2]<expectations[4][1]
+          assert expectations[5][2]<expectations[5][1]
+          assert expectations[6][2]>expectations[6][1]
+          print('H356 all 15 exact physical slot/frontier and pointwise FOUR no-rescue tests PASSED')
+          PY
