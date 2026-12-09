@@ -1,0 +1,41 @@
+name: H322 Original STANDARD Multi-Round Fatal Rank Atlas
+on:
+  push:
+    paths:
+      - 'h322_temporal_failure_atlas.py'
+      - 'test_h322_temporal_failure_atlas.py'
+      - 'H322_FROZEN_TEMPORAL_FAILURE_ATLAS.md'
+      - '.github/workflows/h322-temporal-failure-atlas.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Skeptical physical replay, fatal-loss logic, all-count legal games
+        run: python -m unittest -v test_h322_temporal_failure_atlas test_standard_four_five_six
+  frozen-whole-games:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+        block: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent 300-deal actual-game paired temporal mechanism comparison
+        run: |
+          if [ "${{ matrix.block }}" = 1 ]; then
+            start=$((3421000000 + ${{ matrix.players }} * 10000))
+          else
+            start=$((3422000000 + ${{ matrix.players }} * 10000))
+          fi
+          python -u h322_temporal_failure_atlas.py ${{ matrix.players }} "$start" 300
