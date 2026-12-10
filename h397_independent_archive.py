@@ -74,8 +74,13 @@ def verify(d):
             totals2["H394_rescues"]+=int(s and not a)
             totals2["H394_regressions"]+=int(a and not s)
             totals2["H394_vs_H384_disagree"]+=int(s!=c)
-    assert totals2=={"H262":770,"H384":786,"H394":786,
-                     "H384_rescues":16,"H394_rescues":16},totals2
+    # Counter preserves explicitly accumulated zero-valued diagnostic keys.
+    # Verify them, rather than accidentally requiring them to be absent as a
+    # plain-dict equality does. This is audit-only; no recorded flags change.
+    assert totals2==Counter({"H262":770,"H384":786,"H394":786,
+                     "H384_rescues":16,"H394_rescues":16,
+                     "H384_regressions":0,"H394_regressions":0,
+                     "H394_vs_H384_disagree":0}),totals2
     return {"h391":{p:dict(c) for p,c in totals.items()},"h394":dict(totals2)}
 
 if __name__=="__main__":
