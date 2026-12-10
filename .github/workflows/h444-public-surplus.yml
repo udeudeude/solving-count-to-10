@@ -1,0 +1,37 @@
+name: H444 public-only surrogate and source-mirror audit
+on:
+  push:
+    paths:
+      - 'H444_FROZEN_PUBLIC_SURPLUS_HYPOTHESES.md'
+      - 'h444_public_surplus_audit.py'
+      - 'test_h444_public_surplus_audit.py'
+      - '.github/workflows/h444-public-surplus.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h444_public_surplus_audit test_standard_four_five_six
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20406640000}
+          - {players: 4, start: 20406641000}
+          - {players: 5, start: 20406650000}
+          - {players: 5, start: 20406651000}
+          - {players: 6, start: 20406660000}
+          - {players: 6, start: 20406661000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h444_public_surplus_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }}
