@@ -25,6 +25,8 @@ Only public attributed rows and the publicly known next target enter S. Secret r
 | FIVE H398 | **329** | 370 | 149 | 221 | **AUC .38687**, 7,721 pairs |
 | SIX H196 | **135** | 233 | 56 | 177 | **AUC .39402**, 4,161 pairs |
 
+These original-prefix physical-oracle ceilings also quantify the remaining coordination problem: adding the already completed early victories to the still-feasible late positions gives **FOUR 537/600**, **FIVE 409/600**, and **SIX 240/600** physical winning possibilities with each champion's observed opening fixed. Compared with actual 471, 329 and 135 victories, respectively **66, 80 and 105 otherwise physically salvageable losses** remain. These aftergame omniscient ceilings are not new playable strategies or absolute global optimum bounds.
+
 The last column is **unconditioned on the unavailable physical-feasibility label**: it uses all positions that actually reach the final two rounds and compares publicly observable S with actual later victory, stratified by public current target. In all three variants, more publicly counted necessary-rank redundancy is associated with *worse* champion conversion rather than better. This last finding is **secondary exploratory analysis**, not one of H445's two preregistered significance tests; no p threshold is claimed.
 
 Additional held-out H445 secondary discrimination, each within public current target:
