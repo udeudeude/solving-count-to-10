@@ -29,8 +29,8 @@ class TestH417(unittest.TestCase):
         self.assertFalse(exact_tail_win(4,10,hands,(9,1,3,4)))
 
     def test_six_last_row_forced_exact(self):
-        hands=[[1,2],[3,4],[5,6],[7,8],[9,10],[1,2]]
-        d=oracle_radius(6,10,hands,(1,3,5,7,9,1))
+        hands=[[1,2],[3,4],[5,6],[10,8],[9,10],[1,2]]
+        d=oracle_radius(6,10,hands,(1,3,5,10,10,1))
         self.assertEqual(d["options"],64)
         self.assertEqual(d["winning_options"],32)
         self.assertEqual(d["minimum_joint_switches"],1)
