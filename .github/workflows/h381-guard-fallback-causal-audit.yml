@@ -1,0 +1,33 @@
+name: H381 causal H222 guard posterior fallback atlas
+on:
+  push:
+    paths:
+      - 'h381_guard_fallback_causal_audit.py'
+      - 'test_h381_guard_fallback_causal_audit.py'
+      - 'H381_FROZEN_H222_FALLBACK_CAUSAL_AUDIT.md'
+      - '.github/workflows/h381-guard-fallback-causal-audit.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h379_guard_posterior_identity test_h381_guard_fallback_causal_audit
+  original-deal:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [1512600000, 1513600000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h381_guard_fallback_causal_audit.py --start ${{ matrix.start }} --games 250 --audit 250

@@ -1,0 +1,15 @@
+# H381 frozen before source outcomes: explain H222 SIX posterior fallback mechanisms
+
+**December 10, 2026.** As H379 established, H222 already implemented and verified the exact original-physical-deal posterior for the H219/H373 last-copy reroute opening. Its 500 authentic six-player trials counted fallback where exact private-pair tables were absent, but aggregated capacity overflows and truly extinct ranks as cap_or_extinct. This misidentifies where to invest next.
+
+**New diagnostic, old known source cohort.** Preserve BOTH historical independent 250-original-deal development blocks (1512600000 and 1513600000), no virgin holdout or new game evidence, solely to match H222 literal historical totals. All six-player actual games with 30 original physical cards and one accountable simultaneous own card per seat are rerun for H196, H222 obsolete_only and H222 resource_reroute with independent replay. For each guarded prefix after exactly 3 rows, partition mathematical original-conditioned terminal planner into:
+1. already won by cutoff;
+2. **extinct** if a still-needed rank has been publicly spent all three copies (publicly certified impossible regardless of planning);
+3. **capped** if all needed ranks survive but the actual original-deck likelihood supports more than 10,000 distinct six-private-pair world types (algorithmic cap, not a rule of the game);
+4. **eligible** if an exact conditional table exists within that cap.
+
+For every three-round prefix, separately compute the NONPLAYABLE omniscient two-final-round physical feasibility and cross-tab it with the above reasons. In particular, capped+physically-possible is an upper bound on potential benefits of increasing the computational cap; capped+physically-impossible cannot be rescued by better same-opening terminal computation. Eligible+physically-impossible reveals temporal traps, not necessarily rank extinction. Source gets all private hands solely for offline auditing; original H222/H196 live strategies never receive opponent private hands. Every original complete game independently replayed. Expose exact first witnesses, original seed flags, paired win counts, two blocks separately. Reproduce H222 original totals H196 106/500, obsolete_only114, resource_reroute111 as skeptical historical checks; discrepancies are failures, not new results.
+
+Test original shuffled physical 5x6 and public history attribution; never misrepresent a terminal omniscient oracle as a legal no-talk policy. This is a **retrospective explanation on already-used development seeds**, NOT fresh prospective effectiveness evidence, no championship promotion. Quantify exact frequencies before proposing a changed early policy. Separate SIX diagnosis follows completed all-count H378; 4/5/6 remain primary collective research target.
+
+[Implementation](h381_guard_fallback_causal_audit.py) · [skeptical tests](test_h381_guard_fallback_causal_audit.py) · [dedicated source workflow](.github/workflows/h381-guard-fallback-causal-audit.yml).
