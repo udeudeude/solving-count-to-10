@@ -1,0 +1,20 @@
+name: H392 independent original untouched FOUR championship archive verification
+on:
+  push:
+    paths:
+      - 'H392_VERIFIED_H388_HOLDOUT_ORIGINAL_RECORDS.json'
+      - 'h392_independent_holdout_audit.py'
+      - 'test_h392_independent_holdout_audit.py'
+      - '.github/workflows/h392-independent-holdout-audit.yml'
+  workflow_dispatch:
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h392_independent_holdout_audit
+      - run: python h392_independent_holdout_audit.py
