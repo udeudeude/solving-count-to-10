@@ -6,8 +6,8 @@
 
 | New original physical FOUR block | Qualified H262 | H384 early private slot + correctly conditioned Bayesian final | H384 same opening + naive minimum-card ending | H384 rescues / regressions versus H262 |
 | --- | ---: | ---: | ---: | ---: |
-| 20402400000, 300 games | 231 | **233** | 187 | **2 / 0** |
-| 20402410000, 300 games | 245 | **247** | 196 | **2 / 0** |
+| 20402400000, 300 games | 231 | **233** | 192 | **2 / 0** |
+| 20402410000, 300 games | 245 | **247** | 191 | **2 / 0** |
 | **Total 600** | **476** | **480** | **383** | **4 / 0** |
 
 H384's observed win probability is 80.0% versus H262's 79.33% on this pair of development cohorts, **+0.667 percentage points**, approximate matched 95% interval about +0.015 to +1.318 percentage points (normal approximation is particularly unreliable with only four discordant pairs), and **exact two-sided matched p=0.125**. That is insufficient to promote a champion. No regressions in 600 are observed, but the entire changed policy has **no proven pointwise nonregression theorem**, unlike H382's late-cut local certificate.
