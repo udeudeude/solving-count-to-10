@@ -97,8 +97,8 @@ class H364FiveSkeptic(unittest.TestCase):
             self.assertTrue(result["all_physical_replayed"])
             self.assertGreaterEqual(result["stats"]["terminal_prefixes"],0)
             self.assertEqual(result["stats"]["H216_wins"]
-                             +result["stats"]["rescues"]
-                             -result["stats"]["regressions"],
+                             +result["stats"].get("rescues",0)
+                             -result["stats"].get("regressions",0),
                              result["stats"]["H364_wins"])
 
 

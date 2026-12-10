@@ -333,7 +333,15 @@ def h364_cohort(start, games=GAMES_H364, audit=GAMES_H364):
             tally["weighted_gain"] += new_stats[2]-old_stats[2]
             if new_stats[2] > old_stats[2]:
                 examples.setdefault("posterior_improved",seed)
-            if idx < audit:
+            if not new_tables:
+                # H188/H216 intentionally fall back when a required rank has
+                # already been exhausted or the target has passed ten.
+                # The two policies share the same fallback charter.
+                assert not old_tables
+                assert new_stats[2] == old_stats[2] == 0
+                assert old[4:] == new[4:]
+                tally["fallback_terminal_prefixes"] += 1
+            if idx < audit and new_tables:
                 remaining = [list(h) for h in physical]
                 for _before,moves,_after in public:
                     for seat,rank in moves:
