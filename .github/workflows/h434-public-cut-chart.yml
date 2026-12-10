@@ -1,0 +1,35 @@
+name: H434 legal FIVE/SIX public temporal cut chart
+on:
+  push:
+    paths:
+      - 'h434_public_cut_chart_standard.py'
+      - 'test_h434_public_cut_chart_standard.py'
+      - 'H434_FROZEN_PUBLIC_CUT_CHART.md'
+      - '.github/workflows/h434-public-cut-chart.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h434_public_cut_chart_standard test_standard_four_five_six
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 5, start: 20406450000}
+          - {players: 5, start: 20406451000}
+          - {players: 6, start: 20406460000}
+          - {players: 6, start: 20406461000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h434_public_cut_chart_standard.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
