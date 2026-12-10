@@ -48,7 +48,8 @@ def physical_oracle(players,physical,public,old,new):
                 forced_old_winning=oldfix,forced_new_winning=newfix,
                 changed_seats=len(changed))
 
-def cohort(players,start,games=300,audit=games):
+def cohort(players,start,games=300,audit=None):
+    if audit is None: audit=games
     if players not in STARTS or start not in STARTS[players] or not 2<=games<=300:
         raise ValueError("only frozen, previously consumed H410 development")
     stats=Counter();first={}

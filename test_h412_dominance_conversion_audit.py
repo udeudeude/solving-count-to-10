@@ -9,7 +9,7 @@ from h412_dominance_conversion_audit import tail_win,physical_oracle
 class H412Tests(unittest.TestCase):
     def test_one_row_four_and_compulsory_five_six(self):
         # A mathematically legitimate residual after an attributable prefix.
-        self.assertTrue(tail_win(4,9,((9,10),(8,7),(1,),(2,)),(9,7,1,2)))
+        self.assertTrue(tail_win(4,10,((9,10),(8,7),(1,),(2,)),(10,7,1,2)))
         # All chosen cards are physical; the second row uses leftovers.
         self.assertFalse(tail_win(5,10,((10,1),(10,2),(1,2),(2,3),(3,4)),
                                    (10,10,1,2,3)))
