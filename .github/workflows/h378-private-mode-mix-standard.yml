@@ -1,0 +1,34 @@
+name: H378 genuine private chart mixing full games
+on:
+  push:
+    paths:
+      - 'h378_private_mode_mix_standard.py'
+      - 'test_h378_private_mode_mix_standard.py'
+      - 'H378_FROZEN_PRIVATE_MODE_MIX_STANDARD.md'
+      - '.github/workflows/h378-private-mode-mix-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h377_mode_union_audit test_h376_public_attribution_terminal test_h378_private_mode_mix_standard
+  original-deals:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+        offset: [0, 10000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h378_private_mode_mix_standard.py --players ${{ matrix.players }} --offset ${{ matrix.offset }}
