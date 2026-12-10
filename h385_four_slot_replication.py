@@ -13,7 +13,7 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from h384_early_slot_coherent_four import H384CoherentFour, h384_plan, residual
 from h382_rank_slot_certificate_standard import saturated_forced
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h395_four
 
 STARTS=(20402500000,20402520000)
 GAMES=1500
@@ -36,7 +36,7 @@ def compare(a,b):
 def cohort(start,games=GAMES,audit=GAMES):
     if start not in STARTS or not 2<=games<=GAMES or not 0<=audit<=games:
         raise ValueError("registered new development seeds required")
-    policies={"H262":champion_standard(4),
+    policies={"H262":pre_h395_four(),
               "H384_bayes":H384CoherentFour("bayes"),
               "H384_min_ablation":H384CoherentFour("min")}
     flags={name:bytearray(games) for name in policies}

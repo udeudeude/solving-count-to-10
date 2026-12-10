@@ -11,7 +11,7 @@ from random import Random
 from game import deal,play
 from final_round_reservation import independent_replay
 from h384_early_slot_coherent_four import H384CoherentFour
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h395_four
 
 STARTS=(20402400000,20402410000)
 
@@ -19,7 +19,7 @@ STARTS=(20402400000,20402410000)
 def cohort(start,games=300):
     if start not in STARTS or not 2<=games<=300:
         raise ValueError("registered prior H384 development blocks only")
-    control=champion_standard(4)
+    control=pre_h395_four()
     candidate=H384CoherentFour("bayes")
     stats=Counter()
     examples={}

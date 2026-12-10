@@ -14,7 +14,7 @@ from h382_rank_slot_certificate_standard import (
     monopolized_necessary,saturated_forced)
 from h389_early_slot_census import opening
 from h390_private_time_windows import private_certificate
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h395_four
 
 CUT={4:4,5:3,6:2}
 ROWS={4:7,5:6,6:5}
@@ -34,7 +34,7 @@ def cohort(players,start,games=GAMES,audit=12):
     m=ROWS[players]-CUT[players]
     assert m==3
     sizes=(8,8,7,7) if players==4 else (30//players,)*players
-    champion=champion_standard(players)
+    champion=(pre_h395_four() if players==4 else champion_standard(players))
     flags={key:bytearray(games) for key in FIELDS}
     stats=Counter()
     first={}

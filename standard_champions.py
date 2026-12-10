@@ -3,8 +3,9 @@
 For experiment reproducibility, baseline_standard preserves the unguarded
 policies used in earlier tests. champion_standard returns the latest policies
 validated on independent untouched physical-deal holdouts for FOUR/FIVE/SIX.
-FOUR H262 was requalified on 6,000 genuinely legal seven-round independent
-holdouts (H339); its old invalid eighth-round historical record stays withdrawn.
+FOUR H262 was requalified on legal seven-round H339 holdouts and superseded
+by H384 after H388's two untouched 3,000-deal blocks and H392 archive audit.
+The invalid historical eighth-round claims remain withdrawn.
 Neither interface reveals opponents' unplayed cards to the policy.
 """
 from dual_late_four import DualLateFour
@@ -122,11 +123,17 @@ def pre_h218_five():
     return H188CountFive("count_rotate_certificate", 5000, 2)
 
 
+def pre_h395_four():
+    """Frozen H262 seven-round champion for all original H384-H394 comparisons."""
+    from h262_public_ten_mutex import H262CoherentFour
+    return H262CoherentFour()
+
+
 def champion_standard(players):
     """Qualified FOUR/FIVE/SIX original-physical independent-holdout champions."""
     if players == 4:
-        from h262_public_ten_mutex import H262CoherentFour
-        return H262CoherentFour()
+        from h384_early_slot_coherent_four import H384CoherentFour
+        return H384CoherentFour("bayes")
     if players == 5:
         from h216_five_portfolio import H216FivePortfolio
         return H216FivePortfolio()
@@ -137,8 +144,8 @@ def champion_standard(players):
 
 
 CHAMPION_EVIDENCE = {
-    4: ("H262 independently RECONFIRMED under authentic FOUR seven full 4-seat rounds, 8/8/7/7 with two unplayed cards: H339 two virgin physical 3000-deal confirmation blocks BOTH positive. H262 4608/6000 vs H220 4577/6000, paired 33 rescues/2 regressions, exact p=3.6729034e-8; independent skeptical 10/10 PASS. Old H263 82.217% eight-round claim remains invalid; correct H262 legal rate 76.80% on these untouched decks.",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/48337065665"),
+    4: ("H384 now qualified FOUR: H388 two frozen untouched original seven-round 3000-deal holdouts, H262 4604/6000 vs H384 4673/6000, 69 rescues/0 regressions, both blocks positive, exact paired p=3.388131789e-21, independent source+H392 archival tamper audit PASS. H262 H339 legal requalification retained as frozen historical control. Invalid earlier eighth-round H263 rate withdrawn.",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/48527140018"),
     5: ("H216 FIVE multistart exact original-deal Bayesian terminal vs frozen H188, H218 2 x 4000 independent positive, 508 rescues/297 regressions, paired p=9.78423e-14",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051"),
     6: ("H196 bidirectional original-deal Bayesian SIX, H198 2 x 6000 positive, paired p=2.40987385e-5",

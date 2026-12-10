@@ -13,7 +13,7 @@ from random import Random
 from game import deal, play
 from final_round_reservation import independent_replay
 from h384_early_slot_coherent_four import H384CoherentFour, h384_plan, residual
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h395_four
 
 STARTS = (20402600000, 20402650000)
 GAMES = 3000
@@ -40,7 +40,7 @@ def paired(candidate, baseline):
 def cohort(start, games=GAMES, audit=GAMES):
     if start not in STARTS or not 2 <= games <= GAMES or not 0 <= audit <= games:
         raise ValueError("H388 holdout permits only frozen blocks, audit and counts")
-    baseline, candidate = champion_standard(4), H384CoherentFour("bayes")
+    baseline, candidate = pre_h395_four(), H384CoherentFour("bayes")
     old_flags, new_flags = bytearray(games), bytearray(games)
     changes = Counter()
     first = {}

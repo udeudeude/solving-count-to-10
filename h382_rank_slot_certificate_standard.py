@@ -17,7 +17,7 @@ from random import Random
 
 from game import deal, play
 from final_round_reservation import independent_replay
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h395_four
 
 ROUNDS = {4: 7, 5: 6, 6: 5}
 CUT = {4: 6, 5: 4, 6: 3}
@@ -155,9 +155,9 @@ def cohort(players, start, games=GAMES, audit=GAMES):
         SEED_BASE[players], SEED_BASE[players]+10000
     ) or not 2 <= games <= GAMES or not 0 <= audit <= games:
         raise ValueError("registered original-development cohort only")
-    baseline = champion_standard(players)
+    baseline = (pre_h395_four() if players==4 else champion_standard(players))
     arms = {"champion": baseline}
-    arms.update({mode: H382SafeOverlay(players,mode,champion_standard(players))
+    arms.update({mode: H382SafeOverlay(players,mode,(pre_h395_four() if players==4 else champion_standard(players)))
                  for mode in MODES})
     flags = {name: bytearray(games) for name in arms}
     changed = Counter()

@@ -18,7 +18,7 @@ from final_round_reservation import independent_replay
 from h128_four_true_prior import compatible,subtract,weight_of_world,winner
 from h262_public_ten_mutex import H262Opening
 from h382_rank_slot_certificate_standard import saturated_forced
-from standard_champions import champion_standard
+from standard_champions import champion_standard, pre_h395_four
 
 STARTS=(20402400000,20402410000)
 GAMES=300
@@ -182,7 +182,7 @@ def residual(original,public):
 def cohort(start,games=300,audit=300):
     if start not in STARTS or not 2<=games<=GAMES or not 0<=audit<=games:
         raise ValueError("only two registered FOUR original development blocks")
-    policies={"H262":champion_standard(4),
+    policies={"H262":pre_h395_four(),
               "H384_bayes":H384CoherentFour("bayes"),
               "H384_min":H384CoherentFour("min")}
     flags={x:bytearray(games) for x in policies}

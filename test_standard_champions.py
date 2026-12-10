@@ -6,7 +6,7 @@ from game import deal, play
 from final_round_reservation import independent_replay
 from standard_champions import (
     baseline_standard, pre_h97_four, pre_h110_four, pre_h129_four, pre_h116_six, pre_h126_six, pre_h127_five, pre_h141_five, pre_h154_four, pre_h156_five, pre_h160_standard, pre_h191_standard,
-    champion_standard, pre_h218_five, pre_h222_four, CHAMPION_EVIDENCE)
+    champion_standard, pre_h218_five, pre_h222_four, pre_h395_four, CHAMPION_EVIDENCE)
 from dual_late_four import DualLateFour
 from private_monopoly_certificate_standard import PrivateMonopolyShield
 from frontier_risk_tax_standard import FrontierRiskTax
@@ -22,6 +22,7 @@ from h156_reserve_five import H156ReserveFive
 from h189_count_four import H189CountFour
 from h220_coherent_guard_four import H220CoherentFour
 from h262_public_ten_mutex import H262CoherentFour
+from h384_early_slot_coherent_four import H384CoherentFour
 from h188_count_five import H188CountFive
 from h216_five_portfolio import H216FivePortfolio
 from h196_bidirectional_six import H196BidirectionalSix
@@ -38,10 +39,11 @@ class ChampionRegistryTests(unittest.TestCase):
         self.assertIsInstance(old, DualLateFour)
         self.assertEqual(old.first_seat, 1)
         self.assertEqual(pre_h154_four(), CorrectedFourTeam(2, "initial"))
-        self.assertEqual(four, H262CoherentFour())
+        self.assertEqual(four, H384CoherentFour('bayes'))
+        self.assertEqual(pre_h395_four(), H262CoherentFour())
         self.assertIsInstance(H220CoherentFour(),H220CoherentFour)  # explicit historical control intact
         self.assertEqual(pre_h222_four(),H189CountFour("count_rotate_certificate",2))
-        self.assertIn("H262",CHAMPION_EVIDENCE[4][0])
+        self.assertIn("H384",CHAMPION_EVIDENCE[4][0])
         self.assertIn("H263",CHAMPION_EVIDENCE[4][0])
         self.assertEqual(pre_h191_standard(4), H154ReserveFour("reserve_triple_near", 2))
         self.assertIsInstance(h110, AnonymousTerminal)
