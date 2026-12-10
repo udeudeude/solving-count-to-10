@@ -1,0 +1,32 @@
+name: H400 FIVE large independent two-protocol replication
+on:
+  push:
+    paths:
+      - 'h400_five_two_protocol_replication.py'
+      - 'test_h400_five_two_protocol_replication.py'
+      - '.github/workflows/h400-five-two-protocol-replication.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h400_five_two_protocol_replication test_h398_five_shadow_insurance test_h396_five_early_window test_standard_four_five_six
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20404000000,20404030000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h400_five_two_protocol_replication.py --start ${{ matrix.start }} --games 1500 --audit 1500
