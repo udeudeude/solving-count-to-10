@@ -1,0 +1,33 @@
+name: H385 prespecified 3000-deal FOUR development replication
+on:
+  push:
+    paths:
+      - 'h385_four_slot_replication.py'
+      - 'test_h385_four_slot_replication.py'
+      - 'H385_FROZEN_FOUR_PRIVATE_SLOT_REPLICATION.md'
+      - '.github/workflows/h385-four-slot-replication.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h384_early_slot_coherent_four test_h385_four_slot_replication
+  original:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20402500000, 20402520000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h385_four_slot_replication.py --start ${{ matrix.start }} --games 1500 --audit 1500
