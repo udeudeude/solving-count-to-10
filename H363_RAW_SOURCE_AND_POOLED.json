@@ -1,0 +1,651 @@
+{
+  "context": "H363 literal independently re-run GitHub source H363_COMPLETE records; two distinct cohorts, two duplicative-verification jobs",
+  "source_jobs": [
+    148787897533,
+    148787897490,
+    148787858693,
+    148787858667
+  ],
+  "records": [
+    {
+      "all_physical_replayed": true,
+      "factorial": {
+        "cycle_main": {
+          "halfwidth_95": 0.04134633161317898,
+          "mean": 0.016666666666666666,
+          "standard_error": 0.021095067149581113
+        },
+        "guard_main": {
+          "halfwidth_95": 0.03266666666666666,
+          "mean": -0.016666666666666666,
+          "standard_error": 0.016666666666666666
+        },
+        "interaction": {
+          "halfwidth_95": 0.05069153881096342,
+          "mean": 0,
+          "standard_error": 0.025863030005593583
+        }
+      },
+      "factorial_raw_sums": {
+        "cycle_main": [
+          5,
+          40
+        ],
+        "guard_main": [
+          -5,
+          25
+        ],
+        "interaction": [
+          0,
+          60
+        ]
+      },
+      "games": 300,
+      "mode_bits": {
+        "10": "protected old",
+        "11": "protected new",
+        "00": "unprotected old",
+        "01": "unprotected new"
+      },
+      "no_live_hidden_hand_leaks": true,
+      "original_30_card_policy_specific_posteriors": true,
+      "paired": {
+        "H363_00": {
+          "H196": {
+            "exact_two_sided_p": 0.8284232741649004,
+            "regressions": 41,
+            "rescues": 44
+          },
+          "H363_01": {
+            "exact_two_sided_p": 0.6146550157654618,
+            "regressions": 34,
+            "rescues": 29
+          },
+          "H363_10": {
+            "exact_two_sided_p": 0.49955983320251107,
+            "regressions": 15,
+            "rescues": 20
+          },
+          "H363_11": {
+            "exact_two_sided_p": 1,
+            "regressions": 32,
+            "rescues": 32
+          }
+        },
+        "H363_01": {
+          "H196": {
+            "exact_two_sided_p": 0.46079247271897156,
+            "regressions": 41,
+            "rescues": 49
+          },
+          "H363_00": {
+            "exact_two_sided_p": 0.6146550157654618,
+            "regressions": 29,
+            "rescues": 34
+          },
+          "H363_10": {
+            "exact_two_sided_p": 0.267811664846587,
+            "regressions": 28,
+            "rescues": 38
+          },
+          "H363_11": {
+            "exact_two_sided_p": 0.5514843298025198,
+            "regressions": 20,
+            "rescues": 25
+          }
+        },
+        "H363_10": {
+          "H196": {
+            "exact_two_sided_p": 0.9142116370824501,
+            "regressions": 44,
+            "rescues": 42
+          },
+          "H363_00": {
+            "exact_two_sided_p": 0.49955983320251107,
+            "regressions": 20,
+            "rescues": 15
+          },
+          "H363_01": {
+            "exact_two_sided_p": 0.267811664846587,
+            "regressions": 38,
+            "rescues": 28
+          },
+          "H363_11": {
+            "exact_two_sided_p": 0.5600646295802107,
+            "regressions": 26,
+            "rescues": 21
+          }
+        },
+        "H363_11": {
+          "H196": {
+            "exact_two_sided_p": 0.8322577540225787,
+            "regressions": 43,
+            "rescues": 46
+          },
+          "H363_00": {
+            "exact_two_sided_p": 1,
+            "regressions": 32,
+            "rescues": 32
+          },
+          "H363_01": {
+            "exact_two_sided_p": 0.5514843298025198,
+            "regressions": 25,
+            "rescues": 20
+          },
+          "H363_10": {
+            "exact_two_sided_p": 0.5600646295802107,
+            "regressions": 21,
+            "rescues": 26
+          }
+        }
+      },
+      "rules": "original 30 physical cards, six full seats, five rounds",
+      "start": 18161000000,
+      "stats": {
+        "H196_first_rank1_singleton": 144,
+        "H196_first_rank5_triple": 0,
+        "H196_first_through4": 24,
+        "H196_third_round_rank_dead": 177,
+        "H196_wins": 56,
+        "H363_00_first_rank1_singleton": 182,
+        "H363_00_first_rank5_triple": 0,
+        "H363_00_first_through4": 32,
+        "H363_00_posterior_capped": 17,
+        "H363_00_posterior_eligible": 103,
+        "H363_00_posterior_strict_gain": 102,
+        "H363_00_third_round_rank_dead": 179,
+        "H363_00_vs_H196_regressions": 41,
+        "H363_00_vs_H196_rescues": 44,
+        "H363_00_vs_H363_01_regressions": 34,
+        "H363_00_vs_H363_01_rescues": 29,
+        "H363_00_vs_H363_10_regressions": 15,
+        "H363_00_vs_H363_10_rescues": 20,
+        "H363_00_vs_H363_11_regressions": 32,
+        "H363_00_vs_H363_11_rescues": 32,
+        "H363_00_wins": 59,
+        "H363_01_first_rank1_singleton": 182,
+        "H363_01_first_rank5_triple": 0,
+        "H363_01_first_row_changed_seats": 518,
+        "H363_01_first_through4": 32,
+        "H363_01_posterior_capped": 22,
+        "H363_01_posterior_eligible": 95,
+        "H363_01_posterior_strict_gain": 94,
+        "H363_01_third_round_rank_dead": 177,
+        "H363_01_vs_H196_regressions": 41,
+        "H363_01_vs_H196_rescues": 49,
+        "H363_01_vs_H363_00_regressions": 29,
+        "H363_01_vs_H363_00_rescues": 34,
+        "H363_01_vs_H363_10_regressions": 28,
+        "H363_01_vs_H363_10_rescues": 38,
+        "H363_01_vs_H363_11_regressions": 20,
+        "H363_01_vs_H363_11_rescues": 25,
+        "H363_01_wins": 64,
+        "H363_10_first_rank1_singleton": 182,
+        "H363_10_first_rank5_triple": 0,
+        "H363_10_first_row_changed_seats": 142,
+        "H363_10_first_through4": 32,
+        "H363_10_posterior_capped": 14,
+        "H363_10_posterior_eligible": 106,
+        "H363_10_posterior_strict_gain": 105,
+        "H363_10_third_round_rank_dead": 178,
+        "H363_10_vs_H196_regressions": 44,
+        "H363_10_vs_H196_rescues": 42,
+        "H363_10_vs_H363_00_regressions": 20,
+        "H363_10_vs_H363_00_rescues": 15,
+        "H363_10_vs_H363_01_regressions": 38,
+        "H363_10_vs_H363_01_rescues": 28,
+        "H363_10_vs_H363_11_regressions": 26,
+        "H363_10_vs_H363_11_rescues": 21,
+        "H363_10_wins": 54,
+        "H363_11_first_rank1_singleton": 182,
+        "H363_11_first_rank5_triple": 0,
+        "H363_11_first_row_changed_seats": 430,
+        "H363_11_first_through4": 32,
+        "H363_11_posterior_capped": 26,
+        "H363_11_posterior_eligible": 98,
+        "H363_11_posterior_strict_gain": 96,
+        "H363_11_third_round_rank_dead": 172,
+        "H363_11_vs_H196_regressions": 43,
+        "H363_11_vs_H196_rescues": 46,
+        "H363_11_vs_H363_00_regressions": 32,
+        "H363_11_vs_H363_00_rescues": 32,
+        "H363_11_vs_H363_01_regressions": 25,
+        "H363_11_vs_H363_01_rescues": 20,
+        "H363_11_vs_H363_10_regressions": 21,
+        "H363_11_vs_H363_10_rescues": 26,
+        "H363_11_wins": 59,
+        "games": 300
+      },
+      "untouched_holdouts": false,
+      "witnesses": {
+        "H363_00_vs_H196_regression": 18161000018,
+        "H363_00_vs_H196_rescue": 18161000002,
+        "H363_00_vs_H363_01_regression": 18161000011,
+        "H363_00_vs_H363_01_rescue": 18161000007,
+        "H363_00_vs_H363_10_regression": 18161000018,
+        "H363_00_vs_H363_10_rescue": 18161000006,
+        "H363_00_vs_H363_11_regression": 18161000000,
+        "H363_00_vs_H363_11_rescue": 18161000040,
+        "H363_01_vs_H196_regression": 18161000018,
+        "H363_01_vs_H196_rescue": 18161000002,
+        "H363_01_vs_H363_00_regression": 18161000007,
+        "H363_01_vs_H363_00_rescue": 18161000011,
+        "H363_01_vs_H363_10_regression": 18161000007,
+        "H363_01_vs_H363_10_rescue": 18161000006,
+        "H363_01_vs_H363_11_regression": 18161000000,
+        "H363_01_vs_H363_11_rescue": 18161000011,
+        "H363_10_vs_H196_regression": 18161000023,
+        "H363_10_vs_H196_rescue": 18161000002,
+        "H363_10_vs_H363_00_regression": 18161000006,
+        "H363_10_vs_H363_00_rescue": 18161000018,
+        "H363_10_vs_H363_01_regression": 18161000006,
+        "H363_10_vs_H363_01_rescue": 18161000007,
+        "H363_10_vs_H363_11_regression": 18161000000,
+        "H363_10_vs_H363_11_rescue": 18161000032,
+        "H363_11_vs_H196_regression": 18161000023,
+        "H363_11_vs_H196_rescue": 18161000000,
+        "H363_11_vs_H363_00_regression": 18161000040,
+        "H363_11_vs_H363_00_rescue": 18161000000,
+        "H363_11_vs_H363_01_regression": 18161000011,
+        "H363_11_vs_H363_01_rescue": 18161000000,
+        "H363_11_vs_H363_10_regression": 18161000032,
+        "H363_11_vs_H363_10_rescue": 18161000000
+      }
+    },
+    {
+      "all_physical_replayed": true,
+      "factorial": {
+        "cycle_main": {
+          "halfwidth_95": 0.038392310793393045,
+          "mean": 0.016666666666666666,
+          "standard_error": 0.019587913670098493
+        },
+        "guard_main": {
+          "halfwidth_95": 0.027373952470841376,
+          "mean": -0.0033333333333333335,
+          "standard_error": 0.013966302281041518
+        },
+        "interaction": {
+          "halfwidth_95": 0.05147958086830944,
+          "mean": 0.02,
+          "standard_error": 0.026265092279749717
+        }
+      },
+      "factorial_raw_sums": {
+        "cycle_main": [
+          5,
+          34.5
+        ],
+        "guard_main": [
+          -1,
+          17.5
+        ],
+        "interaction": [
+          6,
+          62
+        ]
+      },
+      "games": 300,
+      "mode_bits": {
+        "10": "protected old",
+        "11": "protected new",
+        "00": "unprotected old",
+        "01": "unprotected new"
+      },
+      "no_live_hidden_hand_leaks": true,
+      "original_30_card_policy_specific_posteriors": true,
+      "paired": {
+        "H363_00": {
+          "H196": {
+            "exact_two_sided_p": 0.24079312453900145,
+            "regressions": 50,
+            "rescues": 38
+          },
+          "H363_01": {
+            "exact_two_sided_p": 0.8919231511047494,
+            "regressions": 28,
+            "rescues": 26
+          },
+          "H363_10": {
+            "exact_two_sided_p": 0.5715881884098053,
+            "regressions": 12,
+            "rescues": 16
+          },
+          "H363_11": {
+            "exact_two_sided_p": 0.6778086391424605,
+            "regressions": 28,
+            "rescues": 24
+          }
+        },
+        "H363_01": {
+          "H196": {
+            "exact_two_sided_p": 0.37758392329809853,
+            "regressions": 57,
+            "rescues": 47
+          },
+          "H363_00": {
+            "exact_two_sided_p": 0.8919231511047494,
+            "regressions": 26,
+            "rescues": 28
+          },
+          "H363_10": {
+            "exact_two_sided_p": 0.48845566937989204,
+            "regressions": 23,
+            "rescues": 29
+          },
+          "H363_11": {
+            "exact_two_sided_p": 0.8714146793645341,
+            "regressions": 20,
+            "rescues": 18
+          }
+        },
+        "H363_10": {
+          "H196": {
+            "exact_two_sided_p": 0.11737015883134423,
+            "regressions": 54,
+            "rescues": 38
+          },
+          "H363_00": {
+            "exact_two_sided_p": 0.5715881884098053,
+            "regressions": 16,
+            "rescues": 12
+          },
+          "H363_01": {
+            "exact_two_sided_p": 0.48845566937989204,
+            "regressions": 29,
+            "rescues": 23
+          },
+          "H363_11": {
+            "exact_two_sided_p": 0.3019956131896606,
+            "regressions": 27,
+            "rescues": 19
+          }
+        },
+        "H363_11": {
+          "H196": {
+            "exact_two_sided_p": 0.4841184136072915,
+            "regressions": 54,
+            "rescues": 46
+          },
+          "H363_00": {
+            "exact_two_sided_p": 0.6778086391424605,
+            "regressions": 24,
+            "rescues": 28
+          },
+          "H363_01": {
+            "exact_two_sided_p": 0.8714146793645341,
+            "regressions": 18,
+            "rescues": 20
+          },
+          "H363_10": {
+            "exact_two_sided_p": 0.3019956131896606,
+            "regressions": 19,
+            "rescues": 27
+          }
+        }
+      },
+      "rules": "original 30 physical cards, six full seats, five rounds",
+      "start": 18162000000,
+      "stats": {
+        "H196_first_rank1_singleton": 132,
+        "H196_first_rank5_triple": 0,
+        "H196_first_through4": 25,
+        "H196_third_round_rank_dead": 171,
+        "H196_wins": 69,
+        "H363_00_first_rank1_singleton": 181,
+        "H363_00_first_rank5_triple": 0,
+        "H363_00_first_through4": 30,
+        "H363_00_posterior_capped": 15,
+        "H363_00_posterior_eligible": 93,
+        "H363_00_posterior_strict_gain": 89,
+        "H363_00_third_round_rank_dead": 189,
+        "H363_00_vs_H196_regressions": 50,
+        "H363_00_vs_H196_rescues": 38,
+        "H363_00_vs_H363_01_regressions": 28,
+        "H363_00_vs_H363_01_rescues": 26,
+        "H363_00_vs_H363_10_regressions": 12,
+        "H363_00_vs_H363_10_rescues": 16,
+        "H363_00_vs_H363_11_regressions": 28,
+        "H363_00_vs_H363_11_rescues": 24,
+        "H363_00_wins": 57,
+        "H363_01_first_rank1_singleton": 181,
+        "H363_01_first_rank5_triple": 0,
+        "H363_01_first_row_changed_seats": 500,
+        "H363_01_first_through4": 30,
+        "H363_01_posterior_capped": 21,
+        "H363_01_posterior_eligible": 93,
+        "H363_01_posterior_strict_gain": 90,
+        "H363_01_third_round_rank_dead": 182,
+        "H363_01_vs_H196_regressions": 57,
+        "H363_01_vs_H196_rescues": 47,
+        "H363_01_vs_H363_00_regressions": 26,
+        "H363_01_vs_H363_00_rescues": 28,
+        "H363_01_vs_H363_10_regressions": 23,
+        "H363_01_vs_H363_10_rescues": 29,
+        "H363_01_vs_H363_11_regressions": 20,
+        "H363_01_vs_H363_11_rescues": 18,
+        "H363_01_wins": 59,
+        "H363_10_first_rank1_singleton": 181,
+        "H363_10_first_rank5_triple": 0,
+        "H363_10_first_row_changed_seats": 141,
+        "H363_10_first_through4": 30,
+        "H363_10_posterior_capped": 12,
+        "H363_10_posterior_eligible": 91,
+        "H363_10_posterior_strict_gain": 88,
+        "H363_10_third_round_rank_dead": 194,
+        "H363_10_vs_H196_regressions": 54,
+        "H363_10_vs_H196_rescues": 38,
+        "H363_10_vs_H363_00_regressions": 16,
+        "H363_10_vs_H363_00_rescues": 12,
+        "H363_10_vs_H363_01_regressions": 29,
+        "H363_10_vs_H363_01_rescues": 23,
+        "H363_10_vs_H363_11_regressions": 27,
+        "H363_10_vs_H363_11_rescues": 19,
+        "H363_10_wins": 53,
+        "H363_11_first_rank1_singleton": 181,
+        "H363_11_first_rank5_triple": 0,
+        "H363_11_first_row_changed_seats": 436,
+        "H363_11_first_through4": 30,
+        "H363_11_posterior_capped": 14,
+        "H363_11_posterior_eligible": 95,
+        "H363_11_posterior_strict_gain": 93,
+        "H363_11_third_round_rank_dead": 186,
+        "H363_11_vs_H196_regressions": 54,
+        "H363_11_vs_H196_rescues": 46,
+        "H363_11_vs_H363_00_regressions": 24,
+        "H363_11_vs_H363_00_rescues": 28,
+        "H363_11_vs_H363_01_regressions": 18,
+        "H363_11_vs_H363_01_rescues": 20,
+        "H363_11_vs_H363_10_regressions": 19,
+        "H363_11_vs_H363_10_rescues": 27,
+        "H363_11_wins": 61,
+        "games": 300
+      },
+      "untouched_holdouts": false,
+      "witnesses": {
+        "H363_00_vs_H196_regression": 18162000002,
+        "H363_00_vs_H196_rescue": 18162000016,
+        "H363_00_vs_H363_01_regression": 18162000018,
+        "H363_00_vs_H363_01_rescue": 18162000005,
+        "H363_00_vs_H363_10_regression": 18162000053,
+        "H363_00_vs_H363_10_rescue": 18162000039,
+        "H363_00_vs_H363_11_regression": 18162000011,
+        "H363_00_vs_H363_11_rescue": 18162000005,
+        "H363_01_vs_H196_regression": 18162000002,
+        "H363_01_vs_H196_rescue": 18162000018,
+        "H363_01_vs_H363_00_regression": 18162000005,
+        "H363_01_vs_H363_00_rescue": 18162000018,
+        "H363_01_vs_H363_10_regression": 18162000005,
+        "H363_01_vs_H363_10_rescue": 18162000018,
+        "H363_01_vs_H363_11_regression": 18162000011,
+        "H363_01_vs_H363_11_rescue": 18162000018,
+        "H363_10_vs_H196_regression": 18162000002,
+        "H363_10_vs_H196_rescue": 18162000016,
+        "H363_10_vs_H363_00_regression": 18162000039,
+        "H363_10_vs_H363_00_rescue": 18162000053,
+        "H363_10_vs_H363_01_regression": 18162000018,
+        "H363_10_vs_H363_01_rescue": 18162000005,
+        "H363_10_vs_H363_11_regression": 18162000011,
+        "H363_10_vs_H363_11_rescue": 18162000005,
+        "H363_11_vs_H196_regression": 18162000002,
+        "H363_11_vs_H196_rescue": 18162000011,
+        "H363_11_vs_H363_00_regression": 18162000005,
+        "H363_11_vs_H363_00_rescue": 18162000011,
+        "H363_11_vs_H363_01_regression": 18162000018,
+        "H363_11_vs_H363_01_rescue": 18162000011,
+        "H363_11_vs_H363_10_regression": 18162000005,
+        "H363_11_vs_H363_10_rescue": 18162000011
+      }
+    }
+  ],
+  "pooled": {
+    "source_job_ids": [
+      148787897533,
+      148787897490,
+      148787858693,
+      148787858667
+    ],
+    "seed_starts": [
+      18161000000,
+      18162000000
+    ],
+    "number_games": 600,
+    "independent_rerun_bitwise_identical": true,
+    "wins": {
+      "H196": 125,
+      "H363_00": 116,
+      "H363_01": 123,
+      "H363_10": 107,
+      "H363_11": 120
+    },
+    "paired": {
+      "H363_00": {
+        "H196": {
+          "rescues": 82,
+          "regressions": 91,
+          "p_exact": 0.5431598394773467
+        },
+        "H363_01": {
+          "rescues": 55,
+          "regressions": 62,
+          "p_exact": 0.579290250187703
+        },
+        "H363_10": {
+          "rescues": 36,
+          "regressions": 27,
+          "p_exact": 0.31350305329645284
+        },
+        "H363_11": {
+          "rescues": 56,
+          "regressions": 60,
+          "p_exact": 0.7807391284762697
+        }
+      },
+      "H363_01": {
+        "H196": {
+          "rescues": 96,
+          "regressions": 98,
+          "p_exact": 0.9427889997065588
+        },
+        "H363_00": {
+          "rescues": 62,
+          "regressions": 55,
+          "p_exact": 0.579290250187703
+        },
+        "H363_10": {
+          "rescues": 67,
+          "regressions": 51,
+          "p_exact": 0.16705111417380208
+        },
+        "H363_11": {
+          "rescues": 43,
+          "regressions": 40,
+          "p_exact": 0.8264047244491934
+        }
+      },
+      "H363_10": {
+        "H196": {
+          "rescues": 80,
+          "regressions": 98,
+          "p_exact": 0.20246043236353445
+        },
+        "H363_00": {
+          "rescues": 27,
+          "regressions": 36,
+          "p_exact": 0.31350305329645284
+        },
+        "H363_01": {
+          "rescues": 51,
+          "regressions": 67,
+          "p_exact": 0.16705111417380208
+        },
+        "H363_11": {
+          "rescues": 40,
+          "regressions": 53,
+          "p_exact": 0.213153000968908
+        }
+      },
+      "H363_11": {
+        "H196": {
+          "rescues": 92,
+          "regressions": 97,
+          "p_exact": 0.7711746227039269
+        },
+        "H363_00": {
+          "rescues": 60,
+          "regressions": 56,
+          "p_exact": 0.7807391284762697
+        },
+        "H363_01": {
+          "rescues": 40,
+          "regressions": 43,
+          "p_exact": 0.8264047244491934
+        },
+        "H363_10": {
+          "rescues": 53,
+          "regressions": 40,
+          "p_exact": 0.213153000968908
+        }
+      }
+    },
+    "effects": {
+      "guard_main": {
+        "sum": -6,
+        "sum_squares": 42.5,
+        "mean": -0.01,
+        "standard_error": 0.010866724363220006,
+        "ci_95": [
+          -0.03129877975191121,
+          0.01129877975191121
+        ]
+      },
+      "cycle_main": {
+        "sum": 10,
+        "sum_squares": 74.5,
+        "mean": 0.016666666666666666,
+        "standard_error": 0.014381453049019423,
+        "ci_95": [
+          -0.011520981309411402,
+          0.04485431464274474
+        ]
+      },
+      "interaction": {
+        "sum": 6,
+        "sum_squares": 122,
+        "mean": 0.01,
+        "standard_error": 0.018419763888961698,
+        "ci_95": [
+          -0.026102737222364926,
+          0.04610273722236493
+        ]
+      }
+    },
+    "rank_dead_round3": {
+      "H196": 348,
+      "H363_00": 368,
+      "H363_01": 359,
+      "H363_10": 372,
+      "H363_11": 358
+    }
+  }
+}
