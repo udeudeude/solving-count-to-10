@@ -1,0 +1,18 @@
+name: H435 independent original temporal cut source audit
+on:
+  push:
+    paths:
+      - 'H435_VERIFIED_H433_H434_ORIGINAL_RECORDS.json'
+      - 'h435_independent_temporal_archive.py'
+      - 'test_h435_independent_temporal_archive.py'
+      - '.github/workflows/h435-independent-temporal-archive.yml'
+  workflow_dispatch:
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h435_independent_temporal_archive
