@@ -1,0 +1,453 @@
+{
+  "title": "H361 source-verbatim 2x300 all physical original complete SIX games",
+  "source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48430520361",
+  "cohorts": [
+    {
+      "games": 300,
+      "independently_replayed_all": true,
+      "original_30_card_deck": true,
+      "paired": {
+        "H361_phase2": {
+          "H196": {
+            "regressions": 60,
+            "rescues": 46,
+            "two_sided_exact_p": 0.20649820735970978
+          },
+          "H348_promote2": {
+            "regressions": 45,
+            "rescues": 28,
+            "two_sided_exact_p": 0.060370037339928545
+          },
+          "H360_resource": {
+            "regressions": 25,
+            "rescues": 19,
+            "two_sided_exact_p": 0.4513808323961257
+          },
+          "H361_phase23": {
+            "regressions": 11,
+            "rescues": 13,
+            "two_sided_exact_p": 0.8388197422027588
+          },
+          "H361_phase23_weak": {
+            "regressions": 4,
+            "rescues": 52,
+            "two_sided_exact_p": 1.1008055578187737e-11
+          }
+        },
+        "H361_phase23": {
+          "H196": {
+            "regressions": 59,
+            "rescues": 43,
+            "two_sided_exact_p": 0.13709880575603417
+          },
+          "H348_promote2": {
+            "regressions": 51,
+            "rescues": 32,
+            "two_sided_exact_p": 0.04752488925653181
+          },
+          "H360_resource": {
+            "regressions": 36,
+            "rescues": 28,
+            "two_sided_exact_p": 0.38173279479333766
+          },
+          "H361_phase2": {
+            "regressions": 13,
+            "rescues": 11,
+            "two_sided_exact_p": 0.8388197422027588
+          },
+          "H361_phase23_weak": {
+            "regressions": 2,
+            "rescues": 48,
+            "two_sided_exact_p": 2.2666313270747196e-12
+          }
+        }
+      },
+      "players": 6,
+      "reference_ids": [
+        "h361_phase2",
+        "h361_phase23"
+      ],
+      "start": 17141000000,
+      "stats": {
+        "H196_r2_phase_0": 123,
+        "H196_r2_phase_2": 158,
+        "H196_r2_phase_3": 19,
+        "H196_r3_phase_0": 81,
+        "H196_r3_phase_1": 97,
+        "H196_r3_phase_2": 76,
+        "H196_r3_phase_3": 46,
+        "H196_third_round_necessary_dead": 165,
+        "H196_wins": 74,
+        "H348_promote2_r2_phase_0": 225,
+        "H348_promote2_r2_phase_2": 75,
+        "H348_promote2_r3_phase_0": 103,
+        "H348_promote2_r3_phase_1": 55,
+        "H348_promote2_r3_phase_2": 91,
+        "H348_promote2_r3_phase_3": 51,
+        "H348_promote2_third_round_necessary_dead": 170,
+        "H348_promote2_wins": 77,
+        "H360_resource_r2_phase_0": 265,
+        "H360_resource_r2_phase_2": 35,
+        "H360_resource_r3_phase_0": 98,
+        "H360_resource_r3_phase_1": 37,
+        "H360_resource_r3_phase_2": 124,
+        "H360_resource_r3_phase_3": 41,
+        "H360_resource_third_round_necessary_dead": 169,
+        "H360_resource_wins": 66,
+        "H361_phase23_certified_claims": 344,
+        "H361_phase23_posterior_capped": 6,
+        "H361_phase23_posterior_eligible": 89,
+        "H361_phase23_posterior_strict_gain": 86,
+        "H361_phase23_r2_phase_0": 265,
+        "H361_phase23_r2_phase_2": 35,
+        "H361_phase23_r3_phase_0": 172,
+        "H361_phase23_r3_phase_1": 39,
+        "H361_phase23_r3_phase_2": 56,
+        "H361_phase23_r3_phase_3": 33,
+        "H361_phase23_third_round_necessary_dead": 202,
+        "H361_phase23_vs_H196_regressions": 59,
+        "H361_phase23_vs_H196_rescues": 43,
+        "H361_phase23_vs_H348_promote2_regressions": 51,
+        "H361_phase23_vs_H348_promote2_rescues": 32,
+        "H361_phase23_vs_H360_resource_regressions": 36,
+        "H361_phase23_vs_H360_resource_rescues": 28,
+        "H361_phase23_vs_H361_phase23_weak_regressions": 2,
+        "H361_phase23_vs_H361_phase23_weak_rescues": 48,
+        "H361_phase23_vs_H361_phase2_regressions": 13,
+        "H361_phase23_vs_H361_phase2_rescues": 11,
+        "H361_phase23_weak_r2_phase_0": 265,
+        "H361_phase23_weak_r2_phase_2": 35,
+        "H361_phase23_weak_r3_phase_0": 172,
+        "H361_phase23_weak_r3_phase_1": 39,
+        "H361_phase23_weak_r3_phase_2": 56,
+        "H361_phase23_weak_r3_phase_3": 33,
+        "H361_phase23_weak_third_round_necessary_dead": 202,
+        "H361_phase23_weak_wins": 12,
+        "H361_phase23_wins": 58,
+        "H361_phase2_certified_claims": 181,
+        "H361_phase2_posterior_capped": 6,
+        "H361_phase2_posterior_eligible": 94,
+        "H361_phase2_posterior_strict_gain": 92,
+        "H361_phase2_r2_phase_0": 265,
+        "H361_phase2_r2_phase_2": 35,
+        "H361_phase2_r3_phase_0": 172,
+        "H361_phase2_r3_phase_1": 39,
+        "H361_phase2_r3_phase_2": 56,
+        "H361_phase2_r3_phase_3": 33,
+        "H361_phase2_third_round_necessary_dead": 198,
+        "H361_phase2_vs_H196_regressions": 60,
+        "H361_phase2_vs_H196_rescues": 46,
+        "H361_phase2_vs_H348_promote2_regressions": 45,
+        "H361_phase2_vs_H348_promote2_rescues": 28,
+        "H361_phase2_vs_H360_resource_regressions": 25,
+        "H361_phase2_vs_H360_resource_rescues": 19,
+        "H361_phase2_vs_H361_phase23_regressions": 11,
+        "H361_phase2_vs_H361_phase23_rescues": 13,
+        "H361_phase2_vs_H361_phase23_weak_regressions": 4,
+        "H361_phase2_vs_H361_phase23_weak_rescues": 52,
+        "H361_phase2_wins": 60,
+        "games": 300,
+        "phase23_changed_prefix_vs_h360": 215,
+        "phase2_changed_prefix_vs_h360": 164
+      },
+      "untouched_holdouts_used": false,
+      "witnesses": {
+        "H361_phase23_vs_H196_regression": 17141000014,
+        "H361_phase23_vs_H196_rescue": 17141000012,
+        "H361_phase23_vs_H348_promote2_regression": 17141000001,
+        "H361_phase23_vs_H348_promote2_rescue": 17141000006,
+        "H361_phase23_vs_H360_resource_regression": 17141000001,
+        "H361_phase23_vs_H360_resource_rescue": 17141000006,
+        "H361_phase23_vs_H361_phase23_weak_regression": 17141000056,
+        "H361_phase23_vs_H361_phase23_weak_rescue": 17141000006,
+        "H361_phase23_vs_H361_phase2_regression": 17141000001,
+        "H361_phase23_vs_H361_phase2_rescue": 17141000006,
+        "H361_phase2_vs_H196_regression": 17141000006,
+        "H361_phase2_vs_H196_rescue": 17141000001,
+        "H361_phase2_vs_H348_promote2_regression": 17141000002,
+        "H361_phase2_vs_H348_promote2_rescue": 17141000012,
+        "H361_phase2_vs_H360_resource_regression": 17141000029,
+        "H361_phase2_vs_H360_resource_rescue": 17141000012,
+        "H361_phase2_vs_H361_phase23_regression": 17141000006,
+        "H361_phase2_vs_H361_phase23_rescue": 17141000001,
+        "H361_phase2_vs_H361_phase23_weak_regression": 17141000008,
+        "H361_phase2_vs_H361_phase23_weak_rescue": 17141000001
+      },
+      "source_job": 148755574602
+    },
+    {
+      "games": 300,
+      "independently_replayed_all": true,
+      "original_30_card_deck": true,
+      "paired": {
+        "H361_phase2": {
+          "H196": {
+            "regressions": 55,
+            "rescues": 45,
+            "two_sided_exact_p": 0.36820161732669626
+          },
+          "H348_promote2": {
+            "regressions": 43,
+            "rescues": 33,
+            "two_sided_exact_p": 0.3018724904870077
+          },
+          "H360_resource": {
+            "regressions": 35,
+            "rescues": 16,
+            "two_sided_exact_p": 0.010973562899720513
+          },
+          "H361_phase23": {
+            "regressions": 13,
+            "rescues": 13,
+            "two_sided_exact_p": 1
+          },
+          "H361_phase23_weak": {
+            "regressions": 1,
+            "rescues": 48,
+            "two_sided_exact_p": 1.7763568394002505e-13
+          }
+        },
+        "H361_phase23": {
+          "H196": {
+            "regressions": 53,
+            "rescues": 43,
+            "two_sided_exact_p": 0.3583976321916262
+          },
+          "H348_promote2": {
+            "regressions": 47,
+            "rescues": 37,
+            "two_sided_exact_p": 0.32613417119198296
+          },
+          "H360_resource": {
+            "regressions": 45,
+            "rescues": 26,
+            "two_sided_exact_p": 0.03192716208321237
+          },
+          "H361_phase2": {
+            "regressions": 13,
+            "rescues": 13,
+            "two_sided_exact_p": 1
+          },
+          "H361_phase23_weak": {
+            "regressions": 0,
+            "rescues": 47,
+            "two_sided_exact_p": 1.4210854715202004e-14
+          }
+        }
+      },
+      "players": 6,
+      "reference_ids": [
+        "h361_phase2",
+        "h361_phase23"
+      ],
+      "start": 17142000000,
+      "stats": {
+        "H196_r2_phase_0": 123,
+        "H196_r2_phase_2": 153,
+        "H196_r2_phase_3": 24,
+        "H196_r3_phase_0": 85,
+        "H196_r3_phase_1": 88,
+        "H196_r3_phase_2": 76,
+        "H196_r3_phase_3": 51,
+        "H196_third_round_necessary_dead": 175,
+        "H196_wins": 66,
+        "H348_promote2_r2_phase_0": 235,
+        "H348_promote2_r2_phase_2": 65,
+        "H348_promote2_r3_phase_0": 85,
+        "H348_promote2_r3_phase_1": 64,
+        "H348_promote2_r3_phase_2": 108,
+        "H348_promote2_r3_phase_3": 42,
+        "H348_promote2_third_round_necessary_dead": 175,
+        "H348_promote2_wins": 66,
+        "H360_resource_r2_phase_0": 270,
+        "H360_resource_r2_phase_2": 30,
+        "H360_resource_r3_phase_0": 75,
+        "H360_resource_r3_phase_1": 35,
+        "H360_resource_r3_phase_2": 143,
+        "H360_resource_r3_phase_3": 47,
+        "H360_resource_third_round_necessary_dead": 172,
+        "H360_resource_wins": 75,
+        "H361_phase23_certified_claims": 341,
+        "H361_phase23_posterior_capped": 6,
+        "H361_phase23_posterior_eligible": 91,
+        "H361_phase23_posterior_strict_gain": 89,
+        "H361_phase23_r2_phase_0": 270,
+        "H361_phase23_r2_phase_2": 30,
+        "H361_phase23_r3_phase_0": 167,
+        "H361_phase23_r3_phase_1": 32,
+        "H361_phase23_r3_phase_2": 56,
+        "H361_phase23_r3_phase_3": 45,
+        "H361_phase23_third_round_necessary_dead": 201,
+        "H361_phase23_vs_H196_regressions": 53,
+        "H361_phase23_vs_H196_rescues": 43,
+        "H361_phase23_vs_H348_promote2_regressions": 47,
+        "H361_phase23_vs_H348_promote2_rescues": 37,
+        "H361_phase23_vs_H360_resource_regressions": 45,
+        "H361_phase23_vs_H360_resource_rescues": 26,
+        "H361_phase23_vs_H361_phase23_weak_rescues": 47,
+        "H361_phase23_vs_H361_phase2_regressions": 13,
+        "H361_phase23_vs_H361_phase2_rescues": 13,
+        "H361_phase23_weak_r2_phase_0": 270,
+        "H361_phase23_weak_r2_phase_2": 30,
+        "H361_phase23_weak_r3_phase_0": 167,
+        "H361_phase23_weak_r3_phase_1": 32,
+        "H361_phase23_weak_r3_phase_2": 56,
+        "H361_phase23_weak_r3_phase_3": 45,
+        "H361_phase23_weak_third_round_necessary_dead": 201,
+        "H361_phase23_weak_wins": 9,
+        "H361_phase23_wins": 56,
+        "H361_phase2_certified_claims": 182,
+        "H361_phase2_posterior_capped": 6,
+        "H361_phase2_posterior_eligible": 90,
+        "H361_phase2_posterior_strict_gain": 89,
+        "H361_phase2_r2_phase_0": 270,
+        "H361_phase2_r2_phase_2": 30,
+        "H361_phase2_r3_phase_0": 167,
+        "H361_phase2_r3_phase_1": 32,
+        "H361_phase2_r3_phase_2": 56,
+        "H361_phase2_r3_phase_3": 45,
+        "H361_phase2_third_round_necessary_dead": 202,
+        "H361_phase2_vs_H196_regressions": 55,
+        "H361_phase2_vs_H196_rescues": 45,
+        "H361_phase2_vs_H348_promote2_regressions": 43,
+        "H361_phase2_vs_H348_promote2_rescues": 33,
+        "H361_phase2_vs_H360_resource_regressions": 35,
+        "H361_phase2_vs_H360_resource_rescues": 16,
+        "H361_phase2_vs_H361_phase23_regressions": 13,
+        "H361_phase2_vs_H361_phase23_rescues": 13,
+        "H361_phase2_vs_H361_phase23_weak_regressions": 1,
+        "H361_phase2_vs_H361_phase23_weak_rescues": 48,
+        "H361_phase2_wins": 56,
+        "games": 300,
+        "phase23_changed_prefix_vs_h360": 225,
+        "phase2_changed_prefix_vs_h360": 185
+      },
+      "untouched_holdouts_used": false,
+      "witnesses": {
+        "H361_phase23_vs_H196_regression": 17142000006,
+        "H361_phase23_vs_H196_rescue": 17142000027,
+        "H361_phase23_vs_H348_promote2_regression": 17142000004,
+        "H361_phase23_vs_H348_promote2_rescue": 17142000037,
+        "H361_phase23_vs_H360_resource_regression": 17142000004,
+        "H361_phase23_vs_H360_resource_rescue": 17142000031,
+        "H361_phase23_vs_H361_phase23_weak_rescue": 17142000001,
+        "H361_phase23_vs_H361_phase2_regression": 17142000004,
+        "H361_phase23_vs_H361_phase2_rescue": 17142000075,
+        "H361_phase2_vs_H196_regression": 17142000006,
+        "H361_phase2_vs_H196_rescue": 17142000004,
+        "H361_phase2_vs_H348_promote2_regression": 17142000018,
+        "H361_phase2_vs_H348_promote2_rescue": 17142000017,
+        "H361_phase2_vs_H360_resource_regression": 17142000018,
+        "H361_phase2_vs_H360_resource_rescue": 17142000031,
+        "H361_phase2_vs_H361_phase23_regression": 17142000075,
+        "H361_phase2_vs_H361_phase23_rescue": 17142000004,
+        "H361_phase2_vs_H361_phase23_weak_regression": 17142000195,
+        "H361_phase2_vs_H361_phase23_weak_rescue": 17142000001
+      },
+      "source_job": 148755574617
+    }
+  ],
+  "pooled": {
+    "stats": {
+      "games": 600,
+      "H196_wins": 140,
+      "H196_third_round_necessary_dead": 340,
+      "H196_r2_phase_0": 246,
+      "H196_r2_phase_2": 311,
+      "H196_r3_phase_0": 166,
+      "H196_r3_phase_2": 152,
+      "H348_promote2_wins": 143,
+      "H348_promote2_third_round_necessary_dead": 345,
+      "H348_promote2_r2_phase_0": 460,
+      "H348_promote2_r2_phase_2": 140,
+      "H348_promote2_r3_phase_0": 188,
+      "H348_promote2_r3_phase_2": 199,
+      "H360_resource_wins": 141,
+      "H360_resource_third_round_necessary_dead": 341,
+      "H360_resource_r2_phase_0": 535,
+      "H360_resource_r2_phase_2": 65,
+      "H360_resource_r3_phase_0": 173,
+      "H360_resource_r3_phase_2": 267,
+      "H361_phase2_wins": 116,
+      "H361_phase2_third_round_necessary_dead": 400,
+      "H361_phase2_r2_phase_0": 535,
+      "H361_phase2_r2_phase_2": 65,
+      "H361_phase2_r3_phase_0": 339,
+      "H361_phase2_r3_phase_2": 112,
+      "H361_phase23_wins": 114,
+      "H361_phase23_third_round_necessary_dead": 403,
+      "H361_phase23_r2_phase_0": 535,
+      "H361_phase23_r2_phase_2": 65,
+      "H361_phase23_r3_phase_0": 339,
+      "H361_phase23_r3_phase_2": 112,
+      "H361_phase23_weak_wins": 21,
+      "H361_phase23_weak_third_round_necessary_dead": 403,
+      "H361_phase23_weak_r2_phase_0": 535,
+      "H361_phase23_weak_r2_phase_2": 65,
+      "H361_phase23_weak_r3_phase_0": 339,
+      "H361_phase23_weak_r3_phase_2": 112,
+      "H361_phase2_certified_claims": 363,
+      "H361_phase2_posterior_capped": 12,
+      "H361_phase2_posterior_eligible": 184,
+      "H361_phase23_certified_claims": 685,
+      "H361_phase23_posterior_capped": 12,
+      "H361_phase23_posterior_eligible": 180
+    },
+    "paired": {
+      "H361_phase2": {
+        "H196": {
+          "rescues": 91,
+          "regressions": 115,
+          "p": 0.10882355441865182
+        },
+        "H348_promote2": {
+          "rescues": 61,
+          "regressions": 88,
+          "p": 0.03282183069756983
+        },
+        "H360_resource": {
+          "rescues": 35,
+          "regressions": 60,
+          "p": 0.013378703026003939
+        },
+        "H361_phase23_weak": {
+          "rescues": 100,
+          "regressions": 5,
+          "p": 5.006007865146344e-24
+        },
+        "H361_phase23": {
+          "rescues": 26,
+          "regressions": 24,
+          "p": 0.887724827340783
+        }
+      },
+      "H361_phase23": {
+        "H196": {
+          "rescues": 86,
+          "regressions": 112,
+          "p": 0.07535614736054391
+        },
+        "H348_promote2": {
+          "rescues": 69,
+          "regressions": 98,
+          "p": 0.02995122319610274
+        },
+        "H360_resource": {
+          "rescues": 54,
+          "regressions": 81,
+          "p": 0.02487582645664318
+        },
+        "H361_phase23_weak": {
+          "rescues": 95,
+          "regressions": 2,
+          "p": 6.000391589473104e-26
+        },
+        "H361_phase2": {
+          "rescues": 24,
+          "regressions": 26,
+          "p": 0.887724827340783
+        }
+      }
+    }
+  }
+}
