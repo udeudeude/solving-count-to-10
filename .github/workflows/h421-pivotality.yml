@@ -1,0 +1,37 @@
+name: H421 standard pivotality and target-pull source
+on:
+  push:
+    paths:
+      - 'h421_pivotality_census_standard.py'
+      - 'test_h421_pivotality_census_standard.py'
+      - 'H421_FROZEN_PRIVATE_PIVOTALITY.md'
+      - '.github/workflows/h421-pivotality.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h421_pivotality_census_standard
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20405840000}
+          - {players: 4, start: 20405841000}
+          - {players: 5, start: 20405850000}
+          - {players: 5, start: 20405851000}
+          - {players: 6, start: 20405860000}
+          - {players: 6, start: 20405861000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h421_pivotality_census_standard.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
