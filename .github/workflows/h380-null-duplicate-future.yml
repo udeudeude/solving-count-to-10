@@ -1,0 +1,18 @@
+name: H380 exact null private two-copy late decision
+on:
+  push:
+    paths:
+      - 'H380_EXACT_NULL_PRIVATE_DUPLICATE_MODE.md'
+      - 'test_h380_null_duplicate_future.py'
+      - '.github/workflows/h380-null-duplicate-future.yml'
+  workflow_dispatch:
+jobs:
+  exhaustive-own-hand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h380_null_duplicate_future
