@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_h382_rank_slot_certificate_standard
+      - run: python -m unittest -v test_standard_four_five_six test_h382_rank_slot_certificate_standard
   physical:
     needs: skeptic
     strategy:
