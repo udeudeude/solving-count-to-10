@@ -32,3 +32,8 @@ Because all other H376 decision rules, including target monopoly override and fa
 ## What must not be inferred
 
 A different chart can change a rank's nominee without guaranteeing that nominee actually holds the card; therefore rank-to-seat mapping cannot guarantee successful counting. The offline omniscient late-round feasibility oracle must not enter live decisions. H376 separates observational heuristics from empirical outcomes in [its preregistered charter](H376_FROZEN_PUBLIC_ATTRIBUTION_TERMINAL.md).
+
+
+## Exact counterexample: policy selection reverses the naive evidence
+
+A preagreed, entirely legal own-hand rule can say: when rank `r` is an option, play `r` *only if you currently hold two or more copies of `r`*, otherwise play a different available rank. Conditional on observing this seat play `r` under that rule (and before any rival same-round play), the actor **certainly retains at least one `r`**. The conditional probability is 100%, not the unconditional original-allocation prior's 26.11% for SIX. This pointwise counterexample proves that observing a *choice* is not equivalent to merely knowing a randomly specified physical rank card was initially allocated there. It does not say H375/H376 use this exact two-copy-only rule, or that `favor_seen` is optimal. It identifies the selection-bias problem that H376 empirically probes. The same distinction applies to any private monopoly certificate whose activation can be partly inferred from a publicly attributed play.
