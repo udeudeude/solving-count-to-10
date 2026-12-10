@@ -1,0 +1,17 @@
+name: H431 independent H430 original archive and tamper
+on:
+  push:
+    paths:
+      - 'h431_independent_h430_archive.py'
+      - 'H431_VERIFIED_H430_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h431-independent-h430-archive.yml'
+  workflow_dispatch:
+jobs:
+  audit_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v h431_independent_h430_archive
