@@ -149,8 +149,8 @@ def h396_plan(public):
                     if hand[0]==hand[1]:
                         continue
                     mask=sum(tables[s][ix[s]]<<(4-s) for s in range(5))
-                    gains[ix[seat]]+=w*(bool(outcome&(1<<(mask^toggle)))-
-                                        bool(outcome&(1<<mask)))
+                    gains[ix[seat]]+=w*(int(bool(outcome&(1<<(mask^toggle))))-
+                                        int(bool(outcome&(1<<mask))))
                 for j,g in enumerate(gains):
                     if g>0:
                         tables[seat][j]^=1
