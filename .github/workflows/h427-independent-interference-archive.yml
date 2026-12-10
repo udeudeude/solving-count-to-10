@@ -1,0 +1,18 @@
+name: H427 independent original rescuer archive and tamper
+on:
+  push:
+    paths:
+      - 'h427_independent_h425_archive.py'
+      - 'H427_VERIFIED_H425_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h427-independent-interference-archive.yml'
+  workflow_dispatch:
+jobs:
+  skeptical_archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v h427_independent_h425_archive
+      - run: python -u h426_distinct_rescuer_interference_theorem.py
