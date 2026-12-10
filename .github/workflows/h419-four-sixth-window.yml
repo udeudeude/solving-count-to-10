@@ -1,0 +1,31 @@
+name: H419 four-player sixth-row irreversible losses
+on:
+  push:
+    paths:
+      - 'h419_four_sixth_window.py'
+      - 'test_h419_four_sixth_window.py'
+      - 'H419_FROZEN_FOUR_SIXTH_WINDOW.md'
+      - '.github/workflows/h419-four-sixth-window.yml'
+  workflow_dispatch:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python -m unittest -v test_h419_four_sixth_window
+  original:
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20405740000, 20405741000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python -u h419_four_sixth_window.py --start ${{ matrix.start }} --games 300
