@@ -1,0 +1,83 @@
+{
+  "experiment": "H401",
+  "date": "2026-12-10",
+  "source_run": 48556351186,
+  "original_H396_historical_used_development_only": true,
+  "source_jobs": [
+    {
+      "job_id": 149186617344,
+      "result": {
+        "caveat": "RETROSPECTIVE mechanism audit on ALREADY USED H396 cohorts. An unchanged real prefix plus different H396 terminal action proves a continuation-only mechanism; does NOT separately identify changed likelihood versus changed terminal optimizer.",
+        "counts": {
+          "H396_fifth_changed_unchanged_prefix": 8,
+          "H396_regression": 0,
+          "H396_rescue": 4,
+          "H396_rescue_same_prefix": 4,
+          "H396_terminal_changed_unchanged_prefix": 8,
+          "H396_vs_H398_disagree": 4,
+          "H398_rescue": 0,
+          "fourth_changed": 10
+        },
+        "experiment": "H401",
+        "first_witnesses": {
+          "H396_fifth_changed_unchanged_prefix": 20403400068,
+          "H396_rescue": 20403400068,
+          "H396_rescue_same_prefix": 20403400068,
+          "H396_terminal_changed_unchanged_prefix": 20403400068,
+          "H396_vs_H398_disagree": 20403400068,
+          "fourth_changed": 20403400127
+        },
+        "games": 300,
+        "original_source_H396_flags_exact_match": true,
+        "physically_independently_replayed": true,
+        "players": 5,
+        "start": 20403400000
+      }
+    },
+    {
+      "job_id": 149186617174,
+      "result": {
+        "caveat": "RETROSPECTIVE mechanism audit on ALREADY USED H396 cohorts. An unchanged real prefix plus different H396 terminal action proves a continuation-only mechanism; does NOT separately identify changed likelihood versus changed terminal optimizer.",
+        "counts": {
+          "H396_fifth_changed_unchanged_prefix": 10,
+          "H396_regression": 0,
+          "H396_rescue": 9,
+          "H396_rescue_changed_prefix": 6,
+          "H396_rescue_same_prefix": 3,
+          "H396_terminal_changed_unchanged_prefix": 10,
+          "H396_vs_H398_disagree": 3,
+          "H398_rescue": 6,
+          "fourth_changed": 10
+        },
+        "experiment": "H401",
+        "first_witnesses": {
+          "H396_fifth_changed_unchanged_prefix": 20403410023,
+          "H396_rescue": 20403410008,
+          "H396_rescue_changed_prefix": 20403410008,
+          "H396_rescue_same_prefix": 20403410076,
+          "H396_terminal_changed_unchanged_prefix": 20403410023,
+          "H396_vs_H398_disagree": 20403410076,
+          "H398_rescue": 20403410008,
+          "fourth_changed": 20403410008
+        },
+        "games": 300,
+        "original_source_H396_flags_exact_match": true,
+        "physically_independently_replayed": true,
+        "players": 5,
+        "start": 20403410000
+      }
+    }
+  ],
+  "pooled_counts": {
+    "H396_fifth_changed_unchanged_prefix": 18,
+    "H396_regression": 0,
+    "H396_rescue": 13,
+    "H396_rescue_same_prefix": 7,
+    "H396_terminal_changed_unchanged_prefix": 18,
+    "H396_vs_H398_disagree": 7,
+    "H398_rescue": 6,
+    "fourth_changed": 20,
+    "H396_rescue_changed_prefix": 6
+  },
+  "note": "Source reconstructed and independently physically replayed all 600 historical FIVE original deals, exact winner flags matched H399 archived source. This is causal classification of early action changes vs terminal changes, not decomposition of belief versus optimizer."
+}
