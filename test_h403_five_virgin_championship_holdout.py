@@ -19,9 +19,11 @@ class H403Tests(unittest.TestCase):
         with self.assertRaises(ValueError):cohort(STARTS[0],GAMES+1,0)
 
     def test_registry_is_still_incumbent_five(self):
-        from standard_champions import champion_standard
+        from standard_champions import champion_standard,pre_h408_five
         from h216_five_portfolio import H216FivePortfolio
-        self.assertIsInstance(champion_standard(5),H216FivePortfolio)
+        from h398_five_shadow_insurance import H398ShadowFive
+        self.assertIsInstance(pre_h408_five(),H216FivePortfolio)
+        self.assertIsInstance(champion_standard(5),H398ShadowFive)
 
     def test_one_card_engine_primary_count_invariants(self):
         from game import deal
