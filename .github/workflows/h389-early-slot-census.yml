@@ -1,0 +1,37 @@
+name: H389 FIVE SIX early compulsory time-slot feasibility census
+on:
+  push:
+    paths:
+      - 'H389_FROZEN_FIVE_SIX_EARLY_SLOT_CENSUS.md'
+      - 'h389_early_slot_census.py'
+      - 'test_h389_early_slot_census.py'
+      - '.github/workflows/h389-early-slot-census.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h389_early_slot_census
+  original:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 5, start: 20402700000}
+          - {players: 5, start: 20402720000}
+          - {players: 6, start: 20402800000}
+          - {players: 6, start: 20402820000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h389_early_slot_census.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 10000 --audit 12
