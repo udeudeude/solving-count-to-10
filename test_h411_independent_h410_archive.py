@@ -8,7 +8,7 @@ class H411Tests(unittest.TestCase):
         cls.data=json.loads(PATH.read_text())
     def test_all_six_original_source_records(self):
         r=verify(self.data)
-        self.assertEqual(set(r),(4,5,6))
+        self.assertEqual(set(r),{4,5,6})
         for p in (4,5,6):
             self.assertEqual(r[p]["wins"]["champion"],r[p]["wins"]["dominance"])
     def test_tamper_single_winner_byte(self):
