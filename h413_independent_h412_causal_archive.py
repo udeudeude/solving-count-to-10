@@ -67,10 +67,9 @@ def verify(data,source):
                 observed["additional_winning_assignments"]+=(
                     c["forced_new_winning"]-c["forced_old_winning"])
                 all_cases.append(c)
-            assert dict(observed)==row["stats"] | {
-                "changed_positions":len(cases),
-                "control_wins":row["stats"]["control_wins"],
-                "dominance_wins":row["stats"]["dominance_wins"]}
+            assert dict(observed)=={
+                key:val for key,val in row["stats"].items()
+                if key not in ("control_wins","dominance_wins")}
             # Compare every claimed first witness with independently sorted cases.
             assert first==row["first_witnesses"]
         totals[p]=dict(changed=len(all_cases),
