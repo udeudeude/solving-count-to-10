@@ -1,0 +1,19 @@
+name: H416 changed-five-deal physical scheduling audit
+on:
+  push:
+    paths:
+      - 'h416_single_change_terminal_forensics.py'
+      - 'test_h416_single_change_terminal_forensics.py'
+      - '.github/workflows/h416-five-change-forensics.yml'
+  workflow_dispatch:
+jobs:
+  forensic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h416_single_change_terminal_forensics
+      - run: python -u h416_single_change_terminal_forensics.py
