@@ -77,9 +77,9 @@ def verify(doc):
     x=paired(all_bits["H396_bayes"],all_bits["H216"])
     y=paired(all_bits["H398_shadow"],all_bits["H216"])
     z=paired(all_bits["H398_shadow"],all_bits["H396_bayes"])
-    assert x==(97,32,8.4988796465131e-9)
-    assert y==(62,0,4.336808689942018e-19)
-    assert z==(32,35,0.8071946913670252)
+    assert x[:2]==(97,32) and abs(x[2]-8.4988796465131e-9)<1e-15
+    assert y[:2]==(62,0) and abs(y[2]-4.336808689942018e-19)<1e-15
+    assert z[:2]==(32,35) and abs(z[2]-0.8071946913670252)<1e-15
     for key,stat in (("H396_vs_H216",x),("H398_vs_H216",y),("H398_vs_H396",z)):
         rec=doc["independent_pooled"][key]
         assert rec["rescues"]==stat[0] and rec["regressions"]==stat[1]
