@@ -1,0 +1,39 @@
+name: H382 source-verified rank-slot standard pilot
+on:
+  push:
+    paths:
+      - 'h382_rank_slot_certificate_standard.py'
+      - 'test_h382_rank_slot_certificate_standard.py'
+      - 'H382_FROZEN_PRIVATE_RANK_SLOT_CERTIFICATES.md'
+      - '.github/workflows/h382-rank-slot-standard.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_standard_champions test_h382_rank_slot_certificate_standard
+  physical:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20402100000}
+          - {players: 4, start: 20402110000}
+          - {players: 5, start: 20402200000}
+          - {players: 5, start: 20402210000}
+          - {players: 6, start: 20402300000}
+          - {players: 6, start: 20402310000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h382_rank_slot_certificate_standard.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300 --audit 300
