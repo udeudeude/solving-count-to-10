@@ -192,7 +192,7 @@ def h364_five_plan(public):
             gains = defaultdict(int)
             influence = defaultdict(int)
             for indexes, weight in indexed:
-                actions = world_actions(indexes, best_actions)
+                actions = world_actions(indexes, best_tables)
                 prior_score = winner(tuple(actions))
                 for seat in range(5):
                     ix = indexes[seat]
@@ -200,7 +200,7 @@ def h364_five_plan(public):
                     if pair[0] == pair[1]:
                         continue
                     change = list(actions)
-                    change[seat] = pair[1-best_actions[seat][ix]]
+                    change[seat] = pair[1-best_tables[seat][ix]]
                     key = (seat, ix)
                     gains[key] += weight*(winner(tuple(change))-prior_score)
                     influence[key] += weight
@@ -216,11 +216,11 @@ def h364_five_plan(public):
                 for two in top[offset+1:]:
                     if one[0] == two[0]:
                         continue
-                    best_actions[one[0]][one[1]] ^= 1
-                    best_actions[two[0]][two[1]] ^= 1
-                    candidate_score = score(best_actions)
-                    best_actions[one[0]][one[1]] ^= 1
-                    best_actions[two[0]][two[1]] ^= 1
+                    best_tables[one[0]][one[1]] ^= 1
+                    best_tables[two[0]][two[1]] ^= 1
+                    candidate_score = score(best_tables)
+                    best_tables[one[0]][one[1]] ^= 1
+                    best_tables[two[0]][two[1]] ^= 1
                     if candidate_score-best_score > best_extra:
                         best_joint = (one,two)
                         best_extra = candidate_score-best_score
@@ -229,15 +229,15 @@ def h364_five_plan(public):
             one, two = best_joint
             if gains[one] <= 0 and gains[two] <= 0:
                 coupled_barrier_escapes += 1
-            best_actions[one[0]][one[1]] ^= 1
-            best_actions[two[0]][two[1]] ^= 1
+            best_tables[one[0]][one[1]] ^= 1
+            best_tables[two[0]][two[1]] ^= 1
             before = best_score
-            best_score = score(best_actions)
+            best_score = score(best_tables)
             if best_score <= before:
                 raise AssertionError("H364 non-strict two-coordinate improvement")
-            best_actions = optimize(best_actions, (0,1,2,3,4))
-            best_actions = optimize(best_actions, (4,3,2,1,0))
-            best_score = score(best_actions)
+            best_tables = optimize(best_tables, (0,1,2,3,4))
+            best_tables = optimize(best_tables, (4,3,2,1,0))
+            best_score = score(best_tables)
             if best_score <= before:
                 raise AssertionError("H364 coordinate refinement reduced score")
             pair_flips += 1
