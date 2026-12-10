@@ -1,0 +1,295 @@
+{
+  "experiment": "H441",
+  "source_run_h440": 48651273085,
+  "source_run_h441": 48651441659,
+  "source_h438": 48640474413,
+  "created_utc": "2026-12-10",
+  "no_new_holdouts": true,
+  "cohorts": [
+    {
+      "caveat": "Exact posterior predicted gains conditional on original-deal H196 opening; no new live strategy, holdout or population certainty.",
+      "conditional_expected_gain_not_an_observed_victory": true,
+      "early": 8,
+      "experiment": "H441",
+      "first_positive": 20406560008,
+      "games": 300,
+      "historical_development_only": true,
+      "max_local_posterior_lift": 0.038212094653812444,
+      "observed_delta_percentage_points": 0.6666666666666666,
+      "observed_extra_victories": 2,
+      "players": 6,
+      "posterior_available": 96,
+      "predicted_delta_percentage_points": 0.07075400819765157,
+      "predicted_extra_victories_sum": 0.21226202459295473,
+      "public_prefix_positive_gains": 28,
+      "real_regressions_in_positive_states": 1,
+      "real_rescues_in_positive_states": 3,
+      "start": 20406560000,
+      "top_lifts": [
+        {
+          "expected_gain": 0.038212094653812444,
+          "new_score": 358939188,
+          "observed_difference": 0,
+          "old_score": 341775612,
+          "posterior_mass": 449166060,
+          "seed": 20406560261
+        },
+        {
+          "expected_gain": 0.029329513675738352,
+          "new_score": 1104172560,
+          "observed_difference": 1,
+          "old_score": 1028939760,
+          "posterior_mass": 2565088560,
+          "seed": 20406560158
+        },
+        {
+          "expected_gain": 0.019342359767891684,
+          "new_score": 59049000,
+          "observed_difference": 0,
+          "old_score": 57474360,
+          "posterior_mass": 81408888,
+          "seed": 20406560129
+        },
+        {
+          "expected_gain": 0.018584781948153717,
+          "new_score": 4770826776,
+          "observed_difference": 1,
+          "old_score": 4445506152,
+          "posterior_mass": 17504678016,
+          "seed": 20406560008
+        },
+        {
+          "expected_gain": 0.014705882352941176,
+          "new_score": 17793432,
+          "observed_difference": 0,
+          "old_score": 17478504,
+          "posterior_mass": 21415104,
+          "seed": 20406560039
+        },
+        {
+          "expected_gain": 0.010944563407090173,
+          "new_score": 771153696,
+          "observed_difference": 0,
+          "old_score": 747009216,
+          "posterior_mass": 2206070640,
+          "seed": 20406560137
+        },
+        {
+          "expected_gain": 0.009551800146950772,
+          "new_score": 742836420,
+          "observed_difference": 0,
+          "old_score": 730554228,
+          "posterior_mass": 1285851024,
+          "seed": 20406560009
+        },
+        {
+          "expected_gain": 0.008064352724251819,
+          "new_score": 277853976,
+          "observed_difference": -1,
+          "old_score": 270890568,
+          "posterior_mass": 863480088,
+          "seed": 20406560272
+        },
+        {
+          "expected_gain": 0.0079520172779433,
+          "new_score": 796973418,
+          "observed_difference": 0,
+          "old_score": 783606474,
+          "posterior_mass": 1680950070,
+          "seed": 20406560015
+        },
+        {
+          "expected_gain": 0.006681576740285155,
+          "new_score": 7569451944,
+          "observed_difference": 0,
+          "old_score": 7494184152,
+          "posterior_mass": 11264974560,
+          "seed": 20406560282
+        },
+        {
+          "expected_gain": 0.005936034921028632,
+          "new_score": 10241379828,
+          "observed_difference": 0,
+          "old_score": 10056727044,
+          "posterior_mass": 31107091932,
+          "seed": 20406560030
+        },
+        {
+          "expected_gain": 0.005580484621032879,
+          "new_score": 324520182,
+          "observed_difference": 0,
+          "old_score": 320032458,
+          "posterior_mass": 804181770,
+          "seed": 20406560026
+        }
+      ],
+      "world_cap_fallback": 196
+    },
+    {
+      "caveat": "Exact posterior predicted gains conditional on original-deal H196 opening; no new live strategy, holdout or population certainty.",
+      "conditional_expected_gain_not_an_observed_victory": true,
+      "early": 5,
+      "experiment": "H441",
+      "first_positive": 20406561001,
+      "games": 300,
+      "historical_development_only": true,
+      "max_local_posterior_lift": 0.028720626631853787,
+      "observed_delta_percentage_points": -0.6666666666666666,
+      "observed_extra_victories": -2,
+      "players": 6,
+      "posterior_available": 91,
+      "predicted_delta_percentage_points": 0.05666426273004788,
+      "predicted_extra_victories_sum": 0.16999278819014366,
+      "public_prefix_positive_gains": 26,
+      "real_regressions_in_positive_states": 2,
+      "real_rescues_in_positive_states": 0,
+      "start": 20406561000,
+      "top_lifts": [
+        {
+          "expected_gain": 0.028720626631853787,
+          "new_score": 774198000,
+          "observed_difference": 0,
+          "old_score": 740710656,
+          "posterior_mass": 1165968432,
+          "seed": 20406561061
+        },
+        {
+          "expected_gain": 0.019521365049526427,
+          "new_score": 239112000,
+          "observed_difference": 0,
+          "old_score": 229664160,
+          "posterior_mass": 483974352,
+          "seed": 20406561263
+        },
+        {
+          "expected_gain": 0.016345734798265937,
+          "new_score": 1837631124,
+          "observed_difference": 0,
+          "old_score": 1762822602,
+          "posterior_mass": 4576638672,
+          "seed": 20406561144
+        },
+        {
+          "expected_gain": 0.012966012579115494,
+          "new_score": 7320186432,
+          "observed_difference": 0,
+          "old_score": 7114380984,
+          "posterior_mass": 15872686128,
+          "seed": 20406561115
+        },
+        {
+          "expected_gain": 0.012882748785152052,
+          "new_score": 7200067644,
+          "observed_difference": 0,
+          "old_score": 7064464896,
+          "posterior_mass": 10525917276,
+          "seed": 20406561253
+        },
+        {
+          "expected_gain": 0.012667836978697158,
+          "new_score": 4921038684,
+          "observed_difference": -1,
+          "old_score": 4850967204,
+          "posterior_mass": 5531447880,
+          "seed": 20406561265
+        },
+        {
+          "expected_gain": 0.010213456518752577,
+          "new_score": 2322384048,
+          "observed_difference": 0,
+          "old_score": 2259949572,
+          "posterior_mass": 6112962432,
+          "seed": 20406561275
+        },
+        {
+          "expected_gain": 0.00984934026416358,
+          "new_score": 21151456776,
+          "observed_difference": 0,
+          "old_score": 20844244512,
+          "posterior_mass": 31191151464,
+          "seed": 20406561200
+        },
+        {
+          "expected_gain": 0.00807395680527516,
+          "new_score": 490703022,
+          "observed_difference": 0,
+          "old_score": 482598000,
+          "posterior_mass": 1003847580,
+          "seed": 20406561099
+        },
+        {
+          "expected_gain": 0.007402837754472548,
+          "new_score": 8555963904,
+          "observed_difference": 0,
+          "old_score": 8404798464,
+          "posterior_mass": 20419931520,
+          "seed": 20406561014
+        },
+        {
+          "expected_gain": 0.005758515796765352,
+          "new_score": 5216729832,
+          "observed_difference": -1,
+          "old_score": 5141462040,
+          "posterior_mass": 13070692980,
+          "seed": 20406561001
+        },
+        {
+          "expected_gain": 0.004420167059070528,
+          "new_score": 9399078648,
+          "observed_difference": 0,
+          "old_score": 9275311944,
+          "posterior_mass": 28000458432,
+          "seed": 20406561245
+        }
+      ],
+      "world_cap_fallback": 204
+    }
+  ],
+  "h440_independent_replays": [
+    {
+      "all_original_deals_replayed": true,
+      "all_winner_bytes_matched": true,
+      "changed": 12,
+      "games": 300,
+      "no_hidden_hand_lookups_in_policy": true,
+      "outcome_classes": {
+        "changed_both_lose": 4,
+        "changed_both_win": 4,
+        "changed_regression": 1,
+        "changed_rescue": 3
+      },
+      "start": 20406560000
+    },
+    {
+      "all_original_deals_replayed": true,
+      "all_winner_bytes_matched": true,
+      "changed": 6,
+      "games": 300,
+      "no_hidden_hand_lookups_in_policy": true,
+      "outcome_classes": {
+        "changed_both_lose": 2,
+        "changed_both_win": 2,
+        "changed_regression": 2
+      },
+      "start": 20406561000
+    }
+  ],
+  "pooled": {
+    "games": 600,
+    "predicted_extra_victories": 0.38225481278309836,
+    "predicted_delta_pp": 0.06370913546384972,
+    "observed_extra_victories": 0,
+    "observed_delta_pp": 0,
+    "early": 13,
+    "available": 187,
+    "fallback": 400,
+    "strict_improvements": 54,
+    "changed_transcripts": 18,
+    "outcome_classes": {
+      "changed_both_lose": 6,
+      "changed_both_win": 6,
+      "changed_regression": 3,
+      "changed_rescue": 3
+    }
+  }
+}
