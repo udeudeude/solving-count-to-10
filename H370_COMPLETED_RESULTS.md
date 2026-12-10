@@ -1,6 +1,6 @@
 # H370 completed, independently skeptical-tested: public last-copy death clock across all STANDARD variants
 
-[All three source jobs successful, including new skeptical game/rule tests and all SIX frozen original source blocks](https://github.com/udeudeude/solving-count-to-10/actions/runs/48472014367) · [literal six original stdout records and independently recomputed pooled counts](H370_VERIFIED_ORIGINAL_RECORDS.json) · [prospectively frozen design](H370_FROZEN_PUBLIC_EXTINCTION_CLOCK.md). Separate [H368 missing-rank classification](H368_H369_VERIFIED_CAUSAL_ANATOMY.md) and H369 independent dynamic tail oracle already passed before H370. No new hidden-hand channel or championship holdout was used.
+[Both source jobs successful, including new skeptical game/rule tests and all SIX frozen original source blocks](https://github.com/udeudeude/solving-count-to-10/actions/runs/48472014367) · [literal six original stdout records and independently recomputed pooled counts](H370_VERIFIED_ORIGINAL_RECORDS.json) · [prospectively frozen design](H370_FROZEN_PUBLIC_EXTINCTION_CLOCK.md). Separate [H368 missing-rank classification](H368_H369_VERIFIED_CAUSAL_ANATOMY.md) and H369 independent dynamic tail oracle already passed before H370. No new hidden-hand channel or championship holdout was used.
 
 ## Actual champion games and first public rank death
 
