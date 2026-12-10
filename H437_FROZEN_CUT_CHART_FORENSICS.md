@@ -1,0 +1,7 @@
+# H437: original physical failure/rescue witnesses for H434
+
+December 10, 2026. Frozen without any additional policy tuning. This is a **retrospective forensic audit** of publicly registered actual H434 FIVE/SIX paired source seeds, not a new playable strategy, Bayesian scoring model, or championship holdout.
+
+[Source](h437_cut_chart_forensics.py) · [skeptical test](test_h437_cut_chart_forensics.py). Compare the actually played qualified champion, PAIR public-cut chart and RESERVE chart, preserving the exact original shuffled physical deal, simultaneous plays, attributable rows, and first 4/3 champion rounds. For a small fixed set of prospectively observed first rescues and first regressions from both H434 original development blocks, reconstruct the ACTUAL private residual pairs offline, exhaustively list all *physically winning cut boundaries* and expose the pre-agreed publicly chosen cut. Print every seat's changed penultimate card, original team outcomes and rank-count transitions, so we can distinguish a wrong public phase boundary from a bad collective choice even when the cut is physically possible.
+
+No true opponent hand, offline winning boundary, or seed outcome is passed to H434CutChart or any other live player policy. No after-deal discussion or hand reveal is permitted in a real game. No new strategy winner is claimed. Future improvements require public/own-hand mechanisms, independent frozen source comparisons and untouched confirmation holds. SIX/H196, FIVE/H398 champions remain registered.
