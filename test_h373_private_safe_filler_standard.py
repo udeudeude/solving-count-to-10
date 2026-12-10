@@ -20,7 +20,10 @@ def history_with_one_public(rank):
 
 class H373Tests(unittest.TestCase):
     def test_target_double_copy_certificate_always_unique(self):
-        history = history_with_one_public(7)
+        history = (
+            (1, ((0, 1), (1, 2), (2, 3), (3, 7)), 4),
+            (4, ((0, 4), (1, 5), (2, 6), (3, 8)), 7),
+        )
         self.assertEqual(choose_certified(
             (2, 7, 7, 9), 7, history, 9, "target_cert"), 7)
         # The 30-card deck has exactly three sevens: one publicly spent,
@@ -36,7 +39,7 @@ class H373Tests(unittest.TestCase):
         self.assertEqual(choose_certified(own, 2, hist, 8, "cert_two"), 5)
 
     def test_near_budget_avoids_one_prior_public_not_yet_last(self):
-        hist = history_with_one_public(4)
+        hist = ((1, ((0, 1), (1, 4), (2, 8), (3, 9)), 2),)
         hand = (4, 7, 7)
         self.assertEqual(choose_certified(
             hand, 2, hist, 4, "cert_two"), 4)
@@ -44,7 +47,10 @@ class H373Tests(unittest.TestCase):
             hand, 2, hist, 4, "near_budget"), 7)
 
     def test_veto_never_blocks_current_target(self):
-        hist = ((1, ((0, 7), (1, 7), (2, 2), (3, 3)), 1),)
+        hist = (
+            (1, ((0, 1), (1, 2), (2, 3), (3, 7), (4, 7)), 4),
+            (4, ((0, 4), (1, 5), (2, 6), (3, 8), (4, 9)), 7),
+        )
         for mode in ("cert_two", "target_cert", "near_budget"):
             self.assertEqual(choose_certified((7, 8, 8), 7, hist, 7, mode), 7)
 
