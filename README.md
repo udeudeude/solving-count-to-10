@@ -1,3 +1,9 @@
+# 2026-12-09 H363 independent new evidence: rank-five protection INCREASES rank-five plays but prevents triples
+
+[Exact original physical marginal census and two disjoint 10k-deal opening samples](H363_INDEPENDENT_OPENING_RESULTS.md) · [standalone independent code](h363_independent_first_row_audit.py) · [dedicated source verification pending](https://github.com/udeudeude/solving-count-to-10/actions/runs/48439958643). In original SIX first row, protected rank5 is played on average **0.558861** seat-times/deal, *more* than unprotected OLD **0.523683** or unprotected NEW **0.455518**. It eliminates triple rank5 spending entirely by controlling who plays, not reducing expected card use. Protected OLD and NEW high cycles choose identical ranks1..5 for EVERY possible original deal; two disjoint 10k physical samples count through rank5 **933/20k for BOTH**, vs unprotected OLD714 and NEW568, all four exactly identical through rank4. All 20k are OPENING ONLY, not wins. Full-game four-arm [H363 factorial](H363_FROZEN_FACTORIAL_FIFTH_RANK_SIX.md) source jobs pending, no outcome or champion claim.
+
+---
+
 # 2026-12-09 H361 negative verified; H362 verified; H363 factorized two-mechanism SIX experiment registered
 
 [Completed H361 real original game evidence](H361_COMPLETED_RESULTS.md) · [raw source cohorts](H361_RAW_SOURCE_AND_POOLED.json) · [all H361 jobs PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48430520361): H196 **140/600**, H348 **143**, H360-resource **141**, H361 phase2 **116**, H361 phase23 **114**, same-early weak **21**. H361 phase2 H196 paired91 rescues/115 regressions p=.10882, phase23 86/112 p=.07536. **Failed BOTH independent blocks**, no promotion. Contrary to the hope that collision-safe target claims would preserve the game, essential rank deaths after third round rise to **400/403 vs champion340**. Claims certified by pointwise proof do not certify long-horizon strategic merit.
