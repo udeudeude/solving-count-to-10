@@ -1,0 +1,33 @@
+name: H386 original FOUR H384 rescue-attribution replay
+on:
+  push:
+    paths:
+      - 'H386_FROZEN_H384_RESCUE_ATTRIBUTION.md'
+      - 'h386_early_slot_rescue_attribution.py'
+      - 'test_h386_early_slot_rescue_attribution.py'
+      - '.github/workflows/h386-early-slot-rescue-attribution.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h386_early_slot_rescue_attribution
+  original:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20402400000,20402410000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h386_early_slot_rescue_attribution.py --start ${{ matrix.start }} --games 300
