@@ -1,0 +1,20 @@
+name: H399 FIVE H396 H398 independent original-byte archive audit
+on:
+  push:
+    paths:
+      - 'H399_VERIFIED_H396_H398_ORIGINAL_RECORDS.json'
+      - 'h399_independent_five_archive_audit.py'
+      - 'test_h399_independent_five_archive_audit.py'
+      - '.github/workflows/h399-five-independent-archive.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h399_independent_five_archive_audit
+      - run: python -u h399_independent_five_archive_audit.py
