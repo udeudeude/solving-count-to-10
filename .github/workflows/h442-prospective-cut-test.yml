@@ -1,0 +1,37 @@
+name: H442 primary all-count prospective cut-conversion test
+on:
+  push:
+    paths:
+      - 'h442_prospective_cut_robustness.py'
+      - 'test_h442_prospective_cut_robustness.py'
+      - 'H442_FROZEN_PROSPECTIVE_CUT_TEST.md'
+      - '.github/workflows/h442-prospective-cut-test.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h442_prospective_cut_robustness test_h433_temporal_cut_spectrum_standard test_standard_four_five_six
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20406640000}
+          - {players: 4, start: 20406641000}
+          - {players: 5, start: 20406650000}
+          - {players: 5, start: 20406651000}
+          - {players: 6, start: 20406660000}
+          - {players: 6, start: 20406661000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h442_prospective_cut_robustness.py --players ${{ matrix.players }} --start ${{ matrix.start }}
