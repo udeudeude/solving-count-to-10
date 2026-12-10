@@ -1,0 +1,80 @@
+{
+  "experiment": "H404",
+  "dated": "2026-12-10",
+  "source_run": 48557246505,
+  "source_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48557246505",
+  "original_already_consumed_five_development": true,
+  "source_records": [
+    {
+      "job_id": 149189900875,
+      "source": {
+        "counts": {
+          "all": 300,
+          "any_fallback": 81,
+          "both_exact": 189,
+          "changed_fourth": 10,
+          "early_ended": 20,
+          "eligible_same_fourth": 270,
+          "old_prior_same_planner_vs_H216_rescues": 4,
+          "same_fourth": 290,
+          "silent_rescue": 4,
+          "silent_rescue_old_prior_planner_also_wins": 4
+        },
+        "experiment": "H404",
+        "first_witnesses": {
+          "silent_rescue": 20403400068,
+          "silent_rescue_old_prior_planner_also_wins": 20403400068
+        },
+        "games": 300,
+        "no_new_virgin_holdouts": true,
+        "original_flags_exactly_replayed": true,
+        "players": 5,
+        "prior_and_planner_separately_controlled": true,
+        "start": 20403400000,
+        "warning": "Retrospective observed SAME-prefix subset only. Control and changed planner use the same H396 search but different hypothetical prior opening. No inference of new playable overall win rate."
+      }
+    },
+    {
+      "job_id": 149189901006,
+      "source": {
+        "counts": {
+          "all": 300,
+          "any_fallback": 80,
+          "both_exact": 186,
+          "changed_fourth": 10,
+          "early_ended": 24,
+          "eligible_same_fourth": 266,
+          "old_prior_same_planner_vs_H216_rescues": 3,
+          "same_fourth": 290,
+          "silent_rescue": 3,
+          "silent_rescue_old_prior_planner_also_wins": 3
+        },
+        "experiment": "H404",
+        "first_witnesses": {
+          "silent_rescue": 20403410076,
+          "silent_rescue_old_prior_planner_also_wins": 20403410076
+        },
+        "games": 300,
+        "no_new_virgin_holdouts": true,
+        "original_flags_exactly_replayed": true,
+        "players": 5,
+        "prior_and_planner_separately_controlled": true,
+        "start": 20403410000,
+        "warning": "Retrospective observed SAME-prefix subset only. Control and changed planner use the same H396 search but different hypothetical prior opening. No inference of new playable overall win rate."
+      }
+    }
+  ],
+  "pooled_counts": {
+    "all": 600,
+    "any_fallback": 161,
+    "both_exact": 375,
+    "changed_fourth": 20,
+    "early_ended": 44,
+    "eligible_same_fourth": 536,
+    "old_prior_same_planner_vs_H216_rescues": 7,
+    "same_fourth": 580,
+    "silent_rescue": 7,
+    "silent_rescue_old_prior_planner_also_wins": 7
+  },
+  "conclusion": "All seven H396 unchanged-fourth-prefix rescues occur under either old or new posterior support when the terminal H396 optimizer is held fixed. None requires the H396-altered counterfactual likelihood on these historically used original deals. Changed final optimizer is sufficient for seven."
+}
