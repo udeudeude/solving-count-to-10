@@ -1,0 +1,19 @@
+name: H371 exact five-player two-round color obstruction
+on:
+  push:
+    paths:
+      - "h371_five_tail_color_obstruction.py"
+      - "test_h371_five_tail_color_obstruction.py"
+      - ".github/workflows/h371-five-tail-color-proof.yml"
+  workflow_dispatch:
+jobs:
+  independent_proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h371_five_tail_color_obstruction
+      - run: python -u h371_five_tail_color_obstruction.py
