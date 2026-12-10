@@ -71,3 +71,5 @@ examining these seeds and rebrand it as an independent test. Next research
 should concentrate on earlier multi-seat coordinated actions in SIX and
 FIVE, and early FOUR interventions. No THREE optimization or historical
 Dec 2-8 pilot re-scoring.
+
+**Independent archive verification now complete:** all five independently authored byte/statistical/tamper tests PASSED [H415 source archive Actions 48579592594](https://github.com/udeudeude/solving-count-to-10/actions/runs/48579592594), including adversarial mutation of a source outcome byte, a paired statistic, the replay attestation and a pooled total. This corroborates the original 600-game source-record recomputation; H416 physical-case forensic result remains separately pending.
