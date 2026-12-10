@@ -1,0 +1,20 @@
+name: H406 independent H404 FIVE likelihood ablation original audit
+on:
+  push:
+    paths:
+      - 'H404_VERIFIED_LIKELIHOOD_ABLATION_RECORDS.json'
+      - 'h406_independent_h404_archive_audit.py'
+      - 'test_h406_independent_h404_archive_audit.py'
+      - '.github/workflows/h406-independent-h404-likelihood-archive.yml'
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h406_independent_h404_archive_audit
+      - run: python -u h406_independent_h404_archive_audit.py
