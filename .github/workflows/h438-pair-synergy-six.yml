@@ -1,0 +1,34 @@
+name: H438 SIX exact pairwise synergy escape
+on:
+  push:
+    paths:
+      - 'h438_pair_synergy_six.py'
+      - 'test_h438_pair_synergy_six.py'
+      - 'exact_public_team_six.py'
+      - 'H438_FROZEN_PAIR_SYNERGY_SIX.md'
+      - '.github/workflows/h438-pair-synergy-six.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h438_pair_synergy_six test_standard_four_five_six
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 20406560000}
+          - {start: 20406561000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h438_pair_synergy_six.py --start ${{ matrix.start }} --games 300

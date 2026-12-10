@@ -23,7 +23,7 @@ from policy_conditioned_posterior import actual_shield
 
 
 @lru_cache(maxsize=64)
-def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old", weighting="legacy", starts="baseline"):
+def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old", weighting="legacy", starts="baseline", pair_polish=False):
     """Return (seat-specific public hypothetical-pair tables, mass, statistics).
 
     statistics=(number of rank worlds, reference winning weighted mass,
@@ -45,7 +45,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         choices=("forward","reverse") if order=="best" else (
             "forward","reverse","even_odd","outside_in")
         results=[exact_public_team_plan_six(
-            history,cap,passes,direction,reference_id,weighting,starts)
+            history,cap,passes,direction,reference_id,weighting,starts,pair_polish)
                  for direction in choices]
         return max(results,key=lambda item:item[2][2])
     for _before,moves,_after in history:
@@ -528,6 +528,17 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     if best_score<original:
         raise AssertionError(("public portfolio worse than champion",
                               original,best_score))
+    if pair_polish:
+        # Frozen H438: a genuine paired-PRIVATE-TYPE escape from single-type
+        # coordinate stationarity, on EXACT originally weighted hypothetical
+        # worlds, never the true opponents' unplayed private hands.
+        from h438_pair_synergy_six import pair_polish_exact
+        improved, polished_score, pair_moves = pair_polish_exact(
+            options, world_indices, win, best_tables, max_swaps=2)
+        if polished_score < best_score:
+            raise AssertionError("H438 expected-score regression")
+        best_tables, best_score = improved, polished_score
+        best_flips += 2*pair_moves
     result=tuple({pair:pair[best_tables[seat][idx]]
                   for idx,(pair,_default) in enumerate(opts)}
                  for seat,opts in enumerate(options))
