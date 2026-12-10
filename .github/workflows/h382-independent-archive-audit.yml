@@ -1,0 +1,20 @@
+name: H382 independent source-byte archive and tamper audit
+on:
+  push:
+    paths:
+      - 'h382_independent_archive_audit.py'
+      - 'test_h382_independent_archive_audit.py'
+      - 'H382_VERIFIED_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h382-independent-archive-audit.yml'
+  workflow_dispatch:
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h382_independent_archive_audit
+      - run: python h382_independent_archive_audit.py
