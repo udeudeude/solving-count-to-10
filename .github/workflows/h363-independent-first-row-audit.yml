@@ -1,0 +1,17 @@
+name: H363 independent exact opening marginal and physical original audit
+on:
+  push:
+    paths:
+      - "h363_independent_first_row_audit.py"
+      - ".github/workflows/h363-independent-first-row-audit.yml"
+  workflow_dispatch:
+jobs:
+  standalone_exact_marginals_and_original_20k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h363_independent_first_row_audit.py
