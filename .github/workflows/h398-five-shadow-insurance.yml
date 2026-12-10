@@ -1,0 +1,32 @@
+name: H398 five-player private shadow insurance development
+on:
+  push:
+    paths:
+      - 'h398_five_shadow_insurance.py'
+      - 'test_h398_five_shadow_insurance.py'
+      - '.github/workflows/h398-five-shadow-insurance.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h398_five_shadow_insurance test_h396_five_early_window test_standard_four_five_six
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20403600000,20403610000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h398_five_shadow_insurance.py --start ${{ matrix.start }} --games 300 --audit 300
