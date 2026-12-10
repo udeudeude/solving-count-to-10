@@ -1,0 +1,19 @@
+# H373 prospective frozen all-count safe-filler and private target-certification opening screen
+
+2026-12-10, after verified H372 and before H373 source outcomes. **A legal own-hand/public-only opening experiment with a deliberately OFFLINE omniscient terminal feasibility diagnostic, NOT a changed-opening whole-game Bayesian championship trial.** No untouched holdouts. H219 existing obsolete-only/public broad guard and original frozen opening are same-deal controls; H372 shows why a two-copy private certificate might matter, especially in FIVE/SIX where obsolete alternatives were scarce.
+
+Original 30 cards, three copies ranks1..10; simultaneous one-card active players, public attributable history; no discussion or private-hand sharing. FOUR 8/8/7/7, seven full rounds and two unplayed cards; opening cut after six rows; FIVE six rows and cut after four; SIX five rows and cut after three. Frozen reference openings as in H219: FOUR H189, FIVE H188, SIX H196. No continuation posterior is borrowed; outside the opening window, the screening policy simply plays min(hand). Externally computed exact physical terminal possibility is explicitly NONPLAYABLE hindsight.
+
+**New preagreed modes:**
+
+1. `cert_two`: when intended value exceeds current target and two copies of it were already publicly spent, prefer an obsolete own alternative, otherwise an own >=2-copy alternative of which <=1 was previously public. The replacement rank cannot die in that same row even if another player also plays it.
+2. `target_cert`: same `cert_two` plus a current target with exactly two own copies and one previously publicly spent rank-target card is a private *guaranteed-unique* target claimant: no other player can physically play target now. Choose target in this case, regardless public rotating owner.
+3. `near_budget`: `target_cert` plus proactively shield a future intended singleton with one prior public exposure within the next three needed ranks, if a certifiably safe alternative exists. This may reduce momentum and is an intentionally risky, counterintuitive hypothesis.
+
+Controls are unchanged H219 old reference, obsolete-only guard and resource reroute. Actual H219 study already found protective opening feasibility gains FOUR/SIX but nearly zero FIVE effect; this study tests whether private rank multiplicity changes that distinction. It must not be mistaken for improvement against qualified present FOUR H262/FIVE H216/SIX H196 full-game wins.
+
+**Distinct fresh development starts:** FOUR 20373600000, FIVE 20373610000, SIX 20373620000, offsets 0 and 10000; 300 seeds per count per block (600 per variant). All policies paired by identical original physical deal and verified against independent game engine early rows. Count actual opening changes, physically feasible final two rounds under retrospective optimal centralized tail, public missing essential rank, and prospective single-seat certificate usage; report paired rescue/regression and exact discordant-pair probabilities separately by player count. Bound after first-cut independent of perfect-information oracle use in action.
+
+**Tests required:** original deck conservation, 4/5/6 round count including FOUR's two never played, own-hand-only action, target double-copy uniqueness proof, guard never vetoes current target, true private-safe replacement, no use of opponents' hidden cards to act, full original physical engine replay for representative seeds. Source jobs must independently PASS before numerical claims, and both blocks' data preserved verbatim. No three-player optimization.
+
+**Promotion:** None from H373. Even if a physical prefix gain is significant, implement a DIFFERENT properly original-deck-conditioned Bayesian continuation and run fresh 2x300+ paired complete-game seeds before considering any untouched champion holdout. Current champions remain FOUR H262/FIVE H216/SIX H196; December2-8 pilot verdict unchanged.
