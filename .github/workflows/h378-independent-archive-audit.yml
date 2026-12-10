@@ -1,0 +1,20 @@
+name: H378 independent archived physical source flags audit
+on:
+  push:
+    paths:
+      - 'H378_VERIFIED_ORIGINAL_RECORDS.json'
+      - 'h378_independent_archive_audit.py'
+      - 'test_h378_independent_archive_audit.py'
+      - '.github/workflows/h378-independent-archive-audit.yml'
+  workflow_dispatch:
+jobs:
+  independent-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h378_independent_archive_audit
+      - run: python h378_independent_archive_audit.py
