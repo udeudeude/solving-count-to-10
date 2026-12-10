@@ -1,0 +1,39 @@
+name: H447 independent public-surplus original archive and tamper audit
+on:
+  push:
+    paths:
+      - 'H447_CAPTURED_H445_ORIGINAL_RECORDS.json'
+      - 'H447_FROZEN_INDEPENDENT_SOURCE_AUDIT.md'
+      - 'h447_independent_public_surplus_audit.py'
+      - 'test_h447_independent_public_surplus_audit.py'
+      - '.github/workflows/h447-public-surplus-audit.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h447_independent_public_surplus_audit
+      - run: python h447_independent_public_surplus_audit.py --permutations 10000
+  original:
+    needs: archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20407040000}
+          - {players: 4, start: 20407041000}
+          - {players: 5, start: 20407050000}
+          - {players: 5, start: 20407051000}
+          - {players: 6, start: 20407060000}
+          - {players: 6, start: 20407061000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h447_independent_public_surplus_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }} --permutations 100
