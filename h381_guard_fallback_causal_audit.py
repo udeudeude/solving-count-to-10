@@ -97,11 +97,17 @@ def cohort(start,games=ORIGINAL_N,audit=ORIGINAL_N):
                 assert tuple(s for s,_v in moves)==tuple(range(6))
         for mode in MODES:
             hist=histories[mode]
-            assert len(hist)>=3
-            public=hist[:3]
-            remaining=physical_remainder(hands,public)
-            assert tuple(map(len,remaining))==(2,)*6
-            outcome=classify(public,remaining,mode)
+            if len(hist)<3:
+                # The engine permits very rare counting success before cut.
+                # No two-card conditional terminal posterior was then needed.
+                assert flags[mode][i] == 1
+                outcome=dict(reason="already_won",physical_possible=True,worlds=0)
+            else:
+                public=hist[:3]
+                remaining=physical_remainder(hands,public)
+                assert tuple(map(len,remaining))==(2,)*6
+                outcome=classify(public,remaining,mode)
+            assert not flags[mode][i] or outcome["physical_possible"]
             key=outcome["reason"]
             reasons[mode][key][i]=1
             reasons[mode]["physical_possible"][i]=int(outcome["physical_possible"])
