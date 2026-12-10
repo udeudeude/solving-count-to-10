@@ -1,0 +1,19 @@
+name: H420 independent FOUR H419 and H417 cross-source audit
+on:
+  push:
+    paths:
+      - 'H420_VERIFIED_H419_ORIGINAL_RECORDS.json'
+      - 'h420_independent_four_stage_archive.py'
+      - 'test_h420_independent_four_stage_archive.py'
+      - '.github/workflows/h420-independent-four-stage.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python -m unittest -v test_h420_independent_four_stage_archive
+      - run: python -u h420_independent_four_stage_archive.py
