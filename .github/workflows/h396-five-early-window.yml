@@ -1,0 +1,32 @@
+name: H396 FIVE early private Hall original full-game development
+on:
+  push:
+    paths:
+      - 'h396_five_early_window.py'
+      - 'test_h396_five_early_window.py'
+      - '.github/workflows/h396-five-early-window.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h396_five_early_window test_standard_four_five_six test_standard_champions test_h391_early_window_census
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20403400000, 20403410000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h396_five_early_window.py --start ${{ matrix.start }} --games 300 --audit 300
