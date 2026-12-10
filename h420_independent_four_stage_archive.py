@@ -67,7 +67,7 @@ def verify(data,crosscheck=None,physical_witness=True):
                 assert name.startswith("critical_radius_") and flags["irreversible_at_six"][ix]
                 assert w["min_sixth_row_switches"]==int(name.split("_")[-1])
             if physical_witness:
-                assert examine(w["seed"])==w
+                assert json.loads(json.dumps(examine(w["seed"])))==w
         all_stats.update(stats);radii.update(radius)
     assert all_stats["champion_wins"]==464
     assert all_stats["oracle_possible_after_six"]==466
