@@ -1,0 +1,34 @@
+name: H364 FIVE coupled posterior pair-flip experiment
+on:
+  push:
+    paths:
+      - "h364_five_two_flip_portfolio.py"
+      - "test_h364_five_two_flip_portfolio.py"
+      - "H364_FROZEN_FIVE_TWO_FLIP_PORTFOLIO.md"
+      - ".github/workflows/h364-five-two-flip-portfolio.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_deck_posterior_and_one_card_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h364_five_two_flip_portfolio
+  genuine_original_five_paired_three_hundred:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 19161000000, games: 300}
+          - {start: 19162000000, games: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h364_five_two_flip_portfolio.py ${{ matrix.start }} ${{ matrix.games }} --audit ${{ matrix.games }}
