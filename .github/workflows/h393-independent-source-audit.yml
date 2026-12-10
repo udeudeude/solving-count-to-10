@@ -1,0 +1,20 @@
+name: H393 independent H389 40000 original source archive verification
+on:
+  push:
+    paths:
+      - 'H393_VERIFIED_H389_ORIGINAL_RECORDS.json'
+      - 'h393_independent_archive_audit.py'
+      - 'test_h393_independent_archive_audit.py'
+      - '.github/workflows/h393-independent-source-audit.yml'
+  workflow_dispatch:
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h393_independent_archive_audit
+      - run: python h393_independent_archive_audit.py
