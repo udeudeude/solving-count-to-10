@@ -1,6 +1,6 @@
 # H366: physically reachable three- and four-seat terminal coordination barriers
 
-**9 December 2026, research result and prospectively frozen independent original-deck diagnostic.** Primary variants: FOUR, FIVE, SIX one card per active seat; THREE special two-distinct-card variant receives no optimization. Source: [h366_terminal_synergy_atlas.py](h366_terminal_synergy_atlas.py), independent [skeptical tests](test_h366_terminal_synergy_atlas.py), [dedicated verification](.github/workflows/h366-terminal-synergy-atlas.yml). The mathematical certificates below are complete finite enumerations, but **repository independent verification is initially pending**. Distinguish those from the new, not-yet-observed genuine-deal audit.
+**9 December 2026, research result and prospectively frozen independent original-deck diagnostic.** Primary variants: FOUR, FIVE, SIX one card per active seat; THREE special two-distinct-card variant receives no optimization. Source: [h366_terminal_synergy_atlas.py](h366_terminal_synergy_atlas.py), independent [skeptical tests](test_h366_terminal_synergy_atlas.py), [dedicated verification](.github/workflows/h366-terminal-synergy-atlas.yml). The mathematical certificates below are complete finite enumerations, but **repository independent verification PASSED all eight standard/H366 skeptical tests in [the dedicated run](https://github.com/udeudeude/solving-count-to-10/actions/runs/48463469668)**. Distinguish those from the new, not-yet-observed genuine-deal audit.
 
 ## Why this is a different approach
 
