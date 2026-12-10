@@ -1,0 +1,38 @@
+name: H443 independent prospective all-count cut audit
+on:
+  push:
+    paths:
+      - 'H443_CAPTURED_H442_ORIGINAL_RECORDS.json'
+      - 'h443_independent_cut_archive_audit.py'
+      - 'test_h443_independent_cut_archive_audit.py'
+      - '.github/workflows/h443-independent-cut-audit.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h443_independent_cut_archive_audit
+      - run: python h443_independent_cut_archive_audit.py
+  original:
+    needs: archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20406640000}
+          - {players: 4, start: 20406641000}
+          - {players: 5, start: 20406650000}
+          - {players: 5, start: 20406651000}
+          - {players: 6, start: 20406660000}
+          - {players: 6, start: 20406661000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h443_independent_cut_archive_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }}
