@@ -1,3 +1,7 @@
+## 2026-12-10 H390: secret Hall windows may force early plays with spare actions
+
+A seat's private numerical monopoly certificates can be turned into a **release-time/deadline scheduling problem**, rather than naive card protection. [H390 theorem](H390_PRIVATE_RANK_TIME_WINDOWS_THEOREM.md) proves that needed rank v, if counted in round r, must lie within the necessary capacity window from `ceil((v-t+1)/P)` through `m+1-ceil((11-v)/P)`. A privately monopolizing seat must schedule its certified necessary ranks in distinct increasing rows; no matching proves impossible, while a unanimously required first-row rank is a legal *forced* card despite a spare turn. FOUR t5/P4/m3 owning last copies of ranks5 and6 must play5 now even though its two obligatory ranks take only two of the three remaining rows. This strict extra theorem may reveal actionable earlier interventions invisible to H382/H384's k=m logic, especially in FOUR and potentially FIVE/SIX, but feasibility of the OWN appointment schedule is only necessary, not evidence opponents can finish. Test against champion openings and full original dealt Bayesian game results; do not use hidden hands in live policies or transplant mismatched priors. Independently verify exhaustive tests before presenting computational evidence.
+
 
 ## 2026-12-10 H389/H390: near-saturation scheduling and counterfactual posterior contamination
 
