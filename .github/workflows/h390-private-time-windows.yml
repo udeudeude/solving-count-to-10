@@ -1,0 +1,20 @@
+name: H390 rigorous private rank-to-round windows theorem
+on:
+  push:
+    paths:
+      - 'H390_PRIVATE_RANK_TIME_WINDOWS_THEOREM.md'
+      - 'h390_private_time_windows.py'
+      - 'test_h390_private_time_windows.py'
+      - '.github/workflows/h390-private-time-windows.yml'
+  workflow_dispatch:
+jobs:
+  independent-exhaustive-math:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h390_private_time_windows
+      - run: python h390_private_time_windows.py
