@@ -1,0 +1,19 @@
+name: H367 FOUR authentic seven-round high-order terminal barrier
+on:
+  push:
+    paths:
+      - "h367_four_legal_synergy.py"
+      - "test_h367_four_legal_synergy.py"
+      - ".github/workflows/h367-four-legal-synergy.yml"
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h367_four_legal_synergy
+      - run: python -u h367_four_legal_synergy.py
