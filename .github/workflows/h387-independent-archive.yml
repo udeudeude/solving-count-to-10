@@ -1,0 +1,20 @@
+name: H387 skeptical independent H385 H386 source archival audit
+on:
+  push:
+    paths:
+      - 'H387_VERIFIED_H385_H386_ORIGINAL_RECORDS.json'
+      - 'h387_independent_archive_audit.py'
+      - 'test_h387_independent_archive_audit.py'
+      - '.github/workflows/h387-independent-archive.yml'
+  workflow_dispatch:
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h387_independent_archive_audit
+      - run: python h387_independent_archive_audit.py
