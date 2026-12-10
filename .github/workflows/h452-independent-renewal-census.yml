@@ -1,0 +1,19 @@
+name: H452 independent original physical filler renewal census
+on:
+  push:
+    paths:
+      - 'H452_INDEPENDENT_FILLER_RENEWAL_CENSUS.md'
+      - 'h452_independent_renewal_census.py'
+      - 'test_h452_independent_renewal_census.py'
+      - '.github/workflows/h452-independent-renewal-census.yml'
+  workflow_dispatch:
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h452_independent_renewal_census
+      - run: python -u h452_independent_renewal_census.py
