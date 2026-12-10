@@ -1,0 +1,32 @@
+name: H403 untouched FIVE 6000-game H216 H396 H398 championship holdout
+on:
+  push:
+    paths:
+      - 'h403_five_virgin_championship_holdout.py'
+      - 'test_h403_five_virgin_championship_holdout.py'
+      - '.github/workflows/h403-five-virgin-championship-holdout.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h403_five_virgin_championship_holdout test_h402_independent_h400_audit test_standard_four_five_six test_h398_five_shadow_insurance
+  original_virgin:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20404400000,20404460000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h403_five_virgin_championship_holdout.py --start ${{ matrix.start }} --games 3000 --audit 3000
