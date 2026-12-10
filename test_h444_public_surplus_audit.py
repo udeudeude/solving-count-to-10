@@ -9,7 +9,7 @@ class H444Tests(unittest.TestCase):
                    (2, ((0,6),(1,7),(2,8),(3,9),(4,10)), 3))
         a = public_surplus(history)
         self.assertEqual(a["target"],3)
-        self.assertEqual(a["spare"],16) # 8 remaining ranks, 2 extra per rank except 3..10 shown once
+        self.assertEqual(a["spare"],8)  # 8 needed ranks, each already observed once
         self.assertEqual(a["singleton_rank_count"],0)
         self.assertEqual(public_surplus(tuple(history)), a)
 
