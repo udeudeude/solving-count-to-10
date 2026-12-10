@@ -1,0 +1,32 @@
+name: H405 SIX capped posterior alternative live original-deck test
+on:
+  push:
+    paths:
+      - 'h405_six_capped_posterior_fallback.py'
+      - 'test_h405_six_capped_posterior_fallback.py'
+      - '.github/workflows/h405-six-cap-fallback-original.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h405_six_capped_posterior_fallback test_standard_four_five_six
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20404700000,20404710000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h405_six_capped_posterior_fallback.py --start ${{ matrix.start }} --games 300 --audit 300
