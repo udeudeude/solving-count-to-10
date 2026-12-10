@@ -1,0 +1,32 @@
+name: H404 retrospective FIVE fixed-planner changed-prior ablation
+on:
+  push:
+    paths:
+      - 'h404_five_counterfactual_likelihood_ablation.py'
+      - 'test_h404_five_counterfactual_likelihood_ablation.py'
+      - '.github/workflows/h404-counterfactual-likelihood-ablation.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h404_five_counterfactual_likelihood_ablation test_standard_four_five_six
+  original_retro:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20403400000,20403410000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h404_five_counterfactual_likelihood_ablation.py --start ${{ matrix.start }} --games 300 --audit 300
