@@ -1,0 +1,17 @@
+name: H428 compatible rescuer original counterexample
+on:
+  push:
+    paths:
+      - 'h428_compatible_rescuer_counterexample.py'
+      - 'H428_COMPATIBLE_RESCUER_COUNTEREXAMPLE.md'
+      - '.github/workflows/h428-rescuer-compatibility.yml'
+  workflow_dispatch:
+jobs:
+  exact_original_witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h428_compatible_rescuer_counterexample.py
