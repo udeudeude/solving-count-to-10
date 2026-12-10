@@ -1,0 +1,17 @@
+name: H426 exact original rescuer noncomposition theorem
+on:
+  push:
+    paths:
+      - 'h426_distinct_rescuer_interference_theorem.py'
+      - 'H426_DISTINCT_RESCUER_INTERFERENCE_THEOREM.md'
+      - '.github/workflows/h426-rescuer-theorem.yml'
+  workflow_dispatch:
+jobs:
+  original_exact_theorem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h426_distinct_rescuer_interference_theorem.py
