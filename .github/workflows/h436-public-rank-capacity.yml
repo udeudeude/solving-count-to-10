@@ -1,0 +1,19 @@
+name: H436 public rank count capacity theorem
+on:
+  push:
+    paths:
+      - 'h436_public_rank_capacity.py'
+      - 'test_h436_public_rank_capacity.py'
+      - 'H436_PUBLIC_RANK_CAPACITY_THEOREM.md'
+      - '.github/workflows/h436-public-rank-capacity.yml'
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h436_public_rank_capacity
+      - run: python h436_public_rank_capacity.py
