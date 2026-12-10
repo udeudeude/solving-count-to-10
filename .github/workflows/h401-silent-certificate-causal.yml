@@ -1,0 +1,32 @@
+name: H401 FIVE retrospective silent private certificate causal audit
+on:
+  push:
+    paths:
+      - 'h401_silent_certificate_causal_audit.py'
+      - 'test_h401_silent_certificate_causal_audit.py'
+      - '.github/workflows/h401-silent-certificate-causal.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h401_silent_certificate_causal_audit test_standard_four_five_six
+  original_retro:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20403400000,20403410000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h401_silent_certificate_causal_audit.py --start ${{ matrix.start }} --games 300 --audit 300
