@@ -1,0 +1,107 @@
+{
+  "experiment": "H372",
+  "date": "2026-12-10",
+  "head_commit": "af1affd3bde634883538ed40310379b6aed8b726",
+  "source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48479227271",
+  "source_jobs": [
+    148922403238,
+    148922403187
+  ],
+  "source_status": "skeptical suite and both frozen 100-game-offset jobs succeeded",
+  "raw_original_stdout_records": [
+    {
+      "job_id": 148922403238,
+      "stdout_json": "{\"count\": 100, \"experiment\": \"H372\", \"first_witnesses\": {\"any_one_seat_rank_repair\": {\"actual_after\": 6, \"actual_public_row\": [[0, 7], [1, 6], [2, 6], [3, 5]], \"before_target\": 5, \"changed_seat\": 1, \"counterfactual_after\": 7, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [6], \"original_card\": 6, \"prior_public_counts\": {\"1\": 3, \"2\": 3, \"3\": 3, \"4\": 3, \"5\": 1, \"6\": 1, \"8\": 1, \"9\": 1}, \"replacement\": 7, \"round\": 5, \"seed\": 20243660007}, \"obsolete_progress_preserving_repair\": {\"actual_after\": 4, \"actual_public_row\": [[0, 2], [1, 4], [2, 4], [3, 3]], \"before_target\": 2, \"changed_seat\": 2, \"counterfactual_after\": 5, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [4], \"original_card\": 4, \"prior_public_counts\": {\"1\": 1, \"4\": 1, \"6\": 1, \"7\": 1}, \"replacement\": 1, \"round\": 2, \"seed\": 20243660058}, \"own_public_certified_progress_preserving_repair\": {\"actual_after\": 6, \"actual_public_row\": [[0, 7], [1, 6], [2, 6], [3, 5]], \"before_target\": 5, \"changed_seat\": 2, \"counterfactual_after\": 8, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [6], \"original_card\": 6, \"prior_public_counts\": {\"1\": 3, \"2\": 3, \"3\": 3, \"4\": 3, \"5\": 1, \"6\": 1, \"8\": 1, \"9\": 1}, \"replacement\": 10, \"round\": 5, \"seed\": 20243660007}, \"progress_preserving_one_seat_rank_repair\": {\"actual_after\": 6, \"actual_public_row\": [[0, 7], [1, 6], [2, 6], [3, 5]], \"before_target\": 5, \"changed_seat\": 1, \"counterfactual_after\": 7, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [6], \"original_card\": 6, \"prior_public_counts\": {\"1\": 3, \"2\": 3, \"3\": 3, \"4\": 3, \"5\": 1, \"6\": 1, \"8\": 1, \"9\": 1}, \"replacement\": 7, \"round\": 5, \"seed\": 20243660007}}, \"players\": 4, \"restriction\": \"retrospective one-seat changes with other row actions fixed; NOT a legal distributed intervention or complete-game outcome\", \"source\": \"same published original H366/H370 development seeds\", \"start\": 20243660000, \"stats\": {\"actual_wins\": 77, \"early_any_one_seat_rank_repair\": 12, \"early_first_death\": 12, \"early_obsolete_progress_preserving_repair\": 2, \"early_own_public_certified_progress_preserving_repair\": 9, \"early_progress_preserving_one_seat_rank_repair\": 12, \"early_representative_current_target_collision\": 1, \"early_representative_premature_future\": 11, \"early_representative_single_future\": 7, \"early_representative_spend_1\": 7, \"early_representative_spend_2\": 5, \"early_rows_with_some_legal_one_seat_alternative\": 12, \"first_death_in_final_two_rounds\": 11, \"games\": 100, \"single_future_sole_early_death\": 7}}"
+    },
+    {
+      "job_id": 148922403238,
+      "stdout_json": "{\"count\": 100, \"experiment\": \"H372\", \"first_witnesses\": {\"any_one_seat_rank_repair\": {\"actual_after\": 3, \"actual_public_row\": [[0, 4], [1, 7], [2, 2], [3, 3], [4, 3]], \"before_target\": 2, \"changed_seat\": 3, \"counterfactual_after\": 5, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [3], \"original_card\": 3, \"prior_public_counts\": {\"1\": 3, \"2\": 2, \"3\": 1, \"4\": 1, \"5\": 2, \"9\": 1}, \"replacement\": 6, \"round\": 3, \"seed\": 20253660000}, \"not_repairable_by_one_seat\": {\"actual_public_row\": [[0, 2], [1, 3], [2, 10], [3, 5], [4, 2]], \"first_dead_ranks\": [5], \"legal_alternatives\": 2, \"round\": 4, \"seed\": 20253660002, \"target\": 2}, \"obsolete_progress_preserving_repair\": {\"actual_after\": 5, \"actual_public_row\": [[0, 4], [1, 5], [2, 5], [3, 7], [4, 1]], \"before_target\": 4, \"changed_seat\": 1, \"counterfactual_after\": 6, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [5], \"original_card\": 5, \"prior_public_counts\": {\"1\": 1, \"2\": 2, \"3\": 1, \"4\": 2, \"5\": 1, \"6\": 1, \"8\": 1, \"10\": 1}, \"replacement\": 3, \"round\": 3, \"seed\": 20253660003}, \"own_public_certified_progress_preserving_repair\": {\"actual_after\": 5, \"actual_public_row\": [[0, 4], [1, 5], [2, 5], [3, 7], [4, 1]], \"before_target\": 4, \"changed_seat\": 1, \"counterfactual_after\": 6, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [5], \"original_card\": 5, \"prior_public_counts\": {\"1\": 1, \"2\": 2, \"3\": 1, \"4\": 2, \"5\": 1, \"6\": 1, \"8\": 1, \"10\": 1}, \"replacement\": 3, \"round\": 3, \"seed\": 20253660003}, \"progress_preserving_one_seat_rank_repair\": {\"actual_after\": 3, \"actual_public_row\": [[0, 4], [1, 7], [2, 2], [3, 3], [4, 3]], \"before_target\": 2, \"changed_seat\": 3, \"counterfactual_after\": 5, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [3], \"original_card\": 3, \"prior_public_counts\": {\"1\": 3, \"2\": 2, \"3\": 1, \"4\": 1, \"5\": 2, \"9\": 1}, \"replacement\": 6, \"round\": 3, \"seed\": 20253660000}}, \"players\": 5, \"restriction\": \"retrospective one-seat changes with other row actions fixed; NOT a legal distributed intervention or complete-game outcome\", \"source\": \"same published original H366/H370 development seeds\", \"start\": 20253660000, \"stats\": {\"actual_wins\": 54, \"early_any_one_seat_rank_repair\": 22, \"early_first_death\": 24, \"early_multiple_simultaneously_dead_ranks\": 1, \"early_obsolete_progress_preserving_repair\": 8, \"early_own_public_certified_progress_preserving_repair\": 15, \"early_progress_preserving_one_seat_rank_repair\": 22, \"early_representative_current_target_collision\": 7, \"early_representative_premature_future\": 17, \"early_representative_single_future\": 3, \"early_representative_spend_1\": 3, \"early_representative_spend_2\": 21, \"early_rows_with_some_legal_one_seat_alternative\": 24, \"first_death_in_final_two_rounds\": 22, \"games\": 100, \"single_future_sole_early_death\": 2}}"
+    },
+    {
+      "job_id": 148922403238,
+      "stdout_json": "{\"count\": 100, \"experiment\": \"H372\", \"first_witnesses\": {\"any_one_seat_rank_repair\": {\"actual_after\": 2, \"actual_public_row\": [[0, 6], [1, 7], [2, 2], [3, 2], [4, 10], [5, 2]], \"before_target\": 2, \"changed_seat\": 2, \"counterfactual_after\": 2, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {\"1\": 1, \"3\": 1, \"5\": 1, \"8\": 1, \"9\": 1, \"10\": 1}, \"replacement\": 1, \"round\": 2, \"seed\": 20263660002}, \"not_repairable_by_one_seat\": {\"actual_public_row\": [[0, 5], [1, 6], [2, 7], [3, 4], [4, 9], [5, 10]], \"first_dead_ranks\": [9, 10], \"legal_alternatives\": 3, \"round\": 3, \"seed\": 20263660000, \"target\": 5}, \"obsolete_progress_preserving_repair\": {\"actual_after\": 2, \"actual_public_row\": [[0, 6], [1, 7], [2, 2], [3, 2], [4, 10], [5, 2]], \"before_target\": 2, \"changed_seat\": 2, \"counterfactual_after\": 2, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {\"1\": 1, \"3\": 1, \"5\": 1, \"8\": 1, \"9\": 1, \"10\": 1}, \"replacement\": 1, \"round\": 2, \"seed\": 20263660002}, \"own_public_certified_progress_preserving_repair\": {\"actual_after\": 2, \"actual_public_row\": [[0, 6], [1, 7], [2, 2], [3, 2], [4, 10], [5, 2]], \"before_target\": 2, \"changed_seat\": 2, \"counterfactual_after\": 2, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {\"1\": 1, \"3\": 1, \"5\": 1, \"8\": 1, \"9\": 1, \"10\": 1}, \"replacement\": 1, \"round\": 2, \"seed\": 20263660002}, \"progress_preserving_one_seat_rank_repair\": {\"actual_after\": 2, \"actual_public_row\": [[0, 6], [1, 7], [2, 2], [3, 2], [4, 10], [5, 2]], \"before_target\": 2, \"changed_seat\": 2, \"counterfactual_after\": 2, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {\"1\": 1, \"3\": 1, \"5\": 1, \"8\": 1, \"9\": 1, \"10\": 1}, \"replacement\": 1, \"round\": 2, \"seed\": 20263660002}, \"single_future_obsolete\": {\"after_target\": 8, \"before_target\": 5, \"original\": 9, \"remaining_deaths\": [10], \"replacement\": 1, \"round\": 3, \"seed\": 20263660000}}, \"players\": 6, \"restriction\": \"retrospective one-seat changes with other row actions fixed; NOT a legal distributed intervention or complete-game outcome\", \"source\": \"same published original H366/H370 development seeds\", \"start\": 20263660000, \"stats\": {\"actual_wins\": 27, \"early_any_one_seat_rank_repair\": 43, \"early_first_death\": 52, \"early_multiple_simultaneously_dead_ranks\": 10, \"early_obsolete_progress_preserving_repair\": 4, \"early_own_public_certified_progress_preserving_repair\": 24, \"early_progress_preserving_one_seat_rank_repair\": 43, \"early_representative_current_target_collision\": 14, \"early_representative_premature_future\": 38, \"early_representative_single_future\": 19, \"early_representative_spend_1\": 19, \"early_representative_spend_2\": 18, \"early_representative_spend_3\": 15, \"early_rows_with_some_legal_one_seat_alternative\": 52, \"first_death_in_final_two_rounds\": 21, \"games\": 100, \"single_future_sole_death_with_dominating_obsolete\": 3, \"single_future_sole_early_death\": 12, \"single_future_with_obsolete_own_card\": 5}}"
+    },
+    {
+      "job_id": 148922403187,
+      "stdout_json": "{\"count\": 100, \"experiment\": \"H372\", \"first_witnesses\": {\"any_one_seat_rank_repair\": {\"actual_after\": 5, \"actual_public_row\": [[0, 5], [1, 10], [2, 5], [3, 6]], \"before_target\": 5, \"changed_seat\": 0, \"counterfactual_after\": 7, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [5], \"original_card\": 5, \"prior_public_counts\": {\"1\": 3, \"2\": 2, \"3\": 2, \"4\": 3, \"5\": 1, \"6\": 1, \"7\": 1, \"8\": 2, \"9\": 1}, \"replacement\": 3, \"round\": 5, \"seed\": 20243670019}, \"obsolete_progress_preserving_repair\": {\"actual_after\": 5, \"actual_public_row\": [[0, 5], [1, 10], [2, 5], [3, 6]], \"before_target\": 5, \"changed_seat\": 0, \"counterfactual_after\": 7, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [5], \"original_card\": 5, \"prior_public_counts\": {\"1\": 3, \"2\": 2, \"3\": 2, \"4\": 3, \"5\": 1, \"6\": 1, \"7\": 1, \"8\": 2, \"9\": 1}, \"replacement\": 3, \"round\": 5, \"seed\": 20243670019}, \"own_public_certified_progress_preserving_repair\": {\"actual_after\": 5, \"actual_public_row\": [[0, 5], [1, 10], [2, 5], [3, 6]], \"before_target\": 5, \"changed_seat\": 0, \"counterfactual_after\": 7, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [5], \"original_card\": 5, \"prior_public_counts\": {\"1\": 3, \"2\": 2, \"3\": 2, \"4\": 3, \"5\": 1, \"6\": 1, \"7\": 1, \"8\": 2, \"9\": 1}, \"replacement\": 3, \"round\": 5, \"seed\": 20243670019}, \"progress_preserving_one_seat_rank_repair\": {\"actual_after\": 5, \"actual_public_row\": [[0, 5], [1, 10], [2, 5], [3, 6]], \"before_target\": 5, \"changed_seat\": 0, \"counterfactual_after\": 7, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [5], \"original_card\": 5, \"prior_public_counts\": {\"1\": 3, \"2\": 2, \"3\": 2, \"4\": 3, \"5\": 1, \"6\": 1, \"7\": 1, \"8\": 2, \"9\": 1}, \"replacement\": 3, \"round\": 5, \"seed\": 20243670019}}, \"players\": 4, \"restriction\": \"retrospective one-seat changes with other row actions fixed; NOT a legal distributed intervention or complete-game outcome\", \"source\": \"same published original H366/H370 development seeds\", \"start\": 20243670000, \"stats\": {\"actual_wins\": 77, \"early_any_one_seat_rank_repair\": 12, \"early_first_death\": 12, \"early_obsolete_progress_preserving_repair\": 6, \"early_own_public_certified_progress_preserving_repair\": 11, \"early_progress_preserving_one_seat_rank_repair\": 12, \"early_representative_current_target_collision\": 4, \"early_representative_premature_future\": 8, \"early_representative_single_future\": 4, \"early_representative_spend_1\": 4, \"early_representative_spend_2\": 8, \"early_rows_with_some_legal_one_seat_alternative\": 12, \"first_death_in_final_two_rounds\": 11, \"games\": 100, \"single_future_sole_early_death\": 4}}"
+    },
+    {
+      "job_id": 148922403187,
+      "stdout_json": "{\"count\": 100, \"experiment\": \"H372\", \"first_witnesses\": {\"any_one_seat_rank_repair\": {\"actual_after\": 1, \"actual_public_row\": [[0, 2], [1, 2], [2, 3], [3, 2], [4, 10]], \"before_target\": 1, \"changed_seat\": 0, \"counterfactual_after\": 1, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {}, \"replacement\": 4, \"round\": 1, \"seed\": 20253670000}, \"not_repairable_by_one_seat\": {\"actual_public_row\": [[0, 3], [1, 2], [2, 1], [3, 1], [4, 2]], \"first_dead_ranks\": [2], \"legal_alternatives\": 4, \"round\": 4, \"seed\": 20253670058, \"target\": 2}, \"obsolete_progress_preserving_repair\": {\"actual_after\": 2, \"actual_public_row\": [[0, 5], [1, 6], [2, 3], [3, 3], [4, 9]], \"before_target\": 2, \"changed_seat\": 3, \"counterfactual_after\": 2, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [3], \"original_card\": 3, \"prior_public_counts\": {\"1\": 1, \"3\": 1, \"4\": 1, \"6\": 1, \"10\": 1}, \"replacement\": 1, \"round\": 2, \"seed\": 20253670018}, \"own_public_certified_progress_preserving_repair\": {\"actual_after\": 1, \"actual_public_row\": [[0, 2], [1, 2], [2, 3], [3, 2], [4, 10]], \"before_target\": 1, \"changed_seat\": 0, \"counterfactual_after\": 1, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {}, \"replacement\": 9, \"round\": 1, \"seed\": 20253670000}, \"progress_preserving_one_seat_rank_repair\": {\"actual_after\": 1, \"actual_public_row\": [[0, 2], [1, 2], [2, 3], [3, 2], [4, 10]], \"before_target\": 1, \"changed_seat\": 0, \"counterfactual_after\": 1, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {}, \"replacement\": 4, \"round\": 1, \"seed\": 20253670000}}, \"players\": 5, \"restriction\": \"retrospective one-seat changes with other row actions fixed; NOT a legal distributed intervention or complete-game outcome\", \"source\": \"same published original H366/H370 development seeds\", \"start\": 20253670000, \"stats\": {\"actual_wins\": 60, \"early_any_one_seat_rank_repair\": 21, \"early_first_death\": 22, \"early_obsolete_progress_preserving_repair\": 4, \"early_own_public_certified_progress_preserving_repair\": 13, \"early_progress_preserving_one_seat_rank_repair\": 21, \"early_representative_current_target_collision\": 9, \"early_representative_premature_future\": 13, \"early_representative_single_future\": 1, \"early_representative_spend_1\": 1, \"early_representative_spend_2\": 18, \"early_representative_spend_3\": 3, \"early_rows_with_some_legal_one_seat_alternative\": 22, \"first_death_in_final_two_rounds\": 18, \"games\": 100, \"single_future_sole_early_death\": 1}}"
+    },
+    {
+      "job_id": 148922403187,
+      "stdout_json": "{\"count\": 100, \"experiment\": \"H372\", \"first_witnesses\": {\"any_one_seat_rank_repair\": {\"actual_after\": 4, \"actual_public_row\": [[0, 4], [1, 7], [2, 2], [3, 4], [4, 3], [5, 1]], \"before_target\": 1, \"changed_seat\": 0, \"counterfactual_after\": 6, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [4], \"original_card\": 4, \"prior_public_counts\": {\"1\": 2, \"3\": 1, \"4\": 1, \"5\": 1, \"10\": 1}, \"replacement\": 5, \"round\": 2, \"seed\": 20263670002}, \"not_repairable_by_one_seat\": {\"actual_public_row\": [[0, 5], [1, 3], [2, 1], [3, 1], [4, 10], [5, 2]], \"first_dead_ranks\": [2, 3], \"legal_alternatives\": 6, \"round\": 2, \"seed\": 20263670000, \"target\": 1}, \"obsolete_progress_preserving_repair\": {\"actual_after\": 5, \"actual_public_row\": [[0, 6], [1, 7], [2, 7], [3, 4], [4, 6], [5, 10]], \"before_target\": 4, \"changed_seat\": 2, \"counterfactual_after\": 5, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [7], \"original_card\": 7, \"prior_public_counts\": {\"1\": 1, \"2\": 3, \"3\": 3, \"4\": 2, \"5\": 1, \"7\": 1, \"8\": 1}, \"replacement\": 1, \"round\": 3, \"seed\": 20263670052}, \"own_public_certified_progress_preserving_repair\": {\"actual_after\": 2, \"actual_public_row\": [[0, 2], [1, 1], [2, 2], [3, 2], [4, 10], [5, 5]], \"before_target\": 1, \"changed_seat\": 0, \"counterfactual_after\": 2, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [2], \"original_card\": 2, \"prior_public_counts\": {\"1\": 2, \"3\": 1, \"5\": 1, \"8\": 1, \"10\": 1}, \"replacement\": 4, \"round\": 2, \"seed\": 20263670007}, \"progress_preserving_one_seat_rank_repair\": {\"actual_after\": 4, \"actual_public_row\": [[0, 4], [1, 7], [2, 2], [3, 4], [4, 3], [5, 1]], \"before_target\": 1, \"changed_seat\": 0, \"counterfactual_after\": 6, \"counterfactual_newly_dead\": [], \"first_dead_ranks\": [4], \"original_card\": 4, \"prior_public_counts\": {\"1\": 2, \"3\": 1, \"4\": 1, \"5\": 1, \"10\": 1}, \"replacement\": 5, \"round\": 2, \"seed\": 20263670002}}, \"players\": 6, \"restriction\": \"retrospective one-seat changes with other row actions fixed; NOT a legal distributed intervention or complete-game outcome\", \"source\": \"same published original H366/H370 development seeds\", \"start\": 20263670000, \"stats\": {\"actual_wins\": 16, \"early_any_one_seat_rank_repair\": 49, \"early_first_death\": 57, \"early_multiple_simultaneously_dead_ranks\": 10, \"early_obsolete_progress_preserving_repair\": 1, \"early_own_public_certified_progress_preserving_repair\": 19, \"early_progress_preserving_one_seat_rank_repair\": 49, \"early_representative_current_target_collision\": 12, \"early_representative_premature_future\": 45, \"early_representative_single_future\": 19, \"early_representative_spend_1\": 19, \"early_representative_spend_2\": 30, \"early_representative_spend_3\": 8, \"early_rows_with_some_legal_one_seat_alternative\": 57, \"first_death_in_final_two_rounds\": 27, \"games\": 100, \"single_future_sole_early_death\": 13}}"
+    }
+  ],
+  "independent_js_pooled_and_validated": {
+    "4": {
+      "sample_size": 200,
+      "stats": {
+        "actual_wins": 154,
+        "early_any_one_seat_rank_repair": 24,
+        "early_first_death": 24,
+        "early_obsolete_progress_preserving_repair": 8,
+        "early_own_public_certified_progress_preserving_repair": 20,
+        "early_progress_preserving_one_seat_rank_repair": 24,
+        "early_representative_current_target_collision": 5,
+        "early_representative_premature_future": 19,
+        "early_representative_single_future": 11,
+        "early_representative_spend_1": 11,
+        "early_representative_spend_2": 13,
+        "early_rows_with_some_legal_one_seat_alternative": 24,
+        "first_death_in_final_two_rounds": 22,
+        "games": 200,
+        "single_future_sole_early_death": 11
+      }
+    },
+    "5": {
+      "sample_size": 200,
+      "stats": {
+        "actual_wins": 114,
+        "early_any_one_seat_rank_repair": 43,
+        "early_first_death": 46,
+        "early_multiple_simultaneously_dead_ranks": 1,
+        "early_obsolete_progress_preserving_repair": 12,
+        "early_own_public_certified_progress_preserving_repair": 28,
+        "early_progress_preserving_one_seat_rank_repair": 43,
+        "early_representative_current_target_collision": 16,
+        "early_representative_premature_future": 30,
+        "early_representative_single_future": 4,
+        "early_representative_spend_1": 4,
+        "early_representative_spend_2": 39,
+        "early_rows_with_some_legal_one_seat_alternative": 46,
+        "first_death_in_final_two_rounds": 40,
+        "games": 200,
+        "single_future_sole_early_death": 3,
+        "early_representative_spend_3": 3
+      }
+    },
+    "6": {
+      "sample_size": 200,
+      "stats": {
+        "actual_wins": 43,
+        "early_any_one_seat_rank_repair": 92,
+        "early_first_death": 109,
+        "early_multiple_simultaneously_dead_ranks": 20,
+        "early_obsolete_progress_preserving_repair": 5,
+        "early_own_public_certified_progress_preserving_repair": 43,
+        "early_progress_preserving_one_seat_rank_repair": 92,
+        "early_representative_current_target_collision": 26,
+        "early_representative_premature_future": 83,
+        "early_representative_single_future": 38,
+        "early_representative_spend_1": 38,
+        "early_representative_spend_2": 48,
+        "early_representative_spend_3": 23,
+        "early_rows_with_some_legal_one_seat_alternative": 109,
+        "first_death_in_final_two_rounds": 48,
+        "games": 200,
+        "single_future_sole_death_with_dominating_obsolete": 3,
+        "single_future_sole_early_death": 25,
+        "single_future_with_obsolete_own_card": 5
+      }
+    }
+  },
+  "validation": "An independent JavaScript parser recomputed pooled counts, both sampling partitions, subset inequalities, baseline H366 actual win totals, and H370 representative fatal mechanism counts.",
+  "caveat": "Counterfactual one-seat row rewrites use actual postgame private hands; other simultaneous actions are held fixed. They are not distributed live decisions or full-game improvements."
+}
