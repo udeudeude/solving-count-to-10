@@ -180,11 +180,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--audit", type=int, default=0,
                         help="fresh original development deals per count")
+    parser.add_argument("--offset", type=int, default=0,
+                        help="nonoverlapping original seed block offset")
     args = parser.parse_args()
     print(json.dumps({"H366_constructions": [certify(WITNESSES[n])
                        for n in (5, 6)]}, sort_keys=True), flush=True)
     if args.audit:
         for n, seed in ((4, 20243660000), (5, 20253660000),
                         (6, 20263660000)):
-            print(json.dumps(original_deal_atlas(n, seed, args.audit),
+            print(json.dumps(original_deal_atlas(n, seed + args.offset, args.audit),
                              sort_keys=True), flush=True)
