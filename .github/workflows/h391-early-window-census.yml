@@ -1,0 +1,39 @@
+name: H391 original FOUR FIVE SIX early private Hall windows audit
+on:
+  push:
+    paths:
+      - 'H391_FROZEN_ALL_COUNT_EARLY_HALL_CENSUS.md'
+      - 'h391_early_window_census.py'
+      - 'test_h391_early_window_census.py'
+      - '.github/workflows/h391-early-window-census.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h390_private_time_windows test_standard_four_five_six test_h391_early_window_census
+  original:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20402900000}
+          - {players: 4, start: 20402920000}
+          - {players: 5, start: 20403000000}
+          - {players: 5, start: 20403020000}
+          - {players: 6, start: 20403100000}
+          - {players: 6, start: 20403120000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h391_early_window_census.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 10000 --audit 12
