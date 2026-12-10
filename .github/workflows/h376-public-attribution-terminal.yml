@@ -1,0 +1,36 @@
+name: H376 attributed-public-rank ownership original full games
+
+on:
+  push:
+    paths:
+      - "h376_public_attribution_terminal.py"
+      - "test_h376_public_attribution_terminal.py"
+      - ".github/workflows/h376-public-attribution-terminal.yml"
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m py_compile h376_public_attribution_terminal.py test_h376_public_attribution_terminal.py
+      - run: python -m unittest -v test_standard_four_five_six test_h376_public_attribution_terminal
+  original_deals:
+    needs: skeptical
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+        offset: [0, 10000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h376_public_attribution_terminal.py --players ${{ matrix.players }} --offset ${{ matrix.offset }}
