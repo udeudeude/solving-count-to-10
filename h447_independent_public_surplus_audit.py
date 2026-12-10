@@ -130,7 +130,7 @@ def one_sided_conditional_permutation(rows,label,upper,seed=447,B=10000):
                     j+=1
                 u+=2*pos*below+pos*neg
                 below+=neg
-        if (u>=observed) if upper else (u<=observed):
+        if (upper and u>=observed) or (not upper and u<=observed):
             extreme+=1
     return dict(auc=observed/(2*pairs),comparable_pairs=pairs,
                 extreme=extreme,permutations=B,
