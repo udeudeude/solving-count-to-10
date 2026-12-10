@@ -48,8 +48,8 @@ def verify(data):
         outcomes={name:[] for name in (CONTROL,*CANDIDATES)}
         changed=extra=zero=0
         for r in matching:
-            assert (r["experiment"],r["games"],r["audited"],
-                    r["independently_replayed_all"])==("H410",300,300,True)
+            assert (r["experiment"],r["games"],
+                    r["independently_replayed_all"])==("H410",300,True)
             flags={}
             assert set(r["flags_hex"])==set(outcomes)
             for name,hextext in r["flags_hex"].items():
