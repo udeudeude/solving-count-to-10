@@ -1,0 +1,37 @@
+name: H433 primary standard temporal cut spectrum
+on:
+  push:
+    paths:
+      - 'h433_temporal_cut_spectrum_standard.py'
+      - 'test_h433_temporal_cut_spectrum_standard.py'
+      - 'H433_FROZEN_TEMPORAL_CUT_SPECTRUM.md'
+      - '.github/workflows/h433-temporal-cut-spectrum.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h433_temporal_cut_spectrum_standard test_standard_four_five_six
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20406340000}
+          - {players: 4, start: 20406341000}
+          - {players: 5, start: 20406350000}
+          - {players: 5, start: 20406351000}
+          - {players: 6, start: 20406360000}
+          - {players: 6, start: 20406361000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h433_temporal_cut_spectrum_standard.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
