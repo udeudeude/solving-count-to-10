@@ -5,7 +5,7 @@ from h390_private_time_windows import private_certificate
 
 class StandardWindowAuditTests(unittest.TestCase):
     def test_frozen_disjoint_primary_deal_cohorts(self):
-        self.assertEqual(set(SEEDS),(4,5,6))
+        self.assertEqual(set(SEEDS),{4,5,6})
         self.assertEqual(GAMES,10000)
         for p in (4,5,6):
             self.assertEqual(ROWS[p]-CUT[p],3)
