@@ -9,7 +9,7 @@ class TestH419(unittest.TestCase):
         self.assertEqual(d["first_options"],36)
         self.assertGreater(d["winning_first_actions"],0)
         self.assertEqual(d["min_sixth_row_switches"],1)
-        self.assertTrue(last_round_possible(10,[[10,1],[10,3],[5],[7]]) is False)
+        self.assertTrue(last_round_possible(10,[[1,2],[3,4],[6],[8]]) is False)
 
     def test_rank_extinct_is_impossible(self):
         d=sixth_window(10,[[1,2,3],[4,5,6],[7,8],[8,9]],(1,4,7,8))
