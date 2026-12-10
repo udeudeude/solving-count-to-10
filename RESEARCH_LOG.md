@@ -7278,3 +7278,66 @@ NEW count-specific SIX substantive experiment, [H405 frozen](H405_FROZEN_SIX_PUB
 **Hypotheses:** the unorthodox 'unilateral Pareto-improvement firewall transforms losses into wins' is falsified as an empirical useful strategy in these 1,800 original cases; universal mathematical no-regression remains proven and source-tested. The more promising unexpected angle: FAVOR public-team **correlation** and anti-collision codes over extra unilateral safe action choices. FIVE and SIX can have feasible winning tails unavailable under their current *chosen joint actions* even after widening individual options; optimize the shared deterministic choice of those actions or move rescue earlier before unrecoverability. Need develop real legally pre-agreed rank-to-seat scheduling/codebooks with explicitly corrected physical original-deck conditioned posterior, separate count-specific development cohorts, proper multiple testing and independent virgin holdouts. FOUR late rescues require EARLIER interventions, since all observed late changed cases were already dead. No holdouts touched; qualified champions unchanged FOUR H384, FIVE H398, SIX H196. Do not re-score the historical December 2-8 seven-day pilot retroactively; evaluate it from its contemporaneous outcomes, not checklists.
 
 **H413 independent audit gate closed:** [H413 independent case-by-case, H411 cross-source and adversarial tamper archival verification PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/48569794882). Verified all 6 retrospective oracle source jobs against the separately archived 6 H410 original winner flag sets, with adversarial mutations rejected. No new holdout consumed and no original observations changed.
+
+
+## 2026-12-10 H414: counterfactual H216-winning-support safety certificate, original FIVE trial frozen
+
+Started by reading README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md,
+original one-card engine `game.py`, current champion registry,
+H410-H413 terminal policies, H398 private own-bit shadow, H396 actual
+changed-opening Bayesian optimizer, H216 original posterior and historical
+H364 two-seat flip work. Verified original 30-card rules and existing
+FOUR H384/FIVE H398/SIX H196 holdout-qualified controls. No THREE work.
+Avoided repeating H364's pairwise contingency optimization.
+
+**New mathematical protocol, H414** [frozen theorem and experimental
+charter](H414_FROZEN_FIVE_WINNING_SUPPORT.md): H398's private shadow
+insurance preserves old H216 winners by retaining all terminal H216
+instructions when a seat did not privately change its fourth-round action.
+This can be unnecessarily conservative. H414 independently enumerates
+all possible ORIGINAL 30-card seat-pair allocations consistent with the
+four publicly attributable rows UNDER H216's own actual opening, executes
+H216's exact terminal codebook in those counterfactual worlds, and builds
+the exact set of private pair types which occur in ANY H216-winning world.
+An H414 agent on an unchanged-own-bit seat may use the H396 terminal
+action rather than H398 only if its OWN pair is absent from its seat's
+winning support. This is not omniscient: all counterfactual worlds depend
+only on public actions, the prescribed old deterministic opening, physical
+30-card counts and own two-card observation; no actual other private hands
+are read. If >1000 hypothetical H216 opening-compatible worlds, H414
+conservatively retains H398; computational caps are NOT treated as no-win
+certificates.
+
+**Exact conditional theorem:** Every genuine H216-winning original deal
+also has unchanged H398/H396 round-four actions by the pre-existing forced
+private temporal-slot theorem. Its actual five-seat private terminal
+allocation is thus a physically possible H216-winning world under the
+observed four-round public history, so EVERY seat's pair belongs to the
+winning support. H414 then retains every H216 terminal action and the
+entire H216-winning trace. H414 is *not* mathematically proved safe against
+the newer H398 champion. This strengthens H410's untargeted universal
+physical dominance idea by conditioning certificates on the OLD actual
+opening/terminal winning behavior. Unlike H364, it is an old-champion
+safety-support protocol, not an uninformed two-coordinate flip.
+
+**Reproducible source:** [playable policy and original cohort engine](h414_counterfactual_winning_support_five.py),
+[skeptical tests](test_h414_counterfactual_winning_support_five.py),
+[pre-frozen two-disjoint-block experiment](H414_FROZEN_FIVE_WINNING_SUPPORT.md),
+[CI source 48579113552](https://github.com/udeudeude/solving-count-to-10/actions/runs/48579113552).
+Two NEW FIVE n300 ORIGINAL deal blocks start 20405600000 and
+20405610000, 4 arms H216/H398/H396/H414, intended all 2400 complete
+physical game replays, every paired winner byte retained. Every H216 win
+requires literal H414 transcript identity. Gate: BOTH blocks H414 better
+than H398 and pooled exact paired p<.0025, followed by independent archival
+and entirely new virgin holdouts before champion promotion. CI was
+**submitted but not yet source-verified at this append**; no new
+victory, sample rate or test success claimed prematurely. Research may
+find few actionable types, which is an informative falsification of the
+counterfactual-support opportunity hypothesis.
+
+Prior H410-H413 source and independent audits remain verified. Champions
+unchanged FOUR H384, FIVE H398, SIX H196. No historical Dec2-8 pilot
+re-scoring, no three-player optimization or previously consumed holdout
+reuse. Next run must check H414 source jobs; fix genuine skeptical bugs,
+verify all per-seed physical replays and separately archive/tamper-audit
+the original stdout before claiming quantitative improvements.
