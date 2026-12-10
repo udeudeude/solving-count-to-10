@@ -1,0 +1,33 @@
+name: H414 original FIVE counterfactual winning support
+on:
+  push:
+    paths:
+      - 'h414_counterfactual_winning_support_five.py'
+      - 'test_h414_counterfactual_winning_support_five.py'
+      - 'H414_FROZEN_FIVE_WINNING_SUPPORT.md'
+      - '.github/workflows/h414-winning-support-five.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h414_counterfactual_winning_support_five test_standard_four_five_six test_standard_champions
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20405600000, 20405610000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h414_counterfactual_winning_support_five.py --start ${{ matrix.start }} --games 300 --audit 300
