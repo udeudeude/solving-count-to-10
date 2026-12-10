@@ -22,6 +22,27 @@ Percentage among current champion-prefix multi-rescuer cases with an interfering
 
 Separate 300-game source blocks replicate positive counts in each variant: FOUR interference games 17/17, FIVE 11/8, SIX 13/17; all verified. For FOUR the 2 terminal-only salvage cases have **zero** sixth-round switch distance but a possible alternative seventh card. Earlier attempted assertion that all losing actual champion games must have an already-losing sixth-row feasibility was corrected before valid source verification. Do not merge terminal-only cases with penultimate pivots. FIVE/SIX last round is forced by the player's only remaining card.
 
+## Rank-equality stratification: FOUR is qualitatively different
+
+H427-verified original source counts separate two-seat substitutions whose
+replacement ranks MATCH from substitutions whose replacement ranks DIFFER.
+
+| Paired individually winning interventions | FOUR | FIVE | SIX |
+|---|---:|---:|---:|
+| Same replacement rank: jointly losing / tested | **30/36** | **9/9** | **17/17** |
+| Different replacement ranks: jointly losing / tested | **13/34** | **10/10** | **15/15** |
+
+In FOUR, an identical-rank double rescue fails in 83.3% of sampled pair
+cases, whereas different-rank dual rescue fails in only 38.2%. In
+FIVE/SIX, ALL sampled pair cases fail regardless of equal/different
+replacement ranks. This suggests a stronger anti-coordination role
+for the forced final-card geometry in FIVE/SIX, versus FOUR's extra
+terminal choice. This last mechanistic interpretation is a hypothesis:
+the data only establish the game-state-conditioned sampled frequencies,
+not a causal decomposition of geometry. Multiple action pairs from one
+physical game are correlated; do NOT treat the 70/19/32 pairs as
+independent Bernoulli trials or attach an uncorrected Fisher p-value.
+
 ## Exact theory and falsifiers
 
 [H426 exact theorem](H426_DISTINCT_RESCUER_INTERFERENCE_THEOREM.md) [source PASS](https://github.com/udeudeude/solving-count-to-10/actions/runs/48615266648) exhibits for EACH FOUR/FIVE/SIX a complete legal original 30-card game where seat0 playing 7 instead of9 OR seat1 playing 8 instead of9 wins, but BOTH distinct changes together lose. Proof includes FOUR's seven-round cap, seat-attributed publicly visible moves and complete feasible final moves.
