@@ -1,0 +1,32 @@
+name: H368 independent classification of original champion prefix losses
+on:
+  push:
+    paths:
+      - "h368_original_loss_anatomy.py"
+      - "test_h368_original_loss_anatomy.py"
+      - ".github/workflows/h368-original-loss-anatomy.yml"
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h368_original_loss_anatomy
+  original_cohort:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        offset: [0, 10000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h368_original_loss_anatomy.py --offset ${{ matrix.offset }}
