@@ -1,0 +1,34 @@
+name: H440 independent six-player H438 physical archive audit
+on:
+  push:
+    paths:
+      - 'H440_CAPTURED_H438_SOURCE_RECORDS.json'
+      - 'h440_independent_h438_audit.py'
+      - 'test_h440_independent_h438_audit.py'
+      - '.github/workflows/h440-independent-h438-audit.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h440_independent_h438_audit
+      - run: python h440_independent_h438_audit.py --archive-only
+  original:
+    needs: archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 20406560000}
+          - {start: 20406561000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h440_independent_h438_audit.py --start ${{ matrix.start }}
