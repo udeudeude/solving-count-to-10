@@ -28,7 +28,7 @@ class H370Tests(unittest.TestCase):
                          (1, "current_target_collision", 3))
         obsolete = ((1, ((0, 1), (1, 2), (2, 3), (3, 4)), 5),
                     (5, ((0, 1), (1, 1), (2, 5), (3, 6)), 7),
-                    (7, ((0, 1), (1, 8), (2, 9), (3, 10)), 11))
+                    (7, ((0, 7), (1, 8), (2, 9), (3, 10)), 11))
         self.assertEqual(public_deaths(obsolete), [])
 
     def test_legal_round_limits_and_deck(self):
