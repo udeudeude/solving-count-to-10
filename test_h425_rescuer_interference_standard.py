@@ -14,7 +14,7 @@ class H425Tests(unittest.TestCase):
             h=[(9,8),(10,7)]+[(2,2)]*(n-2)
             if n==4:
                 h=[(9,8,1),(10,7,1),(2,2),(3,3)]
-            good=(9,10)+(2,)*(n-2)
+            good=(9,10,2,3) if n==4 else (9,10)+(2,)*(n-2)
             self.assertEqual(independent_tail(n,9,h,good),
                              tail_win(n,9,h,good))
             with self.assertRaises(ValueError):
