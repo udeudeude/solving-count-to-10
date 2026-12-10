@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-09 America/New_York; CI 2026-12-10 UTC",
+  "source_runs": {
+    "H364": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48455962577",
+    "H365": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48456291823"
+  },
+  "H364_cohorts": [
+    {
+      "all_physical_replayed": true,
+      "exact_p": 1,
+      "games": 300,
+      "no_live_hidden_hand_leak": true,
+      "no_untouched_holdouts": true,
+      "rules": "FIVE original 30 physical cards, six full one-card rounds",
+      "start": 19161000000,
+      "stats": {
+        "H216_wins": 148,
+        "H364_wins": 149,
+        "coupled_barrier_escapes": 2,
+        "eligible_1200": 177,
+        "fallback_terminal_prefixes": 94,
+        "paired_flips": 2,
+        "rescues": 1,
+        "strict_posterior_improvement": 2,
+        "terminal_prefixes": 282,
+        "weighted_gain": 91014192
+      },
+      "witnesses": {
+        "posterior_improved": 19161000222,
+        "rescue": 19161000233
+      }
+    },
+    {
+      "all_physical_replayed": true,
+      "exact_p": 1,
+      "games": 300,
+      "no_live_hidden_hand_leak": true,
+      "no_untouched_holdouts": true,
+      "rules": "FIVE original 30 physical cards, six full one-card rounds",
+      "start": 19162000000,
+      "stats": {
+        "H216_wins": 147,
+        "H364_wins": 147,
+        "coupled_barrier_escapes": 1,
+        "eligible_1200": 169,
+        "fallback_terminal_prefixes": 98,
+        "paired_flips": 1,
+        "strict_posterior_improvement": 1,
+        "terminal_prefixes": 273,
+        "weighted_gain": 734832
+      },
+      "witnesses": {
+        "posterior_improved": 19162000073
+      }
+    }
+  ],
+  "H364_pooled": {
+    "games": 600,
+    "champion": 295,
+    "candidate": 296,
+    "rescues": 1,
+    "regressions": 0,
+    "terminal_prefixes": 555,
+    "eligible_1200": 346,
+    "strict_posterior_states": 3,
+    "coupled_barrier_escapes": 3,
+    "exact_two_sided_p": 1
+  },
+  "H365_abstract_physical_certificate": {
+    "jointly_flipped_seats": [
+      0,
+      2
+    ],
+    "losing_row": [
+      7,
+      5,
+      5,
+      7,
+      9
+    ],
+    "prefix_targets": [
+      2,
+      4,
+      5,
+      7
+    ],
+    "terminal_pairs": [
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        9
+      ]
+    ],
+    "winning_two_seat_row": [
+      6,
+      5,
+      8,
+      7,
+      9
+    ]
+  },
+  "H365_independent_witnesses": [
+    {
+      "actual_h216_victory": true,
+      "actual_h364_victory": true,
+      "baseline_score": 8062156800000,
+      "best_pair_gain": 755827200000,
+      "best_pair_types": [
+        [
+          0,
+          [
+            6,
+            9
+          ]
+        ],
+        [
+          1,
+          [
+            8,
+            9
+          ]
+        ]
+      ],
+      "changed_private_types": [
+        [
+          0,
+          [
+            6,
+            9
+          ],
+          9,
+          6
+        ],
+        [
+          1,
+          [
+            8,
+            9
+          ],
+          8,
+          9
+        ],
+        [
+          2,
+          [
+            6,
+            9
+          ],
+          9,
+          6
+        ]
+      ],
+      "compatible_worlds": 32,
+      "coupled_score": 9069926400000,
+      "improvement_probability": 0.0975609756,
+      "maximum_single_gain": 0,
+      "original_weight_scale": 3200000,
+      "physical_ordered_hand_mass": 10329638400000,
+      "public_target": 7,
+      "seed": 19161000222,
+      "strict_two_negative_single_barriers": 2,
+      "strictly_beneficial_joint_pairs": 2
+    },
+    {
+      "actual_h216_victory": false,
+      "actual_h364_victory": true,
+      "baseline_score": 0,
+      "best_pair_gain": 290237644800000,
+      "best_pair_types": [
+        [
+          3,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          4,
+          [
+            1,
+            6
+          ]
+        ]
+      ],
+      "changed_private_types": [
+        [
+          3,
+          [
+            2,
+            3
+          ],
+          2,
+          3
+        ],
+        [
+          4,
+          [
+            1,
+            6
+          ],
+          1,
+          6
+        ]
+      ],
+      "compatible_worlds": 39,
+      "coupled_score": 290237644800000,
+      "improvement_probability": 0.3254237288,
+      "maximum_single_gain": 0,
+      "original_weight_scale": 3200000,
+      "physical_ordered_hand_mass": 891876096000000,
+      "public_target": 3,
+      "seed": 19161000233,
+      "strict_two_negative_single_barriers": 1,
+      "strictly_beneficial_joint_pairs": 1
+    },
+    {
+      "actual_h216_victory": true,
+      "actual_h364_victory": true,
+      "baseline_score": 425362752000000,
+      "best_pair_gain": 2351462400000,
+      "best_pair_types": [
+        [
+          1,
+          [
+            7,
+            8
+          ]
+        ],
+        [
+          4,
+          [
+            7,
+            9
+          ]
+        ]
+      ],
+      "changed_private_types": [
+        [
+          1,
+          [
+            7,
+            8
+          ],
+          7,
+          8
+        ],
+        [
+          4,
+          [
+            7,
+            9
+          ],
+          9,
+          7
+        ]
+      ],
+      "compatible_worlds": 265,
+      "coupled_score": 427714214400000,
+      "improvement_probability": 0.0023304203,
+      "maximum_single_gain": 0,
+      "original_weight_scale": 3200000,
+      "physical_ordered_hand_mass": 1009029312000000,
+      "public_target": 6,
+      "seed": 19162000073,
+      "strict_two_negative_single_barriers": 1,
+      "strictly_beneficial_joint_pairs": 1
+    }
+  ],
+  "H365_summary": {
+    "actual_paired_rescues": 1,
+    "audited_original_deal_witnesses": 3,
+    "physical_replays": 6,
+    "states_with_verified_two_negative_single_barrier": 3,
+    "strict_posterior_improvements": 3
+  },
+  "notes": "All games are real original 30-card FIVE six-round one-card with independent physical replay. All three H365 mathematical witnesses are retrospective within development cohorts, not untouched holdouts."
+}
