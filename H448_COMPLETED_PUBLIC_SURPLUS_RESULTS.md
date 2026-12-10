@@ -1,6 +1,6 @@
 # H448 report: Public rank surplus predicts hidden flexibility and actual success differently
 
-2026-12-10. **1,800 NEW original 30-card FOUR/FIVE/SIX champion games** in six independently frozen 300-deal cohorts. The actual original [H445 full seven-job source workflow PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/48661774013), including independent original physical result replay on every complete game. The source winner/feasibility/public-target/public-surplus/secret-cut vectors are preserved literally in [H447_CAPTURED_H445_ORIGINAL_RECORDS.json](H447_CAPTURED_H445_ORIGINAL_RECORDS.json), with original six source job identifiers. [H447 second-source independent archive, 10,000-permutation and complete physical rerun](https://github.com/udeudeude/solving-count-to-10/actions/runs/48662734703) was **submitted**; its result must not be called passed until completion.
+2026-12-10. **1,800 NEW original 30-card FOUR/FIVE/SIX champion games** in six independently frozen 300-deal cohorts. The actual original [H445 full seven-job source workflow PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/48661774013), including independent original physical result replay on every complete game. The source winner/feasibility/public-target/public-surplus/secret-cut vectors are preserved literally in [H447_CAPTURED_H445_ORIGINAL_RECORDS.json](H447_CAPTURED_H445_ORIGINAL_RECORDS.json), with original six source job identifiers. The separate [H447 second-source original archive, tamper and independent 10,000-permutation audit](https://github.com/udeudeude/solving-count-to-10/actions/runs/48662734703) **PASSED**, including both primary preregistered outcomes; six further physical-mirror jobs were queued at this addendum and must be checked independently before claiming those reruns passed.
 
 ## 1. Prospectively frozen primary predictions
 
@@ -12,10 +12,10 @@ Only public attributed rows and the publicly known next target enter S. Secret r
 
 | Predeclared target-conditioned test (AUC 0.5 = no ordering) | H445 cohort 1 | H445 cohort 2 | Combined 600 within-target AUC | 10,000-label-permutation one-sided p |
 |---|---:|---:|---:|---:|
-| FOUR: larger S predicts **multiple** versus unique secretly feasible cuts | .65285 | .65923 | **.66163** (3,907 comparable pairs) | **≤.000100** (0 exceedances; add-one) |
-| FIVE: larger S predicts **fewer champion victories** within secretly feasible endgames | .37969 | .44429 | **.41240** (3,419 comparable pairs) | **≈.00780** (77/10,000 exceedances; add-one) |
+| FOUR: larger S predicts **multiple** versus unique secretly feasible cuts | .65285 | .65923 | **.66163** (3,907 comparable pairs) | **.00009999** (0 exceedances in independently audited 10,000; add-one) |
+| FIVE: larger S predicts **fewer champion victories** within secretly feasible endgames | .37969 | .44429 | **.41240** (3,419 comparable pairs) | **.009699** (96/10,000 exceedances in independently audited permutation; add-one) |
 
-**Both prespecified primary tests satisfy the fixed directional + both-blocks + p<.025 criterion in the initial independent recomputation.** This is an original physical-deal *observational* confirmation of two predictive associations, not a winning strategy or cause-and-effect proof. The separate independently written H447 source-byte/tamper/permutation calculation still must be checked. P-value Monte Carlo uncertainty is material at the last few digits; the reported thresholds are not exact permutation enumeration.
+**Both prespecified primary tests satisfy the fixed directional + both-blocks + p<.025 criterion in the completed H447 independent archive and permutation audit.** This is an original physical-deal *observational* confirmation of two predictive associations, not a winning strategy or cause-and-effect proof. The independently written H447 source-byte, corruption and permutation checks have passed. Its physically replayed original-game matrix remains a separate verification step, with no claims about its result until each job concludes. P-value Monte Carlo uncertainty is material at the last few digits; the reported thresholds are not exact permutation enumeration.
 
 ## 2. Full six-cohort original-game outcomes
 
