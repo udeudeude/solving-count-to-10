@@ -1,0 +1,23 @@
+name: H375 independent source-record and original-deal flag skepticism
+
+on:
+  push:
+    paths:
+      - "H375_VERIFIED_ORIGINAL_RECORDS.json"
+      - "h375_independent_flag_audit.py"
+      - "test_h375_independent_flag_audit.py"
+      - ".github/workflows/h375-independent-source-audit.yml"
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m py_compile h375_independent_flag_audit.py test_h375_independent_flag_audit.py
+      - run: python -m unittest -v test_h375_independent_flag_audit
+      - run: python h375_independent_flag_audit.py
