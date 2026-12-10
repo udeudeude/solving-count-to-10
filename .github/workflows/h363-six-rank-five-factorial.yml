@@ -1,0 +1,35 @@
+name: H363 rank-five protection vs high-card cycle original SIX factorial
+on:
+  push:
+    paths:
+      - "h363_factorial_rank_five_six.py"
+      - "test_h363_factorial_rank_five_six.py"
+      - "H363_FROZEN_FACTORIAL_FIFTH_RANK_SIX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h363-six-rank-five-factorial.yml"
+  workflow_dispatch:
+jobs:
+  skeptical_original_physical_factorial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h363_factorial_rank_five_six
+  original_six_paired_three_hundred:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 18161000000, games: 300}
+          - {start: 18162000000, games: 300}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h363_factorial_rank_five_six.py \${{ matrix.start }} \${{ matrix.games }} --audit \${{ matrix.games }}
