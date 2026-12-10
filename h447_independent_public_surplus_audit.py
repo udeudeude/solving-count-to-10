@@ -180,6 +180,7 @@ def verify_archive(source,permutations=10000):
               eligible=len(r),feasible=len(f),
               multiple_auc=(lambda a,b:a/(2*b) if b else None)(*u_within_target(f,"multiple")),
               victory_auc=(lambda a,b:a/(2*b) if b else None)(*u_within_target(f,"champion")),
+              unconditional_victory_auc=(lambda a,b:a/(2*b) if b else None)(*u_within_target(r,"champion")),
               feasible_auc=(lambda a,b:a/(2*b) if b else None)(*u_within_target(r,"oracle"))))
     return dict(original_games=1800,
                 block_counts=[dict(players=b["players"],start=b["start"],**b["counts"]) for b in blocks],
