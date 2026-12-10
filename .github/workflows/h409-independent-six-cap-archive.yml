@@ -1,0 +1,20 @@
+name: H409 independent SIX H405 original cap fallback archive
+on:
+  push:
+    paths:
+      - 'H409_VERIFIED_H405_SIX_ORIGINAL_RECORDS.json'
+      - 'h409_independent_h405_six_archive_audit.py'
+      - 'test_h409_independent_h405_six_archive_audit.py'
+      - '.github/workflows/h409-independent-six-cap-archive.yml'
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h409_independent_h405_six_archive_audit
+      - run: python -u h409_independent_h405_six_archive_audit.py
