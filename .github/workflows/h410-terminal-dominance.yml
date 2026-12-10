@@ -1,0 +1,38 @@
+name: H410 full-support dominance FOUR FIVE SIX standard
+on:
+  push:
+    paths:
+      - 'h410_terminal_dominance.py'
+      - 'test_h410_terminal_dominance.py'
+      - '.github/workflows/h410-terminal-dominance.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h410_terminal_dominance test_standard_four_five_six test_standard_champions
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20405300000}
+          - {players: 4, start: 20405310000}
+          - {players: 5, start: 20405400000}
+          - {players: 5, start: 20405410000}
+          - {players: 6, start: 20405500000}
+          - {players: 6, start: 20405510000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h410_terminal_dominance.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300 --audit 300
