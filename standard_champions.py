@@ -6,6 +6,8 @@ validated on independent untouched physical-deal holdouts for FOUR/FIVE/SIX.
 FOUR H262 was requalified on legal seven-round H339 holdouts and superseded
 by H384 after H388's two untouched 3,000-deal blocks and H392 archive audit.
 The invalid historical eighth-round claims remain withdrawn.
+FIVE H216 was superseded by H398 after H403 two untouched 3000-deal
+original physical holdouts and H407 independent archival verification.
 Neither interface reveals opponents' unplayed cards to the policy.
 """
 from dual_late_four import DualLateFour
@@ -129,14 +131,20 @@ def pre_h395_four():
     return H262CoherentFour()
 
 
+def pre_h408_five():
+    """Freeze qualified pre-H403/H407 original-deck FIVE H216 control."""
+    from h216_five_portfolio import H216FivePortfolio
+    return H216FivePortfolio()
+
+
 def champion_standard(players):
     """Qualified FOUR/FIVE/SIX original-physical independent-holdout champions."""
     if players == 4:
         from h384_early_slot_coherent_four import H384CoherentFour
         return H384CoherentFour("bayes")
     if players == 5:
-        from h216_five_portfolio import H216FivePortfolio
-        return H216FivePortfolio()
+        from h398_five_shadow_insurance import H398ShadowFive
+        return H398ShadowFive()
     if players == 6:
         from h196_bidirectional_six import H196BidirectionalSix
         return H196BidirectionalSix()
@@ -146,8 +154,8 @@ def champion_standard(players):
 CHAMPION_EVIDENCE = {
     4: ("H384 now qualified FOUR: H388 two frozen untouched original seven-round 3000-deal holdouts, H262 4604/6000 vs H384 4673/6000, 69 rescues/0 regressions, both blocks positive, exact paired p=3.388131789e-21, independent source+H392 archival tamper audit PASS. H262 H339 legal requalification retained as frozen historical control. Invalid earlier eighth-round H263 rate withdrawn.",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/48527140018"),
-    5: ("H216 FIVE multistart exact original-deal Bayesian terminal vs frozen H188, H218 2 x 4000 independent positive, 508 rescues/297 regressions, paired p=9.78423e-14",
-        "https://github.com/udeudeude/solving-count-to-10/actions/runs/47771680051"),
+    5: ("H398 qualified FIVE: H403 two untouched original 3000-deal holdouts, H216 3083/6000 vs H398 private shadow 3145/6000, 62 rescues/0 regressions, exact paired p=4.336808689942018e-19, both blocks positive, complete true physical full-game replay and independent H407 source archive/tamper PASS. H396 had 3148/6000 but only +3 games over H398, direct p=.807; frozen selection chose pointwise H216 nonregression. Historical H216 frozen in pre_h408_five.",
+        "https://github.com/udeudeude/solving-count-to-10/actions/runs/48558573807"),
     6: ("H196 bidirectional original-deal Bayesian SIX, H198 2 x 6000 positive, paired p=2.40987385e-5",
         "https://github.com/udeudeude/solving-count-to-10/actions/runs/47703850947"),
 }
