@@ -23,3 +23,8 @@ If no needed rank is publicly extinct, **public per-rank counts and aggregate ro
 The impossibility of rank-only detection does NOT forbid more powerful publicly attributable **action history** inference or each player's private certificates. H436 treats counts only, not the likelihood of the observed earlier choices under the team's prearranged codebook. This is an information-theoretic obstacle and a next-generation protocol constraint, **not** a claim that no legal cooperative strategy can improve.
 
 FOUR has a different final hand geometry (3/3/2/2 after five rows; 2/2/1/1 after six) and is explicitly NOT covered by this theorem. No THREE variant experiments, no holdout consumption, no champion change. Qualified champions H384 FOUR / H398 FIVE / H196 SIX.
+
+
+## Sharpness: triple copies are essential
+
+The step bound of at most one is not incidental. In a **counterfactual** five-player, two-round rank-only puzzle permitting *four* remaining copies of a rank (not the original Hunter deck), let current target be 7 and remaining counts of 7,8,9,10 equal **4,4,1,1**, with no obsolete cards. All four needed ranks survive and there are exactly ten cards. Yet the required first-row card counts over cuts c=6,7,8,9,10 are **6,4,2,3,4**, never the required five. No rank-only two-round victory is possible; the first transition skips five because rank7 has four copies. This counterexample proves why the special original-deck maximum multiplicity three matters mathematically, rather than being a convenient enumeration limit. The H436 independent skeptical test includes this exact sharpness witness. It makes no claim about legal original thirty-card games, where four copies of a rank are impossible.

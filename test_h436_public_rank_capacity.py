@@ -52,5 +52,18 @@ class H436Tests(unittest.TestCase):
             m=(2,)*n+(0,)*(10-n)
             self.assertEqual(possible_public_cuts(n,10,m),())
 
+    def test_three_copy_bound_is_mathematically_sharp(self):
+        # Counterfactual rank-only game with FOUR surviving copies:
+        # n=5, t=7, needed multiplicities 4,4,1,1 (all needed alive).
+        # No obsolete cards. Public cut capacity A(c) MUST equal 5.
+        # A values jump from 6 to 4 due a 4-copy rank: no cut works.
+        # This is NOT an original 3-copy-deck witness.
+        n,t=5,7
+        counts=(4,4,1,1)
+        A=tuple((c-t+1) + sum(counts[r-t]-1 for r in range(c+1,11))
+                for c in range(t-1,11))
+        self.assertEqual(A,(6,4,2,3,4))
+        self.assertNotIn(n,A)
+
 
 if __name__=="__main__":unittest.main()
