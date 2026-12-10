@@ -1,0 +1,33 @@
+name: H384 coherent FOUR early time-slot and exact physical posterior
+on:
+  push:
+    paths:
+      - 'h384_early_slot_coherent_four.py'
+      - 'test_h384_early_slot_coherent_four.py'
+      - 'H384_FROZEN_FOUR_EARLY_SLOT_POSTERIOR.md'
+      - '.github/workflows/h384-early-slot-coherent-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h382_rank_slot_certificate_standard test_h384_early_slot_coherent_four
+  original-physical:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20402400000,20402410000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h384_early_slot_coherent_four.py --start ${{ matrix.start }} --games 300 --audit 300
