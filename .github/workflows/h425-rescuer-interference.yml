@@ -1,0 +1,37 @@
+name: H425 exact pairwise rescuer interference original
+on:
+  push:
+    paths:
+      - 'h425_rescuer_interference_standard.py'
+      - 'test_h425_rescuer_interference_standard.py'
+      - 'H425_FROZEN_RESCUER_INTERFERENCE.md'
+      - '.github/workflows/h425-rescuer-interference.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h425_rescuer_interference_standard
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20406040000}
+          - {players: 4, start: 20406041000}
+          - {players: 5, start: 20406050000}
+          - {players: 5, start: 20406051000}
+          - {players: 6, start: 20406060000}
+          - {players: 6, start: 20406061000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h425_rescuer_interference_standard.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
