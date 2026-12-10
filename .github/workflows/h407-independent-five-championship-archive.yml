@@ -1,0 +1,20 @@
+name: H407 independent SIX THOUSAND original FIVE championship archive
+on:
+  push:
+    paths:
+      - 'H407_VERIFIED_H403_VIRGIN_ORIGINAL_RECORDS.json'
+      - 'h407_independent_h403_virgin_audit.py'
+      - 'test_h407_independent_h403_virgin_audit.py'
+      - '.github/workflows/h407-independent-five-championship-archive.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h407_independent_h403_virgin_audit
+      - run: python -u h407_independent_h403_virgin_audit.py
