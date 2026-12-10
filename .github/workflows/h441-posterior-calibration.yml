@@ -1,0 +1,33 @@
+name: H441 SIX posterior predicted-versus-real calibration
+on:
+  push:
+    paths:
+      - 'h441_posterior_gain_calibration.py'
+      - 'test_h441_posterior_gain_calibration.py'
+      - 'H441_FROZEN_POSTERIOR_CALIBRATION.md'
+      - '.github/workflows/h441-posterior-calibration.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h441_posterior_gain_calibration
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 20406560000}
+          - {start: 20406561000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h441_posterior_gain_calibration.py --start ${{ matrix.start }}
