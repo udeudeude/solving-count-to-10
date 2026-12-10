@@ -1,0 +1,24 @@
+name: H374 independent H373 physical-to-actual conversion audit
+
+on:
+  push:
+    paths:
+      - "h374_feasibility_conversion_audit.py"
+      - "test_h374_feasibility_conversion_audit.py"
+      - "H373_VERIFIED_ORIGINAL_RECORDS.json"
+      - ".github/workflows/h374-conversion-audit.yml"
+  workflow_dispatch:
+
+jobs:
+  independent_archive_audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m py_compile h374_feasibility_conversion_audit.py test_h374_feasibility_conversion_audit.py
+      - run: python -m unittest -v test_standard_four_five_six test_h374_feasibility_conversion_audit
+      - run: python h374_feasibility_conversion_audit.py > /tmp/h374_audit.json
+      - run: python -c 'import json; a=json.load(open("/tmp/h374_audit.json")); assert a["results"]["6"]["near_budget"]["counts"]["newly_feasible_but_not_converted"]==71'
