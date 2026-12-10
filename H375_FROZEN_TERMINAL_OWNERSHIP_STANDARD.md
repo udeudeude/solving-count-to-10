@@ -1,0 +1,23 @@
+# H375 FROZEN BEFORE RESULTS: Can public terminal ownership redeem physically saved cards?
+
+**2026-12-10 prospective preregistration.** [Playable implementation](h375_terminal_ownership_standard.py), [skeptical tests](test_h375_terminal_ownership_standard.py), [original source workflow](.github/workflows/h375-terminal-ownership-standard.yml). Work on 4,5,6-player STANDARD only. No three-player optimization, no virgin championship holdouts.
+
+## Motivation
+
+The [independently recomputed H374 seed-level decomposition](H374_COMPLETED_CONVERSION_AUDIT.md) showed that the SIX near-target embargo created 73 newly physically salvageable postcut positions, but only TWO were converted into actual victories by H373's weak min-card continuation. A gentler resource reroute saved 64 but converted FOUR. In SIX, 18/27 lost reference actual victories under the aggressive embargo nonetheless remain physically winnable, exposing that pure resource survival is not equivalent to decentralized terminal coordination. FOUR and FIVE show different patterns.
+
+## Frozen hypotheses and protocol
+
+Primary: SIX **resource_reroute_owned** versus **reference_owned** gains true fully playable complete-game victories when both policies use the same *new public-ownership terminal protocol*. Secondary: SIX **resource_reroute_owned** versus current qualified H196 original-Bayesian champion, and five/four-place geometry as separate negative controls. Also evaluate aggressive near-budget opening (not to promote merely because of an oracle advantage), and two terminal control codes.
+
+Hold opening decisions fixed according to H373 independently documented modes **reference, resource_reroute, near_budget**, for CUT 6/4/3 rounds FOUR/FIVE/SIX. In the remaining legitimate terminal rows, each seat applies one of three prospectively fixed *non-Bayesian* rules: **min**, **frontier** (smallest available not-yet-counted card, otherwise minimum) and **owned** (public round-dependent rank-to-seat nomination, public last-copy and private own-two-copy target monopoly certificates, privately owned higher necessary ranks, obsolete filler, then spillover). Policies see no other player's unplayed cards and receive no new communication after cards are dealt. A different prior isn't silently imported: all altered modes execute full coherent non-Bayesian ending instructions, while H196/H216/H262 remain unmodified qualified Bayesian controls.
+
+**Physical oracle** after early CUT: exact offline omniscient last-two-round feasibility; never accessed by live policies. Actual outcomes use `game.play` one attributable card per active seat per simultaneous row, original 30 rank cards (3 copies each), FOUR seven full rows with two unused long-seat cards, FIVE six, SIX five. Every completed source game independently replayed. A qualified champion comparison and exact paired uncertainty are printed per arm, but this is **development**, not validation.
+
+**Frozen samples:** exactly TWO fresh disjoint 300-seed ORIGINAL-deck blocks per player count: FOUR 20374600000 and 20374610000; FIVE 20374610000 and 20374620000; SIX 20374620000 and 20374630000. The same numeric seeds reused across *different* player counts are not identical seat deals, because player count changes the deal; within any count, the blocks are disjoint. No H373 seeds (which begin 203736...) or H366/H370 development seeds or any untouched champion holdouts are consumed.
+
+**Promotion gate:** both independent development blocks must show positive paired difference against current qualified count-specific champion, pooled exact two-sided discordant p<0.0025, and independent opponent-hand isolation/physical replay. Any such candidate *then* requires a separately preregistered untouched championship holdout before promotion. Within-arm exploratory multiple comparisons receive no winner claim. Negative blocks or uncertain gain falsify a promotion claim. Reference-owned versus resource-owned is the primary mechanism test regardless of champion gate.
+
+**Unorthodox hypothesis:** deliberately allow a high-card fallback to go unused while several players use public round-number allocation instead of greedily playing the nearest needed rank. This may reduce immediate target progress yet increase actual success by decreasing rank collisions. It can also fail spectacularly when the nominal owner does not possess a required rank. Both outcomes are falsifiable with the frozen paired seed and one-card physical replay.
+
+**At registration:** no source results or champion qualification known. The previous H373 weak-control and original physical oracle observations are not evidence for this new terminal policy. Dated Dec2–8 seven-day pilot remains historically fixed.
