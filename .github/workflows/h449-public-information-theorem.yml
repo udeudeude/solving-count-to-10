@@ -1,0 +1,18 @@
+name: H449 public signal has zero conditional information
+on:
+  push:
+    paths:
+      - 'H449_PUBLIC_SIGNAL_CONDITIONAL_INFORMATION_THEOREM.md'
+      - 'h449_public_signal_information_theorem.py'
+      - 'test_h449_public_signal_information_theorem.py'
+      - '.github/workflows/h449-public-information-theorem.yml'
+  workflow_dispatch:
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h449_public_signal_information_theorem test_h446_public_surplus_conservation test_standard_four_five_six
