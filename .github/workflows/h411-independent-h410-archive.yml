@@ -1,0 +1,20 @@
+name: H411 independent H410 source-archive and tamper audit
+on:
+  push:
+    paths:
+      - 'H411_VERIFIED_H410_ORIGINAL_RECORDS.json'
+      - 'h411_independent_h410_archive.py'
+      - 'test_h411_independent_h410_archive.py'
+      - '.github/workflows/h411-independent-h410-archive.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h411_independent_h410_archive
+      - run: python -u h411_independent_h410_archive.py
