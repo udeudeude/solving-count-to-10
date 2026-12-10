@@ -1,0 +1,33 @@
+name: H394 private shadow-incumbent pointwise safe FOUR trial
+on:
+  push:
+    paths:
+      - 'H394_FROZEN_SHADOW_INCUMBENT_FOUR.md'
+      - 'h394_shadow_incumbent_four.py'
+      - 'test_h394_shadow_incumbent_four.py'
+      - '.github/workflows/h394-shadow-incumbent-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h384_early_slot_coherent_four test_h394_shadow_incumbent_four
+  original:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20403200000, 20403210000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h394_shadow_incumbent_four.py --start ${{ matrix.start }} --games 500 --audit 500
