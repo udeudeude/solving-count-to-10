@@ -1,0 +1,33 @@
+name: H388 frozen independent SIX THOUSAND FOUR championship holdout
+on:
+  push:
+    paths:
+      - 'H388_FROZEN_FOUR_SLOT_HOLDOUT.md'
+      - 'h388_four_slot_holdout.py'
+      - 'test_h388_four_slot_holdout.py'
+      - '.github/workflows/h388-four-slot-holdout.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h384_early_slot_coherent_four test_h388_four_slot_holdout
+  original:
+    needs: skeptic
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20402600000, 20402650000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h388_four_slot_holdout.py --start ${{ matrix.start }} --games 3000 --audit 3000
