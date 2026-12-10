@@ -7341,3 +7341,64 @@ re-scoring, no three-player optimization or previously consumed holdout
 reuse. Next run must check H414 source jobs; fix genuine skeptical bugs,
 verify all per-seed physical replays and separately archive/tamper-audit
 the original stdout before claiming quantitative improvements.
+
+
+## 2026-12-10 H414 source 7? jobs complete: 600 original FIVE games, source negative result, independent H415 archive queued
+
+**All three relevant H414 source workflow jobs PASS** ([actual source
+48579113552](https://github.com/udeudeude/solving-count-to-10/actions/runs/48579113552)):
+one skeptic and two independent n300 original physical-five-deal development
+cohorts, all four arms played each genuine thirty-card deal with independent
+physical source replay (2,400 complete arm-games). Original
+[pre-outcome frozen H414 charter](H414_FROZEN_FIVE_WINNING_SUPPORT.md)
+and [public-only / own-private policy](h414_counterfactual_winning_support_five.py)
+were not modified after seeing outcomes.
+
+**Exact source results:** n300 start 20405600000 H216 179, H396 181,
+qualified H398 183, H414 183 wins. Independent n300 start 20405610000
+H216 162, H396 167, H398 167, H414 167. Pooled n600 original
+physical FIVE games **H216 341 / H396 348 / H398 350 / H414 350**.
+H414 vs qualified H398 **0 rescues / 0 regressions / paired p=1.0**;
+H414's entire 600-bit original winner vector exactly equals H398's.
+The purportedly stronger exact old-winning-support safety certificate
+changed exactly ONE actual full-game transcript, original seed
+**20405600074** in the first block, but that deal is a loss for all
+four strategies. No other original physical deal had a changed H414
+transcript. Versus historic H216, H414 has the SAME nine rescues and
+zero regressions as H398 (exact paired p=.00390625); no new gain.
+Direct H396 vs H398 3 rescues / 5 regressions, p=.7265625.
+
+All literal original winner byte strings and the per-cohort exact source
+JSON were extracted unchanged from each completed GitHub job log and
+independently recomputed and committed to
+[H415 source record archive](H415_VERIFIED_H414_ORIGINAL_RECORDS.json).
+[Completed analysis](H415_COMPLETED_H414_RESULTS.md). The separately
+authored [H415 archive cross-check with adversarial tamper tests](h415_independent_h414_archive_audit.py)
+and [CI job 48579592594](https://github.com/udeudeude/solving-count-to-10/actions/runs/48579592594)
+were submitted. **At log update independent H415 CI remains QUEUED, do
+not claim it passed.** New [H416 offline single changed-deal exact
+physical schedule audit](h416_single_change_terminal_forensics.py),
+[source job 48579779427](https://github.com/udeudeude/solving-count-to-10/actions/runs/48579779427)
+also queued; intended to classify whether the changed H398-losing
+state was physically unschedulable or merely uncoordinated. This
+forensic script DOES inspect true other hands and is strictly forbidden
+as a playable agent. No inference from it claimed while unverified.
+
+**Conclusion so far:** H414's H216 pathwise nonregression theorem
+survives source checks, but the hoped-for profitable unused permission is
+empirically almost absent. Frozen both-positive and p<.0025 H398
+development gate FAILED in both blocks: do NOT launch untouched H414
+championship holdouts or promote. The tight **sample-specific** upper
+bound on improvement from its lone changed public transcript is 1/600
+(0.1667 percentage points), with actually zero. This is not a
+population guarantee. The old-winning-support certificate is more
+specific than H410's all-opponent multiset dominance but not more
+practically effective in these cases; new action coordination must
+happen in an earlier round or use a joint public codebook rather than
+one-seat terminal safety.
+
+Registered champions unchanged FOUR H384, FIVE H398, SIX H196.
+Zero THREE optimization. Historical December 2-8 pilot verdict is not
+retroactively revised. Next research: close H415/H416 independent jobs
+and then prioritize FIVE/SIX public correlation or FOUR earlier time-slot
+coupled interventions, rather than merely shifting late proof guards.
