@@ -1,0 +1,20 @@
+name: H402 independent 3000 FIVE H400 original source archive
+on:
+  push:
+    paths:
+      - 'H402_VERIFIED_H400_ORIGINAL_RECORDS.json'
+      - 'h402_independent_h400_audit.py'
+      - 'test_h402_independent_h400_audit.py'
+      - '.github/workflows/h402-independent-h400-original-archive.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h402_independent_h400_audit
+      - run: python -u h402_independent_h400_audit.py
