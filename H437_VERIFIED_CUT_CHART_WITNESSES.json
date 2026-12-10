@@ -1,0 +1,1007 @@
+{
+  "source_run": 48629331547,
+  "source_job": 149448639055,
+  "witnesses": [
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 10,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 10
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            4,
+            10,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            0,
+            10,
+            2
+          ],
+          [
+            4,
+            10,
+            6
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": false,
+        "pair": true,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        5,
+        6
+      ],
+      "players": 5,
+      "publicly_preagreed_cut": 6,
+      "residual_actual_hidden_pairs": [
+        [
+          10,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "seed": 20406450004,
+      "target": 4,
+      "terminal_targets": {
+        "champion": [
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            10
+          ]
+        ],
+        "pair": [
+          [
+            4,
+            7
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "reserve": [
+          [
+            4,
+            7
+          ],
+          [
+            7,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 10,
+        "1": 5,
+        "2": 1,
+        "3": 10,
+        "4": 4
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            3,
+            10,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            3,
+            10,
+            6
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": true,
+        "pair": false,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        5
+      ],
+      "players": 5,
+      "publicly_preagreed_cut": 6,
+      "residual_actual_hidden_pairs": [
+        [
+          10,
+          10
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "seed": 20406450009,
+      "target": 4,
+      "terminal_targets": {
+        "champion": [
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "pair": [
+          [
+            4,
+            7
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "reserve": [
+          [
+            4,
+            7
+          ],
+          [
+            7,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 9,
+        "1": 10,
+        "2": 7,
+        "3": 3,
+        "4": 1
+      },
+      "changed_penultimate_cards": {
+        "pair": [],
+        "reserve": [
+          [
+            1,
+            10,
+            8
+          ],
+          [
+            3,
+            3,
+            9
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": true,
+        "pair": true,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        10
+      ],
+      "players": 5,
+      "publicly_preagreed_cut": 9,
+      "residual_actual_hidden_pairs": [
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "seed": 20406450001,
+      "target": 9,
+      "terminal_targets": {
+        "champion": [
+          [
+            9,
+            11
+          ]
+        ],
+        "pair": [
+          [
+            9,
+            11
+          ]
+        ],
+        "reserve": [
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 9,
+        "1": 8,
+        "2": 8,
+        "3": 1,
+        "4": 5
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            2,
+            8,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            1,
+            8,
+            4
+          ],
+          [
+            2,
+            8,
+            6
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": false,
+        "pair": true,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        5,
+        6
+      ],
+      "players": 5,
+      "publicly_preagreed_cut": 7,
+      "residual_actual_hidden_pairs": [
+        [
+          9,
+          9
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "seed": 20406451146,
+      "target": 5,
+      "terminal_targets": {
+        "champion": [
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "pair": [
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "reserve": [
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 8,
+        "1": 9,
+        "2": 4,
+        "3": 7,
+        "4": 6
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            1,
+            9,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            0,
+            8,
+            4
+          ],
+          [
+            1,
+            9,
+            6
+          ],
+          [
+            2,
+            4,
+            7
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": true,
+        "pair": false,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "players": 5,
+      "publicly_preagreed_cut": 7,
+      "residual_actual_hidden_pairs": [
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "seed": 20406451025,
+      "target": 6,
+      "terminal_targets": {
+        "champion": [
+          [
+            6,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "pair": [
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 3,
+        "1": 8,
+        "2": 2,
+        "3": 10,
+        "4": 7
+      },
+      "changed_penultimate_cards": {
+        "pair": [],
+        "reserve": [
+          [
+            3,
+            10,
+            5
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": true,
+        "pair": true,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        6,
+        7,
+        8,
+        10
+      ],
+      "players": 5,
+      "publicly_preagreed_cut": 8,
+      "residual_actual_hidden_pairs": [
+        [
+          3,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "seed": 20406451007,
+      "target": 7,
+      "terminal_targets": {
+        "champion": [
+          [
+            7,
+            9
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "pair": [
+          [
+            7,
+            9
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "reserve": [
+          [
+            7,
+            9
+          ],
+          [
+            9,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 4,
+        "1": 9,
+        "2": 5,
+        "3": 8,
+        "4": 2,
+        "5": 7
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            3,
+            8,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            3,
+            8,
+            6
+          ],
+          [
+            4,
+            2,
+            7
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": false,
+        "pair": true,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        7,
+        9,
+        10
+      ],
+      "players": 6,
+      "publicly_preagreed_cut": 7,
+      "residual_actual_hidden_pairs": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "seed": 20406460033,
+      "target": 6,
+      "terminal_targets": {
+        "champion": [
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "pair": [
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "reserve": [
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 8,
+        "1": 5,
+        "2": 10,
+        "3": 7,
+        "4": 3,
+        "5": 9
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            2,
+            10,
+            8
+          ]
+        ],
+        "reserve": [
+          [
+            1,
+            5,
+            8
+          ],
+          [
+            2,
+            10,
+            8
+          ],
+          [
+            5,
+            9,
+            6
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": true,
+        "pair": false,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        7,
+        10
+      ],
+      "players": 6,
+      "publicly_preagreed_cut": 8,
+      "residual_actual_hidden_pairs": [
+        [
+          9,
+          8
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "seed": 20406460023,
+      "target": 8,
+      "terminal_targets": {
+        "champion": [
+          [
+            8,
+            11
+          ]
+        ],
+        "pair": [
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "reserve": [
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 7,
+        "1": 10,
+        "2": 5,
+        "3": 8,
+        "4": 3,
+        "5": 6
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            3,
+            8,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            3,
+            8,
+            6
+          ],
+          [
+            4,
+            3,
+            7
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": true,
+        "pair": false,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        8,
+        10
+      ],
+      "players": 6,
+      "publicly_preagreed_cut": 7,
+      "residual_actual_hidden_pairs": [
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "seed": 20406461007,
+      "target": 5,
+      "terminal_targets": {
+        "champion": [
+          [
+            5,
+            9
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "pair": [
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "reserve": [
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "caveat": "Offline use of actual opponents' residual hands strictly forensic.",
+      "champion_penultimate": {
+        "0": 9,
+        "1": 9,
+        "2": 4,
+        "3": 7,
+        "4": 6,
+        "5": 3
+      },
+      "changed_penultimate_cards": {
+        "pair": [
+          [
+            0,
+            9,
+            8
+          ]
+        ],
+        "reserve": [
+          [
+            0,
+            9,
+            8
+          ],
+          [
+            1,
+            9,
+            5
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            5,
+            3,
+            7
+          ]
+        ]
+      },
+      "full_original_winners": {
+        "champion": false,
+        "pair": true,
+        "reserve": false
+      },
+      "offline_any_schedule": true,
+      "offline_physical_winning_cuts": [
+        6,
+        7,
+        9,
+        10
+      ],
+      "players": 6,
+      "publicly_preagreed_cut": 8,
+      "residual_actual_hidden_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "seed": 20406461125,
+      "target": 7,
+      "terminal_targets": {
+        "champion": [
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "pair": [
+          [
+            7,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "reserve": [
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      }
+    }
+  ]
+}
