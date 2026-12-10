@@ -1,0 +1,17 @@
+name: H422 original physical counterexample proof
+on:
+  push:
+    paths:
+      - 'h422_last_copy_counterexample.py'
+      - 'H422_LAST_TARGET_NONMONOTONICITY_THEOREM.md'
+      - '.github/workflows/h422-last-target.yml'
+  workflow_dispatch:
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h422_last_copy_counterexample.py
