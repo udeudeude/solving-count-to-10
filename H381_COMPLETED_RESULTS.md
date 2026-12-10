@@ -27,9 +27,9 @@ Among the 47 and 53 capped states, respectively 46 and 48 remain physically winn
 
 ## Important new paired causal observation
 
-Changing the early opening from obsolete-only to resource-reroute reduced extinction by **44 of 500 games (8.8 percentage points)**, with 59 per-deal prevented extinctions and 15 newly caused extinctions; the exact two-sided matched probability is **2.5534 × 10^-7**.
+Changing the early opening from obsolete-only to resource-reroute reduced extinction by **44 of 500 games (8.8 percentage points)**, with 59 per-deal prevented extinctions and 15 newly caused extinctions; the exact two-sided matched probability is **2.5534 × 10^-7** (approximate matched 95% difference interval **-12.08 to -5.52 percentage points**).
 
-Yet it raised omniscient physical feasibility by only **10/500** (41 rescues, 31 regressions, matched p=.289), and actual legal victories fell **114 to 111** (29 rescues, 32 regressions, matched p=.798). This is not proof that rerouting is harmful; it is decisive evidence that eliminating rank death alone is an inadequate surrogate objective.
+Yet it raised omniscient physical feasibility by only **10/500** (41 rescues, 31 regressions, matched p=.289; approximate 95% difference interval **-1.32 to +5.32 points**), and actual legal victories fell **114 to 111** (29 rescues, 32 regressions, matched p=.798; approximate 95% interval **-3.66 to +2.46 points**). This is not proof that rerouting is harmful; it is decisive evidence that eliminating rank death alone is an inadequate surrogate objective.
 
 The complete paired transition matrix, with the same physical original deals, is:
 
