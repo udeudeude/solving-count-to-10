@@ -1,0 +1,36 @@
+name: H375 public terminal ownership true game standard 4 5 6
+
+on:
+  push:
+    paths:
+      - "h375_terminal_ownership_standard.py"
+      - "test_h375_terminal_ownership_standard.py"
+      - ".github/workflows/h375-terminal-ownership-standard.yml"
+  workflow_dispatch:
+
+jobs:
+  skeptical_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m py_compile h375_terminal_ownership_standard.py test_h375_terminal_ownership_standard.py
+      - run: python -m unittest -v test_standard_four_five_six test_h375_terminal_ownership_standard
+  original_deals:
+    needs: skeptical_rules
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+        offset: [0, 10000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h375_terminal_ownership_standard.py --players ${{ matrix.players }} --offset ${{ matrix.offset }}
