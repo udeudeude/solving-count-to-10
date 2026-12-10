@@ -58,3 +58,16 @@ any pooled report is considered verified.
 
 Existing qualified policies FOUR H384, FIVE H398, SIX H196 remain
 frozen. Keep the December 2–8 seven-day pilot verdict unchanged.
+
+## Prespecified geometry clarification (before valid source outcomes)
+
+FOUR has one extra decision after its penultimate sixth row. The
+champion can lose the seventh choice even though its unchanged sixth
+row still permits some OTHER seventh choice to win. The forensic code
+therefore classifies such a loss separately as `terminal_only_losing`
+with minimum penultimate switch distance ZERO. It excludes this case
+from the count of losses requiring one or more sixth-row rescuers, and
+retains a separate byte flag. This is a correction to the first
+execution's overstrong assertion, discovered in original source jobs
+before any qualifying pair outcome was reported. FIVE and SIX have
+forced last cards and cannot have this ambiguity.

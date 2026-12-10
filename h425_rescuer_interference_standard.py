@@ -74,7 +74,11 @@ def inspect(players, seed):
             hands[seat].remove(value)
     target = prefix[-1][2]
     incumbent = tuple(v for _s, v in history[cut][1])
-    assert not independent_tail(players, target, hands, incumbent)
+    post_feasible = independent_tail(players, target, hands, incumbent)
+    # FOUR may lose at the seventh row despite an already winning
+    # possible seventh-row schedule following exactly its sixth action.
+    # Those are FINAL-choice failures, not penultimate rescue problems.
+    assert not post_feasible or players == 4
     options = tuple(tuple(sorted(set(h))) for h in hands)
 
     # Cross-check the independent oracle against H421 on EVERY physical
@@ -88,7 +92,12 @@ def inspect(players, seed):
             possible = True
             distance = sum(x != y for x, y in zip(first, incumbent))
             min_radius = distance if min_radius is None else min(min_radius, distance)
-    assert min_radius is None or min_radius >= 1
+    assert min_radius is None or min_radius >= 0
+    assert (min_radius == 0) == post_feasible
+    if post_feasible:
+        return dict(seed=seed, won=False, oracle=True,
+                    min_radius=0, terminal_only=True, rescuers=0,
+                    winning_unilateral_actions=0, pairs={}, witness=None)
 
     flips = {}
     for seat, choices in enumerate(options):
@@ -124,7 +133,7 @@ def inspect(players, seed):
                     individually_winning=(va, vb), combined=tuple(first),
                     same_rank=same_rank)
     return dict(seed=seed, won=False, oracle=possible,
-                min_radius=min_radius, rescuers=len(flips),
+                min_radius=min_radius, terminal_only=False, rescuers=len(flips),
                 winning_unilateral_actions=sum(map(len, flips.values())),
                 pairs=dict(pairs), witness=witness)
 
@@ -135,7 +144,7 @@ def cohort(players, start, games=GAMES):
     counts = Counter()
     flags = {k: bytearray(games) for k in
              ("champion", "oracle", "one_seat", "multi_rescuer",
-              "interference", "distinct_interference")}
+              "interference", "distinct_interference", "terminal_only")}
     first_witness = None
     for i in range(games):
         outcome = inspect(players, start + i)
@@ -144,6 +153,7 @@ def cohort(players, start, games=GAMES):
         one = not win and outcome["min_radius"] == 1
         multi = one and outcome["rescuers"] >= 2
         p = outcome.get("pairs", {})
+        flags["terminal_only"][i] = int(not win and outcome["min_radius"] == 0)
         flags["champion"][i] = int(win)
         flags["oracle"][i] = int(oracle)
         flags["one_seat"][i] = int(one)
@@ -154,6 +164,7 @@ def cohort(players, start, games=GAMES):
         counts["champion_wins"] += int(win)
         counts["oracle_possible"] += int(oracle)
         counts["one_seat_rescuable_losses"] += int(one)
+        counts["terminal_only_losing"] += int(not win and outcome["min_radius"] == 0)
         counts["multi_rescuer_losses"] += int(multi)
         counts["two_plus_only_losses"] += int(not win and outcome["min_radius"] is not None and outcome["min_radius"] >= 2)
         counts["impossible_losses"] += int(not oracle)
@@ -167,6 +178,9 @@ def cohort(players, start, games=GAMES):
             print("H425_PROGRESS", players, start, i + 1, flush=True)
     assert counts["games"] == games
     assert counts["oracle_possible"] >= counts["champion_wins"] + counts["one_seat_rescuable_losses"]
+    assert (counts["champion_wins"] + counts["terminal_only_losing"] +
+            counts["one_seat_rescuable_losses"] + counts["two_plus_only_losses"] +
+            counts["impossible_losses"] == games)
     assert counts["multi_rescuer_losses"] >= counts["interference_games"]
     assert counts["pair_trials"] == counts["pair_compatible"] + counts["pair_interference"]
     assert counts["pair_interference"] == (counts["pair_same_rank_interference"] +

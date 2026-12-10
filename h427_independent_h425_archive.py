@@ -15,7 +15,7 @@ from h421_pivotality_census_standard import tail_win
 
 ARCHIVE = Path(__file__).with_name("H427_VERIFIED_H425_ORIGINAL_RECORDS.json")
 FIELDS = ("champion","oracle","one_seat","multi_rescuer",
-          "interference","distinct_interference")
+          "interference","distinct_interference","terminal_only")
 
 def check_witness(rec, witness):
     n=rec["players"]
@@ -82,7 +82,9 @@ def check_record(rec):
     assert c["multi_rescuer_losses"]==sum(fl["multi_rescuer"])
     assert c["interference_games"]==sum(fl["interference"])
     assert c["distinct_interference_games"]==sum(fl["distinct_interference"])
-    assert c["champion_wins"]+c["impossible_losses"]+c["one_seat_rescuable_losses"]+c["two_plus_only_losses"]==size
+    assert c["terminal_only_losing"]==sum(fl["terminal_only"])
+    for a,b in zip(fl["terminal_only"],fl["one_seat"]):assert a+b<=1
+    assert c["champion_wins"]+c["impossible_losses"]+c["terminal_only_losing"]+c["one_seat_rescuable_losses"]+c["two_plus_only_losses"]==size
     assert pairs("trials")==pairs("compatible")+pairs("interference")
     assert pairs("compatible")==pairs("same_rank_compatible")+pairs("distinct_rank_compatible")
     assert pairs("interference")==pairs("same_rank_interference")+pairs("distinct_rank_interference")
