@@ -1,0 +1,37 @@
+name: H430 original public single-responder yield trial
+on:
+  push:
+    paths:
+      - 'h430_public_nominee_yield_standard.py'
+      - 'test_h430_public_nominee_yield_standard.py'
+      - 'H430_FROZEN_PUBLIC_NOMINEE.md'
+      - '.github/workflows/h430-public-nominee.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h430_public_nominee_yield_standard
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20406140000}
+          - {players: 4, start: 20406141000}
+          - {players: 5, start: 20406150000}
+          - {players: 5, start: 20406151000}
+          - {players: 6, start: 20406160000}
+          - {players: 6, start: 20406161000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h430_public_nominee_yield_standard.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
