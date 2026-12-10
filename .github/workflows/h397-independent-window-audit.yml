@@ -1,0 +1,20 @@
+name: H397 independent 60000 window and H394 outcome archive
+on:
+  push:
+    paths:
+      - 'H397_VERIFIED_H391_H394_ORIGINAL_FLAGS.json'
+      - 'h397_independent_archive.py'
+      - 'test_h397_independent_archive.py'
+      - '.github/workflows/h397-independent-window-audit.yml'
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h397_independent_archive
+      - run: python h397_independent_archive.py
