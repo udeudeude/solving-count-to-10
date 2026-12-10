@@ -130,6 +130,26 @@ def audit(path=SOURCE):
             get("resource_reroute",k),get("obsolete_only",k))
     expected["cross_policy"]["actual_wins"] = paired(
         get("resource_reroute","win"),get("obsolete_only","win"))
+    labels = ("extinct", "alive_but_infeasible", "physically_possible")
+    transitions = {
+        a:{b:dict(count=0,first_seed=None,obsolete_wins=0,reroute_wins=0)
+           for b in labels} for a in labels}
+    old_e, old_p = get("obsolete_only","extinct"), get("obsolete_only","physical_possible")
+    new_e, new_p = get("resource_reroute","extinct"), get("resource_reroute","physical_possible")
+    old_w, new_w = get("obsolete_only","win"),get("resource_reroute","win")
+    for i in range(500):
+        a = "extinct" if old_e[i] else (
+            "physically_possible" if old_p[i] else "alive_but_infeasible")
+        b = "extinct" if new_e[i] else (
+            "physically_possible" if new_p[i] else "alive_but_infeasible")
+        cell=transitions[a][b]
+        cell["count"]+=1
+        if cell["first_seed"] is None:
+            cell["first_seed"]=sources[i//250]["start"]+i%250
+        cell["obsolete_wins"]+=old_w[i]
+        cell["reroute_wins"]+=new_w[i]
+    assert sum(x["count"] for row in transitions.values() for x in row.values())==500
+    expected["physical_status_transition_obsolete_to_reroute"]=transitions
     same(obj["independently_pooled"], expected)
     return {
         "wins":{k:v["total"] for k,v in expected["wins"].items()},
