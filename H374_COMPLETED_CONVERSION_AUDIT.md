@@ -1,0 +1,22 @@
+# H374: original-deal decomposition of H373's failed physical rescues
+
+**2026-12-10. Independent recomputation from original H373 source records**, not a new simulation and not a new strategy. Reproducible script: [h374_feasibility_conversion_audit.py](h374_feasibility_conversion_audit.py); [skeptical tests](test_h374_feasibility_conversion_audit.py); input: [six immutable source-verified 300-game H373 cohorts](H373_VERIFIED_ORIGINAL_RECORDS.json). Every reported counterfactual is on the **same physical original deal**, with one card per active player, attributable public actions and no postdeal discussion. FOUR stops after seven full rows with two cards unused.
+
+The H373 physical-feasibility flag is an **omniscient, unplayable** last-two-round existence oracle, whereas the actual-win flag is a **legal but deliberately weak** min-card continuation. We newly cross-tabulated **each of the 1,800 original seed pairs**, distinguishing lost games that actually became physically impossible from games that remain possible but are lost by the weak legal protocol. This is not an evaluation against the qualified champions and does not consume untouched holdouts.
+
+| Standard count | Experimental opening | New physically feasible states (vs reference) | Converted to actual wins | Actual reference wins lost although new state remained physically feasible | Actual reference wins lost and new state became impossible |
+|---|---|---:|---:|---:|---:|
+| FOUR | resource reroute | 34 | 10 | 55 | 45 |
+| FOUR | near-budget embargo | 30 | 15 | 92 | 164 |
+| FIVE | resource reroute | 0 | 0 | 0 | 0 |
+| FIVE | near-budget embargo | 54 | 10 | **72** | 15 |
+| SIX | resource reroute | **64** | **4** | **7** | 6 |
+| SIX | near-budget embargo | **73** | **2** | **18** | 9 |
+
+All counts use **600 original matched deals per player count** (two disjoint 300-deal source blocks). A "new physically feasible" deal is one that the reference opening made impossible but the changed opening made possible. Its "conversion" means the changed opening's actual H373 weak continuation won that very deal. A lost reference victory that remains physically feasible under the treatment is a genuine **failure of that treatment's actual terminal decisions**, not necessarily a failure of its physical card preservation. These are factual classifications, not an identified psychological or information-theoretic causal mechanism.
+
+**Strongest numerical falsifier:** SIX's aggressive embargo creates 73 additional physically solvable prefixes yet converts only **2/73 (2.74%)** into actual wins. Its gentler reroute converts **4/64 (6.25%)**. Equally importantly, **18 of its 27 lost reference victories** remain physically winnable after embargo, and **7 of the gentler reroute's 13 lost victories** likewise remain feasible. FIVE's embargo has **72 of 87** reference victory regressions while still physically feasible. Thus damage cannot be attributed exclusively to irreversible resource destruction, and rescue cannot be predicted from physical feasibility alone. The rates above are descriptive, conditional on selected pairs, with no independent binomial claim for different arms.
+
+**Exact independent implementation assertions:** Every actual win is oracle-feasible; the loss classifications partition all paired regressions; newly physically rescued states partition into actual conversions/nonconversions; per-mode full flag totals reproduce H373, with original per-deal witnesses. The script works exclusively from source-record flag bytes, independently of H373 live-policy code. Run `python -m unittest -v test_h374_feasibility_conversion_audit` and `python h374_feasibility_conversion_audit.py`.
+
+**Consequence and next trial, not yet empirical success:** Alter the last-two-round *distributed protocol* while holding H373 reference versus resource-rerouted opening fixed, especially for SIX. Measure actual complete-game wins and oracle conversion on fresh original matched deals with a separately coherent public/private endgame. Do **not** transplant an original-opening Bayesian prior into the altered opening. FOUR's aggressive embargo is severely dominated on both endpoints; FIVE's gentle guard had no observable activation in the prior 600 games, so address its 39/46 early rank deaths involving two same-rank plays instead. FOUR H262 / FIVE H216 / SIX H196 remain champions. The dated December 2–8 pilot assessment is unchanged.
