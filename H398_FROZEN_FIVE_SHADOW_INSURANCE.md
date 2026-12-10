@@ -56,3 +56,15 @@ with **zero genuine improvement**. Test explicitly whether changed early
 instructions convert old losses to actual wins, rather than accepting the
 theorem as empirical progress. FOUR H384 and SIX H196 unchanged; THREE
 receives no optimization.
+
+## Independent census opportunity ceiling (not a win-rate estimate)
+
+Re-decoding the prior H397 archived H391 original physical flags shows FIVE's
+forced window move changes H216 on exactly 425 and 421 of the two distinct
+10,000-deal census blocks. In the combined 846 changed positions all cases
+have a near-tight private monopoly; exactly one, seed 20403029787, ALSO has
+a provably impossible private appointment certificate. H398 follows H216
+identically when no fourth-round choice differs, so even omniscient selection
+of outcomes could rescue **at most 845/20,000 = 4.225 percentage points** on
+these ALREADY USED diagnostic deals. That is a finite-sample structural upper
+bound, not a universal probabilistic limit or an achieved real-game success.
