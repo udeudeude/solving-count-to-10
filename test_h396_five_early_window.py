@@ -39,6 +39,41 @@ class TestH396(unittest.TestCase):
                         for seat,v in moves: rem[seat].remove(v)
                     for seat in range(5):
                         self.assertIn(tuple(sorted(rem[seat])),t[seat])
+    def test_first_four_are_independent_own_hand_certificate_actions(self):
+        # Use diagnostic (not championship or H396 development) original deals.
+        # The auditor reconstructs own hand after the fact; the live policy
+        # still receives only that seat's hand and public attributed history.
+        from h186_count_certificate_standard import CountCertificateCharter
+        from h382_rank_slot_certificate_standard import monopolized_necessary
+        from h390_private_time_windows import private_certificate
+        base=CountCertificateCharter(5,"count_rotate_certificate")
+        challenger=H396Opening()
+        for seed in (20403000047,20403000048,20403000123,
+                     20403000213,20403000301):
+            physical=deal(5,Random(seed))
+            _w0,old=play(physical,base,Random(seed+10000000),
+                         cards_per_turn=1,trace=True)
+            _w1,new=play(physical,challenger,Random(seed+10000000),
+                         cards_per_turn=1,trace=True)
+            self.assertEqual(old[:3],new[:3])
+            if len(new)<4:
+                continue
+            self.assertEqual(new[3][0],old[3][0])
+            own=[list(h) for h in physical]
+            for _before,moves,_after in new[:3]:
+                for seat,v in moves: own[seat].remove(v)
+            for seat in range(5):
+                frozen=tuple(own[seat])
+                expected=base(frozen,new[3][0],new[:3],seat,Random(0))
+                actual=challenger(frozen,new[3][0],new[:3],seat,Random(0))
+                self.assertEqual(dict(new[3][1])[seat],actual)
+                if actual!=expected:
+                    proof=private_certificate(
+                        new[3][0],monopolized_necessary(
+                            frozen,new[3][0],new[:3]),5,3)
+                    self.assertEqual(proof["status"],"forced")
+                    self.assertEqual(actual,proof["forced_now"])
+
     def test_paired_binary_statistics(self):
         from h396_five_early_window import paired
         v=paired([1,0,1,1],[0,1,1,0])
