@@ -1,0 +1,18 @@
+name: H408 qualified FIVE H398 champion promotion evidence
+on:
+  push:
+    paths:
+      - 'standard_champions.py'
+      - 'test_h408_five_champion_promotion.py'
+      - '.github/workflows/h408-five-champion-promotion.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h408_five_champion_promotion test_standard_champions test_h407_independent_h403_virgin_audit test_standard_four_five_six
