@@ -1,0 +1,20 @@
+name: H413 independent H412 omniscient causal original archive audit
+on:
+  push:
+    paths:
+      - 'H413_VERIFIED_H412_CAUSAL_RECORDS.json'
+      - 'h413_independent_h412_causal_archive.py'
+      - 'test_h413_independent_h412_causal_archive.py'
+      - '.github/workflows/h413-independent-h412-causal-archive.yml'
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h413_independent_h412_causal_archive
+      - run: python -u h413_independent_h412_causal_archive.py

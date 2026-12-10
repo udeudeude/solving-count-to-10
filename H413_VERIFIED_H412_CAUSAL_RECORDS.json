@@ -1,0 +1,706 @@
+{
+  "experiment": "H413 independent H412 audit",
+  "source_run_id": 48568738954,
+  "source_run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48568738954",
+  "source_head": "ca04f492f4b01500f620f695c2d9b6ed8a44b204",
+  "records": [
+    {
+      "job_id": 149230701233,
+      "caveat": "Retrospective OMNISCIENT FORENSIC ORACLE only, never live strategy; H410 development deals reused, NOT new holdouts.",
+      "changed_positions": [
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 4,
+          "oracle_winning": 0,
+          "seed": 20405300257
+        }
+      ],
+      "experiment": "H412",
+      "first_witnesses": {
+        "forced_guard_impossible": 20405300257,
+        "oracle_impossible": 20405300257
+      },
+      "games": 300,
+      "players": 4,
+      "source_independent_replay": true,
+      "start": 20405300000,
+      "stats": {
+        "additional_winning_assignments": 0,
+        "changed_positions": 1,
+        "control_wins": 231,
+        "dominance_wins": 231,
+        "forced_guard_impossible": 1,
+        "oracle_impossible": 1
+      }
+    },
+    {
+      "job_id": 149230701480,
+      "caveat": "Retrospective OMNISCIENT FORENSIC ORACLE only, never live strategy; H410 development deals reused, NOT new holdouts.",
+      "changed_positions": [
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 4,
+          "oracle_winning": 0,
+          "seed": 20405310001
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 2,
+          "oracle_winning": 0,
+          "seed": 20405310163
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 4,
+          "oracle_winning": 0,
+          "seed": 20405310186
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 4,
+          "oracle_winning": 0,
+          "seed": 20405310210
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 4,
+          "oracle_winning": 0,
+          "seed": 20405310233
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 4,
+          "oracle_winning": 0,
+          "seed": 20405310249
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 4,
+          "oracle_winning": 0,
+          "seed": 20405310288
+        }
+      ],
+      "experiment": "H412",
+      "first_witnesses": {
+        "forced_guard_impossible": 20405310001,
+        "oracle_impossible": 20405310001
+      },
+      "games": 300,
+      "players": 4,
+      "source_independent_replay": true,
+      "start": 20405310000,
+      "stats": {
+        "additional_winning_assignments": 0,
+        "changed_positions": 7,
+        "control_wins": 233,
+        "dominance_wins": 233,
+        "forced_guard_impossible": 7,
+        "oracle_impossible": 7
+      }
+    },
+    {
+      "job_id": 149230701239,
+      "caveat": "Retrospective OMNISCIENT FORENSIC ORACLE only, never live strategy; H410 development deals reused, NOT new holdouts.",
+      "changed_positions": [
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 32,
+          "oracle_winning": 12,
+          "seed": 20405400009
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 4,
+          "forced_old_winning": 2,
+          "joint_options": 16,
+          "oracle_winning": 6,
+          "seed": 20405400012
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 16,
+          "oracle_winning": 12,
+          "seed": 20405400017
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405400020
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405400085
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405400091
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 32,
+          "oracle_winning": 12,
+          "seed": 20405400176
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 4,
+          "forced_old_winning": 2,
+          "joint_options": 16,
+          "oracle_winning": 6,
+          "seed": 20405400214
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 16,
+          "oracle_winning": 12,
+          "seed": 20405400237
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 2,
+          "forced_old_winning": 1,
+          "joint_options": 16,
+          "oracle_winning": 3,
+          "seed": 20405400278
+        },
+        {
+          "changed_seats": 2,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 1,
+          "forced_old_winning": 0,
+          "joint_options": 16,
+          "oracle_winning": 1,
+          "seed": 20405400285
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 4,
+          "forced_old_winning": 2,
+          "joint_options": 32,
+          "oracle_winning": 6,
+          "seed": 20405400292
+        }
+      ],
+      "experiment": "H412",
+      "first_witnesses": {
+        "forced_guard_possible": 20405400009,
+        "new_only_compatible": 20405400009,
+        "old_action_compatible": 20405400009,
+        "oracle_possible": 20405400009
+      },
+      "games": 300,
+      "players": 5,
+      "source_independent_replay": true,
+      "start": 20405400000,
+      "stats": {
+        "additional_winning_assignments": 48,
+        "changed_positions": 12,
+        "control_wins": 172,
+        "dominance_wins": 172,
+        "forced_guard_possible": 12,
+        "new_only_compatible": 12,
+        "old_action_compatible": 11,
+        "oracle_possible": 12
+      }
+    },
+    {
+      "job_id": 149230701306,
+      "caveat": "Retrospective OMNISCIENT FORENSIC ORACLE only, never live strategy; H410 development deals reused, NOT new holdouts.",
+      "changed_positions": [
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 6,
+          "forced_old_winning": 2,
+          "joint_options": 32,
+          "oracle_winning": 8,
+          "seed": 20405410000
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 2,
+          "forced_old_winning": 1,
+          "joint_options": 8,
+          "oracle_winning": 3,
+          "seed": 20405410016
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 16,
+          "oracle_winning": 0,
+          "seed": 20405410019
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 32,
+          "oracle_winning": 12,
+          "seed": 20405410025
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405410086
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405410091
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405410105
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 32,
+          "oracle_winning": 0,
+          "seed": 20405410110
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405410122
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 1,
+          "forced_old_winning": 1,
+          "joint_options": 8,
+          "oracle_winning": 2,
+          "seed": 20405410137
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405410142
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 16,
+          "oracle_winning": 12,
+          "seed": 20405410148
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 32,
+          "oracle_winning": 12,
+          "seed": 20405410169
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 4,
+          "forced_old_winning": 2,
+          "joint_options": 16,
+          "oracle_winning": 6,
+          "seed": 20405410174
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 32,
+          "oracle_winning": 24,
+          "seed": 20405410182
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 1,
+          "forced_old_winning": 1,
+          "joint_options": 32,
+          "oracle_winning": 2,
+          "seed": 20405410190
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 2,
+          "forced_old_winning": 1,
+          "joint_options": 32,
+          "oracle_winning": 3,
+          "seed": 20405410200
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 2,
+          "forced_old_winning": 1,
+          "joint_options": 16,
+          "oracle_winning": 3,
+          "seed": 20405410232
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 32,
+          "oracle_winning": 12,
+          "seed": 20405410238
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 0,
+          "forced_old_winning": 0,
+          "joint_options": 32,
+          "oracle_winning": 0,
+          "seed": 20405410258
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 2,
+          "forced_old_winning": 1,
+          "joint_options": 16,
+          "oracle_winning": 3,
+          "seed": 20405410259
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 1,
+          "forced_old_winning": 0,
+          "joint_options": 32,
+          "oracle_winning": 1,
+          "seed": 20405410280
+        }
+      ],
+      "experiment": "H412",
+      "first_witnesses": {
+        "forced_guard_impossible": 20405410019,
+        "forced_guard_possible": 20405410000,
+        "new_only_compatible": 20405410000,
+        "old_action_compatible": 20405410000,
+        "oracle_impossible": 20405410019,
+        "oracle_possible": 20405410000
+      },
+      "games": 300,
+      "players": 5,
+      "source_independent_replay": true,
+      "start": 20405410000,
+      "stats": {
+        "additional_winning_assignments": 75,
+        "changed_positions": 22,
+        "control_wins": 160,
+        "dominance_wins": 160,
+        "forced_guard_impossible": 3,
+        "forced_guard_possible": 19,
+        "new_only_compatible": 17,
+        "old_action_compatible": 18,
+        "oracle_impossible": 3,
+        "oracle_possible": 19
+      }
+    },
+    {
+      "job_id": 149230701431,
+      "caveat": "Retrospective OMNISCIENT FORENSIC ORACLE only, never live strategy; H410 development deals reused, NOT new holdouts.",
+      "changed_positions": [
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 16,
+          "forced_old_winning": 8,
+          "joint_options": 64,
+          "oracle_winning": 24,
+          "seed": 20405500009
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 2,
+          "forced_old_winning": 1,
+          "joint_options": 16,
+          "oracle_winning": 3,
+          "seed": 20405500027
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 3,
+          "forced_old_winning": 1,
+          "joint_options": 32,
+          "oracle_winning": 4,
+          "seed": 20405500120
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 64,
+          "oracle_winning": 12,
+          "seed": 20405500148
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 8,
+          "forced_old_winning": 4,
+          "joint_options": 16,
+          "oracle_winning": 12,
+          "seed": 20405500263
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 2,
+          "forced_old_winning": 0,
+          "joint_options": 64,
+          "oracle_winning": 2,
+          "seed": 20405500272
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 4,
+          "forced_old_winning": 2,
+          "joint_options": 32,
+          "oracle_winning": 6,
+          "seed": 20405500285
+        }
+      ],
+      "experiment": "H412",
+      "first_witnesses": {
+        "forced_guard_possible": 20405500009,
+        "new_only_compatible": 20405500009,
+        "old_action_compatible": 20405500009,
+        "oracle_possible": 20405500009
+      },
+      "games": 300,
+      "players": 6,
+      "source_independent_replay": true,
+      "start": 20405500000,
+      "stats": {
+        "additional_winning_assignments": 23,
+        "changed_positions": 7,
+        "control_wins": 65,
+        "dominance_wins": 65,
+        "forced_guard_possible": 7,
+        "new_only_compatible": 7,
+        "old_action_compatible": 6,
+        "oracle_possible": 7
+      }
+    },
+    {
+      "job_id": 149230701012,
+      "caveat": "Retrospective OMNISCIENT FORENSIC ORACLE only, never live strategy; H410 development deals reused, NOT new holdouts.",
+      "changed_positions": [
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 6,
+          "forced_old_winning": 3,
+          "joint_options": 64,
+          "oracle_winning": 9,
+          "seed": 20405510043
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 2,
+          "forced_old_winning": 0,
+          "joint_options": 32,
+          "oracle_winning": 2,
+          "seed": 20405510101
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 0,
+          "dominance_won": 0,
+          "forced_new_winning": 4,
+          "forced_old_winning": 2,
+          "joint_options": 64,
+          "oracle_winning": 6,
+          "seed": 20405510192
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 2,
+          "forced_old_winning": 1,
+          "joint_options": 16,
+          "oracle_winning": 3,
+          "seed": 20405510251
+        },
+        {
+          "changed_seats": 1,
+          "control_won": 1,
+          "dominance_won": 1,
+          "forced_new_winning": 6,
+          "forced_old_winning": 2,
+          "joint_options": 16,
+          "oracle_winning": 8,
+          "seed": 20405510254
+        }
+      ],
+      "experiment": "H412",
+      "first_witnesses": {
+        "forced_guard_possible": 20405510043,
+        "new_only_compatible": 20405510043,
+        "old_action_compatible": 20405510043,
+        "oracle_possible": 20405510043
+      },
+      "games": 300,
+      "players": 6,
+      "source_independent_replay": true,
+      "start": 20405510000,
+      "stats": {
+        "additional_winning_assignments": 12,
+        "changed_positions": 5,
+        "control_wins": 76,
+        "dominance_wins": 76,
+        "forced_guard_possible": 5,
+        "new_only_compatible": 5,
+        "old_action_compatible": 4,
+        "oracle_possible": 5
+      }
+    }
+  ]
+}
