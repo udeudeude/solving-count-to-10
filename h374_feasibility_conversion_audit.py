@@ -77,6 +77,14 @@ def dissect(base_feasible, base_actual, new_feasible, new_actual, seeds):
             if condition:
                 out[key] += 1
                 witnesses.setdefault(key, seed)
+    for name in ("reference_feasible", "reference_actual", "new_feasible", "new_actual",
+                 "physical_rescues", "physical_regressions", "actual_rescues",
+                 "actual_regressions", "newly_feasible_and_converted",
+                 "newly_feasible_but_not_converted",
+                 "actual_regression_but_still_feasible",
+                 "actual_regression_now_physically_impossible", "both_feasible",
+                 "both_feasible_reference_actual", "both_feasible_new_actual"):
+        out[name] += 0
     assert out["physical_rescues"] == (
         out["newly_feasible_and_converted"] +
         out["newly_feasible_but_not_converted"])
