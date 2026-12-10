@@ -1,0 +1,39 @@
+name: H417 joint-switch-distance source census
+on:
+  push:
+    paths:
+      - 'h417_joint_switch_radius_standard.py'
+      - 'test_h417_joint_switch_radius_standard.py'
+      - 'H417_FROZEN_JOINT_SWITCH_RADIUS.md'
+      - '.github/workflows/h417-joint-switch-radius.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h417_joint_switch_radius_standard
+  original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { players: 4, start: 20405740000 }
+          - { players: 4, start: 20405741000 }
+          - { players: 5, start: 20405750000 }
+          - { players: 5, start: 20405751000 }
+          - { players: 6, start: 20405760000 }
+          - { players: 6, start: 20405761000 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h417_joint_switch_radius_standard.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
