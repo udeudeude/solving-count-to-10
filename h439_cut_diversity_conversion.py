@@ -85,6 +85,39 @@ def pooled(blocks):
     return s
 
 
+def stratified_conversion(per_player):
+    """Mantel-Haenszel odds ratio and stratified common-association test.
+
+    Under the fixed-margin no-association null, the per-stratum count of
+    unique-cut wins is hypergeometric. The first two conditional moments
+    give the standard one-degree chi-square test. This is exploratory,
+    not a pre-registered causal experiment.
+    """
+    from math import erfc, sqrt
+    top = bottom = deviation = variance = 0.
+    for row in per_player:
+        a=row["unique_won"]
+        b=row["unique_losses"]
+        c=row["multiple_won"]
+        d=row["multiple_losses"]
+        n=a+b+c+d
+        if n <= 1:
+            raise ValueError("invalid stratum")
+        top += a*d/n
+        bottom += b*c/n
+        expected = (a+b)*(a+c)/n
+        conditional_var = (a+b)*(c+d)*(a+c)*(b+d)/(n*n*(n-1))
+        deviation += a-expected
+        variance += conditional_var
+    if not (bottom > 0 and variance > 0):
+        raise ValueError("degenerate stratified data")
+    stat = deviation**2/variance
+    return dict(mantel_haenszel_unique_vs_multiple_odds_ratio=top/bottom,
+                cochran_mantel_haenszel_chisq=stat,
+                chi_square_one_degree_two_sided_p=erfc(sqrt(stat/2)),
+                caveat="Retrospective association conditional on original full hidden hands, not a legal policy or preregistered confirmatory effect.")
+
+
 def report(archive=None):
     if archive is None:
         archive=json.loads(ARCHIVE.read_text())
@@ -101,4 +134,5 @@ def report(archive=None):
 
 
 if __name__=="__main__":
-    print(json.dumps(report(),indent=2,sort_keys=True))
+    rows=report()
+    print(json.dumps({"per_player":rows,"stratified":stratified_conversion(rows)},indent=2,sort_keys=True))

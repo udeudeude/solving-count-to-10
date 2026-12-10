@@ -19,3 +19,10 @@ For FIVE, both separate original 300-game cohorts have the same direction: seed2
 **Prospective falsifier:** Re-run the unique-vs-multiple association on fresh original-deck cohorts with exactly the same fixed H384/H398/H196 openings, without tuning the protocols to these prior results, and audit winner/cut masks independently. A useful legal predictor would have to estimate cut diversity using only public attributed play and one's own hand, not actual hidden opponents' pairs. Avoid fishing among public summaries after seeing those labels.
 
 Reproducible [independent byte decoder and exact integer test](h439_cut_diversity_conversion.py) with [skeptical source tests](test_h439_cut_diversity_conversion.py). This preserves H438's independent playable SIX experiment unchanged. No new championship holdout consumption, no THREE work, no retroactive seven-day pilot regrading. Qualified champions FOUR H384, FIVE H398, SIX H196.
+
+
+## Stratified all-count association (independent cross-check)
+
+Combining FOUR/FIVE/SIX **without conflating their radically different baseline rates** using a player-count-stratified Mantel–Haenszel test gives a common unique-versus-multiple conversion odds ratio **0.500168**, chi-squared **16.8044**, two-sided asymptotic p **4.14363 × 10⁻⁵**. This uses the independently decoded original 1,800 winner/cut flags and the exact fixed-margin first two hypergeometric moments, without an external statistics dependency. The direction agrees in all three counts and both FIVE blocks. This provides a compact quantitative summary: a unique physical cut corresponds to approximately **half the odds** of converting a feasible endgame compared with having several cuts, conditional on player count.
+
+This is **post hoc association** discovered from the H433 archive, not an ex ante test, causal intervention, or legal observable. No claim of improvement in actual champion wins or playable hidden-hand inference follows. [Source routine](h439_cut_diversity_conversion.py) and an independent expected-value/unit test reproduce the stratum-adjusted statistic.

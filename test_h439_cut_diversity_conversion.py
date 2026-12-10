@@ -2,7 +2,7 @@
 import unittest
 from copy import deepcopy
 from h439_cut_diversity_conversion import (
-    ARCHIVE, decode, decode_block, fisher_exact_twosided, pooled, report)
+    ARCHIVE, decode, decode_block, fisher_exact_twosided, pooled, report, stratified_conversion)
 import json
 
 class H439Tests(unittest.TestCase):
@@ -38,6 +38,16 @@ class H439Tests(unittest.TestCase):
         self.assertEqual(fisher_exact_twosided(1,1,1,1),1.)
         with self.assertRaises(ValueError):
             fisher_exact_twosided(-1,2,3,4)
+
+    def test_count_stratified_posthoc_association(self):
+        summary=stratified_conversion(report())
+        self.assertAlmostEqual(
+            summary["mantel_haenszel_unique_vs_multiple_odds_ratio"],
+            0.5001677814687574, places=12)
+        self.assertAlmostEqual(summary["cochran_mantel_haenszel_chisq"],
+                               16.80443620462161, places=10)
+        self.assertAlmostEqual(summary["chi_square_one_degree_two_sided_p"],
+                               4.1436322655783054e-05, places=12)
 
     def test_tamper_detections(self):
         archive=json.loads(ARCHIVE.read_text())
