@@ -22,10 +22,13 @@ class H368Skeptic(unittest.TestCase):
                 lambda hand,t,p,s,r: min(hand),trace=True,cards_per_turn=1)
             self.assertLessEqual(len(hist),7)
 
-    def test_no_reclassification_as_playable_policy(self):
-        from h368_original_loss_anatomy import analyze
-        self.assertIn("original-hand oracle", analyze.__doc__ or
-                      "original-hand oracle" )
+    def test_frozen_original_block_guardrails(self):
+        with self.assertRaises(AssertionError):
+            analyze(3, 20243660000, 100)
+        with self.assertRaises(AssertionError):
+            analyze(4, BLOCKS[4]+42, 100)
+        with self.assertRaises(AssertionError):
+            analyze(6, BLOCKS[6], 99)
 
 if __name__=="__main__":
     unittest.main()
