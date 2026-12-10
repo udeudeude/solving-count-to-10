@@ -1,0 +1,38 @@
+# H372 completed: most early first-death rows admit a one-seat repair, but certifiable safe replacements thin sharply in SIX
+
+**2026-12-10, source verified.** [H372 dedicated workflow: skeptical tests plus both 100-deal-per-count independent original source jobs PASSED](https://github.com/udeudeude/solving-count-to-10/actions/runs/48479227271) · [six literal original source JSON lines and independent JavaScript pooling/validation](H372_VERIFIED_ORIGINAL_RECORDS.json) · [prospectively frozen design](H372_FROZEN_ACTIONABLE_FIRST_DEATH_AUDIT.md) · [reproducible audit](h372_first_death_repairability.py) · [skeptical test source](test_h372_first_death_repairability.py).
+
+This tests *retrospective local repairability*, not a playable intervention. The original physically dealt 30-card original-deck champions play unchanged in all six disjoint previously published development blocks (FOUR H262, FIVE H216, SIX H196). Independent physical replay and reconstruction of each particular player's OWN pre-row hand are performed *after* each game. Then one culprit seat may switch its chosen card to any other card that truly was in its hand. Other simultaneous player choices remain unchanged. A repair requires that **no indispensable rank becomes exhausted in that rewritten row and counting reaches at least the original after-row target**. In all observed positive one-seat repairs, the no-death and no-progress-loss conditions coincide.
+
+## Empirical evidence: exact 200 original games per player count
+
+| Measure | FOUR (7 full rounds) | FIVE (6) | SIX (5) |
+|---|---:|---:|---:|
+| Actual qualified champion wins, unchanged | 154/200 | 114/200 | 43/200 |
+| First essential rank extinction *before* final two rounds | **24** | **46** | **109** |
+| Exact legal change of ONE seat can avoid *all* first-row rank deaths, no counting regression | **24/24 (100.0%)** | **43/46 (93.5%)** | **92/109 (84.4%)** |
+| Such a rescue using a *locally certifiable-safe* replacement card | **20/24 (83.3%)** | **28/46 (60.9%)** | **43/109 (39.4%)** |
+| Such a rescue using a card already obsolete (below before-row target) | **8/24 (33.3%)** | **12/46 (26.1%)** | **5/109 (4.6%)** |
+| First-death rows involving two or more necessary ranks simultaneously | 0 | 1 | **20** |
+| Representative first-death caused by lone future last-copy card | **11** | 4 | **38** |
+| Lone-future-copy first-death row where culprit owns an obsolete replacement | **0/11** | **0/4** | **5/38** |
+
+SIX's **92/109** pointwise rewrites do *not* establish that 92 games would become winners. They merely prevent this particular fatal event while keeping the current row's progress at least as good; subsequent rows and other players' private policies may change. In addition, selecting the right rewrite **before** everyone reveals their simultaneous cards is not generally possible merely because an offline oracle found one. A locally certified-safe filler only guarantees that *the replacement rank itself* cannot be exhausted that row. It does NOT guarantee a successful whole-team row or future game.
+
+For the descriptive fraction of first-dead rows admitting a one-seat no-progress-loss rewrite, Wilson approximate 95% intervals are FOUR **86.2–100%**, FIVE **82.5–97.8%**, SIX **76.4–90.0%**. They characterize this conditional original-seed sample, not a win-rate improvement or an independent statistical promotion test. All 600 games, all per-cohort early first-death counts, 4/5/6 round limits, and H370 earlier death types were independently revalidated. Identical physical 600 deals to H370 were deliberately reused for a causal follow-up, not falsely labeled fresh holdouts.
+
+## Two exact results and a surprising interpretation
+
+**1. Ex-post obsolete replacement dominance:** Suppose a *single* copy of needed future rank r was played in a row starting at target t < r, that card was the last physical rank-r copy, and r was not counted in that row. If that seat instead plays an obsolete value s < t already in its private hand, with everybody else's moves fixed, the row's counted target remains **identical**, its last rank-r copy survives, and no other needed rank can newly die through the replacement. Proof: replacing r removes a rank that was outside the originally counted consecutive prefix; adding s cannot change any unique count on or above t. This does not show that the player knew ex ante that r would not be counted. The hypothesis that an obsolete filler is commonly available is **strongly weakened** in SIX: only 5 of 38 relevant singleton-future events had one.
+
+**2. Private double-copy safe-filler certificate:** With exactly three physical copies per rank, when a player currently holds at least two copies of an alternative rank s and at most one copy was previously played publicly, selecting one s *cannot* publicly exhaust s in that round: at most one other physical s can exist outside that hand, so at most two total s are exposed after the action. This certificate uses only own hand and attributable public plays, even though evaluating an entire row's success remains retrospective.
+
+**Wild synergy observation:** SIX has 20 early first-death rows killing multiple indispensable ranks simultaneously, yet 92 of 109 first-death rows are repairable by one seat. As only 89 rows have a single death, **at least 3 genuinely multiple-rank death rows admit a one-seat rescue**. The mechanism can be to replace one future rank with an earlier missing rank, thereby counting through another otherwise expended rank *in the same row*. Multiple hazards need not require multiple seat changes. This is a lower bound derived from the exact verified aggregates; the exact number of such rows is not measured by H372 and must not be invented.
+
+## Research consequences and next experiment
+
+The interesting challenge is not principally that SIX's losses require too many coordinated corrections in hindsight. The challenge is selecting a favorable correction **with genuinely available distributed information at the time of decision**. Even a publicly/privately certified-safe replacement exists in only 43/109 early first-death rows under the restricted one-seat no-progress-loss criterion; a trivially safe obsolete-card substitution works in just 5/109. FIVE has a different copy-doubling hazard (39/46 first deaths spent two copies in the same row), so a universal one-card last-copy embargo would miss much of its failure mode.
+
+Next compare prospectively frozen legal predealt own-hand/public protocols using (a) private two-copy certificate fallback, (b) staged public near-target risk budgets, and (c) current-target collision avoidance. Build a **separate original-deck-conditioned posterior** for every changed opening that uses a Bayesian continuation; preserve 2×300 or larger fresh paired complete-game development cohorts per player count, paired discordance, examples, uncertainty, and strict holdout gate. Test the hypothesis that a *controlled, deliberate immediate-progress sacrifice* might improve whole-game resource survival, rather than optimizing nonprogress-loss fixes in hindsight.
+
+**Research classification:** pointwise lemmas and the one-seat/physical-distribution counts are exact given source; source incidence is empirical and uncertain; existence of a superior preagreed strategy remains unproved. No new champion, 3-player optimization, or untouched championship holdouts. FOUR H262, FIVE H216, SIX H196 unchanged. December 2–8 seven-day pilot assessment unchanged by this December 10 experiment. The historical broad general test suite has preexisting stale four-seat eighth-row tests; the dedicated H372 suite passed.
