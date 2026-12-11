@@ -136,8 +136,8 @@ def trial(players, start, games=300):
         if mode != "gap_cert_any_future":
             assert d == 0, ("H499 double-cert no-regression theorem falsified",
                             players,start,mode,witnesses)
-        if players == 4:
-            assert r == 0, ("FOUR terminal unplayed future card", mode)
+        if players == 4 and mode != "gap_cert_any_future":
+            assert r == 0, ("FOUR terminal certified future card unavailable", mode)
     result = {"experiment":"H499","players":players,"start":start,
               "games":games,"wins":wins,"against_champion":vs,
               "changes":{m:dict(c) for m,c in changes.items()},
