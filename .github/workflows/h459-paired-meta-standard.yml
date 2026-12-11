@@ -1,0 +1,18 @@
+name: H459 independent exact paired source meta and tamper
+on:
+  push:
+    paths:
+      - 'h459_paired_meta_standard.py'
+      - 'test_h459_paired_meta_standard.py'
+      - '.github/workflows/h459-paired-meta-standard.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h459_paired_meta_standard
+      - run: python h459_paired_meta_standard.py
