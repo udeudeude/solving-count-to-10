@@ -1,0 +1,36 @@
+name: H485 independent 4-5-6 original balanced coalition archive audit
+on:
+  push:
+    paths:
+      - "h485_independent_balanced_ten_audit.py"
+      - "H485_CAPTURED_H484_ORIGINAL_RECORDS.json"
+      - ".github/workflows/h485-independent-balanced-ten-audit.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h486_weighted_ten_coalition
+      - run: python -u h485_independent_balanced_ten_audit.py --tamper
+  original-physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20408840000}
+          - {n: 4, start: 20408841000}
+          - {n: 5, start: 20408850000}
+          - {n: 5, start: 20408851000}
+          - {n: 6, start: 20408860000}
+          - {n: 6, start: 20408861000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h485_independent_balanced_ten_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
