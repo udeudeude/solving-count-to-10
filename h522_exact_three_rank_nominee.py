@@ -138,4 +138,4 @@ def verified_report():
 
 if __name__=="__main__":
     import json
-    print("H522_EXACT_PASS "+json.dumps(verified_report(),sort_keys=True))
+    print("H522_EXACT_PASS "+json.dumps({str(k): v for k, v in verified_report().items()},sort_keys=True))
