@@ -1,0 +1,36 @@
+name: H503 private rank multiplicity global veto original 4 5 6
+on:
+  push:
+    paths:
+      - "h503_private_multiplicity_veto.py"
+      - "test_h503_private_multiplicity_veto.py"
+      - "H503_FROZEN_PRIVATE_MULTIPLICITY_VETO.md"
+      - ".github/workflows/h503-private-multiplicity-veto.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h503_private_multiplicity_veto test_h501_global_private_veto
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409540000}
+          - {n: 4, start: 20409541000}
+          - {n: 5, start: 20409550000}
+          - {n: 5, start: 20409551000}
+          - {n: 6, start: 20409560000}
+          - {n: 6, start: 20409561000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h503_private_multiplicity_veto.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
