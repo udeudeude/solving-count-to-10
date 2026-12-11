@@ -22,7 +22,7 @@ STARTS = {n:(20408200000+10000*n,20408201000+10000*n) for n in (4,5,6)}
 
 def dealer(n, seed):
     """Independent literal physical dealer, crosscheck original rank multiset."""
-    deck = list(range(1,11))*3
+    deck = [v for v in range(1,11) for _ in range(3)]
     Random(seed).shuffle(deck)
     hands = [deck[j::n] for j in range(n)]
     assert Counter(c for h in hands for c in h) == Counter({r:3 for r in range(1,11)})
