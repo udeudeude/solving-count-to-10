@@ -12,7 +12,7 @@ class H458Tests(unittest.TestCase):
     def test_last_round_cancellation_exact(self):
         # Initial target 8, incumbent singleton 8/9/10 wins at row end.
         old = {0: 8, 1: 9, 2: 10, 3: 2}
-        new = dict(old, **{3: 8})
+        new = {**old, 3: 8}
         c = classify(old, new, 8)
         self.assertEqual((c["before"], c["after"], c["type"]),
                          (1, 2, "destroyed_singleton"))
@@ -28,7 +28,7 @@ class H458Tests(unittest.TestCase):
 
     def test_creating_a_singleton_not_necessarily_a_win(self):
         old = {0: 7, 1: 9, 2: 10, 3: 2}
-        new = dict(old, **{3: 8})
+        new = {**old, 3: 8}
         self.assertEqual(classify(old, new, 8)["type"], "created_singleton")
 
     def test_multiple_injections_can_destroy_singleton(self):
