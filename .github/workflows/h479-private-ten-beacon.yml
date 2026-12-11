@@ -1,0 +1,37 @@
+name: H479 original legal private-ten beacon prospective 4-5-6
+on:
+  push:
+    paths:
+      - 'H479_FROZEN_EARLY_PRIVATE_TEN_BEACON.md'
+      - 'h479_private_ten_beacon.py'
+      - 'test_h479_private_ten_beacon.py'
+      - '.github/workflows/h479-private-ten-beacon.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h479_private_ten_beacon test_standard_four_five_six
+  paired-original:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20408640000}
+          - {players: 4, start: 20408641000}
+          - {players: 5, start: 20408650000}
+          - {players: 5, start: 20408651000}
+          - {players: 6, start: 20408660000}
+          - {players: 6, start: 20408661000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h479_private_ten_beacon.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
