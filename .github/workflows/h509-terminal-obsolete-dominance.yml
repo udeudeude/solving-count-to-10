@@ -1,0 +1,19 @@
+name: H509 terminal obsolete exact original geometry
+on:
+  push:
+    paths:
+      - "h509_terminal_obsolete_dominance.py"
+      - "test_h509_terminal_obsolete_dominance.py"
+      - "H509_EXACT_TERMINAL_OBSOLETE_DOMINANCE.md"
+      - ".github/workflows/h509-terminal-obsolete-dominance.yml"
+  workflow_dispatch:
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u -m unittest -v test_h509_terminal_obsolete_dominance test_h507_monopoly_timing_geometry
+      - run: python -u h509_terminal_obsolete_dominance.py

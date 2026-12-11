@@ -1163,3 +1163,8 @@ FIVE and SIX admit COMPLETE original-deck 30-card, publicly attributed, legal pr
 ### H506 completion December 11: progress certification did not create a new champion
 
 New 1,800 full original STANDARD games (two prespecified 300 cohorts each count) tested the paradoxical rule “play the currently needed rank when you privately hold every remaining copy,” with both obsolete-only and unconditional variants, on final-selectable or every row. Complete paired results in H506_COMPLETED_ORIGINAL_RESULTS.md. None passed advancement. The mathematically valid guaranteed immediate-progress certificate does not translate automatically into team victory; H507 provides a fully physically reachable counterexample. Future hypotheses must distinguish immediate counted rank from guaranteed temporal schedulability across the remaining rounds.
+
+
+### H509 (December 11): just-in-time safe buffer principle
+
+Formal theorem: in FIVE/SIX's penultimate selectable row, a player privately monopolizing the current target can **safely** substitute it for an **obsolete** card with pointwise no-regression against a fixed-prefix winner. The future-card case is not safe, as the H507 original-deck paradox proves. Completely legal original 30-card FIVE/SIX prefixes also prove that the obsolete replacement can strictly rescue a loss (target8→10 first response); no such rescue happened in H506's finite champion-conditioned 600-deal sample/count. This is a rare sharp boundary: scheduling a useless resource just one row later is safe, while moving a future useful resource later can be fatal. Future exploration could exploit rank-specific safe swaps rather than indiscriminate greed.
