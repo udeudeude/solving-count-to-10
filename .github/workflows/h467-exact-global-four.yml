@@ -1,0 +1,31 @@
+name: H467 exact global FOUR posterior and original paired challenge
+on:
+  push:
+    paths:
+      - 'h467_exact_global_four.py'
+      - 'test_h467_exact_global_four.py'
+      - 'H467_FROZEN_EXACT_GLOBAL_FOUR.md'
+      - '.github/workflows/h467-exact-global-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h467_exact_global_four test_standard_four_five_six
+  original:
+    needs: skeptics
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20407840000, 20407841000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h467_exact_global_four.py --start ${{ matrix.start }} --games 300
