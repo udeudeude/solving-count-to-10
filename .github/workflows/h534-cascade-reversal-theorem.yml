@@ -1,0 +1,20 @@
+name: H534 exact safe-filler cascade reversal and full original witnesses
+on:
+  push:
+    paths:
+      - "h534_safe_filler_cascade_theorem.py"
+      - "test_h534_safe_filler_cascade_theorem.py"
+      - "H534_SAFE_FILLER_CASCADE_REVERSAL_THEOREM.md"
+      - ".github/workflows/h534-cascade-reversal-theorem.yml"
+  workflow_dispatch:
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h534_safe_filler_cascade_theorem test_standard_four_five_six
+      - run: python h534_safe_filler_cascade_theorem.py
