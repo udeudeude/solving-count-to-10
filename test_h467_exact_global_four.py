@@ -56,7 +56,7 @@ class ExactGlobalFourTests(unittest.TestCase):
             if len(trace0)==7:
                 chosen,info=exact_global_four(trace0[:6])
                 self.assertGreaterEqual(info["global_best"],info["incumbent"])
-                self.assertEqual(set(chosen),(0,1))
+                self.assertEqual(set(chosen),{0,1})
 
     def test_two_new_frozen_development_starts(self):
         for start in STARTS:
