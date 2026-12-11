@@ -12,8 +12,11 @@ class H524AuditTests(unittest.TestCase):
         self.assertEqual(tuple(archive),STARTS)
         for start in STARTS:
             self.assertEqual(sum(map(len,fresh_original_deal(start))),30)
-            self.assertEqual(tuple(sorted(set(fresh_original_deal(start)[0]))),
-                             tuple(sorted(set(fresh_original_deal(start)[0]))))
+            from collections import Counter
+            cards=fresh_original_deal(start)
+            self.assertEqual(tuple(map(len,cards)),(5,)*6)
+            self.assertEqual(Counter(v for hand in cards for v in hand),
+                             Counter({v:3 for v in range(1,11)}))
         for seed in (STARTS[0],STARTS[1]):
             won,hist=independent_game(seed,champion_standard(6))
             row=archive[STARTS[0] if seed==STARTS[0] else STARTS[1]]
