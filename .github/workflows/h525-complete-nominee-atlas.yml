@@ -1,0 +1,20 @@
+name: H525 complete original 4 5 6 three-rank nominee atlas
+on:
+  push:
+    paths:
+      - "h525_full_claimant_atlas.py"
+      - "test_h525_full_claimant_atlas.py"
+      - "H525_COMPLETE_THREE_RANK_NOMINEE_ATLAS.md"
+      - ".github/workflows/h525-complete-nominee-atlas.yml"
+  workflow_dispatch:
+jobs:
+  exact-dual-algorithms:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h525_full_claimant_atlas
+      - run: python h525_full_claimant_atlas.py
