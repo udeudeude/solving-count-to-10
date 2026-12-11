@@ -26,7 +26,9 @@ def supported_error(exc):
     return any(fragment in msg for fragment in (
         "original physical prior missing own pair",
         "incorrect original-deal-conditioned own support",
-        "real own hand missing from coherent posterior"))
+        "real own hand missing from coherent posterior",
+        "H396 empty true-prior seat support",
+        "H384 exact public posterior has empty seat support"))
 
 class H538OffSupport:
     def __init__(self,n,mode):
