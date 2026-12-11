@@ -116,7 +116,6 @@ def trial(n,start,games=500):
                 # heavy filler seats can select the same rank.
                 filled=[(seat,rank) for seat,rank in moves
                         if rank>=4 and Counter(hands[seat])[rank]>=2
-                        and seat not in ROLE[n][0]+ROLE[n][1]+ROLE[n][2]
                         ]
                 assert len({rank for _,rank in filled})==len(filled)
         for m in MODES[1:]:
