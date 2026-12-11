@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from game import deal, play
 from final_round_reservation import independent_replay
-from h450_public_filler_bank import H450Scarcity
+from h450_public_filler_bank import H450Scarcity, STARTS as H450_STARTS
 from h455_strict_filler_repair import H455Strict, STAGE, STARTS, ROUNDS
 from standard_champions import champion_standard
 
@@ -46,8 +46,9 @@ class StrictTests(unittest.TestCase):
         self.assertEqual(len(set.union(*sets)),1800)
         # H450's used sample remains separate.
         old=set()
-        for n in (4,5,6):
-            old.update(range(20407100000+n*10000,20407100000+n*10000+300))
+        for blocks in H450_STARTS.values():
+            for s in blocks:
+                old.update(range(s,s+300))
         self.assertFalse(set.union(*sets)&old)
 
     def test_original_geometry_and_separate_full_replay(self):
