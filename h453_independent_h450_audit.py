@@ -115,14 +115,14 @@ def independent_game(original, strategy, seed):
 def mirror(block):
     flags = validate(block)
     n, start = block["players"], block["start"]
-    agents = {"champion": champion_standard(n),
-              "nominee": H450Scarcity(n, "nominee"),
-              "broadcast": H450Scarcity(n, "broadcast")}
     class_counts = Counter()
     first_discrepancy = {}
     for i in range(300):
         seed = start + i
         original = independent_deal(n, seed)
+        agents = {"champion": champion_standard(n),
+                  "nominee": H450Scarcity(n, "nominee"),
+                  "broadcast": H450Scarcity(n, "broadcast")}
         actual = {}
         for name in ("champion","nominee","broadcast"):
             actual[name] = independent_game(original, agents[name], seed)
