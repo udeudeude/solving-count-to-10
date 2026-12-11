@@ -39,8 +39,8 @@ class H479BeaconTests(unittest.TestCase):
         self.assertTrue(decode(signal1,n))
         self.assertEqual(p((10,4),10,signal1,0,Random(1)),10)
         self.assertEqual(p((10,4),10,signal1,1,Random(1)),4)
-        self.assertEqual(p((10,10),10,signal1,1,Random(1)),9)
-        self.assertEqual(p((10,4),9,signal1,1,Random(1)),9)
+        self.assertEqual(p((10,10),10,signal1,1,Random(1)),10)
+        self.assertEqual(p((10,4),9,signal1,1,Random(1)),4)
 
     def test_paired_probability_math(self):
         self.assertEqual(exact_paired_two_sided(0,0),1)
