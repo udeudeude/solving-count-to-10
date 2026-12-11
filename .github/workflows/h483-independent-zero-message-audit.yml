@@ -1,0 +1,37 @@
+name: H483 independent original 4-5-6 zero-message audit
+on:
+  push:
+    paths:
+      - "h483_independent_zero_message_audit.py"
+      - "test_h483_independent_zero_message_audit.py"
+      - "H483_CAPTURED_H481_ORIGINAL_RECORDS.json"
+      - ".github/workflows/h483-independent-zero-message-audit.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h483_independent_zero_message_audit
+      - run: python h483_independent_zero_message_audit.py --tamper
+  original-physical:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20408740000}
+          - {n: 4, start: 20408741000}
+          - {n: 5, start: 20408750000}
+          - {n: 5, start: 20408751000}
+          - {n: 6, start: 20408760000}
+          - {n: 6, start: 20408761000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h483_independent_zero_message_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
