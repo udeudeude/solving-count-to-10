@@ -61,6 +61,7 @@ def mirror(b):
     n, start=b["players"], b["start"]
     f=verify_source(b)
     action_counts=Counter()
+    mechanism_diagnostics=Counter()
     first={}
     for i in range(300):
         seed=start+i
@@ -89,6 +90,21 @@ def mirror(b):
             assert hist[STAGE[n]][0]==before_target
             before=dict(baseline[STAGE[n]][1])
             after=dict(hist[STAGE[n]][1])
+            old_target_count=sum(v==before_target for v in before.values())
+            new_target_count=sum(v==before_target for v in after.values())
+            assert new_target_count > old_target_count
+            if old_target_count == 0 and new_target_count == 1:
+                mechanism_diagnostics[mode+"_created_singleton_target"] += 1
+            elif old_target_count == 1 and new_target_count >= 2:
+                mechanism_diagnostics[mode+"_spoiled_singleton_target"] += 1
+            else:
+                mechanism_diagnostics[mode+"_other_target_multiplicity"] += 1
+            if f["champion"][i] and not f[mode][i]:
+                mechanism_diagnostics[mode+"_regressions"] += 1
+                if old_target_count == 1 and new_target_count >= 2:
+                    mechanism_diagnostics[mode+"_regressions_spoiled_singleton"] += 1
+            if f[mode][i] and not f["champion"][i]:
+                mechanism_diagnostics[mode+"_rescues"] += 1
             for seat in range(n):
                 if before[seat] == after[seat]:
                     continue
@@ -104,7 +120,9 @@ def mirror(b):
         assert action_counts[key] == b["mechanisms"].get(key,0),(
             n,start,key,action_counts[key],b["mechanisms"].get(key,0))
     return dict(players=n,start=start,original_replay="PASS",
-                mechanisms=dict(action_counts),witnesses=first)
+                mechanisms=dict(action_counts),
+                target_multiplicity_diagnostics=dict(mechanism_diagnostics),
+                witnesses=first)
 
 
 def audit_archive():
