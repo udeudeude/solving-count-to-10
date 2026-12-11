@@ -1,0 +1,19 @@
+name: H480 exact five/six broadcast-ten certificate theorem
+on:
+  push:
+    paths:
+      - 'H480_BROADCAST_TEN_FINISH_THEOREM.md'
+      - 'h480_broadcast_ten_certificate.py'
+      - 'test_h480_broadcast_ten_certificate.py'
+      - '.github/workflows/h480-broadcast-ten-theorem.yml'
+  workflow_dispatch:
+jobs:
+  exact-and-physical-response:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h480_broadcast_ten_certificate test_standard_four_five_six
+      - run: python -u h480_broadcast_ten_certificate.py
