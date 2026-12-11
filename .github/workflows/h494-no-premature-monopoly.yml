@@ -1,0 +1,17 @@
+name: H494 exhaustive no premature monopoly theorem
+on:
+  push:
+    paths:
+      - "H494_NO_PREMATURE_MONOPOLY_THEOREM.md"
+      - "test_h494_no_premature_monopoly.py"
+      - ".github/workflows/h494-no-premature-monopoly.yml"
+  workflow_dispatch:
+jobs:
+  mathematical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h494_no_premature_monopoly
