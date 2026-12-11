@@ -34,4 +34,4 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: python -u h475_endgame_hamming_census.py --players \${{ matrix.players }} --start \${{ matrix.start }} --games 300
+      - run: python -u h475_endgame_hamming_census.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
