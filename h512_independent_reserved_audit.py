@@ -94,6 +94,7 @@ def replay_original(b):
     extinction={m:Counter() for m in MODES}
     obs=Counter()
     witnesses={}
+    fatal_mechanism={m:Counter() for m in MODES}
     for i in range(300):
         seed=start+i
         deal=independent_deal(n,seed)
@@ -117,6 +118,16 @@ def replay_original(b):
             if fatal:
                 assert not result
                 row,rank,target=fatal
+                # Purely public forensic classification: how many physical
+                # copies of the newly extinct rank were revealed THIS round?
+                # One: already two public copies, last-copy spending.
+                # Two: one prior public copy, simultaneous pair.
+                # Three: same-round triple, no prior public copy.
+                just_played=Counter(v for _,v in trace[row-1][1])[rank]
+                prior=3-just_played
+                assert 1<=just_played<=3
+                fatal_mechanism[mode]["new_copies_"+str(just_played)]+=1
+                fatal_mechanism[mode]["prior_copies_"+str(prior)]+=1
                 extinction[mode]["dead"]+=1
                 extinction[mode]["round_"+str(row)]+=1
                 extinction[mode]["rank_"+str(rank)]+=1
@@ -178,6 +189,7 @@ def replay_original(b):
     return {"source":"H511","audit":"H512","players":n,"start":start,
             "original_games":300,"independent_physical_replay":"PASS",
             "public_extinction":dict(extinction["champion"]),
+            "fatal_mechanism":dict(fatal_mechanism["champion"]),
             "witnesses":witnesses}
 
 
