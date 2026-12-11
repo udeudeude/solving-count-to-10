@@ -1,0 +1,31 @@
+name: H472 independent 900 original private-channel census audit
+on:
+  push:
+    paths:
+      - 'h472_independent_obsolete_census.py'
+      - 'H472_CAPTURED_H470_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h472-independent-obsolete-census.yml'
+  workflow_dispatch:
+jobs:
+  archival-and-tamper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h472_independent_obsolete_census.py --archive-only
+      - run: python -m unittest -v test_standard_four_five_six
+  independent-original:
+    needs: archival-and-tamper
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4,5,6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h472_independent_obsolete_census.py --players ${{ matrix.players }}
