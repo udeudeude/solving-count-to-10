@@ -1,0 +1,34 @@
+name: H497 independent H495 original archive and physical audit
+on:
+  push:
+    paths:
+      - "H497_CAPTURED_H495_ORIGINAL_RECORDS.json"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h497_independent_preservation_audit test_standard_four_five_six test_h496_counted_certificate_dominance test_h498_four_terminal_veto_dominance
+      - run: python -u h497_independent_preservation_audit.py --audit-only
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409240000}
+          - {n: 4, start: 20409241000}
+          - {n: 5, start: 20409250000}
+          - {n: 5, start: 20409251000}
+          - {n: 6, start: 20409260000}
+          - {n: 6, start: 20409261000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h497_independent_preservation_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
