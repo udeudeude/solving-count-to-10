@@ -1,0 +1,37 @@
+name: H458 independent cross-count intervention cancellation forensics
+on:
+  push:
+    paths:
+      - 'h458_intervention_collision_forensics.py'
+      - 'test_h458_intervention_collision_forensics.py'
+      - 'H458_FROZEN_INTERVENTION_CANCELLATION.md'
+      - '.github/workflows/h458-intervention-cancellation.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h458_intervention_collision_forensics
+  original-forensic:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {trial: H450, players: 4}
+          - {trial: H450, players: 5}
+          - {trial: H450, players: 6}
+          - {trial: H455, players: 4}
+          - {trial: H455, players: 5}
+          - {trial: H455, players: 6}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h458_intervention_collision_forensics.py --trial ${{ matrix.trial }} --players ${{ matrix.players }}
