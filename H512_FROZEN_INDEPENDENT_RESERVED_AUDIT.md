@@ -1,0 +1,7 @@
+# H512 independent audit preregistered before H511 full source completion
+
+December 11, 2026. The H511 original six original-deck cohorts are not audited merely because their source jobs pass. Preserve their literal 300-byte-per-mode winner flags, source statistics, and source commit SHA in H512_CAPTURED_H511_ORIGINAL_RECORDS.json, without recomputing or replacing them with auditor results.
+
+The H512 auditor is written separately and uses the H453 independently implemented dealer and simultaneous one-card physical engine, not the source game.deal/game.play. Every actual winner bit across all six modes and six blocks must match original source archival bytes. Reconstruct own-residual cards from publicly attributed prior rows, independently check certificates and first changed action, ensure FIVE/SIX final compulsory and FOUR seven-round/unused-card geometry. Compare original counts of interventions, fallback, matched rescue/regressions and public-extinction autopsies. Deliberately mutate winner bits, aggregate wins, exact paired probabilities, certificate totals and public-death statistics, requiring rejection.
+
+Archive integrity jobs MUST be separate from six original physical jobs. Freeze after H511 original source outcome, run 7 independent H512 jobs, and only THEN describe H511 as independently verified. Even success in both source and audit merely demonstrates reproducibility, not strategy superiority. Promotion gate and untouched original holdout isolation remain H511's. FOUR/FIVE/SIX all priority, no THREE optimization.
