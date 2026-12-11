@@ -1,0 +1,286 @@
+{
+  "source_run_id": 48712921714,
+  "source_commit": "04b8dd868af2b91dd1e7a1e610655768ca2fd0af",
+  "description": "Literal original H470_COMPLETE source summaries harvested from three successful original GitHub Actions jobs; independent H472 checker will reconstruct all original deals and each eligible seat-round after source archive.",
+  "blocks": [
+    {
+      "caution": "Conditional fixed-other-actions commutation only; eligibility is private, not a ready-made publicly recognizable bit channel",
+      "champion_unmodified": true,
+      "counts": {
+        "eligible_private_sender_positions": 1622,
+        "games": 300,
+        "games_with_eligible_sender": 270,
+        "observed_full_rounds": 1826,
+        "third_round_physically_continue": 1616,
+        "two_round_physically_continue": 1622,
+        "wins": 231
+      },
+      "eligible_by_round": {
+        "2": 214,
+        "3": 399,
+        "4": 540,
+        "5": 469
+      },
+      "experiment": "H470",
+      "first_verified_witnesses": [
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            2,
+            3
+          ],
+          "original_target": 4,
+          "round": 4,
+          "seat": 0,
+          "seed": 20407940000,
+          "two_row_targets": [
+            4,
+            4
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            2,
+            3
+          ],
+          "original_target": 4,
+          "round": 4,
+          "seat": 3,
+          "seed": 20407940000,
+          "two_row_targets": [
+            4,
+            4
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            2,
+            3
+          ],
+          "original_target": 6,
+          "round": 5,
+          "seat": 0,
+          "seed": 20407940000,
+          "two_row_targets": [
+            7,
+            8
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            2,
+            3
+          ],
+          "original_target": 6,
+          "round": 5,
+          "seat": 3,
+          "seed": 20407940000,
+          "two_row_targets": [
+            7,
+            8
+          ]
+        }
+      ],
+      "games": 300,
+      "mathematical_conditional_swap_verified": true,
+      "original_30_card_dealer": true,
+      "original_physical_independent_replay": true,
+      "players": 4,
+      "start": 20407940000,
+      "source_job_id": 149740544414,
+      "source_run_id": 48712921714
+    },
+    {
+      "caution": "Conditional fixed-other-actions commutation only; eligibility is private, not a ready-made publicly recognizable bit channel",
+      "champion_unmodified": true,
+      "counts": {
+        "eligible_private_sender_positions": 773,
+        "games": 300,
+        "games_with_eligible_sender": 191,
+        "observed_full_rounds": 1727,
+        "third_round_physically_continue": 749,
+        "two_round_physically_continue": 773,
+        "wins": 167
+      },
+      "eligible_by_round": {
+        "2": 172,
+        "3": 294,
+        "4": 307
+      },
+      "experiment": "H470",
+      "first_verified_witnesses": [
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            3,
+            4
+          ],
+          "original_target": 5,
+          "round": 2,
+          "seat": 1,
+          "seed": 20407950000,
+          "two_row_targets": [
+            5,
+            5
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            1,
+            2
+          ],
+          "original_target": 5,
+          "round": 2,
+          "seat": 2,
+          "seed": 20407950000,
+          "two_row_targets": [
+            5,
+            5
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            3,
+            5
+          ],
+          "original_target": 6,
+          "round": 3,
+          "seat": 0,
+          "seed": 20407950000,
+          "two_row_targets": [
+            6,
+            9
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            1,
+            2
+          ],
+          "original_target": 4,
+          "round": 2,
+          "seat": 3,
+          "seed": 20407950001,
+          "two_row_targets": [
+            6,
+            6
+          ]
+        }
+      ],
+      "games": 300,
+      "mathematical_conditional_swap_verified": true,
+      "original_30_card_dealer": true,
+      "original_physical_independent_replay": true,
+      "players": 5,
+      "start": 20407950000,
+      "source_job_id": 149740544464,
+      "source_run_id": 48712921714
+    },
+    {
+      "caution": "Conditional fixed-other-actions commutation only; eligibility is private, not a ready-made publicly recognizable bit channel",
+      "champion_unmodified": true,
+      "counts": {
+        "eligible_private_sender_positions": 271,
+        "games": 300,
+        "games_with_eligible_sender": 103,
+        "observed_full_rounds": 1466,
+        "third_round_physically_continue": 264,
+        "two_round_physically_continue": 271,
+        "wins": 67
+      },
+      "eligible_by_round": {
+        "2": 118,
+        "3": 153
+      },
+      "experiment": "H470",
+      "first_verified_witnesses": [
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            1,
+            3
+          ],
+          "original_target": 5,
+          "round": 2,
+          "seat": 0,
+          "seed": 20407960001,
+          "two_row_targets": [
+            7,
+            10
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            2,
+            3
+          ],
+          "original_target": 5,
+          "round": 2,
+          "seat": 1,
+          "seed": 20407960001,
+          "two_row_targets": [
+            7,
+            10
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            3,
+            4
+          ],
+          "original_target": 6,
+          "round": 3,
+          "seat": 0,
+          "seed": 20407960001,
+          "two_row_targets": [
+            6,
+            8
+          ]
+        },
+        {
+          "can_complete_two": true,
+          "has_third_decision": true,
+          "obsolete_pair": [
+            2,
+            3
+          ],
+          "original_target": 6,
+          "round": 3,
+          "seat": 1,
+          "seed": 20407960001,
+          "two_row_targets": [
+            6,
+            8
+          ]
+        }
+      ],
+      "games": 300,
+      "mathematical_conditional_swap_verified": true,
+      "original_30_card_dealer": true,
+      "original_physical_independent_replay": true,
+      "players": 6,
+      "start": 20407960000,
+      "source_job_id": 149740544445,
+      "source_run_id": 48712921714
+    }
+  ]
+}
