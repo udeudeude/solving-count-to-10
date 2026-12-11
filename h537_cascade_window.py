@@ -13,7 +13,7 @@ from random import Random
 from game import deal, play
 from standard_champions import champion_standard
 
-MODES = ("champion", "cascade", "insurance", "insurance_strict")
+MODES = ("champion", "suffix_control", "cascade", "insurance", "insurance_strict")
 STARTS = {4:(20411640000,20411641000),
           5:(20411650000,20411651000),
           6:(20411660000,20411661000)}
@@ -77,7 +77,7 @@ def hypothetical_opponents(hand,target,history,seat,n,worlds=32):
 
 def expected_window(hand,target,history,seat,n,options,mode,worlds=32):
     """Coupled opponent simulations score a contiguous chain, not rank-1 alone."""
-    if mode not in MODES[1:]:
+    if mode not in ("cascade","insurance","insurance_strict"):
         raise ValueError("invalid scoring mode")
     spent=public_spent(history)
     scores={v:0. for v in options}
@@ -107,10 +107,15 @@ class H537Window:
         self.base=champion_standard(n)
         self.changed=0
     def __call__(self,hand,target,history,seat,rng):
+        # A changed second row is outside the incumbent Bayesian suffix prior.
+        # Use a consistent playable continuation in both the candidate and
+        # a matched suffix_control arm, never silently swallow that assertion.
+        if self.mode!="champion" and len(history)>=2:
+            return min((v for v in hand if v>=target),default=min(hand))
         proposed=self.base(hand,target,history,seat,rng)
         if not isinstance(proposed,int) or proposed not in hand:
             raise AssertionError("champion card illegal")
-        if (self.mode=="champion" or len(history)!=1
+        if (self.mode in ("champion","suffix_control") or len(history)!=1
                 or seat!=(target+len(history))%self.n or target>10):
             return proposed
         if any(public_spent(history)[r]==3 for r in range(target,11)):
@@ -205,6 +210,7 @@ def trial(n,start,games=300):
     totals={m:{k:sum(data) for k,data in d.items()}
             for m,d in flags.items()}
     paired={}
+    paired_vs_suffix={}
     for mode in MODES[1:]:
         paired[mode]={}
         for metric in METRICS:
@@ -214,11 +220,24 @@ def trial(n,start,games=300):
             assert rescued-regressed==totals[mode][metric]-totals["champion"][metric]
             paired[mode][metric]={"rescues":rescued,"regressions":regressed,
                                   "two_sided_p":exact_p(rescued,regressed)}
+    for mode in ("cascade","insurance","insurance_strict"):
+        paired_vs_suffix[mode]={}
+        for metric in METRICS:
+            a,b=flags["suffix_control"][metric],flags[mode][metric]
+            rescued=sum(x==0 and y==1 for x,y in zip(a,b))
+            regressed=sum(x==1 and y==0 for x,y in zip(a,b))
+            assert rescued-regressed==totals[mode][metric]-totals["suffix_control"][metric]
+            paired_vs_suffix[mode][metric]={
+                "rescues":rescued,"regressions":regressed,
+                "two_sided_p":exact_p(rescued,regressed)}
     result={"experiment":"H537","players":n,"start":start,"games":games,
             "original_30_card_deck":True,"full_game":True,
             "first_row_identical":True,"only_one_second_row_intervener":True,
-            "approximate_posterior_not_qualified":True,"holdouts_used":False,
-            "totals":totals,"paired":paired,"changed_cards":dict(changed),
+            "approximate_posterior_not_qualified":True,
+            "same_late_suffix_control":True,"holdouts_used":False,
+            "totals":totals,"paired":paired,
+            "paired_vs_same_suffix_control":paired_vs_suffix,
+            "changed_cards":dict(changed),
             "examples":examples,
             "flags_hex":{m:{k:bytes(data).hex() for k,data in d.items()}
                          for m,d in flags.items()}}
