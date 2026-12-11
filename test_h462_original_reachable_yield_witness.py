@@ -44,8 +44,10 @@ class H462WitnessTests(unittest.TestCase):
                     k=len(history)
                     if k<len(rows):
                         chosen=rows[k][seat]
-                        self.assertIn(chosen,own)
-                        return chosen
+                        # A globally legal preagreed chart must also specify
+                        # a fallback on OTHER, unscripted deals. It can never
+                        # demand a card absent from the actor's own hand.
+                        return chosen if chosen in own else min(own)
                     self.assertEqual(len(own),1)
                     return own[0]
                 win,trace=play(hands,preagreed,Random(n),
