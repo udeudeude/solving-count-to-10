@@ -1,0 +1,34 @@
+name: H500 independent H499 original-deck physical private-gate audit
+on:
+  push:
+    paths:
+      - "H500_CAPTURED_H499_ORIGINAL_RECORDS.json"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h500_independent_private_gate_audit test_h499_private_chain_gate test_standard_four_five_six
+      - run: python -u h500_independent_private_gate_audit.py --audit-only
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409340000}
+          - {n: 4, start: 20409341000}
+          - {n: 5, start: 20409350000}
+          - {n: 5, start: 20409351000}
+          - {n: 6, start: 20409360000}
+          - {n: 6, start: 20409361000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h500_independent_private_gate_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
