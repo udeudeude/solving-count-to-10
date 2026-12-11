@@ -1,0 +1,39 @@
+name: H524 independent original SIX H521 full-game physical audit
+on:
+  push:
+    paths:
+      - "h524_independent_h521_game_audit.py"
+      - "test_h524_independent_h521_game_audit.py"
+      - "H524_FROZEN_INDEPENDENT_H521_AUDIT.md"
+      - "H523_CAPTURED_H521_ORIGINAL_FULL_GAME.json"
+      - ".github/workflows/h524-independent-h521-game-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-tamper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h524_independent_h521_game_audit
+  independent-original-physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 20410160000, offset: 0}
+          - {start: 20410160000, offset: 100}
+          - {start: 20410160000, offset: 200}
+          - {start: 20410161000, offset: 0}
+          - {start: 20410161000, offset: 100}
+          - {start: 20410161000, offset: 200}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h524_independent_h521_game_audit.py --start ${{ matrix.start }} --offset ${{ matrix.offset }} --games 100
