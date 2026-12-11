@@ -1,0 +1,38 @@
+name: H533 selective second-round ORIGINAL STANDARD four five six
+on:
+  push:
+    paths:
+      - "h533_selective_second_round_thinning.py"
+      - "test_h533_selective_second_round_thinning.py"
+      - "H533_FROZEN_SELECTIVE_SECOND_ROW_THINNING.md"
+      - ".github/workflows/h533-selective-second-round-thinning.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h533_selective_second_round_thinning
+  fresh-original-second-row:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20411440000}
+          - {players: 4, start: 20411441000}
+          - {players: 5, start: 20411450000}
+          - {players: 5, start: 20411451000}
+          - {players: 6, start: 20411460000}
+          - {players: 6, start: 20411461000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h533_selective_second_round_thinning.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 500
