@@ -1,0 +1,36 @@
+name: H474 independent H473 original source archive, physical replays and paired availability
+on:
+  push:
+    paths:
+      - 'h474_independent_signal_horizon_audit.py'
+      - 'H474_CAPTURED_H473_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h474-independent-signal-horizon-audit.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h474_independent_signal_horizon_audit.py --archive-only
+  independent-original:
+    needs: skeptical-archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20408040000}
+          - {players: 4, start: 20408041000}
+          - {players: 5, start: 20408050000}
+          - {players: 5, start: 20408051000}
+          - {players: 6, start: 20408060000}
+          - {players: 6, start: 20408061000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h474_independent_signal_horizon_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }}
