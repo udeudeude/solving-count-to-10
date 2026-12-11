@@ -16,6 +16,8 @@ class H507GeometryTests(unittest.TestCase):
     def test_genuine_original_deck_five_six_residual_counterexamples(self):
         for n in (5,6):
             result=witness(n)
+            self.assertTrue(result["full_30_card_deal_verified"])
+            self.assertEqual(len(result["original_deck_prefix"]),4 if n==5 else 3)
             self.assertTrue(result["control_win"])
             self.assertFalse(result["monopoly_override_win"])
             self.assertEqual(result["control_targets"],(8,11))
