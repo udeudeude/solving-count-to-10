@@ -1,0 +1,2189 @@
+{
+  "experiment": "H458",
+  "original_development_archive_sources": [
+    "H453_CAPTURED_H450_ORIGINAL_RECORDS.json",
+    "H456_CAPTURED_H455_ORIGINAL_RECORDS.json"
+  ],
+  "verifier_run_id": 48690202766,
+  "assertions": "All seven H458 jobs succeeded; every changed game was physically reconstructed and separately replayed. No fresh championship holdouts; purely retrospective.",
+  "total_replayed_policy_case_pairs": 195,
+  "blocks": [
+    {
+      "job_id": 149663420525,
+      "archived_original_games": 600,
+      "counts": {
+        "broadcast": {
+          "('before_target_0',)": 3,
+          "('before_target_1',)": 17,
+          "('before_target_2',)": 1,
+          "('certified_zero_other_copies',)": 2,
+          "('changed_multi_seat',)": 1,
+          "('changed_neutral',)": 4,
+          "('changed_regress',)": 17,
+          "('changed_seats',)": 22,
+          "('changed_single_seat',)": 20,
+          "('changes',)": 21,
+          "('neutral', 'created_singleton')": 2,
+          "('neutral', 'other')": 2,
+          "('regress', 'destroyed_singleton')": 17,
+          "('seat_opponent_target_upper_0',)": 2,
+          "('seat_opponent_target_upper_1',)": 18,
+          "('seat_opponent_target_upper_2',)": 2,
+          "('target_10', 'neutral')": 1,
+          "('target_10', 'regress')": 1,
+          "('target_8', 'neutral')": 1,
+          "('target_8', 'regress')": 2,
+          "('target_9', 'neutral')": 2,
+          "('target_9', 'regress')": 14,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 445,
+          "('wins_champion',)": 462
+        },
+        "nominee": {
+          "('before_target_0',)": 1,
+          "('before_target_1',)": 4,
+          "('changed_multi_seat',)": 0,
+          "('changed_regress',)": 4,
+          "('changed_rescue',)": 1,
+          "('changed_seats',)": 5,
+          "('changed_single_seat',)": 5,
+          "('changes',)": 5,
+          "('regress', 'destroyed_singleton')": 4,
+          "('rescue', 'created_singleton')": 1,
+          "('seat_opponent_target_upper_1',)": 5,
+          "('target_8', 'rescue')": 1,
+          "('target_9', 'regress')": 4,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 459,
+          "('wins_champion',)": 462
+        }
+      },
+      "experiment": "H458",
+      "first_example": {
+        "broadcast_neutral_created_singleton": 20407141121,
+        "broadcast_neutral_other": 20407140095,
+        "broadcast_regress_destroyed_singleton": 20407140004,
+        "nominee_regress_destroyed_singleton": 20407140009,
+        "nominee_rescue_created_singleton": 20407140095
+      },
+      "forensic_not_live_policy": true,
+      "observational": "H458 reuses old development cohorts, no new prospective wins",
+      "physically_replayed_only_changed_games": 26,
+      "players": 4,
+      "selected_cases": [
+        [
+          20407140009,
+          "nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140095,
+          "nominee",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407140113,
+          "nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140179,
+          "nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140004,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140009,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140041,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140075,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140095,
+          "broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407140109,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140113,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140179,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140180,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140191,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140209,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140210,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140231,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140239,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407140261,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407141114,
+          "nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407141043,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407141114,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407141121,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407141146,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407141212,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407141253,
+          "broadcast",
+          "neutral",
+          "other",
+          2,
+          3,
+          1
+        ]
+      ],
+      "trial": "H450"
+    },
+    {
+      "job_id": 149663420406,
+      "archived_original_games": 600,
+      "counts": {
+        "broadcast": {
+          "('before_target_0',)": 3,
+          "('before_target_1',)": 19,
+          "('before_target_2',)": 2,
+          "('certified_zero_other_copies',)": 3,
+          "('changed_multi_seat',)": 0,
+          "('changed_neutral',)": 9,
+          "('changed_regress',)": 15,
+          "('changed_seats',)": 24,
+          "('changed_single_seat',)": 24,
+          "('changes',)": 24,
+          "('neutral', 'created_singleton')": 3,
+          "('neutral', 'destroyed_singleton')": 6,
+          "('regress', 'destroyed_singleton')": 13,
+          "('regress', 'other')": 2,
+          "('seat_opponent_target_upper_0',)": 3,
+          "('seat_opponent_target_upper_1',)": 11,
+          "('seat_opponent_target_upper_2',)": 10,
+          "('target_5', 'neutral')": 1,
+          "('target_5', 'regress')": 1,
+          "('target_6', 'neutral')": 2,
+          "('target_6', 'regress')": 8,
+          "('target_7', 'neutral')": 5,
+          "('target_7', 'regress')": 5,
+          "('target_8', 'neutral')": 1,
+          "('target_8', 'regress')": 1,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 306,
+          "('wins_champion',)": 321
+        },
+        "nominee": {
+          "('before_target_0',)": 2,
+          "('before_target_1',)": 2,
+          "('certified_zero_other_copies',)": 2,
+          "('changed_multi_seat',)": 0,
+          "('changed_neutral',)": 2,
+          "('changed_regress',)": 2,
+          "('changed_seats',)": 4,
+          "('changed_single_seat',)": 4,
+          "('changes',)": 4,
+          "('neutral', 'created_singleton')": 2,
+          "('regress', 'destroyed_singleton')": 2,
+          "('seat_opponent_target_upper_0',)": 2,
+          "('seat_opponent_target_upper_1',)": 2,
+          "('target_5', 'neutral')": 1,
+          "('target_6', 'regress')": 1,
+          "('target_7', 'neutral')": 1,
+          "('target_7', 'regress')": 1,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 319,
+          "('wins_champion',)": 321
+        }
+      },
+      "experiment": "H458",
+      "first_example": {
+        "broadcast_neutral_created_singleton": 20407151067,
+        "broadcast_neutral_destroyed_singleton": 20407150271,
+        "broadcast_regress_destroyed_singleton": 20407150022,
+        "broadcast_regress_other": 20407150236,
+        "nominee_neutral_created_singleton": 20407151067,
+        "nominee_regress_destroyed_singleton": 20407150183
+      },
+      "forensic_not_live_policy": true,
+      "observational": "H458 reuses old development cohorts, no new prospective wins",
+      "physically_replayed_only_changed_games": 28,
+      "players": 5,
+      "selected_cases": [
+        [
+          20407150183,
+          "nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150022,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150060,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150119,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150172,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150183,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150215,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150236,
+          "broadcast",
+          "regress",
+          "other",
+          2,
+          3,
+          1
+        ],
+        [
+          20407150271,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150282,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407150293,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151038,
+          "nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151067,
+          "nominee",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407151223,
+          "nominee",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407151038,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151046,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151050,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151055,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151067,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407151092,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151125,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151151,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151190,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151193,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407151197,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151223,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407151276,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407151277,
+          "broadcast",
+          "regress",
+          "other",
+          2,
+          3,
+          1
+        ]
+      ],
+      "trial": "H450"
+    },
+    {
+      "job_id": 149663420439,
+      "archived_original_games": 600,
+      "counts": {
+        "broadcast": {
+          "('before_target_0',)": 14,
+          "('before_target_1',)": 23,
+          "('before_target_2',)": 1,
+          "('changed_multi_seat',)": 6,
+          "('changed_neutral',)": 22,
+          "('changed_regress',)": 10,
+          "('changed_rescue',)": 6,
+          "('changed_seats',)": 44,
+          "('changed_single_seat',)": 32,
+          "('changes',)": 38,
+          "('neutral', 'created_singleton')": 3,
+          "('neutral', 'destroyed_singleton')": 13,
+          "('neutral', 'other')": 6,
+          "('regress', 'destroyed_singleton')": 10,
+          "('rescue', 'created_singleton')": 6,
+          "('seat_opponent_target_upper_1',)": 29,
+          "('seat_opponent_target_upper_2',)": 15,
+          "('target_5', 'neutral')": 4,
+          "('target_6', 'neutral')": 8,
+          "('target_6', 'regress')": 5,
+          "('target_6', 'rescue')": 3,
+          "('target_7', 'neutral')": 9,
+          "('target_7', 'regress')": 3,
+          "('target_7', 'rescue')": 3,
+          "('target_8', 'neutral')": 1,
+          "('target_8', 'regress')": 2,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 135,
+          "('wins_champion',)": 139
+        },
+        "nominee": {
+          "('before_target_0',)": 3,
+          "('before_target_1',)": 2,
+          "('changed_multi_seat',)": 0,
+          "('changed_neutral',)": 1,
+          "('changed_regress',)": 1,
+          "('changed_rescue',)": 3,
+          "('changed_seats',)": 5,
+          "('changed_single_seat',)": 5,
+          "('changes',)": 5,
+          "('neutral', 'destroyed_singleton')": 1,
+          "('regress', 'destroyed_singleton')": 1,
+          "('rescue', 'created_singleton')": 3,
+          "('seat_opponent_target_upper_1',)": 2,
+          "('seat_opponent_target_upper_2',)": 3,
+          "('target_6', 'neutral')": 1,
+          "('target_6', 'rescue')": 2,
+          "('target_7', 'rescue')": 1,
+          "('target_8', 'regress')": 1,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 141,
+          "('wins_champion',)": 139
+        }
+      },
+      "experiment": "H458",
+      "first_example": {
+        "broadcast_neutral_created_singleton": 20407160255,
+        "broadcast_neutral_destroyed_singleton": 20407160004,
+        "broadcast_neutral_other": 20407160065,
+        "broadcast_regress_destroyed_singleton": 20407160225,
+        "broadcast_rescue_created_singleton": 20407160025,
+        "nominee_neutral_destroyed_singleton": 20407161285,
+        "nominee_regress_destroyed_singleton": 20407161219,
+        "nominee_rescue_created_singleton": 20407160065
+      },
+      "forensic_not_live_policy": true,
+      "observational": "H458 reuses old development cohorts, no new prospective wins",
+      "physically_replayed_only_changed_games": 43,
+      "players": 6,
+      "selected_cases": [
+        [
+          20407160065,
+          "nominee",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160274,
+          "nominee",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160004,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160025,
+          "broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160049,
+          "broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160065,
+          "broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407160075,
+          "broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407160086,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160103,
+          "broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407160154,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160164,
+          "broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160165,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160175,
+          "broadcast",
+          "neutral",
+          "other",
+          2,
+          3,
+          1
+        ],
+        [
+          20407160190,
+          "broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407160196,
+          "broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160217,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160225,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160230,
+          "broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160240,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160255,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160266,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160273,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407160274,
+          "broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407160294,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407161111,
+          "nominee",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407161219,
+          "nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161285,
+          "nominee",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161003,
+          "broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407161019,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161020,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161055,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161076,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161102,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161106,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          3,
+          2
+        ],
+        [
+          20407161111,
+          "broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407161144,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161165,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161210,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161219,
+          "broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161248,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161251,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161269,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407161285,
+          "broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ]
+      ],
+      "trial": "H450"
+    },
+    {
+      "job_id": 149663420412,
+      "archived_original_games": 600,
+      "counts": {
+        "strict_broadcast": {
+          "('before_target_0',)": 6,
+          "('before_target_1',)": 18,
+          "('certified_zero_other_copies',)": 6,
+          "('changed_multi_seat',)": 2,
+          "('changed_neutral',)": 6,
+          "('changed_regress',)": 18,
+          "('changed_seats',)": 26,
+          "('changed_single_seat',)": 22,
+          "('changes',)": 24,
+          "('neutral', 'created_singleton')": 6,
+          "('regress', 'destroyed_singleton')": 18,
+          "('seat_opponent_target_upper_0',)": 6,
+          "('seat_opponent_target_upper_1',)": 15,
+          "('seat_opponent_target_upper_2',)": 5,
+          "('target_10', 'regress')": 2,
+          "('target_8', 'neutral')": 1,
+          "('target_9', 'neutral')": 5,
+          "('target_9', 'regress')": 16,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 467,
+          "('wins_champion',)": 485
+        },
+        "strict_nominee": {
+          "('before_target_0',)": 3,
+          "('before_target_1',)": 9,
+          "('certified_zero_other_copies',)": 3,
+          "('changed_multi_seat',)": 0,
+          "('changed_neutral',)": 3,
+          "('changed_regress',)": 9,
+          "('changed_seats',)": 12,
+          "('changed_single_seat',)": 12,
+          "('changes',)": 12,
+          "('neutral', 'created_singleton')": 3,
+          "('regress', 'destroyed_singleton')": 9,
+          "('seat_opponent_target_upper_0',)": 3,
+          "('seat_opponent_target_upper_1',)": 6,
+          "('seat_opponent_target_upper_2',)": 3,
+          "('target_10', 'regress')": 2,
+          "('target_9', 'neutral')": 3,
+          "('target_9', 'regress')": 7,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 476,
+          "('wins_champion',)": 485
+        }
+      },
+      "experiment": "H458",
+      "first_example": {
+        "strict_broadcast_neutral_created_singleton": 20407340119,
+        "strict_broadcast_regress_destroyed_singleton": 20407340017,
+        "strict_nominee_neutral_created_singleton": 20407340183,
+        "strict_nominee_regress_destroyed_singleton": 20407340161
+      },
+      "forensic_not_live_policy": true,
+      "observational": "H458 reuses old development cohorts, no new prospective wins",
+      "physically_replayed_only_changed_games": 36,
+      "players": 4,
+      "selected_cases": [
+        [
+          20407340161,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340183,
+          "strict_nominee",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407340198,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340237,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340254,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340017,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340059,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340119,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407340161,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340183,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407340198,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340205,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407340237,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          3,
+          2
+        ],
+        [
+          20407340254,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341032,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341066,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341075,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341100,
+          "strict_nominee",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407341124,
+          "strict_nominee",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407341221,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341249,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341016,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341032,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341035,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341066,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          3,
+          2
+        ],
+        [
+          20407341075,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341100,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407341124,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407341221,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341236,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407341245,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407341247,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341249,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341250,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341278,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407341299,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ]
+      ],
+      "trial": "H455"
+    },
+    {
+      "job_id": 149663420448,
+      "archived_original_games": 600,
+      "counts": {
+        "strict_broadcast": {
+          "('before_target_0',)": 3,
+          "('before_target_1',)": 17,
+          "('certified_zero_other_copies',)": 3,
+          "('changed_multi_seat',)": 0,
+          "('changed_neutral',)": 8,
+          "('changed_regress',)": 12,
+          "('changed_seats',)": 20,
+          "('changed_single_seat',)": 20,
+          "('changes',)": 20,
+          "('neutral', 'created_singleton')": 3,
+          "('neutral', 'destroyed_singleton')": 5,
+          "('regress', 'destroyed_singleton')": 12,
+          "('seat_opponent_target_upper_0',)": 3,
+          "('seat_opponent_target_upper_1',)": 13,
+          "('seat_opponent_target_upper_2',)": 4,
+          "('target_4', 'neutral')": 1,
+          "('target_5', 'neutral')": 1,
+          "('target_6', 'neutral')": 6,
+          "('target_6', 'regress')": 8,
+          "('target_7', 'regress')": 4,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 302,
+          "('wins_champion',)": 314
+        },
+        "strict_nominee": {
+          "('before_target_1',)": 2,
+          "('changed_multi_seat',)": 0,
+          "('changed_regress',)": 2,
+          "('changed_seats',)": 2,
+          "('changed_single_seat',)": 2,
+          "('changes',)": 2,
+          "('regress', 'destroyed_singleton')": 2,
+          "('seat_opponent_target_upper_2',)": 2,
+          "('target_6', 'regress')": 2,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 312,
+          "('wins_champion',)": 314
+        }
+      },
+      "experiment": "H458",
+      "first_example": {
+        "strict_broadcast_neutral_created_singleton": 20407350203,
+        "strict_broadcast_neutral_destroyed_singleton": 20407350014,
+        "strict_broadcast_regress_destroyed_singleton": 20407350096,
+        "strict_nominee_regress_destroyed_singleton": 20407351020
+      },
+      "forensic_not_live_policy": true,
+      "observational": "H458 reuses old development cohorts, no new prospective wins",
+      "physically_replayed_only_changed_games": 22,
+      "players": 5,
+      "selected_cases": [
+        [
+          20407350014,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407350021,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407350048,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407350096,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407350168,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407350203,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407350284,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351020,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351211,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351008,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351020,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351047,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351057,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351085,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351106,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351126,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407351165,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351209,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351210,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407351211,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351232,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407351298,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ]
+      ],
+      "trial": "H455"
+    },
+    {
+      "job_id": 149663420532,
+      "archived_original_games": 600,
+      "counts": {
+        "strict_broadcast": {
+          "('before_target_0',)": 7,
+          "('before_target_1',)": 24,
+          "('before_target_2',)": 3,
+          "('changed_multi_seat',)": 2,
+          "('changed_neutral',)": 19,
+          "('changed_regress',)": 12,
+          "('changed_rescue',)": 3,
+          "('changed_seats',)": 36,
+          "('changed_single_seat',)": 32,
+          "('changes',)": 34,
+          "('neutral', 'created_singleton')": 2,
+          "('neutral', 'destroyed_singleton')": 13,
+          "('neutral', 'other')": 4,
+          "('regress', 'destroyed_singleton')": 11,
+          "('regress', 'other')": 1,
+          "('rescue', 'created_singleton')": 3,
+          "('seat_opponent_target_upper_1',)": 22,
+          "('seat_opponent_target_upper_2',)": 14,
+          "('target_4', 'regress')": 2,
+          "('target_5', 'neutral')": 2,
+          "('target_5', 'regress')": 2,
+          "('target_6', 'neutral')": 6,
+          "('target_6', 'regress')": 5,
+          "('target_6', 'rescue')": 1,
+          "('target_7', 'neutral')": 10,
+          "('target_7', 'regress')": 3,
+          "('target_7', 'rescue')": 2,
+          "('target_8', 'neutral')": 1,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 144,
+          "('wins_champion',)": 153
+        },
+        "strict_nominee": {
+          "('before_target_1',)": 5,
+          "('before_target_2',)": 1,
+          "('changed_multi_seat',)": 0,
+          "('changed_neutral',)": 4,
+          "('changed_regress',)": 2,
+          "('changed_seats',)": 6,
+          "('changed_single_seat',)": 6,
+          "('changes',)": 6,
+          "('neutral', 'destroyed_singleton')": 3,
+          "('neutral', 'other')": 1,
+          "('regress', 'destroyed_singleton')": 2,
+          "('seat_opponent_target_upper_1',)": 1,
+          "('seat_opponent_target_upper_2',)": 5,
+          "('target_5', 'regress')": 1,
+          "('target_6', 'neutral')": 1,
+          "('target_6', 'regress')": 1,
+          "('target_7', 'neutral')": 3,
+          "('total_games',)": 600,
+          "('wins_challenger',)": 151,
+          "('wins_champion',)": 153
+        }
+      },
+      "experiment": "H458",
+      "first_example": {
+        "strict_broadcast_neutral_created_singleton": 20407360067,
+        "strict_broadcast_neutral_destroyed_singleton": 20407360017,
+        "strict_broadcast_neutral_other": 20407360018,
+        "strict_broadcast_regress_destroyed_singleton": 20407360004,
+        "strict_broadcast_regress_other": 20407361039,
+        "strict_broadcast_rescue_created_singleton": 20407360285,
+        "strict_nominee_neutral_destroyed_singleton": 20407360113,
+        "strict_nominee_neutral_other": 20407361210,
+        "strict_nominee_regress_destroyed_singleton": 20407360173
+      },
+      "forensic_not_live_policy": true,
+      "observational": "H458 reuses old development cohorts, no new prospective wins",
+      "physically_replayed_only_changed_games": 40,
+      "players": 6,
+      "selected_cases": [
+        [
+          20407360113,
+          "strict_nominee",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360173,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360004,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360017,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360018,
+          "strict_broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407360046,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360051,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360065,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360067,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407360084,
+          "strict_broadcast",
+          "neutral",
+          "other",
+          2,
+          3,
+          1
+        ],
+        [
+          20407360113,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360123,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360138,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360140,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360173,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360202,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360234,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360236,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360246,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407360285,
+          "strict_broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407361063,
+          "strict_nominee",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361134,
+          "strict_nominee",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361210,
+          "strict_nominee",
+          "neutral",
+          "other",
+          2,
+          3,
+          1
+        ],
+        [
+          20407361215,
+          "strict_nominee",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361039,
+          "strict_broadcast",
+          "regress",
+          "other",
+          2,
+          3,
+          1
+        ],
+        [
+          20407361055,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361063,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361079,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361134,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361181,
+          "strict_broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407361182,
+          "strict_broadcast",
+          "neutral",
+          "created_singleton",
+          0,
+          1,
+          1
+        ],
+        [
+          20407361210,
+          "strict_broadcast",
+          "neutral",
+          "other",
+          2,
+          3,
+          1
+        ],
+        [
+          20407361215,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361228,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361241,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361242,
+          "strict_broadcast",
+          "neutral",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361248,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361258,
+          "strict_broadcast",
+          "regress",
+          "destroyed_singleton",
+          1,
+          2,
+          1
+        ],
+        [
+          20407361283,
+          "strict_broadcast",
+          "neutral",
+          "other",
+          0,
+          2,
+          2
+        ],
+        [
+          20407361297,
+          "strict_broadcast",
+          "rescue",
+          "created_singleton",
+          0,
+          1,
+          1
+        ]
+      ],
+      "trial": "H455"
+    }
+  ]
+}
