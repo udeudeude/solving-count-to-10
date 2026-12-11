@@ -1,0 +1,36 @@
+name: H512 independent physical reserved exchange forensic audit
+on:
+  push:
+    paths:
+      - "h512_independent_reserved_audit.py"
+      - "H512_FROZEN_INDEPENDENT_RESERVED_AUDIT.md"
+      - "H512_CAPTURED_H511_ORIGINAL_RECORDS.json"
+      - ".github/workflows/h512-independent-reserved-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h512_independent_reserved_audit.py --audit-only
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409740000}
+          - {n: 4, start: 20409741000}
+          - {n: 5, start: 20409750000}
+          - {n: 5, start: 20409751000}
+          - {n: 6, start: 20409760000}
+          - {n: 6, start: 20409761000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h512_independent_reserved_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
