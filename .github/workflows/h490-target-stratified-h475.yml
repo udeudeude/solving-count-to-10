@@ -1,0 +1,36 @@
+name: H490 stratify all H475 fixed-prefix rescue positions by public target
+on:
+  push:
+    paths:
+      - "h490_target_stratified_h475.py"
+      - "test_h490_target_stratified_h475.py"
+      - "H490_FROZEN_TARGET_STRATIFICATION.md"
+      - ".github/workflows/h490-target-stratified-h475.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h490_target_stratified_h475
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20408240000}
+          - {n: 4, start: 20408241000}
+          - {n: 5, start: 20408250000}
+          - {n: 5, start: 20408251000}
+          - {n: 6, start: 20408260000}
+          - {n: 6, start: 20408261000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h490_target_stratified_h475.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
