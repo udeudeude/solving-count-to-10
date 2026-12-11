@@ -1,0 +1,37 @@
+name: H470 obsolete two-round mathematical channel and new all-count original census
+on:
+  push:
+    paths:
+      - 'h470_obsolete_order_channel.py'
+      - 'test_h470_obsolete_order_channel.py'
+      - 'H470_FROZEN_OBSOLETE_ORDER_CHANNEL.md'
+      - '.github/workflows/h470-obsolete-order-channel.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h470_obsolete_order_channel test_standard_four_five_six
+  original:
+    needs: skeptic
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - players: 4
+            start: 20407940000
+          - players: 5
+            start: 20407950000
+          - players: 6
+            start: 20407960000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h470_obsolete_order_channel.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
