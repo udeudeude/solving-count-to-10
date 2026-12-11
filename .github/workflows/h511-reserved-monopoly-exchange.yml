@@ -1,0 +1,36 @@
+name: H511 reserved monopoly exchange original 4 5 6
+on:
+  push:
+    paths:
+      - "h511_reserved_monopoly_exchange.py"
+      - "test_h511_reserved_monopoly_exchange.py"
+      - "H511_FROZEN_RESERVED_MONOPOLY_EXCHANGE.md"
+      - ".github/workflows/h511-reserved-monopoly-exchange.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h511_reserved_monopoly_exchange test_h506_target_monopoly
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409740000}
+          - {n: 4, start: 20409741000}
+          - {n: 5, start: 20409750000}
+          - {n: 5, start: 20409751000}
+          - {n: 6, start: 20409760000}
+          - {n: 6, start: 20409761000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h511_reserved_monopoly_exchange.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
