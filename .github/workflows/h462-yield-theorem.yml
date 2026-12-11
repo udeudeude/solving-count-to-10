@@ -1,0 +1,19 @@
+name: H462 independent original-deck YIELD rescue theorem
+on:
+  push:
+    paths:
+      - 'h462_original_reachable_yield_witness.py'
+      - 'test_h462_original_reachable_yield_witness.py'
+      - 'H462_ORIGINAL_DECK_YIELD_RESCUE_THEOREM.md'
+      - '.github/workflows/h462-yield-theorem.yml'
+  workflow_dispatch:
+jobs:
+  math-and-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h462_original_reachable_yield_witness.py
+      - run: python -m unittest -v test_h462_original_reachable_yield_witness test_standard_four_five_six
