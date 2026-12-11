@@ -1,0 +1,19 @@
+name: H464 exact FOUR seventh-round target yield threshold
+on:
+  push:
+    paths:
+      - 'h464_four_terminal_yield_threshold.py'
+      - 'test_h464_four_terminal_yield_threshold.py'
+      - 'H464_FOUR_TERMINAL_YIELD_POSTERIOR_THEOREM.md'
+      - '.github/workflows/h464-four-terminal-yield.yml'
+  workflow_dispatch:
+jobs:
+  exhaustive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h464_four_terminal_yield_threshold.py
+      - run: python -m unittest -v test_h464_four_terminal_yield_threshold test_standard_four_five_six
