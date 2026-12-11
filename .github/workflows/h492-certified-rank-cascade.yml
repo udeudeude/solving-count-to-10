@@ -1,0 +1,36 @@
+name: H492 certified numerical monopoly cascade original 4 5 6
+on:
+  push:
+    paths:
+      - "h492_certified_rank_cascade.py"
+      - "test_h492_certified_rank_cascade.py"
+      - "H492_FROZEN_CERTIFIED_RANK_CASCADE.md"
+      - ".github/workflows/h492-certified-rank-cascade.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h492_certified_rank_cascade
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409140000}
+          - {n: 4, start: 20409141000}
+          - {n: 5, start: 20409150000}
+          - {n: 5, start: 20409151000}
+          - {n: 6, start: 20409160000}
+          - {n: 6, start: 20409161000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h492_certified_rank_cascade.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
