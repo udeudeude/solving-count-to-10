@@ -1,0 +1,5 @@
+# H520 separately frozen H519 original source audit
+
+Six prospectively defined 500-deal original ONE-CARD FOUR/FIVE/SIX first-row source cohorts, total 3,000, all seven [H519 source jobs success](https://github.com/udeudeude/solving-count-to-10/actions/runs/48835805064). Complete source logs and **108,000 literal source bits** (3,000 deals x six modes x six metrics) archived in [H520_CAPTURED_H519_ORIGINAL_OPENINGS.json](H520_CAPTURED_H519_ORIGINAL_OPENINGS.json).
+
+H520 code deliberately imports NEITHER H519 NOR H516. It reimplements every one-hand public claimant selection, physical original deal generation, actual champion first row and independent physical singleton/depletion scorer. It checks each of the 108,000 bits and six source metric totals per mode against exact original deals, replays reference first rounds through real game engine, and includes unit tests that corrupt both an individual outcome bit and an aggregate result. It is **not** a complete-game winning audit or evidence of champion promotion. The separate seven-job auditor must pass before independent corroboration is claimed.
