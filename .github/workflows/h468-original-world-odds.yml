@@ -1,0 +1,19 @@
+name: H468 exact restricted H466 worlds original dealer odds
+on:
+  push:
+    paths:
+      - 'H468_ORIGINAL_DEALER_WORLD_ODDS.md'
+      - 'h468_bayesian_world_odds.py'
+      - 'test_h468_bayesian_world_odds.py'
+      - '.github/workflows/h468-original-world-odds.yml'
+  workflow_dispatch:
+jobs:
+  independently-checked:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h468_bayesian_world_odds.py
+      - run: python -m unittest -v test_h468_bayesian_world_odds test_h466_indistinguishable_yield_worlds test_standard_four_five_six
