@@ -1,0 +1,38 @@
+name: H539 private temporal saturation exact STANDARD theorem and games
+on:
+  push:
+    paths:
+      - "h539_private_temporal_saturation.py"
+      - "test_h539_private_temporal_saturation.py"
+      - "H539_FROZEN_PRIVATE_TEMPORAL_SATURATION.md"
+      - ".github/workflows/h539-temporal-saturation.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h539_private_temporal_saturation
+  original-complete-games:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20411940000}
+          - {players: 4, start: 20411941000}
+          - {players: 5, start: 20411950000}
+          - {players: 5, start: 20411951000}
+          - {players: 6, start: 20411960000}
+          - {players: 6, start: 20411961000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h539_private_temporal_saturation.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
