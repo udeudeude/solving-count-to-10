@@ -1,0 +1,36 @@
+name: H495 certified last-copy preservation original four five six
+on:
+  push:
+    paths:
+      - "h495_preserve_last_copy.py"
+      - "test_h495_preserve_last_copy.py"
+      - "H495_FROZEN_LAST_COPY_PRESERVATION.md"
+      - ".github/workflows/h495-preserve-last-copy.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h495_preserve_last_copy test_h494_no_premature_monopoly
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409240000}
+          - {n: 4, start: 20409241000}
+          - {n: 5, start: 20409250000}
+          - {n: 5, start: 20409251000}
+          - {n: 6, start: 20409260000}
+          - {n: 6, start: 20409261000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h495_preserve_last_copy.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
