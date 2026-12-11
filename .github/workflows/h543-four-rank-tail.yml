@@ -1,0 +1,39 @@
+name: H543 exact four-rank overlays and original openings
+on:
+  push:
+    paths:
+      - "h543_four_rank_tail.cpp"
+      - "h543_four_rank_mask_trial.py"
+      - "test_h543_four_rank_mask.py"
+      - "H543_FROZEN_FOUR_RANK_TAIL.md"
+      - ".github/workflows/h543-four-rank-tail.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h543_four_rank_mask test_standard_four_five_six
+  original-openings:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20412040000}
+          - {players: 4, start: 20412041000}
+          - {players: 5, start: 20412050000}
+          - {players: 5, start: 20412051000}
+          - {players: 6, start: 20412060000}
+          - {players: 6, start: 20412061000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h543_four_rank_mask_trial.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
