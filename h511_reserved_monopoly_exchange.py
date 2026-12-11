@@ -179,8 +179,12 @@ def trial(players, start, games=300):
                 else:
                     assert hist==histories["champion"]
             if mode.startswith("reserve_"):
-                assert not policy.reservations, "reservation not consumed by an actual later row"
-                assert sum(policy.reservations_honored.values()) == policy.changes["total"]
+                # A winning intervention can end the game immediately;
+                # then an unplayed reservation is legal, not a protocol leak.
+                if policy.reservations:
+                    assert won, "unfinished reservation in a completed losing game"
+                assert (sum(policy.reservations_honored.values()) +
+                        len(policy.reservations) == policy.changes["total"])
             dead=earliest_public_extinction(hist)
             if dead:
                 assert not won
