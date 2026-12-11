@@ -33,7 +33,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low","h210_parity_even_holder","h210_parity_odd_holder","h222_guard_obsolete","h222_guard_reroute","h230_mono_six","h230_two_six","h231_distance2","h231_distance3","h231_distance4","h247_one_shot","h248_elected_one_shot","h252_noisy_one","h265_rotate","h265_after_spender","h267_rotate_next","h268_least_exposed","h270_waiver","h270_force","h272_dual_certified","h276_shift_adjacent","h307_h295","h310_concentrated","h310_dispersed","h314_low","h314_high","h317_duplicate_cyclic","h317_low","h323_certificate","h323_mutex","h326_obsolete","h326_duplicate","h328_minimal","h331_phase","h340_public_card","h348_conserve","h348_promote2","h351_sparse2","h358_baseline_min4","h358_idle_min5","h358_idle_cycle5","h360_chain","h360_resource","h361_phase2","h361_phase23","h363_00","h363_01","h363_10","h363_11"):
+    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low","h210_parity_even_holder","h210_parity_odd_holder","h222_guard_obsolete","h222_guard_reroute","h230_mono_six","h230_two_six","h231_distance2","h231_distance3","h231_distance4","h247_one_shot","h248_elected_one_shot","h252_noisy_one","h265_rotate","h265_after_spender","h267_rotate_next","h268_least_exposed","h270_waiver","h270_force","h272_dual_certified","h276_shift_adjacent","h307_h295","h310_concentrated","h310_dispersed","h314_low","h314_high","h317_duplicate_cyclic","h317_low","h323_certificate","h323_mutex","h326_obsolete","h326_duplicate","h328_minimal","h331_phase","h340_public_card","h348_conserve","h348_promote2","h351_sparse2","h358_baseline_min4","h358_idle_min5","h358_idle_cycle5","h360_chain","h360_resource","h361_phase2","h361_phase23","h363_00","h363_01","h363_10","h363_11","h521_tri_heavy"):
         raise ValueError("preagreed ordering and opening only")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
@@ -340,6 +340,13 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         # Never substitute any H358/H360 posterior for the 01/10 bridges.
         from h363_factorial_rank_five_six import H363Opening
         reference = H363Opening(reference_id.replace("h363_", ""))
+    elif reference_id == "h521_tri_heavy":
+        # H521 has a DIFFERENT rank1/rank2/rank3 public claimant
+        # and private duplicate-heavy rank4..10 filler first row.
+        # Recondition EVERY hypothetical original private five-card hand
+        # on the actual H521 first-three-row policy, never H196's history.
+        from h521_tri_heavy_coherent_six import H521Opening
+        reference = H521Opening()
     elif reference_id == "h116":
         # H116 has the same first three rounds as the old shield, but
         # a different fourth-round prescription in certified-zero states.
