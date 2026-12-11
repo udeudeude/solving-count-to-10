@@ -1,0 +1,17 @@
+name: H486 independent exact weighted coalition mathematics
+on:
+  push:
+    paths:
+      - "H486_WEIGHTED_TEN_COALITION_THEOREM.md"
+      - "test_h486_weighted_ten_coalition.py"
+      - ".github/workflows/h486-weighted-ten-math.yml"
+  workflow_dispatch:
+jobs:
+  independent-math:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h486_weighted_ten_coalition test_h484_balanced_ten_coalition
