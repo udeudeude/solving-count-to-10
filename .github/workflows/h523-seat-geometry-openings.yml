@@ -1,0 +1,38 @@
+name: H523 original standard 4 5 6 nominee seating openings
+on:
+  push:
+    paths:
+      - "h523_seat_geometry_openings.py"
+      - "test_h523_seat_geometry_openings.py"
+      - "H523_FROZEN_SEAT_GEOMETRY_OPENINGS.md"
+      - ".github/workflows/h523-seat-geometry-openings.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h523_seat_geometry_openings
+  original-openings:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20410240000}
+          - {players: 4, start: 20410241000}
+          - {players: 5, start: 20410250000}
+          - {players: 5, start: 20410251000}
+          - {players: 6, start: 20410260000}
+          - {players: 6, start: 20410261000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h523_seat_geometry_openings.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 500
