@@ -1,0 +1,33 @@
+name: H489 independently audit H488 original ceiling and proxy
+on:
+  push:
+    paths:
+      - "H489_CAPTURED_H488_ORIGINAL_RECORDS.json"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h489_independent_terminal_ceiling_audit
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20408940000}
+          - {n: 4, start: 20408941000}
+          - {n: 5, start: 20408950000}
+          - {n: 5, start: 20408951000}
+          - {n: 6, start: 20408960000}
+          - {n: 6, start: 20408961000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h489_independent_terminal_ceiling_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
