@@ -1,0 +1,38 @@
+name: H544 independent original H543 physical and tamper audit
+on:
+  push:
+    paths:
+      - "h544_independent_four_rank_audit.py"
+      - "test_h544_independent_four_rank_audit.py"
+      - "H544_CAPTURED_H543_ORIGINAL_OPENINGS.json"
+      - ".github/workflows/h544-independent-h543-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h544_independent_four_rank_audit
+  physical-original-replay:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20412040000}
+          - {players: 4, start: 20412041000}
+          - {players: 5, start: 20412050000}
+          - {players: 5, start: 20412051000}
+          - {players: 6, start: 20412060000}
+          - {players: 6, start: 20412061000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h544_independent_four_rank_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }}
