@@ -1,0 +1,11 @@
+# H532 frozen independent original-physical H529 archive audit
+
+December 11, 2026. Initiated **after** the 3,000 new original second-round H529 outcomes were fully captured in immutable [H531 source archive](H531_CAPTURED_H529_ORIGINAL_SECOND_ROUNDS.json). This is independent second-source skeptical verification, **not** a new tactical claim or second set of original development deals.
+
+An independent Python original-deck simulator [h532_independent_second_round_audit.py](h532_independent_second_round_audit.py) NEVER imports `game.deal`, `game.play`, H529's selector, H528 selector or H529 physical scorer. It explicitly generates and shuffles 30 cards with three copies of each rank, deals seats by the original seat-striding operation, independently accounts for actual cards, and resolves simultaneous unique-rank counting. It imports only the *actual qualified champion policy* to reproduce exactly the authentic public first row and real control's second row; that dependency is necessary for a true same-prefix comparison. Alternative policies are independently reimplemented from H529's frozen public-mask and own-hand specification, including obsolete/future fallback.
+
+For each of the exact six original development cohorts FOUR20411340000/41000, FIVE20411350000/51000, SIX20411360000/61000, a separate GitHub job reruns all **500** original physical shuffles and every action and metric in four modes, independently comparing **all 12,000 archived binary metric bytes per 500-game shard** with the original literal hex flags. One seventh skeptical job checks malformed archive metadata, modified outcome bits, sample original physical dealer, actual target singleton logic and one-card legal behavior. Total **72,000 source bits**, independently reconstructed in six original-game replay jobs.
+
+Run [H532 independent seven-job verification](https://github.com/udeudeude/solving-count-to-10/actions/workflows/h532-independent-second-round-audit.yml). Do not claim success without all seven jobs passing. No THREE optimization, holdouts, full-game improvement or revised historical pilot.
+
+The H529 complete source comparisons already proved a stark **negative** for naive nonselective second-row role reassignment. This audit is deliberately designed to catch origin/metric mismatches, not manufacture favorable conclusions.

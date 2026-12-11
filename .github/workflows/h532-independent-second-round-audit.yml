@@ -1,0 +1,39 @@
+name: H532 independent all H529 original second-row archive physical replay
+on:
+  push:
+    paths:
+      - "h532_independent_second_round_audit.py"
+      - "test_h532_independent_second_round_audit.py"
+      - "H532_FROZEN_INDEPENDENT_H529_AUDIT.md"
+      - "H531_CAPTURED_H529_ORIGINAL_SECOND_ROUNDS.json"
+      - ".github/workflows/h532-independent-second-round-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h532_independent_second_round_audit
+  six-original-physical-audits:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20411340000}
+          - {players: 4, start: 20411341000}
+          - {players: 5, start: 20411350000}
+          - {players: 5, start: 20411351000}
+          - {players: 6, start: 20411360000}
+          - {players: 6, start: 20411361000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h532_independent_second_round_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 500
