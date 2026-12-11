@@ -1,0 +1,35 @@
+name: H502 independent global private veto original physical audit
+on:
+  push:
+    paths:
+      - "H502_CAPTURED_H501_ORIGINAL_RECORDS.json"
+      - ".github/workflows/h502-independent-global-veto-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h502_independent_global_veto_audit test_h501_global_private_veto test_standard_four_five_six
+      - run: python -u h502_independent_global_veto_audit.py --audit-only
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409440000}
+          - {n: 4, start: 20409441000}
+          - {n: 5, start: 20409450000}
+          - {n: 5, start: 20409451000}
+          - {n: 6, start: 20409460000}
+          - {n: 6, start: 20409461000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h502_independent_global_veto_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
