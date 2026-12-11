@@ -56,13 +56,24 @@ class H479PrivateTenBeacon:
             remaining=sorted({v for v in hand if v<first_target})
             if first_card<first_target and remaining:
                 return remaining[-1] if 10 in hand else remaining[0]
-        if pos==begin+2 and target==10 and decode(history,self.players) is True:
-            if seat==0 and 10 in hand:
-                return 10
-            if seat==1 and 10 in hand:
-                alternatives=sorted(set(v for v in hand if v!=10))
-                if alternatives:
-                    return alternatives[0]
+        if pos==begin+2:
+            bit=decode(history,self.players)
+            if bit is not None:
+                # The champion's endgame Bayesian posterior conditions on the
+                # champion's OWN original opening. The signal changed that
+                # opening, so blindly reusing its tables is mathematically
+                # invalid and for FOUR can assert on empty seat support.
+                # Frozen smoke-test amendment: intentionally conservative
+                # LEGAL terminal fallback, independently evaluated as a
+                # complete package, not a correctly conditioned posterior.
+                if target==10 and bit is True:
+                    if seat==0 and 10 in hand:
+                        return 10
+                    if seat==1 and 10 in hand:
+                        alternatives=sorted(set(v for v in hand if v!=10))
+                        if alternatives:
+                            return alternatives[0]
+                return min(hand)
         return self.baseline(hand,target,history,seat,rng)
 
 
