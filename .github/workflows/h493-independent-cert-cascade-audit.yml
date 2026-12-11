@@ -1,0 +1,38 @@
+name: H493 independent original 1800-game archive and premature-rank audit
+on:
+  push:
+    paths:
+      - "h493_independent_certified_cascade_audit.py"
+      - "test_h493_independent_certified_cascade_audit.py"
+      - "H493_CAPTURED_H492_ORIGINAL_RECORDS.json"
+      - "H493_FROZEN_INDEPENDENT_CERTIFICATE_AUDIT.md"
+      - ".github/workflows/h493-independent-cert-cascade-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h493_independent_certified_cascade_audit test_h494_no_premature_monopoly
+      - run: python -u h493_independent_certified_cascade_audit.py --audit-only
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409140000}
+          - {n: 4, start: 20409141000}
+          - {n: 5, start: 20409150000}
+          - {n: 5, start: 20409151000}
+          - {n: 6, start: 20409160000}
+          - {n: 6, start: 20409161000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h493_independent_certified_cascade_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
