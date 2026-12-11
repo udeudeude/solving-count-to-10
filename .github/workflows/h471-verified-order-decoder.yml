@@ -1,0 +1,18 @@
+name: H471 certified obsolete order-bit public decoder theorem
+on:
+  push:
+    paths:
+      - 'h471_verified_order_decoder.py'
+      - 'test_h471_verified_order_decoder.py'
+      - 'H471_PUBLICLY_VERIFIABLE_OBSOLETE_ORDER_THEOREM.md'
+      - '.github/workflows/h471-verified-order-decoder.yml'
+  workflow_dispatch:
+jobs:
+  mathematical-and-original-deck-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h471_verified_order_decoder test_standard_four_five_six
