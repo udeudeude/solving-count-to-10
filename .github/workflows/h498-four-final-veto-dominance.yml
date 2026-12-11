@@ -1,0 +1,17 @@
+name: H498 FOUR seventh-row certified hoarding dominance
+on:
+  push:
+    paths:
+      - "H498_FOUR_FINAL_VETO_DOMINANCE.md"
+      - "test_h498_four_terminal_veto_dominance.py"
+      - ".github/workflows/h498-four-final-veto-dominance.yml"
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h498_four_terminal_veto_dominance test_h496_counted_certificate_dominance test_standard_four_five_six
