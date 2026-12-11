@@ -1,0 +1,36 @@
+name: H501 global private monopoly veto full original four five six
+on:
+  push:
+    paths:
+      - "h501_global_private_veto.py"
+      - "test_h501_global_private_veto.py"
+      - "H501_FROZEN_GLOBAL_PRIVATE_VETO.md"
+      - ".github/workflows/h501-global-private-veto.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h501_global_private_veto test_h499_private_chain_gate
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409440000}
+          - {n: 4, start: 20409441000}
+          - {n: 5, start: 20409450000}
+          - {n: 5, start: 20409451000}
+          - {n: 6, start: 20409460000}
+          - {n: 6, start: 20409461000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h501_global_private_veto.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
