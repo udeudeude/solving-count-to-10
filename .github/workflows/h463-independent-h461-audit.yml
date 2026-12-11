@@ -1,0 +1,38 @@
+name: H463 independent H461 six-block original archive and physical audit
+on:
+  push:
+    paths:
+      - 'h463_independent_h461_archive.py'
+      - 'test_h463_independent_h461_archive.py'
+      - 'H463_CAPTURED_H461_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h463-independent-h461-audit.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h463_independent_h461_archive
+      - run: python -u h463_independent_h461_archive.py --archive-only
+  physical:
+    needs: archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20407640000}
+          - {players: 4, start: 20407641000}
+          - {players: 5, start: 20407650000}
+          - {players: 5, start: 20407651000}
+          - {players: 6, start: 20407660000}
+          - {players: 6, start: 20407661000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h463_independent_h461_archive.py --players ${{ matrix.players }} --start ${{ matrix.start }}
