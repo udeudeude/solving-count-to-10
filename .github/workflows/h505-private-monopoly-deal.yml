@@ -1,0 +1,19 @@
+name: H505 exact private rank monopoly physical dealer frequencies
+on:
+  push:
+    paths:
+      - "h505_private_monopoly_deal_theorem.py"
+      - "test_h505_private_monopoly_deal_theorem.py"
+      - "H505_ORIGINAL_DEAL_PRIVATE_MONOPOLY_FREQUENCIES.md"
+      - ".github/workflows/h505-private-monopoly-deal.yml"
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h505_private_monopoly_deal_theorem test_standard_four_five_six
+      - run: python -u h505_private_monopoly_deal_theorem.py
