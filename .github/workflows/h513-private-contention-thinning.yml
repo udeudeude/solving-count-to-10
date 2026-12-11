@@ -1,0 +1,19 @@
+name: H513 exact private multiplicity slotted contention
+on:
+  push:
+    paths:
+      - "h513_private_contention_thinning.py"
+      - "test_h513_private_contention_thinning.py"
+      - "H513_PRIVATE_MULTIPLICITY_ALOHA_THEOREM.md"
+      - ".github/workflows/h513-private-contention-thinning.yml"
+  workflow_dispatch:
+jobs:
+  exact-math:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h513_private_contention_thinning
+      - run: python -u h513_private_contention_thinning.py
