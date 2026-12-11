@@ -1,0 +1,1425 @@
+{
+  "experiment": "H491",
+  "kind": "captured H490 job-complete original H475 replays; retrospective NOT new games",
+  "source_run_id": 48764557697,
+  "source_run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/48764557697",
+  "source_head_sha": "a7a92a248ac0e064ecd50f9a00c07b24d8f2ab02",
+  "all_seven_jobs_success": true,
+  "original_blocks": [
+    {
+      "archive_exact_winner_bits_verified": true,
+      "by_public_target": {
+        "1": {},
+        "2": {
+          "champion_losses": 3,
+          "champion_wins": 0,
+          "irreparable_losses": 3,
+          "oracle_wins": 0,
+          "seen": 3
+        },
+        "3": {
+          "champion_losses": 4,
+          "champion_wins": 0,
+          "irreparable_losses": 4,
+          "oracle_wins": 0,
+          "seen": 4
+        },
+        "4": {
+          "champion_losses": 7,
+          "champion_wins": 0,
+          "irreparable_losses": 7,
+          "oracle_wins": 0,
+          "seen": 7
+        },
+        "5": {
+          "champion_losses": 5,
+          "champion_wins": 0,
+          "irreparable_losses": 5,
+          "oracle_wins": 0,
+          "seen": 5
+        },
+        "6": {
+          "champion_losses": 8,
+          "champion_wins": 0,
+          "irreparable_losses": 8,
+          "oracle_wins": 0,
+          "seen": 8
+        },
+        "7": {
+          "champion_losses": 10,
+          "champion_wins": 4,
+          "irreparable_losses": 10,
+          "oracle_wins": 4,
+          "seen": 14
+        },
+        "8": {
+          "champion_losses": 18,
+          "champion_wins": 31,
+          "irreparable_losses": 17,
+          "oracle_wins": 32,
+          "repair_distance_1": 1,
+          "repairable_losses": 1,
+          "seen": 49
+        },
+        "9": {
+          "champion_losses": 12,
+          "champion_wins": 35,
+          "irreparable_losses": 12,
+          "oracle_wins": 35,
+          "seen": 47
+        },
+        "10": {
+          "champion_losses": 2,
+          "champion_wins": 40,
+          "irreparable_losses": 2,
+          "oracle_wins": 40,
+          "seen": 42
+        }
+      },
+      "counts": {
+        "all_games": 300,
+        "early_wins": 121,
+        "phase_reached": 179
+      },
+      "examples": {
+        "target_10_impossible": {
+          "response": [
+            3,
+            5,
+            10,
+            10
+          ],
+          "seed": 20408240021,
+          "target": 10
+        },
+        "target_2_impossible": {
+          "response": [
+            7,
+            9,
+            5,
+            7
+          ],
+          "seed": 20408240027,
+          "target": 2
+        },
+        "target_3_impossible": {
+          "response": [
+            8,
+            9,
+            7,
+            1
+          ],
+          "seed": 20408240098,
+          "target": 3
+        },
+        "target_4_impossible": {
+          "response": [
+            7,
+            8,
+            10,
+            6
+          ],
+          "seed": 20408240017,
+          "target": 4
+        },
+        "target_5_impossible": {
+          "response": [
+            8,
+            10,
+            9,
+            9
+          ],
+          "seed": 20408240023,
+          "target": 5
+        },
+        "target_6_impossible": {
+          "response": [
+            8,
+            1,
+            10,
+            10
+          ],
+          "seed": 20408240003,
+          "target": 6
+        },
+        "target_7_impossible": {
+          "response": [
+            9,
+            7,
+            10,
+            10
+          ],
+          "seed": 20408240033,
+          "target": 7
+        },
+        "target_8_impossible": {
+          "response": [
+            8,
+            6,
+            10,
+            6
+          ],
+          "seed": 20408240007,
+          "target": 8
+        },
+        "target_8_repair": {
+          "distance": 1,
+          "response": [
+            3,
+            8,
+            8,
+            10
+          ],
+          "seed": 20408240091,
+          "target": 8
+        },
+        "target_9_impossible": {
+          "response": [
+            5,
+            4,
+            10,
+            10
+          ],
+          "seed": 20408240072,
+          "target": 9
+        }
+      },
+      "experiment": "H490",
+      "games": 300,
+      "players": 4,
+      "start": 20408240000,
+      "status": "retrospective H475 prior development, not independent holdout"
+    },
+    {
+      "archive_exact_winner_bits_verified": true,
+      "by_public_target": {
+        "1": {},
+        "2": {
+          "champion_losses": 1,
+          "champion_wins": 0,
+          "irreparable_losses": 1,
+          "oracle_wins": 0,
+          "seen": 1
+        },
+        "3": {
+          "champion_losses": 3,
+          "champion_wins": 0,
+          "irreparable_losses": 3,
+          "oracle_wins": 0,
+          "seen": 3
+        },
+        "4": {
+          "champion_losses": 7,
+          "champion_wins": 0,
+          "irreparable_losses": 7,
+          "oracle_wins": 0,
+          "seen": 7
+        },
+        "5": {
+          "champion_losses": 6,
+          "champion_wins": 0,
+          "irreparable_losses": 6,
+          "oracle_wins": 0,
+          "seen": 6
+        },
+        "6": {
+          "champion_losses": 9,
+          "champion_wins": 0,
+          "irreparable_losses": 9,
+          "oracle_wins": 0,
+          "seen": 9
+        },
+        "7": {
+          "champion_losses": 14,
+          "champion_wins": 6,
+          "irreparable_losses": 14,
+          "oracle_wins": 6,
+          "seen": 20
+        },
+        "8": {
+          "champion_losses": 10,
+          "champion_wins": 28,
+          "irreparable_losses": 10,
+          "oracle_wins": 28,
+          "seen": 38
+        },
+        "9": {
+          "champion_losses": 10,
+          "champion_wins": 41,
+          "irreparable_losses": 7,
+          "oracle_wins": 44,
+          "repair_distance_1": 2,
+          "repair_distance_2": 1,
+          "repairable_losses": 3,
+          "seen": 51
+        },
+        "10": {
+          "champion_losses": 3,
+          "champion_wins": 45,
+          "irreparable_losses": 2,
+          "oracle_wins": 46,
+          "repair_distance_1": 1,
+          "repairable_losses": 1,
+          "seen": 48
+        }
+      },
+      "counts": {
+        "all_games": 300,
+        "early_wins": 117,
+        "phase_reached": 183
+      },
+      "examples": {
+        "target_10_impossible": {
+          "response": [
+            5,
+            1,
+            10,
+            10
+          ],
+          "seed": 20408241164,
+          "target": 10
+        },
+        "target_10_repair": {
+          "distance": 1,
+          "response": [
+            4,
+            1,
+            5,
+            3
+          ],
+          "seed": 20408241265,
+          "target": 10
+        },
+        "target_2_impossible": {
+          "response": [
+            6,
+            5,
+            8,
+            10
+          ],
+          "seed": 20408241086,
+          "target": 2
+        },
+        "target_3_impossible": {
+          "response": [
+            8,
+            1,
+            7,
+            10
+          ],
+          "seed": 20408241002,
+          "target": 3
+        },
+        "target_4_impossible": {
+          "response": [
+            9,
+            9,
+            6,
+            7
+          ],
+          "seed": 20408241096,
+          "target": 4
+        },
+        "target_5_impossible": {
+          "response": [
+            3,
+            2,
+            9,
+            7
+          ],
+          "seed": 20408241074,
+          "target": 5
+        },
+        "target_6_impossible": {
+          "response": [
+            6,
+            8,
+            10,
+            10
+          ],
+          "seed": 20408241017,
+          "target": 6
+        },
+        "target_7_impossible": {
+          "response": [
+            3,
+            6,
+            8,
+            10
+          ],
+          "seed": 20408241056,
+          "target": 7
+        },
+        "target_8_impossible": {
+          "response": [
+            10,
+            3,
+            9,
+            9
+          ],
+          "seed": 20408241006,
+          "target": 8
+        },
+        "target_9_impossible": {
+          "response": [
+            3,
+            6,
+            10,
+            7
+          ],
+          "seed": 20408241022,
+          "target": 9
+        },
+        "target_9_repair": {
+          "distance": 2,
+          "response": [
+            9,
+            6,
+            8,
+            3
+          ],
+          "seed": 20408241042,
+          "target": 9
+        }
+      },
+      "experiment": "H490",
+      "games": 300,
+      "players": 4,
+      "start": 20408241000,
+      "status": "retrospective H475 prior development, not independent holdout"
+    },
+    {
+      "archive_exact_winner_bits_verified": true,
+      "by_public_target": {
+        "1": {},
+        "2": {
+          "champion_losses": 13,
+          "champion_wins": 1,
+          "irreparable_losses": 13,
+          "oracle_wins": 1,
+          "seen": 14
+        },
+        "3": {
+          "champion_losses": 30,
+          "champion_wins": 3,
+          "irreparable_losses": 30,
+          "oracle_wins": 3,
+          "seen": 33
+        },
+        "4": {
+          "champion_losses": 42,
+          "champion_wins": 9,
+          "irreparable_losses": 37,
+          "oracle_wins": 14,
+          "repair_distance_1": 5,
+          "repairable_losses": 5,
+          "seen": 51
+        },
+        "5": {
+          "champion_losses": 29,
+          "champion_wins": 24,
+          "irreparable_losses": 21,
+          "oracle_wins": 32,
+          "repair_distance_1": 4,
+          "repair_distance_2": 3,
+          "repair_distance_3": 1,
+          "repairable_losses": 8,
+          "seen": 53
+        },
+        "6": {
+          "champion_losses": 13,
+          "champion_wins": 25,
+          "irreparable_losses": 3,
+          "oracle_wins": 35,
+          "repair_distance_1": 7,
+          "repair_distance_2": 2,
+          "repair_distance_3": 1,
+          "repairable_losses": 10,
+          "seen": 38
+        },
+        "7": {
+          "champion_losses": 11,
+          "champion_wins": 27,
+          "irreparable_losses": 6,
+          "oracle_wins": 32,
+          "repair_distance_1": 3,
+          "repair_distance_2": 2,
+          "repairable_losses": 5,
+          "seen": 38
+        },
+        "8": {
+          "champion_losses": 2,
+          "champion_wins": 25,
+          "oracle_wins": 27,
+          "repair_distance_1": 2,
+          "repairable_losses": 2,
+          "seen": 27
+        },
+        "9": {
+          "champion_losses": 2,
+          "champion_wins": 12,
+          "oracle_wins": 14,
+          "repair_distance_1": 2,
+          "repairable_losses": 2,
+          "seen": 14
+        },
+        "10": {
+          "champion_wins": 16,
+          "oracle_wins": 16,
+          "seen": 16
+        }
+      },
+      "counts": {
+        "all_games": 300,
+        "early_wins": 16,
+        "phase_reached": 284
+      },
+      "examples": {
+        "target_2_impossible": {
+          "response": [
+            3,
+            7,
+            4,
+            9,
+            6
+          ],
+          "seed": 20408250044,
+          "target": 2
+        },
+        "target_3_impossible": {
+          "response": [
+            5,
+            8,
+            4,
+            1,
+            7
+          ],
+          "seed": 20408250025,
+          "target": 3
+        },
+        "target_4_impossible": {
+          "response": [
+            6,
+            2,
+            5,
+            7,
+            6
+          ],
+          "seed": 20408250005,
+          "target": 4
+        },
+        "target_4_repair": {
+          "distance": 1,
+          "response": [
+            6,
+            6,
+            5,
+            4,
+            7
+          ],
+          "seed": 20408250010,
+          "target": 4
+        },
+        "target_5_impossible": {
+          "response": [
+            8,
+            7,
+            9,
+            10,
+            6
+          ],
+          "seed": 20408250006,
+          "target": 5
+        },
+        "target_5_repair": {
+          "distance": 1,
+          "response": [
+            7,
+            6,
+            4,
+            5,
+            4
+          ],
+          "seed": 20408250035,
+          "target": 5
+        },
+        "target_6_impossible": {
+          "response": [
+            7,
+            7,
+            4,
+            2,
+            5
+          ],
+          "seed": 20408250120,
+          "target": 6
+        },
+        "target_6_repair": {
+          "distance": 1,
+          "response": [
+            2,
+            4,
+            4,
+            7,
+            8
+          ],
+          "seed": 20408250008,
+          "target": 6
+        },
+        "target_7_impossible": {
+          "response": [
+            2,
+            8,
+            5,
+            1,
+            9
+          ],
+          "seed": 20408250052,
+          "target": 7
+        },
+        "target_7_repair": {
+          "distance": 1,
+          "response": [
+            8,
+            3,
+            7,
+            5,
+            6
+          ],
+          "seed": 20408250018,
+          "target": 7
+        },
+        "target_8_repair": {
+          "distance": 1,
+          "response": [
+            7,
+            3,
+            8,
+            9,
+            2
+          ],
+          "seed": 20408250017,
+          "target": 8
+        },
+        "target_9_repair": {
+          "distance": 1,
+          "response": [
+            2,
+            3,
+            9,
+            5,
+            9
+          ],
+          "seed": 20408250161,
+          "target": 9
+        }
+      },
+      "experiment": "H490",
+      "games": 300,
+      "players": 5,
+      "start": 20408250000,
+      "status": "retrospective H475 prior development, not independent holdout"
+    },
+    {
+      "archive_exact_winner_bits_verified": true,
+      "by_public_target": {
+        "1": {},
+        "2": {
+          "champion_losses": 12,
+          "champion_wins": 0,
+          "irreparable_losses": 12,
+          "oracle_wins": 0,
+          "seen": 12
+        },
+        "3": {
+          "champion_losses": 34,
+          "champion_wins": 1,
+          "irreparable_losses": 34,
+          "oracle_wins": 1,
+          "seen": 35
+        },
+        "4": {
+          "champion_losses": 38,
+          "champion_wins": 17,
+          "irreparable_losses": 33,
+          "oracle_wins": 22,
+          "repair_distance_1": 4,
+          "repair_distance_2": 1,
+          "repairable_losses": 5,
+          "seen": 55
+        },
+        "5": {
+          "champion_losses": 28,
+          "champion_wins": 27,
+          "irreparable_losses": 19,
+          "oracle_wins": 36,
+          "repair_distance_1": 5,
+          "repair_distance_2": 3,
+          "repair_distance_3": 1,
+          "repairable_losses": 9,
+          "seen": 55
+        },
+        "6": {
+          "champion_losses": 12,
+          "champion_wins": 24,
+          "irreparable_losses": 6,
+          "oracle_wins": 30,
+          "repair_distance_1": 5,
+          "repair_distance_3": 1,
+          "repairable_losses": 6,
+          "seen": 36
+        },
+        "7": {
+          "champion_losses": 9,
+          "champion_wins": 25,
+          "irreparable_losses": 5,
+          "oracle_wins": 29,
+          "repair_distance_1": 3,
+          "repair_distance_2": 1,
+          "repairable_losses": 4,
+          "seen": 34
+        },
+        "8": {
+          "champion_losses": 2,
+          "champion_wins": 16,
+          "oracle_wins": 18,
+          "repair_distance_1": 2,
+          "repairable_losses": 2,
+          "seen": 18
+        },
+        "9": {
+          "champion_losses": 5,
+          "champion_wins": 22,
+          "oracle_wins": 27,
+          "repair_distance_1": 5,
+          "repairable_losses": 5,
+          "seen": 27
+        },
+        "10": {
+          "champion_losses": 2,
+          "champion_wins": 12,
+          "oracle_wins": 14,
+          "repair_distance_1": 2,
+          "repairable_losses": 2,
+          "seen": 14
+        }
+      },
+      "counts": {
+        "all_games": 300,
+        "early_wins": 14,
+        "phase_reached": 286
+      },
+      "examples": {
+        "target_10_repair": {
+          "distance": 1,
+          "response": [
+            6,
+            3,
+            4,
+            2,
+            9
+          ],
+          "seed": 20408251061,
+          "target": 10
+        },
+        "target_2_impossible": {
+          "response": [
+            7,
+            8,
+            6,
+            7,
+            3
+          ],
+          "seed": 20408251031,
+          "target": 2
+        },
+        "target_3_impossible": {
+          "response": [
+            4,
+            3,
+            8,
+            5,
+            8
+          ],
+          "seed": 20408251001,
+          "target": 3
+        },
+        "target_4_impossible": {
+          "response": [
+            2,
+            8,
+            4,
+            10,
+            10
+          ],
+          "seed": 20408251000,
+          "target": 4
+        },
+        "target_4_repair": {
+          "distance": 1,
+          "response": [
+            5,
+            10,
+            4,
+            10,
+            2
+          ],
+          "seed": 20408251069,
+          "target": 4
+        },
+        "target_5_impossible": {
+          "response": [
+            7,
+            3,
+            6,
+            8,
+            4
+          ],
+          "seed": 20408251021,
+          "target": 5
+        },
+        "target_5_repair": {
+          "distance": 1,
+          "response": [
+            6,
+            8,
+            9,
+            5,
+            5
+          ],
+          "seed": 20408251017,
+          "target": 5
+        },
+        "target_6_impossible": {
+          "response": [
+            7,
+            3,
+            9,
+            5,
+            6
+          ],
+          "seed": 20408251008,
+          "target": 6
+        },
+        "target_6_repair": {
+          "distance": 1,
+          "response": [
+            6,
+            3,
+            5,
+            2,
+            5
+          ],
+          "seed": 20408251131,
+          "target": 6
+        },
+        "target_7_impossible": {
+          "response": [
+            6,
+            8,
+            3,
+            10,
+            5
+          ],
+          "seed": 20408251064,
+          "target": 7
+        },
+        "target_7_repair": {
+          "distance": 1,
+          "response": [
+            7,
+            8,
+            4,
+            1,
+            6
+          ],
+          "seed": 20408251093,
+          "target": 7
+        },
+        "target_8_repair": {
+          "distance": 1,
+          "response": [
+            10,
+            3,
+            8,
+            10,
+            5
+          ],
+          "seed": 20408251126,
+          "target": 8
+        },
+        "target_9_repair": {
+          "distance": 1,
+          "response": [
+            5,
+            7,
+            9,
+            2,
+            9
+          ],
+          "seed": 20408251018,
+          "target": 9
+        }
+      },
+      "experiment": "H490",
+      "games": 300,
+      "players": 5,
+      "start": 20408251000,
+      "status": "retrospective H475 prior development, not independent holdout"
+    },
+    {
+      "archive_exact_winner_bits_verified": true,
+      "by_public_target": {
+        "1": {
+          "champion_losses": 32,
+          "champion_wins": 0,
+          "irreparable_losses": 32,
+          "oracle_wins": 0,
+          "seen": 32
+        },
+        "2": {
+          "champion_losses": 36,
+          "champion_wins": 0,
+          "irreparable_losses": 36,
+          "oracle_wins": 0,
+          "seen": 36
+        },
+        "3": {
+          "champion_losses": 37,
+          "champion_wins": 0,
+          "irreparable_losses": 37,
+          "oracle_wins": 0,
+          "seen": 37
+        },
+        "4": {
+          "champion_losses": 38,
+          "champion_wins": 3,
+          "irreparable_losses": 33,
+          "oracle_wins": 8,
+          "repair_distance_1": 4,
+          "repair_distance_2": 1,
+          "repairable_losses": 5,
+          "seen": 41
+        },
+        "5": {
+          "champion_losses": 38,
+          "champion_wins": 10,
+          "irreparable_losses": 27,
+          "oracle_wins": 21,
+          "repair_distance_1": 7,
+          "repair_distance_2": 3,
+          "repair_distance_3": 1,
+          "repairable_losses": 11,
+          "seen": 48
+        },
+        "6": {
+          "champion_losses": 31,
+          "champion_wins": 10,
+          "irreparable_losses": 13,
+          "oracle_wins": 28,
+          "repair_distance_1": 9,
+          "repair_distance_2": 8,
+          "repair_distance_3": 1,
+          "repairable_losses": 18,
+          "seen": 41
+        },
+        "7": {
+          "champion_losses": 12,
+          "champion_wins": 10,
+          "irreparable_losses": 3,
+          "oracle_wins": 19,
+          "repair_distance_1": 4,
+          "repair_distance_2": 5,
+          "repairable_losses": 9,
+          "seen": 22
+        },
+        "8": {
+          "champion_losses": 8,
+          "champion_wins": 18,
+          "oracle_wins": 26,
+          "repair_distance_1": 6,
+          "repair_distance_2": 2,
+          "repairable_losses": 8,
+          "seen": 26
+        },
+        "9": {
+          "champion_losses": 3,
+          "champion_wins": 7,
+          "oracle_wins": 10,
+          "repair_distance_1": 3,
+          "repairable_losses": 3,
+          "seen": 10
+        },
+        "10": {
+          "champion_wins": 4,
+          "oracle_wins": 4,
+          "seen": 4
+        }
+      },
+      "counts": {
+        "all_games": 300,
+        "early_wins": 3,
+        "phase_reached": 297
+      },
+      "examples": {
+        "target_1_impossible": {
+          "response": [
+            8,
+            4,
+            4,
+            6,
+            3,
+            1
+          ],
+          "seed": 20408260006,
+          "target": 1
+        },
+        "target_2_impossible": {
+          "response": [
+            6,
+            9,
+            2,
+            3,
+            3,
+            6
+          ],
+          "seed": 20408260012,
+          "target": 2
+        },
+        "target_3_impossible": {
+          "response": [
+            7,
+            8,
+            10,
+            8,
+            6,
+            8
+          ],
+          "seed": 20408260002,
+          "target": 3
+        },
+        "target_4_impossible": {
+          "response": [
+            7,
+            4,
+            4,
+            6,
+            8,
+            9
+          ],
+          "seed": 20408260001,
+          "target": 4
+        },
+        "target_4_repair": {
+          "distance": 1,
+          "response": [
+            10,
+            10,
+            10,
+            6,
+            7,
+            5
+          ],
+          "seed": 20408260018,
+          "target": 4
+        },
+        "target_5_impossible": {
+          "response": [
+            6,
+            8,
+            10,
+            7,
+            3,
+            6
+          ],
+          "seed": 20408260011,
+          "target": 5
+        },
+        "target_5_repair": {
+          "distance": 1,
+          "response": [
+            7,
+            9,
+            9,
+            5,
+            10,
+            6
+          ],
+          "seed": 20408260023,
+          "target": 5
+        },
+        "target_6_impossible": {
+          "response": [
+            9,
+            9,
+            8,
+            7,
+            8,
+            2
+          ],
+          "seed": 20408260003,
+          "target": 6
+        },
+        "target_6_repair": {
+          "distance": 1,
+          "response": [
+            8,
+            10,
+            6,
+            7,
+            8,
+            8
+          ],
+          "seed": 20408260013,
+          "target": 6
+        },
+        "target_7_impossible": {
+          "response": [
+            7,
+            7,
+            8,
+            2,
+            8,
+            2
+          ],
+          "seed": 20408260032,
+          "target": 7
+        },
+        "target_7_repair": {
+          "distance": 2,
+          "response": [
+            10,
+            9,
+            9,
+            7,
+            8,
+            8
+          ],
+          "seed": 20408260016,
+          "target": 7
+        },
+        "target_8_repair": {
+          "distance": 2,
+          "response": [
+            8,
+            10,
+            8,
+            5,
+            8,
+            1
+          ],
+          "seed": 20408260000,
+          "target": 8
+        },
+        "target_9_repair": {
+          "distance": 1,
+          "response": [
+            8,
+            6,
+            10,
+            10,
+            2,
+            9
+          ],
+          "seed": 20408260086,
+          "target": 9
+        }
+      },
+      "experiment": "H490",
+      "games": 300,
+      "players": 6,
+      "start": 20408260000,
+      "status": "retrospective H475 prior development, not independent holdout"
+    },
+    {
+      "archive_exact_winner_bits_verified": true,
+      "by_public_target": {
+        "1": {
+          "champion_losses": 29,
+          "champion_wins": 0,
+          "irreparable_losses": 29,
+          "oracle_wins": 0,
+          "seen": 29
+        },
+        "2": {
+          "champion_losses": 39,
+          "champion_wins": 0,
+          "irreparable_losses": 39,
+          "oracle_wins": 0,
+          "seen": 39
+        },
+        "3": {
+          "champion_losses": 50,
+          "champion_wins": 1,
+          "irreparable_losses": 48,
+          "oracle_wins": 3,
+          "repair_distance_1": 2,
+          "repairable_losses": 2,
+          "seen": 51
+        },
+        "4": {
+          "champion_losses": 35,
+          "champion_wins": 0,
+          "irreparable_losses": 29,
+          "oracle_wins": 6,
+          "repair_distance_1": 2,
+          "repair_distance_2": 3,
+          "repair_distance_3": 1,
+          "repairable_losses": 6,
+          "seen": 35
+        },
+        "5": {
+          "champion_losses": 37,
+          "champion_wins": 4,
+          "irreparable_losses": 20,
+          "oracle_wins": 21,
+          "repair_distance_1": 8,
+          "repair_distance_2": 7,
+          "repair_distance_3": 2,
+          "repairable_losses": 17,
+          "seen": 41
+        },
+        "6": {
+          "champion_losses": 24,
+          "champion_wins": 11,
+          "irreparable_losses": 7,
+          "oracle_wins": 28,
+          "repair_distance_1": 17,
+          "repairable_losses": 17,
+          "seen": 35
+        },
+        "7": {
+          "champion_losses": 19,
+          "champion_wins": 16,
+          "irreparable_losses": 5,
+          "oracle_wins": 30,
+          "repair_distance_1": 10,
+          "repair_distance_2": 4,
+          "repairable_losses": 14,
+          "seen": 35
+        },
+        "8": {
+          "champion_losses": 3,
+          "champion_wins": 10,
+          "irreparable_losses": 1,
+          "oracle_wins": 12,
+          "repair_distance_1": 2,
+          "repairable_losses": 2,
+          "seen": 13
+        },
+        "9": {
+          "champion_losses": 2,
+          "champion_wins": 9,
+          "oracle_wins": 11,
+          "repair_distance_1": 2,
+          "repairable_losses": 2,
+          "seen": 11
+        },
+        "10": {
+          "champion_wins": 5,
+          "oracle_wins": 5,
+          "seen": 5
+        }
+      },
+      "counts": {
+        "all_games": 300,
+        "early_wins": 6,
+        "phase_reached": 294
+      },
+      "examples": {
+        "target_1_impossible": {
+          "response": [
+            4,
+            5,
+            8,
+            7,
+            8,
+            6
+          ],
+          "seed": 20408261019,
+          "target": 1
+        },
+        "target_2_impossible": {
+          "response": [
+            8,
+            8,
+            10,
+            7,
+            3,
+            9
+          ],
+          "seed": 20408261001,
+          "target": 2
+        },
+        "target_3_impossible": {
+          "response": [
+            9,
+            8,
+            10,
+            5,
+            3,
+            9
+          ],
+          "seed": 20408261010,
+          "target": 3
+        },
+        "target_3_repair": {
+          "distance": 1,
+          "response": [
+            3,
+            9,
+            4,
+            8,
+            6,
+            6
+          ],
+          "seed": 20408261050,
+          "target": 3
+        },
+        "target_4_impossible": {
+          "response": [
+            7,
+            5,
+            8,
+            6,
+            8,
+            6
+          ],
+          "seed": 20408261007,
+          "target": 4
+        },
+        "target_4_repair": {
+          "distance": 2,
+          "response": [
+            10,
+            7,
+            4,
+            9,
+            8,
+            8
+          ],
+          "seed": 20408261013,
+          "target": 4
+        },
+        "target_5_impossible": {
+          "response": [
+            4,
+            9,
+            5,
+            7,
+            10,
+            3
+          ],
+          "seed": 20408261018,
+          "target": 5
+        },
+        "target_5_repair": {
+          "distance": 2,
+          "response": [
+            10,
+            10,
+            7,
+            5,
+            3,
+            1
+          ],
+          "seed": 20408261009,
+          "target": 5
+        },
+        "target_6_impossible": {
+          "response": [
+            9,
+            4,
+            8,
+            7,
+            8,
+            1
+          ],
+          "seed": 20408261005,
+          "target": 6
+        },
+        "target_6_repair": {
+          "distance": 1,
+          "response": [
+            8,
+            10,
+            2,
+            6,
+            3,
+            6
+          ],
+          "seed": 20408261003,
+          "target": 6
+        },
+        "target_7_impossible": {
+          "response": [
+            7,
+            5,
+            4,
+            6,
+            8,
+            5
+          ],
+          "seed": 20408261042,
+          "target": 7
+        },
+        "target_7_repair": {
+          "distance": 1,
+          "response": [
+            7,
+            9,
+            5,
+            5,
+            8,
+            6
+          ],
+          "seed": 20408261027,
+          "target": 7
+        },
+        "target_8_impossible": {
+          "response": [
+            4,
+            9,
+            5,
+            1,
+            8,
+            7
+          ],
+          "seed": 20408261107,
+          "target": 8
+        },
+        "target_8_repair": {
+          "distance": 1,
+          "response": [
+            7,
+            10,
+            10,
+            5,
+            8,
+            5
+          ],
+          "seed": 20408261066,
+          "target": 8
+        },
+        "target_9_repair": {
+          "distance": 1,
+          "response": [
+            10,
+            10,
+            7,
+            5,
+            7,
+            3
+          ],
+          "seed": 20408261100,
+          "target": 9
+        }
+      },
+      "experiment": "H490",
+      "games": 300,
+      "players": 6,
+      "start": 20408261000,
+      "status": "retrospective H475 prior development, not independent holdout"
+    }
+  ]
+}
