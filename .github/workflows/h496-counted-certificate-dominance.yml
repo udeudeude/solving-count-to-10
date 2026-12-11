@@ -1,0 +1,17 @@
+name: H496 exact counted certificate dominance four five six
+on:
+  push:
+    paths:
+      - "H496_COUNTED_CERTIFICATE_DOMINANCE_THEOREM.md"
+      - "test_h496_counted_certificate_dominance.py"
+      - ".github/workflows/h496-counted-certificate-dominance.yml"
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h496_counted_certificate_dominance test_h494_no_premature_monopoly test_standard_four_five_six
