@@ -1,0 +1,19 @@
+name: H507 independent timing geometry
+on:
+  push:
+    paths:
+      - "h507_monopoly_timing_geometry.py"
+      - "test_h507_monopoly_timing_geometry.py"
+      - "H507_EXACT_TARGET_MONOPOLY_TIMING.md"
+      - ".github/workflows/h507-timing-geometry.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h507_monopoly_timing_geometry test_standard_four_five_six
+      - run: python -u h507_monopoly_timing_geometry.py
