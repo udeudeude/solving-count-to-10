@@ -1,0 +1,31 @@
+name: H469 independent H467 original physical archive, tamper, off-path audit
+on:
+  push:
+    paths:
+      - 'h469_independent_h467_audit.py'
+      - 'H469_CAPTURED_H467_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h469-independent-h467-audit.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h469_independent_h467_audit.py --archive-only
+      - run: python -m unittest -v test_standard_four_five_six
+  mirrored-original:
+    needs: archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20407840000, 20407841000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h469_independent_h467_audit.py --start ${{ matrix.start }}
