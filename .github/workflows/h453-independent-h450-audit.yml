@@ -1,0 +1,36 @@
+name: H453 independent H450 source and physical audit
+on:
+  push:
+    paths:
+      - 'h453_independent_h450_audit.py'
+      - 'H453_CAPTURED_H450_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h453-independent-h450-audit.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h453_independent_h450_audit.py --audit-all
+  physical:
+    needs: archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20407140000}
+          - {players: 4, start: 20407141000}
+          - {players: 5, start: 20407150000}
+          - {players: 5, start: 20407151000}
+          - {players: 6, start: 20407160000}
+          - {players: 6, start: 20407161000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h453_independent_h450_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }}
