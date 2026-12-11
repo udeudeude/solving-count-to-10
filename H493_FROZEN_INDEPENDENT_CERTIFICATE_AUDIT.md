@@ -1,0 +1,11 @@
+# H493 independent physical and archive audit for H492
+
+2026-12-11. Prewritten before the final SIX H492 source block completed. This is NOT a second strategy discovery or a championship confirmation.
+
+The separate checker [h493_independent_certified_cascade_audit.py](h493_independent_certified_cascade_audit.py) captures H492's exact original source `H492_COMPLETE` JSON from the seven-job run [48772918496](https://github.com/udeudeude/solving-count-to-10/actions/runs/48772918496), never invents winner bits, validates all six 300-seed block labels and compares **every winner byte**, each pairing's rescue/regression totals and exact paired probability, and each changed-response counter. It injects deliberate bogus winner bytes, forged counts, forged paired probability, and forged changed-card totals and must reject all.
+
+A physically independent game loop comes from [H453's implementation](h453_independent_h450_audit.py), not `game.deal`, `game.play`, `H492.trial`, or `H476.replay`; it reconstructs and separately shuffles the original thirty cards per seed and checks every simultaneous one-card move, legal full round limit, seven-round FOUR exception and remaining physical cards. It then feeds the H492 policy, which is the *subject* under test, not an alternate approximation. It independently reconstructs each response-row action and confirms the actual ranks obey the public-two-copy numerical monopoly evidence, or the rotating public claimant nomination, without looking at unplayed teammate cards in the policy.
+
+The audit will additionally classify certified future-rank injections as **premature** exactly when the target after the row is no greater than the spent certified rank. By the independent [H494 no-premature-monopoly theorem](H494_NO_PREMATURE_MONOPOLY_THEOREM.md), every such game has become unconditionally unwinnable, even if the certificate was perfectly true. This additional mechanism count is retrospective; it does not influence any live H492 player's decision.
+
+A source run may finish while this audit is pending, or an audit may fail. Never report all seven independent jobs successful before separately inspecting the six physical jobs and the tamper test. No championship holdouts are involved. No new champion is promoted without the H492 preregistered two-positive-block and paired-probability advancement gate.
