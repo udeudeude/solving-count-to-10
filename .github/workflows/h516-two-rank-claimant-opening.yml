@@ -1,0 +1,38 @@
+name: H516 original two-rank claimant opening 4 5 6
+on:
+  push:
+    paths:
+      - "h516_two_rank_claimant_opening.py"
+      - "test_h516_two_rank_claimant_opening.py"
+      - "H516_FROZEN_TWO_RANK_CLAIMANT_OPENINGS.md"
+      - ".github/workflows/h516-two-rank-claimant-opening.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h513_private_contention_thinning test_h515_correlated_rank_claimant test_h516_two_rank_claimant_opening
+  original-opening:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409940000}
+          - {n: 4, start: 20409941000}
+          - {n: 5, start: 20409950000}
+          - {n: 5, start: 20409951000}
+          - {n: 6, start: 20409960000}
+          - {n: 6, start: 20409961000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h516_two_rank_claimant_opening.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 500
