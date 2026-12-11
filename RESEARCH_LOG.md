@@ -8103,3 +8103,34 @@ For FIVE, both 300-original-game source cohorts also passed: champion **314/600*
 ### December 11 H507 strengthened: reachable original-deck timing paradox
 
 H507's initially abstract target8 endgame witness now has **explicit legal publicly attributable prior rounds and a complete three-copies-per-rank original 30-card deal** for FIVE and SIX, proven by independent physical search and exact count recheck. FIVE prefix: (6,3,1,2,9), (7,8,4,8,5), (3,4,5,7,6), (2,10,7,10,1) reaches target8 after four rows. SIX prefix: (2,4,6,10,5,8), (1,4,10,8,2,3), (3,5,6,1,9,7) reaches target8 after three. Residual hands are in [H507 exact proof](H507_EXACT_TARGET_MONOPOLY_TIMING.md). A privately monopolized target8 counted IMMEDIATELY converts a winning delay/8–9–10 forced continuation into a LOSS due two 9s colliding next row. Constructive physical counterexample, not a champion sample or playable improvement. FOUR's genuine final row is different and is nonregressive under the target-monopoly certificate.
+
+
+### December 11 H506 fully finished original matched 1,800 trials; H508 independent audit launched
+
+[All seven source jobs success](https://github.com/udeudeude/solving-count-to-10/actions/runs/48801325049). The prospectively frozen H506 private current-target monopoly experiment (certified by earlier public t plays + own remaining t multiplicity =3) completed on TWO new disjoint 300-original-30-card-deal cohorts per variant, every actual game independently physically replayed by H476's scorer. Complete aggregate champion and all four arms:
+
+| Standard variant | Champion | Terminal obsolete | Terminal any | All-round obsolete | All-round any |
+|---|---:|---:|---:|---:|---:|
+| FOUR | **474/600** | 474 | 474 | 474 | 474 |
+| FIVE | **306/600** | 306 | 306 | 306 | 306 |
+| SIX | **138/600** | 138 | 135 | 138 | 135 |
+
+Rescues/regressions exact matched counts and p:
+
+| Mode | FOUR | FIVE | SIX |
+|---|---|---|---|
+| terminal_obsolete | 0/0 (p=1) | 0/0 (p=1) | 0/0 (p=1) |
+| terminal_any | 0/0 (p=1) | 1/1 (p=1) | 0/3 (p=0.2500) |
+| all_obsolete | 0/0 (p=1) | 0/0 (p=1) | 0/0 (p=1) |
+| all_any | 0/0 (p=1) | 1/1 (p=1) | 0/3 (p=0.2500) |
+
+Changed legal seat actions by held-current-target rank multiplicity (1/2/3):
+
+| Mode | FOUR | FIVE | SIX |
+|---|---|---|---|
+| terminal_obsolete | 9 (9/0/0) | 45 (45/0/0) | 0 (0/0/0) |
+| terminal_any | 12 (12/0/0) | 49 (49/0/0) | 6 (6/0/0) |
+| all_obsolete | 16 (9/7/0) | 45 (45/0/0) | 0 (0/0/0) |
+| all_any | 19 (12/7/0) | 49 (49/0/0) | 6 (6/0/0) |
+
+NO arm passes both separately positive cohorts plus exact p<0.0025. No championship holdout or champion change. [Complete detailed results](H506_COMPLETED_ORIGINAL_RESULTS.md), literal six-source-full-winning-vectors [H508 frozen archive](H508_CAPTURED_H506_ORIGINAL_RECORDS.json). The original source is 7/7 but independent H508 archive/physical/tamper workflow newly triggered; no 7/7 audit claim yet. The exactly demonstrated private target monopoly improves immediate counting but can regress FIVE/SIX whole games, as proved by fully legal original-deck constructive H507 SIX/FIVE witnesses. The historical seven-day pilot remains evaluated by real qualified gains, not this postpilot null.

@@ -1158,3 +1158,8 @@ Hypothesis: a player owning every surviving copy of today's target rank should s
 
 ### H507 (December 11): mathematically reachable safe-current-card paradox
 FIVE and SIX admit COMPLETE original-deck 30-card, publicly attributed, legal prefixes in which withholding a certified unique current 8 for one round wins, while using it earlier forces two 9s to collide and loses. Numerically safe immediate target count need not be optimal temporally. Reproducible construction H507. The FOUR final row cannot share this exact paradox because there is no compulsory later row. This challenges impatient-greedy progress as a universal objective. H506's real policy frequency is independently tested and not inferred from this counterexample.
+
+
+### H506 completion December 11: progress certification did not create a new champion
+
+New 1,800 full original STANDARD games (two prespecified 300 cohorts each count) tested the paradoxical rule “play the currently needed rank when you privately hold every remaining copy,” with both obsolete-only and unconditional variants, on final-selectable or every row. Complete paired results in H506_COMPLETED_ORIGINAL_RESULTS.md. None passed advancement. The mathematically valid guaranteed immediate-progress certificate does not translate automatically into team victory; H507 provides a fully physically reachable counterexample. Future hypotheses must distinguish immediate counted rank from guaranteed temporal schedulability across the remaining rounds.
