@@ -1,0 +1,36 @@
+name: H506 target monopoly original 4 5 6
+on:
+  push:
+    paths:
+      - "h506_target_monopoly.py"
+      - "test_h506_target_monopoly.py"
+      - "H506_FROZEN_TARGET_MONOPOLY.md"
+      - ".github/workflows/h506-target-monopoly.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h506_target_monopoly test_h503_private_multiplicity_veto
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20409640000}
+          - {n: 4, start: 20409641000}
+          - {n: 5, start: 20409650000}
+          - {n: 5, start: 20409651000}
+          - {n: 6, start: 20409660000}
+          - {n: 6, start: 20409661000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h506_target_monopoly.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
