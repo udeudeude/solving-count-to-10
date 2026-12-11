@@ -1,0 +1,37 @@
+name: H473 exact signal-horizon theorem and fresh early-versus-late original census
+on:
+  push:
+    paths:
+      - 'h473_signal_response_horizon.py'
+      - 'test_h473_signal_response_horizon.py'
+      - 'H473_FROZEN_SIGNAL_RESPONSE_HORIZON.md'
+      - '.github/workflows/h473-signal-response-horizon.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-rules-and-theorem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h473_signal_response_horizon test_standard_four_five_six
+  original-development:
+    needs: skeptical-rules-and-theorem
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20408040000}
+          - {players: 4, start: 20408041000}
+          - {players: 5, start: 20408050000}
+          - {players: 5, start: 20408051000}
+          - {players: 6, start: 20408060000}
+          - {players: 6, start: 20408061000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h473_signal_response_horizon.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 300
