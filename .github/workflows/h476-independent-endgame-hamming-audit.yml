@@ -1,0 +1,36 @@
+name: H476 independent original 4 5 6 hypercube audit and tamper
+on:
+  push:
+    paths:
+      - 'H476_CAPTURED_H475_ORIGINAL_RECORDS.json'
+      - 'h476_independent_endgame_hamming_audit.py'
+      - 'test_h476_independent_endgame_hamming_audit.py'
+  workflow_dispatch:
+jobs:
+  skeptical-independent-dealer-and-tamper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest -v test_h476_independent_endgame_hamming_audit test_standard_four_five_six
+  exact-archival-original-mirrors:
+    needs: skeptical-independent-dealer-and-tamper
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20408240000}
+          - {players: 4, start: 20408241000}
+          - {players: 5, start: 20408250000}
+          - {players: 5, start: 20408251000}
+          - {players: 6, start: 20408260000}
+          - {players: 6, start: 20408261000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h476_independent_endgame_hamming_audit.py --archive H476_CAPTURED_H475_ORIGINAL_RECORDS.json --players ${{ matrix.players }} --start ${{ matrix.start }}
