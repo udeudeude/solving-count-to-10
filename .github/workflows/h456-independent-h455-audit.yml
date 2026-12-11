@@ -1,0 +1,36 @@
+name: H456 independent H455 source and original physical audit
+on:
+  push:
+    paths:
+      - 'h456_independent_h455_audit.py'
+      - 'H456_CAPTURED_H455_ORIGINAL_RECORDS.json'
+      - '.github/workflows/h456-independent-h455-audit.yml'
+  workflow_dispatch:
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h456_independent_h455_audit.py --audit-all
+  physical:
+    needs: archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20407340000}
+          - {players: 4, start: 20407341000}
+          - {players: 5, start: 20407350000}
+          - {players: 5, start: 20407351000}
+          - {players: 6, start: 20407360000}
+          - {players: 6, start: 20407361000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u h456_independent_h455_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }}
