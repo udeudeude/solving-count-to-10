@@ -112,7 +112,7 @@ def exact_global_four(public):
             tuple(s for s,_ in moves) != (0,1,2,3)
             for _t,moves,_u in public):
         raise ValueError("six complete public FOUR rows required")
-    initial, _ = h384_plan(public)
+    initial, h384_info = h384_plan(public)
     shown = Counter(rank for _t,moves,_u in public for _s,rank in moves)
     remaining = tuple(3 - shown[r] for r in range(1,11))
     assert min(remaining) >= 0 and sum(remaining) == 6
@@ -151,11 +151,13 @@ def exact_global_four(public):
                     mass += wt
                     worlds += 1
     assert worlds and mass > 0
+    assert (worlds,mass) == tuple(h384_info[:2]), "world mass differs from original H384 posterior"
     types0 = sorted({h0 for h0,_ in edge})
     types1 = sorted({h1 for _,h1 in edge})
     assert set(types0) == set(initial[0])
     assert set(types1) == set(initial[1])
     chosen, info = optimize_edges(types0,types1,edge,initial)
+    assert info["incumbent"] == h384_info[2], "H384 baseline objective mismatch"
     info.update(worlds=worlds,mass=mass,
                 exact_expected_gain=(info["global_best"]-info["incumbent"])/mass)
     return chosen, info
