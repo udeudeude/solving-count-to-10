@@ -1,0 +1,18 @@
+name: H487 exact public posterior hypergraph cut skeptical tests
+on:
+  push:
+    paths:
+      - "h487_public_hypercut.py"
+      - "test_h487_public_hypercut.py"
+      - "H487_EXACT_PUBLIC_HYPERCUT_THEOREM.md"
+      - ".github/workflows/h487-public-hypercut.yml"
+  workflow_dispatch:
+jobs:
+  mathematical-skeptic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h487_public_hypercut test_h486_weighted_ten_coalition test_standard_four_five_six
