@@ -138,16 +138,17 @@ def replay_and_recount(row):
                 total["fixed_other_reaches_response"]+=int(t2<=10)
                 other=[p for p in range(n) if p!=sender
                        and len(hands[p])-2>=2]
-                total["structurally_has_flexible_receiver"]+=int(bool(other))
-                total["fixed_other_actionable_positions"]+=int(
-                    t2<=10 and bool(other))
+                if other:
+                    total["structurally_has_flexible_receiver"]+=1
+                if t2<=10 and other:
+                    total["fixed_other_actionable_positions"]+=1
                 if len(public)>step+2:
                     total["champion_reaches_response"]+=1
                     after=[list(x) for x in hands]
                     for _before,moves,_after in public[step:step+2]:
                         for p,v in moves:after[p].remove(v)
-                    total["champion_response_with_distinct_receiver"]+=int(
-                        any(len(set(after[p]))>=2 for p in other))
+                    if any(len(set(after[p]))>=2 for p in other):
+                        total["champion_response_with_distinct_receiver"]+=1
                 if len(first_witness[kind])<3:
                     first_witness[kind].append({
                         "seed":seed,"seat":sender,"round":step+1,
