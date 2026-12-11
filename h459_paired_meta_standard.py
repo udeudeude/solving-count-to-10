@@ -53,8 +53,6 @@ def analyze(documents):
                 for b in selected:
                     n, start = b["games"], b["start"]
                     assert n == 300
-                    source_index = (trial, players, start)
-                    assert source_index not in all_seeds if label == "nominee" else True
                     if label == "nominee":
                         sample = set(range(start, start + n))
                         assert not all_seeds.intersection(sample)
@@ -77,6 +75,9 @@ def analyze(documents):
                     stat = b["paired"][name]
                     assert rs == stat["rescues"] and rg == stat["regressions"]
                     assert sum(changed) >= rs + rg
+                    counters = b["diagnostic"] if trial == "H450" else b["mechanisms"]
+                    assert sum(changed) == counters[name + "_changed"]
+                    assert abs(exact_p(rs, rg) - stat["exact_two_sided_p"]) < 1e-12
                     controls += sum(champion)
                     wins += sum(challenger)
                     rescues += rs
