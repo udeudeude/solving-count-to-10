@@ -1,0 +1,36 @@
+name: H481 certificate-free ten mutex original 4-5-6
+on:
+  push:
+    paths:
+      - "h481_certificate_free_ten_mutex.py"
+      - "test_h481_certificate_free_ten_mutex.py"
+      - "H481_FROZEN_CERTIFICATE_FREE_TEN_MUTEX.md"
+      - ".github/workflows/h481-certificate-free-ten-mutex.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h481_certificate_free_ten_mutex
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20408740000}
+          - {n: 4, start: 20408741000}
+          - {n: 5, start: 20408750000}
+          - {n: 5, start: 20408751000}
+          - {n: 6, start: 20408760000}
+          - {n: 6, start: 20408761000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h481_certificate_free_ten_mutex.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
