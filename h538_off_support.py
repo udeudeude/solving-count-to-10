@@ -28,7 +28,10 @@ def supported_error(exc):
         "incorrect original-deal-conditioned own support",
         "real own hand missing from coherent posterior",
         "H396 empty true-prior seat support",
-        "H384 exact public posterior has empty seat support"))
+        "H384 exact public posterior has empty seat support",
+        "no locally compatible six-seat pairs",
+        "no original physical H384 deal compatible",
+        "H396 actual public incompatible with all original decks"))
 
 class H538OffSupport:
     def __init__(self,n,mode):
