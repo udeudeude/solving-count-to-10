@@ -1,0 +1,38 @@
+name: H520 independent H519 original physical opening audit
+on:
+  push:
+    paths:
+      - "h520_independent_h519_opening_audit.py"
+      - "test_h520_independent_h519_opening_audit.py"
+      - "H520_FROZEN_INDEPENDENT_H519_AUDIT.md"
+      - ".github/workflows/h520-independent-h519-opening-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-and-tamper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h520_independent_h519_opening_audit
+  physical-replay:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20410040000}
+          - {n: 4, start: 20410041000}
+          - {n: 5, start: 20410050000}
+          - {n: 5, start: 20410051000}
+          - {n: 6, start: 20410060000}
+          - {n: 6, start: 20410061000}
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h520_independent_h519_opening_audit.py --players ${{ matrix.n }} --start ${{ matrix.start }}
