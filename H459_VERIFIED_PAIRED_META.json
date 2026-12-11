@@ -1,0 +1,308 @@
+{
+  "analysis_scope": "retrospective four-block per count paired meta-analysis; NOT new/independent championship confirmation",
+  "experiment": "H459",
+  "results": {
+    "4": {
+      "broadcast": {
+        "blocks": [
+          {
+            "challenger_wins": 223,
+            "champion_wins": 237,
+            "changed_games": 15,
+            "regressions": 14,
+            "rescues": 0,
+            "start": 20407140000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 222,
+            "champion_wins": 225,
+            "changed_games": 6,
+            "regressions": 3,
+            "rescues": 0,
+            "start": 20407141000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 235,
+            "champion_wins": 242,
+            "changed_games": 9,
+            "regressions": 7,
+            "rescues": 0,
+            "start": 20407340000,
+            "trial": "H455"
+          },
+          {
+            "challenger_wins": 232,
+            "champion_wins": 243,
+            "changed_games": 15,
+            "regressions": 11,
+            "rescues": 0,
+            "start": 20407341000,
+            "trial": "H455"
+          }
+        ],
+        "challenger_wins": 912,
+        "champion_wins": 947,
+        "changed_games": 45,
+        "exact_p_two_sided_exploratory": 5.820766091346741e-11,
+        "net": -35,
+        "original_deals": 1200,
+        "regressions": 35,
+        "rescues": 0
+      },
+      "nominee": {
+        "blocks": [
+          {
+            "challenger_wins": 235,
+            "champion_wins": 237,
+            "changed_games": 4,
+            "regressions": 3,
+            "rescues": 1,
+            "start": 20407140000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 224,
+            "champion_wins": 225,
+            "changed_games": 1,
+            "regressions": 1,
+            "rescues": 0,
+            "start": 20407141000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 238,
+            "champion_wins": 242,
+            "changed_games": 5,
+            "regressions": 4,
+            "rescues": 0,
+            "start": 20407340000,
+            "trial": "H455"
+          },
+          {
+            "challenger_wins": 238,
+            "champion_wins": 243,
+            "changed_games": 7,
+            "regressions": 5,
+            "rescues": 0,
+            "start": 20407341000,
+            "trial": "H455"
+          }
+        ],
+        "challenger_wins": 935,
+        "champion_wins": 947,
+        "changed_games": 17,
+        "exact_p_two_sided_exploratory": 0.0018310546875,
+        "net": -12,
+        "original_deals": 1200,
+        "regressions": 13,
+        "rescues": 1
+      }
+    },
+    "5": {
+      "broadcast": {
+        "blocks": [
+          {
+            "challenger_wins": 153,
+            "champion_wins": 161,
+            "changed_games": 10,
+            "regressions": 8,
+            "rescues": 0,
+            "start": 20407150000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 153,
+            "champion_wins": 160,
+            "changed_games": 14,
+            "regressions": 7,
+            "rescues": 0,
+            "start": 20407151000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 152,
+            "champion_wins": 155,
+            "changed_games": 7,
+            "regressions": 3,
+            "rescues": 0,
+            "start": 20407350000,
+            "trial": "H455"
+          },
+          {
+            "challenger_wins": 150,
+            "champion_wins": 159,
+            "changed_games": 13,
+            "regressions": 9,
+            "rescues": 0,
+            "start": 20407351000,
+            "trial": "H455"
+          }
+        ],
+        "challenger_wins": 608,
+        "champion_wins": 635,
+        "changed_games": 44,
+        "exact_p_two_sided_exploratory": 1.4901161193847656e-8,
+        "net": -27,
+        "original_deals": 1200,
+        "regressions": 27,
+        "rescues": 0
+      },
+      "nominee": {
+        "blocks": [
+          {
+            "challenger_wins": 160,
+            "champion_wins": 161,
+            "changed_games": 1,
+            "regressions": 1,
+            "rescues": 0,
+            "start": 20407150000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 159,
+            "champion_wins": 160,
+            "changed_games": 3,
+            "regressions": 1,
+            "rescues": 0,
+            "start": 20407151000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 155,
+            "champion_wins": 155,
+            "changed_games": 0,
+            "regressions": 0,
+            "rescues": 0,
+            "start": 20407350000,
+            "trial": "H455"
+          },
+          {
+            "challenger_wins": 157,
+            "champion_wins": 159,
+            "changed_games": 2,
+            "regressions": 2,
+            "rescues": 0,
+            "start": 20407351000,
+            "trial": "H455"
+          }
+        ],
+        "challenger_wins": 631,
+        "champion_wins": 635,
+        "changed_games": 6,
+        "exact_p_two_sided_exploratory": 0.125,
+        "net": -4,
+        "original_deals": 1200,
+        "regressions": 4,
+        "rescues": 0
+      }
+    },
+    "6": {
+      "broadcast": {
+        "blocks": [
+          {
+            "challenger_wins": 67,
+            "champion_wins": 64,
+            "changed_games": 22,
+            "regressions": 3,
+            "rescues": 6,
+            "start": 20407160000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 68,
+            "champion_wins": 75,
+            "changed_games": 16,
+            "regressions": 7,
+            "rescues": 0,
+            "start": 20407161000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 73,
+            "champion_wins": 79,
+            "changed_games": 18,
+            "regressions": 7,
+            "rescues": 1,
+            "start": 20407360000,
+            "trial": "H455"
+          },
+          {
+            "challenger_wins": 71,
+            "champion_wins": 74,
+            "changed_games": 16,
+            "regressions": 5,
+            "rescues": 2,
+            "start": 20407361000,
+            "trial": "H455"
+          }
+        ],
+        "challenger_wins": 279,
+        "champion_wins": 292,
+        "changed_games": 72,
+        "exact_p_two_sided_exploratory": 0.029449373483657837,
+        "net": -13,
+        "original_deals": 1200,
+        "regressions": 22,
+        "rescues": 9
+      },
+      "nominee": {
+        "blocks": [
+          {
+            "challenger_wins": 66,
+            "champion_wins": 64,
+            "changed_games": 2,
+            "regressions": 0,
+            "rescues": 2,
+            "start": 20407160000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 75,
+            "champion_wins": 75,
+            "changed_games": 3,
+            "regressions": 1,
+            "rescues": 1,
+            "start": 20407161000,
+            "trial": "H450"
+          },
+          {
+            "challenger_wins": 78,
+            "champion_wins": 79,
+            "changed_games": 2,
+            "regressions": 1,
+            "rescues": 0,
+            "start": 20407360000,
+            "trial": "H455"
+          },
+          {
+            "challenger_wins": 73,
+            "champion_wins": 74,
+            "changed_games": 4,
+            "regressions": 1,
+            "rescues": 0,
+            "start": 20407361000,
+            "trial": "H455"
+          }
+        ],
+        "challenger_wins": 292,
+        "champion_wins": 292,
+        "changed_games": 11,
+        "exact_p_two_sided_exploratory": 1,
+        "net": 0,
+        "original_deals": 1200,
+        "regressions": 3,
+        "rescues": 3
+      }
+    }
+  },
+  "source": {
+    "H450": "H453_CAPTURED_H450_ORIGINAL_RECORDS.json",
+    "H455": "H456_CAPTURED_H455_ORIGINAL_RECORDS.json"
+  },
+  "source_deals": 3600,
+  "verifier_run_id": 48690472757,
+  "verifier_job_id": 149664274565,
+  "verification": "Independent H459 source-byte, 4-block per variant, exact discordance, historical H450/H455 as-coded equivalence and tamper tests passed"
+}
