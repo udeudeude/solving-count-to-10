@@ -30,7 +30,7 @@ The player still privately holds its target `t` after substituting, so strictly 
 | FIVE | 520 | 36 | 173 | 9 |
 | SIX | 572 | 36 | 179 | 9 |
 
-Every new fatality satisfies the exact theorem, with zero containment violations. The numbers count local admissible rank-mask cases, **not frequencies or probabilities** under a random 30-card deal. Independent tests are [test_h534_safe_filler_cascade_theorem.py](test_h534_safe_filler_cascade_theorem.py). Verify completion of the dedicated workflow before claiming independent CI validation.
+Every new fatality satisfies the exact theorem, with zero containment violations. The numbers count local admissible rank-mask cases, **not frequencies or probabilities** under a random 30-card deal. Independent tests are [test_h534_safe_filler_cascade_theorem.py](test_h534_safe_filler_cascade_theorem.py). **Independent verification COMPLETE:** [H534 source and complete original physical witness workflow run 48879740049](https://github.com/udeudeude/solving-count-to-10/actions/runs/48879740049) finished SUCCESS. All bounded-matrix exact counts, original-deck FIVE witness executions, and standard 4/5/6 unit tests passed.
 
 ## Actual complete 30-card physical witnesses
 
