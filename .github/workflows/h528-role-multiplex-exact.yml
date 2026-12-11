@@ -1,0 +1,20 @@
+name: H528 exact rank multiplex STANDARD 4 5 6
+on:
+  push:
+    paths:
+      - "h528_role_multiplex_exact.py"
+      - "test_h528_role_multiplex_exact.py"
+      - "H528_EXACT_MULTIPLEX_ROLE_THEOREM.md"
+      - ".github/workflows/h528-role-multiplex-exact.yml"
+  workflow_dispatch:
+jobs:
+  dual-exact-enumerators:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h528_role_multiplex_exact
+      - run: python h528_role_multiplex_exact.py
