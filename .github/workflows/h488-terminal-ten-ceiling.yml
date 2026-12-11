@@ -1,0 +1,36 @@
+name: H488 original terminal-ten opportunity ceiling and public proxy cut
+on:
+  push:
+    paths:
+      - "h488_terminal_ten_ceiling.py"
+      - "test_h488_terminal_ten_ceiling.py"
+      - "H488_FROZEN_TERMINAL_TEN_CEILING.md"
+      - ".github/workflows/h488-terminal-ten-ceiling.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h487_public_hypercut test_h488_terminal_ten_ceiling
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 4, start: 20408940000}
+          - {n: 4, start: 20408941000}
+          - {n: 5, start: 20408950000}
+          - {n: 5, start: 20408951000}
+          - {n: 6, start: 20408960000}
+          - {n: 6, start: 20408961000}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h488_terminal_ten_ceiling.py --players ${{ matrix.n }} --start ${{ matrix.start }} --games 300
