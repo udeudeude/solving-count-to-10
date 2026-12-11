@@ -1,0 +1,20 @@
+name: H530 complete original physical rank role atlas FOUR FIVE SIX
+on:
+  push:
+    paths:
+      - "h530_global_role_mask_atlas.cpp"
+      - "test_h530_global_role_mask_atlas.py"
+      - "H530_COMPLETE_MULTIPLEX_ROLE_ATLAS.md"
+      - ".github/workflows/h530-global-role-atlas.yml"
+  workflow_dispatch:
+jobs:
+  compile-exhaust-and-independent-reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h528_role_multiplex_exact test_h530_global_role_mask_atlas
+      - run: g++ -O3 -std=c++17 -o /tmp/h530roleatlas h530_global_role_mask_atlas.cpp && /tmp/h530roleatlas
