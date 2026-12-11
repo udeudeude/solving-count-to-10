@@ -1,0 +1,19 @@
+name: H510 exact fixed-schedule monopoly exchange lemma
+on:
+  push:
+    paths:
+      - "h510_monopoly_exchange_lemma.py"
+      - "test_h510_monopoly_exchange_lemma.py"
+      - "H510_EXACT_TEMPORAL_EXCHANGE_LEMMA.md"
+      - ".github/workflows/h510-monopoly-exchange.yml"
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u -m unittest -v test_h510_monopoly_exchange_lemma
+      - run: python -u h510_monopoly_exchange_lemma.py
