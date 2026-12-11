@@ -1175,3 +1175,8 @@ Formal theorem: in FIVE/SIX's penultimate selectable row, a player privately mon
 ### H510: temporal-exchange conservation (December 11, exact)
 
 Nonobvious invariant: moving a guaranteed singleton *current* target to an earlier row, swapping in an already obsolete card that had been played earlier, cannot harm completion when the exact other cards in all rows are held fixed. Formal proof by induction on first counted time per rank; adversarial exhaustive mask tests frozen. The distinction is policy adaptation: even perfect local arithmetic is not sufficient to ensure the later card choices remain invariant. Wild next hypothesis: pre-agree more rigid future-card reservation commitments to make rank-exchange safety operational, then test whether rigidity's opportunity cost overwhelms the gain.
+
+
+### H508 actual champion-played paradox confirmed, December 11
+
+Not only synthetic: SIX original seed 20409660046, at target7, preagreed private certificate shows seat1 owns the last remaining 7, yet moving 7 to THIS row instead of the champion's future8 changes a verified full-game WIN into LOSS. FIVE also showed one target-7 rescue (20409650045) and one target-9 regression (20409651207), exact cancellation. Six original 300-game physical source and six separately implemented physical H508 audits plus skeptic 7/7 confirmed the outcome. The counterintuitive principle is physical and operational: a player can know without error what **must be played eventually** while rationally choosing not to play it **now**. Rank temporal windows, not simply collision-free ownership, remain pivotal. [H508 audit](H508_COMPLETED_INDEPENDENT_MONOPOLY_AUDIT.md).
