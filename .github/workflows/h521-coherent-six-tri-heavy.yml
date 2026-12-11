@@ -1,0 +1,33 @@
+name: H521 coherent original SIX full game tri-heavy challenge
+on:
+  push:
+    paths:
+      - "h521_tri_heavy_coherent_six.py"
+      - "test_h521_tri_heavy_coherent_six.py"
+      - "H521_FROZEN_TRI_HEAVY_COHERENT_SIX.md"
+      - "exact_public_team_six.py"
+      - ".github/workflows/h521-coherent-six-tri-heavy.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h521_tri_heavy_coherent_six
+  original-games:
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20410160000,20410161000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h521_tri_heavy_coherent_six.py --start ${{ matrix.start }} --games 300 --audit 300
