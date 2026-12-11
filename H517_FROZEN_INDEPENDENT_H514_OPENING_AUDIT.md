@@ -1,0 +1,9 @@
+# H517 frozen independently implemented H514 source audit
+
+December 11, 2026. H514 original seven-job source succeeded, six raw 500-deal jobs and all first-rank bits archived unchanged at [H516 captured literal source](H516_CAPTURED_H514_ORIGINAL_OPENINGS.json). **H517 is a separate original physical replay, NOT a copy of H514's scorer**. Frozen before seeing H517 output.
+
+For each of six exact original FOUR/FIVE/SIX seed blocks, read one literal 500-deal archived source cohort and reconstruct the complete deck, hands, first simultaneous attributable actions and all score metrics using an independent implementation. Independently reimplement all four nonchampion openers; do not call H514's `choose_open`, `trial` or `independent_open_score`. The champion itself is necessarily the qualified live `champion_standard(n)` policy interface, passed exclusively its own private hand, public empty history and seat. The auditor uses a separate direct physical rank counter and cross-checks the original one-card `game.play` on skeptical seeds.
+
+Check every one of the 3000 original per-deal binary flags for all five opening modes, both block counts and paired discordants; verify physical collision/depletion tallies and every target-after-first-row distribution. Reject any archive bit alteration or seed tampering, and independently sanity-check legal card selection and FOUR 8/8/7/7 without eighth round. Compare source exact aggregate counts with archived JSON. Six matrix independent original 500-deal jobs and one skeptical/tamper job: **only claim independently audited when all seven pass**.
+
+No new complete-game challenger, no championship holdout, and THREE secondary. The exact local SIX 104/1000 extra rank1 openings is not a full-game rate. H516's separate new disjoint multi-rank coalition original experiment is not part of H517 and must remain independently preregistered.
