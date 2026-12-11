@@ -1,0 +1,38 @@
+name: H536 independent H533 six original physical second-row audits
+on:
+  push:
+    paths:
+      - "h536_independent_h533_audit.py"
+      - "test_h536_independent_h533_audit.py"
+      - "H536_FROZEN_INDEPENDENT_H533_AUDIT.md"
+      - ".github/workflows/h536-independent-h533-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h536_independent_h533_audit
+  six-original-replays:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {players: 4, start: 20411440000}
+          - {players: 4, start: 20411441000}
+          - {players: 5, start: 20411450000}
+          - {players: 5, start: 20411451000}
+          - {players: 6, start: 20411460000}
+          - {players: 6, start: 20411461000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h536_independent_h533_audit.py --players ${{ matrix.players }} --start ${{ matrix.start }} --games 500
