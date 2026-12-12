@@ -55,6 +55,30 @@ inside live policy code. Correct FOUR 7, FIVE 6, SIX 5 simultaneous
 row limits apply and FOUR long hands leave unused original cards when
 the final row is reached.
 
+## Exact team-game payoff and independent-action penalty
+
+Encode seat0's 8 as binary 0 and 10 as binary 1, and seat3's 3 as
+binary 0 and 9 as binary 1. On these fixed original physical worlds,
+team victory is possible **if and only if the binary choices agree**.
+If the two seats independently choose their respective 0 options with
+probabilities `p` and `q`, then the conditional probability of a
+mathematically winnable suffix is exactly
+
+`p*q + (1-p)*(1-q)`.
+
+At `p=q=1/2`, this is only one-half, despite *both* perfectly matched
+pairs being successful. A preagreed deterministic coordinated pair
+achieves certainty **on these particular physical deals** without
+postdeal talk. Correlated public randomness could also match perfectly,
+but is not necessary for this example: the difficulty in general is
+unknown private *availability* and policy inference, not an obligatory
+one-bit communication channel. A worst-case opponent choosing either
+binary option independently can prevent every **fixed** seat0 choice
+from guaranteeing success within the restricted 8/10 two-action subgame.
+This does not establish an impossibility result for a team playing its
+own preagreed common protocol, and FOUR has an additional obsolete card
+outside this particular restricted subgame.
+
 ## Why this matters
 
 A policy that greedily optimizes rank-8 progress or last-copy conservation
