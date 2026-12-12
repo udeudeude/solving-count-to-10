@@ -1,0 +1,3354 @@
+{
+  "experiment": "H597",
+  "source_run": 49027772439,
+  "source_job_ids": {
+    "four": 150804271691,
+    "five": 150804271452,
+    "six": 150804271687,
+    "skeptical_tests": 150804271761
+  },
+  "independent_test_job_success": true,
+  "original_source": "H595_CAPTURED_H593_VERIFIED_SOURCE.json",
+  "original_frozen_design": "H597_FROZEN_TERMINAL_COORDINATION_RADIUS.md",
+  "exhaustive_all_physical_final_row": true,
+  "results": {
+    "four": {
+      "cases": [
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 13,
+            "3": 12,
+            "4": 4
+          },
+          "champion_penultimate": [
+            8,
+            3,
+            4,
+            1
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 6,
+          "first_target": 8,
+          "legal_joint_rows": 36,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340032,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 18,
+          "winning_joint_rows": 14,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 8,
+            "3": 4
+          },
+          "winning_suffix": [
+            [
+              8,
+              3,
+              4,
+              10
+            ],
+            [
+              5,
+              9,
+              10,
+              1
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 3,
+            "2": 3,
+            "3": 1
+          },
+          "champion_penultimate": [
+            6,
+            7,
+            6,
+            9
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 6,
+          "first_target": 6,
+          "legal_joint_rows": 8,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 4,
+          "public_missing": [
+            7
+          ],
+          "rank_silent": false,
+          "seed": 20589340035,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "1": 1
+          },
+          "winning_suffix": [
+            [
+              9,
+              7,
+              6,
+              9
+            ],
+            [
+              6,
+              8,
+              10,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 13,
+            "3": 12,
+            "4": 4
+          },
+          "champion_penultimate": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "champion_target_after": 10,
+          "first_fatal_round": 6,
+          "first_target": 7,
+          "legal_joint_rows": 36,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "slower": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340060,
+          "slower_minimum_suffix": [
+            [
+              6,
+              7,
+              8,
+              10
+            ],
+            [
+              7,
+              3,
+              10,
+              9
+            ]
+          ],
+          "winning_final_sequences": 15,
+          "winning_joint_rows": 9,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 3,
+            "3": 4
+          },
+          "winning_suffix": [
+            [
+              6,
+              7,
+              8,
+              10
+            ],
+            [
+              7,
+              3,
+              10,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 9,
+            "3": 7,
+            "4": 2
+          },
+          "champion_penultimate": [
+            6,
+            8,
+            9,
+            9
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 6,
+          "first_target": 8,
+          "legal_joint_rows": 24,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589340069,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 17,
+          "winning_joint_rows": 9,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 4,
+            "3": 3
+          },
+          "winning_suffix": [
+            [
+              6,
+              8,
+              9,
+              1
+            ],
+            [
+              4,
+              5,
+              10,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            10,
+            8,
+            1,
+            3
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 6,
+          "first_target": 7,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 4,
+          "public_missing": [
+            8
+          ],
+          "rank_silent": false,
+          "seed": 20589340073,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 3,
+          "winning_joint_rows": 3,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 2
+          },
+          "winning_suffix": [
+            [
+              10,
+              8,
+              7,
+              3
+            ],
+            [
+              7,
+              9,
+              1,
+              10
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 13,
+            "3": 12,
+            "4": 4
+          },
+          "champion_penultimate": [
+            4,
+            3,
+            8,
+            9
+          ],
+          "champion_target_after": 10,
+          "first_fatal_round": 6,
+          "first_target": 9,
+          "legal_joint_rows": 36,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1,
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340075,
+          "slower_minimum_suffix": [
+            [
+              4,
+              3,
+              8,
+              10
+            ],
+            [
+              5,
+              7,
+              10,
+              9
+            ]
+          ],
+          "winning_final_sequences": 24,
+          "winning_joint_rows": 17,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 8,
+            "3": 7
+          },
+          "winning_suffix": [
+            [
+              4,
+              3,
+              8,
+              10
+            ],
+            [
+              5,
+              7,
+              10,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            8,
+            7,
+            2,
+            7
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 6,
+          "first_target": 8,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340078,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 11,
+          "winning_joint_rows": 10,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 5,
+            "3": 3
+          },
+          "winning_suffix": [
+            [
+              8,
+              7,
+              2,
+              10
+            ],
+            [
+              8,
+              9,
+              10,
+              7
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 13,
+            "3": 12,
+            "4": 4
+          },
+          "champion_penultimate": [
+            8,
+            2,
+            2,
+            7
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 6,
+          "first_target": 8,
+          "legal_joint_rows": 36,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340101,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 12,
+          "winning_joint_rows": 6,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 4
+          },
+          "winning_suffix": [
+            [
+              8,
+              2,
+              2,
+              10
+            ],
+            [
+              9,
+              3,
+              10,
+              7
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 13,
+            "3": 12,
+            "4": 4
+          },
+          "champion_penultimate": [
+            6,
+            5,
+            2,
+            6
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 6,
+          "first_target": 6,
+          "legal_joint_rows": 36,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [
+            6
+          ],
+          "rank_silent": false,
+          "seed": 20589340102,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 6,
+          "winning_joint_rows": 6,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 3,
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              7,
+              5,
+              2,
+              6
+            ],
+            [
+              6,
+              9,
+              10,
+              8
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 9,
+            "3": 7,
+            "4": 2
+          },
+          "champion_penultimate": [
+            10,
+            3,
+            8,
+            5
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 6,
+          "first_target": 8,
+          "legal_joint_rows": 24,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1,
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340104,
+          "slower_minimum_suffix": [
+            [
+              10,
+              3,
+              9,
+              5
+            ],
+            [
+              10,
+              7,
+              8,
+              9
+            ]
+          ],
+          "winning_final_sequences": 13,
+          "winning_joint_rows": 10,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 5,
+            "3": 3
+          },
+          "winning_suffix": [
+            [
+              10,
+              3,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 5,
+            "3": 2
+          },
+          "champion_penultimate": [
+            10,
+            1,
+            6,
+            5
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 6,
+          "first_target": 5,
+          "legal_joint_rows": 12,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340110,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 3,
+          "winning_joint_rows": 2,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              7,
+              6,
+              5
+            ],
+            [
+              10,
+              8,
+              9,
+              5
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            10,
+            8,
+            5,
+            3
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 6,
+          "first_target": 8,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1,
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 4,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589340112,
+          "slower_minimum_suffix": [
+            [
+              10,
+              9,
+              5,
+              3
+            ],
+            [
+              6,
+              8,
+              9,
+              10
+            ]
+          ],
+          "winning_final_sequences": 6,
+          "winning_joint_rows": 6,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 2,
+            "3": 2
+          },
+          "winning_suffix": [
+            [
+              10,
+              8,
+              9,
+              3
+            ]
+          ]
+        }
+      ],
+      "cases_from_frozen_first_fatal_source": 12,
+      "experiment": "H597",
+      "first_seeds": {
+        "silent_example": 20589340032,
+        "silent_slower_minimum": 20589340060,
+        "visible_example": 20589340035
+      },
+      "players": 4,
+      "scope": "Exact retrospective 2-row enumeration. Not a legal private-hand policy, general win rate, independent population sample or new champion. No untouched championship holdouts.",
+      "totals": {
+        "all_joint_rows": 296,
+        "at_least_three": 0,
+        "at_least_two": 0,
+        "min_distance_1": 12,
+        "silent": 8,
+        "silent_at_least_two": 0,
+        "silent_faster_minimum": 4,
+        "silent_min_distance_1": 8,
+        "silent_slower_minimum": 4,
+        "total": 12,
+        "visible": 4,
+        "visible_at_least_two": 0,
+        "visible_faster_minimum": 4,
+        "visible_min_distance_1": 4,
+        "visible_slower_minimum": 0,
+        "winning_joint_rows": 93
+      }
+    },
+    "five": {
+      "cases": [
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            7,
+            7,
+            9,
+            7,
+            3
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 5,
+          "first_target": 7,
+          "legal_joint_rows": 32,
+          "min_distance": 2,
+          "min_distance_tempos": {
+            "equal": 1,
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 5,
+          "public_missing": [
+            7
+          ],
+          "rank_silent": false,
+          "seed": 20589350000,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 6,
+          "winning_joint_rows": 6,
+          "winning_rows_by_distance": {
+            "2": 2,
+            "3": 3,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              7,
+              9,
+              6,
+              7,
+              3
+            ],
+            [
+              8,
+              7,
+              9,
+              10,
+              4
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            2,
+            3,
+            5,
+            5,
+            7
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 5,
+          "first_target": 7,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1,
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 5,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589350003,
+          "slower_minimum_suffix": [
+            [
+              2,
+              3,
+              5,
+              5,
+              10
+            ],
+            [
+              9,
+              4,
+              10,
+              8,
+              7
+            ]
+          ],
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 3,
+            "3": 2,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              2,
+              3,
+              5,
+              5,
+              10
+            ],
+            [
+              9,
+              4,
+              10,
+              8,
+              7
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            6,
+            6,
+            5,
+            10,
+            3
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 5,
+          "first_target": 5,
+          "legal_joint_rows": 32,
+          "min_distance": 2,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [
+            6
+          ],
+          "rank_silent": false,
+          "seed": 20589350008,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "2": 1
+          },
+          "winning_suffix": [
+            [
+              6,
+              8,
+              5,
+              10,
+              7
+            ],
+            [
+              10,
+              6,
+              9,
+              5,
+              3
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            7,
+            4,
+            5,
+            6,
+            7
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 5,
+          "first_target": 4,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [
+            7
+          ],
+          "rank_silent": false,
+          "seed": 20589350009,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "1": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              7,
+              10,
+              9,
+              6,
+              8
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            4,
+            2,
+            8,
+            8,
+            10
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 5,
+          "first_target": 7,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [
+            8
+          ],
+          "rank_silent": false,
+          "seed": 20589350023,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 2,
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              4,
+              2,
+              7,
+              8,
+              10
+            ],
+            [
+              6,
+              3,
+              8,
+              10,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            2,
+            5,
+            1,
+            9,
+            6
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 5,
+          "first_target": 5,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589350024,
+          "slower_minimum_suffix": [
+            [
+              2,
+              5,
+              1,
+              9,
+              9
+            ],
+            [
+              7,
+              10,
+              8,
+              9,
+              6
+            ]
+          ],
+          "winning_final_sequences": 2,
+          "winning_joint_rows": 2,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1
+          },
+          "winning_suffix": [
+            [
+              2,
+              5,
+              1,
+              9,
+              9
+            ],
+            [
+              7,
+              10,
+              8,
+              9,
+              6
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            8,
+            7,
+            6,
+            3,
+            1
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 5,
+          "first_target": 7,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 5,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589350025,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 2
+          },
+          "winning_suffix": [
+            [
+              8,
+              7,
+              6,
+              10,
+              1
+            ],
+            [
+              9,
+              4,
+              10,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            9,
+            10,
+            4,
+            9,
+            6
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 5,
+          "first_target": 9,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 5,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589350026,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 12,
+          "winning_joint_rows": 12,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 4,
+            "3": 4,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              7,
+              10,
+              4,
+              9,
+              6
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            8,
+            10,
+            9,
+            5,
+            10
+          ],
+          "champion_target_after": 10,
+          "first_fatal_round": 5,
+          "first_target": 9,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 5,
+          "public_missing": [
+            10
+          ],
+          "rank_silent": false,
+          "seed": 20589350051,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              8,
+              4,
+              9,
+              5,
+              10
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            10,
+            4,
+            8,
+            5,
+            8
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 5,
+          "first_target": 4,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [
+            8
+          ],
+          "rank_silent": false,
+          "seed": 20589350057,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "1": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              4,
+              8,
+              5,
+              2
+            ],
+            [
+              7,
+              9,
+              10,
+              6,
+              8
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            3,
+            5,
+            6,
+            10,
+            10
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 5,
+          "first_target": 5,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [
+            10
+          ],
+          "rank_silent": false,
+          "seed": 20589350059,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "1": 1
+          },
+          "winning_suffix": [
+            [
+              3,
+              5,
+              6,
+              10,
+              8
+            ],
+            [
+              8,
+              7,
+              6,
+              9,
+              10
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            3,
+            3,
+            9,
+            9,
+            9
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 5,
+          "first_target": 9,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 5,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589350066,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 16,
+          "winning_joint_rows": 16,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 6,
+            "3": 6,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              3,
+              3,
+              9,
+              9,
+              10
+            ],
+            [
+              6,
+              8,
+              4,
+              10,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            6,
+            5,
+            4,
+            10,
+            2
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 5,
+          "first_target": 4,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589350077,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "1": 1
+          },
+          "winning_suffix": [
+            [
+              6,
+              5,
+              4,
+              10,
+              8
+            ],
+            [
+              9,
+              7,
+              8,
+              10,
+              2
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            5,
+            9,
+            9,
+            10,
+            1
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 5,
+          "first_target": 5,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589350078,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "1": 1
+          },
+          "winning_suffix": [
+            [
+              5,
+              7,
+              9,
+              10,
+              1
+            ],
+            [
+              7,
+              9,
+              10,
+              6,
+              8
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            3,
+            8,
+            5,
+            7,
+            10
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 5,
+          "first_target": 5,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 5,
+          "public_missing": [
+            7
+          ],
+          "rank_silent": false,
+          "seed": 20589350082,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "1": 1
+          },
+          "winning_suffix": [
+            [
+              6,
+              8,
+              5,
+              7,
+              10
+            ],
+            [
+              3,
+              8,
+              6,
+              10,
+              9
+            ]
+          ]
+        }
+      ],
+      "cases_from_frozen_first_fatal_source": 15,
+      "experiment": "H597",
+      "first_seeds": {
+        "silent_example": 20589350003,
+        "silent_slower_minimum": 20589350003,
+        "visible_coalition": 20589350000,
+        "visible_example": 20589350000
+      },
+      "players": 5,
+      "scope": "Exact retrospective 2-row enumeration. Not a legal private-hand policy, general win rate, independent population sample or new champion. No untouched championship holdouts.",
+      "totals": {
+        "all_joint_rows": 400,
+        "at_least_three": 0,
+        "at_least_two": 2,
+        "min_distance_1": 13,
+        "min_distance_2": 2,
+        "silent": 4,
+        "silent_at_least_two": 0,
+        "silent_faster_minimum": 0,
+        "silent_min_distance_1": 4,
+        "silent_slower_minimum": 2,
+        "total": 15,
+        "visible": 11,
+        "visible_at_least_two": 2,
+        "visible_faster_minimum": 7,
+        "visible_min_distance_1": 9,
+        "visible_min_distance_2": 2,
+        "visible_slower_minimum": 0,
+        "winning_joint_rows": 67
+      }
+    },
+    "six": {
+      "cases": [
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            7,
+            10,
+            8,
+            3,
+            7,
+            6
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360007,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              7,
+              10,
+              8,
+              3,
+              7,
+              9
+            ],
+            [
+              7,
+              9,
+              10,
+              4,
+              8,
+              6
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            8,
+            10,
+            6,
+            6,
+            3,
+            9
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            8
+          ],
+          "rank_silent": false,
+          "seed": 20589360008,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              8,
+              10,
+              7,
+              6,
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            4,
+            1,
+            10,
+            10,
+            8,
+            2
+          ],
+          "champion_target_after": 10,
+          "first_fatal_round": 4,
+          "first_target": 10,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [
+            10
+          ],
+          "rank_silent": false,
+          "seed": 20589360012,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 16,
+          "winning_joint_rows": 16,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 6,
+            "3": 6,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              4,
+              1,
+              5,
+              10,
+              8,
+              2
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            9,
+            9,
+            8,
+            5,
+            8,
+            3
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 8,
+          "legal_joint_rows": 64,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360013,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 16,
+          "winning_joint_rows": 16,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 4,
+            "3": 6,
+            "4": 4,
+            "5": 1
+          },
+          "winning_suffix": [
+            [
+              9,
+              10,
+              8,
+              5,
+              8,
+              3
+            ],
+            [
+              8,
+              9,
+              10,
+              6,
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            10,
+            10,
+            8,
+            7,
+            9,
+            8
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 16,
+          "min_distance": 3,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360029,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 1,
+          "winning_joint_rows": 1,
+          "winning_rows_by_distance": {
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              10,
+              8,
+              6,
+              7,
+              9
+            ],
+            [
+              10,
+              6,
+              8,
+              7,
+              9,
+              8
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            10,
+            10,
+            10,
+            8,
+            8,
+            7
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 64,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            10
+          ],
+          "rank_silent": false,
+          "seed": 20589360034,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 9,
+          "winning_joint_rows": 9,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 3,
+            "3": 4,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              9,
+              10,
+              10,
+              8,
+              8,
+              7
+            ],
+            [
+              10,
+              6,
+              8,
+              6,
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            9,
+            4,
+            9,
+            2,
+            7,
+            6
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 64,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360035,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 2,
+            "3": 3,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              9,
+              4,
+              8,
+              2,
+              7,
+              6
+            ],
+            [
+              10,
+              8,
+              9,
+              9,
+              6,
+              8
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            8,
+            10,
+            10,
+            8,
+            10,
+            9
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 8,
+          "legal_joint_rows": 32,
+          "min_distance": 2,
+          "min_distance_tempos": {
+            "equal": 1,
+            "faster": 4
+          },
+          "minimal_winning_joint_rows": 5,
+          "players": 6,
+          "public_missing": [
+            10
+          ],
+          "rank_silent": false,
+          "seed": 20589360036,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 7,
+          "winning_joint_rows": 7,
+          "winning_rows_by_distance": {
+            "2": 5,
+            "3": 2
+          },
+          "winning_suffix": [
+            [
+              8,
+              10,
+              2,
+              5,
+              10,
+              9
+            ],
+            [
+              9,
+              8,
+              10,
+              8,
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 3,
+            "2": 3,
+            "3": 1
+          },
+          "champion_penultimate": [
+            8,
+            4,
+            2,
+            7,
+            6,
+            9
+          ],
+          "champion_target_after": 10,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 8,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360040,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 2
+          },
+          "winning_suffix": [
+            [
+              8,
+              4,
+              10,
+              7,
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            10,
+            4,
+            5,
+            7,
+            8,
+            7
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360043,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 2,
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              4,
+              5,
+              7,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            6,
+            9,
+            10,
+            4,
+            8,
+            9
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1,
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360045,
+          "slower_minimum_suffix": [
+            [
+              6,
+              9,
+              10,
+              4,
+              8,
+              6
+            ],
+            [
+              10,
+              7,
+              8,
+              4,
+              6,
+              9
+            ]
+          ],
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              6,
+              7,
+              10,
+              4,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            8,
+            9,
+            6,
+            7,
+            4,
+            1
+          ],
+          "champion_target_after": 10,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 16,
+          "min_distance": 2,
+          "min_distance_tempos": {
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360051,
+          "slower_minimum_suffix": [
+            [
+              10,
+              8,
+              6,
+              7,
+              4,
+              1
+            ],
+            [
+              8,
+              9,
+              10,
+              7,
+              3,
+              1
+            ]
+          ],
+          "winning_final_sequences": 2,
+          "winning_joint_rows": 2,
+          "winning_rows_by_distance": {
+            "2": 1,
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              8,
+              6,
+              7,
+              4,
+              1
+            ],
+            [
+              8,
+              9,
+              10,
+              7,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            9,
+            7,
+            8,
+            4,
+            7,
+            2
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 64,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [
+            7,
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360054,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 12,
+          "winning_joint_rows": 12,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 1
+          },
+          "winning_suffix": [
+            [
+              9,
+              3,
+              8,
+              4,
+              7,
+              2
+            ],
+            [
+              6,
+              7,
+              5,
+              8,
+              10,
+              3
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            9,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 4,
+          "first_target": 8,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360056,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              4,
+              5,
+              6,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            9,
+            10,
+            1,
+            9,
+            7,
+            6
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360063,
+          "slower_minimum_suffix": [
+            [
+              9,
+              10,
+              1,
+              9,
+              10,
+              6
+            ],
+            [
+              9,
+              10,
+              3,
+              6,
+              7,
+              8
+            ]
+          ],
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 2,
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              9,
+              10,
+              1,
+              9,
+              10,
+              6
+            ],
+            [
+              9,
+              10,
+              3,
+              6,
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            8,
+            9,
+            8,
+            8,
+            10,
+            2
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 8,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [
+            8
+          ],
+          "rank_silent": false,
+          "seed": 20589360067,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 12,
+          "winning_joint_rows": 12,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 4,
+            "3": 4,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              1,
+              9,
+              8,
+              8,
+              10,
+              2
+            ],
+            [
+              8,
+              5,
+              9,
+              4,
+              10,
+              5
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            6,
+            4,
+            4,
+            5,
+            8,
+            8
+          ],
+          "champion_target_after": 4,
+          "first_fatal_round": 4,
+          "first_target": 4,
+          "legal_joint_rows": 64,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            4,
+            5,
+            6
+          ],
+          "rank_silent": false,
+          "seed": 20589360071,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 2,
+          "winning_joint_rows": 2,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1
+          },
+          "winning_suffix": [
+            [
+              6,
+              10,
+              4,
+              5,
+              8,
+              8
+            ],
+            [
+              9,
+              4,
+              8,
+              7,
+              10,
+              2
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            9,
+            9,
+            8,
+            4,
+            8,
+            6
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 8,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360072,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              9,
+              8,
+              4,
+              8,
+              6
+            ],
+            [
+              9,
+              8,
+              10,
+              4,
+              7,
+              2
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            10,
+            8,
+            2,
+            1,
+            7,
+            6
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 32,
+          "min_distance": 2,
+          "min_distance_tempos": {
+            "slower": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360073,
+          "slower_minimum_suffix": [
+            [
+              10,
+              10,
+              2,
+              1,
+              8,
+              6
+            ],
+            [
+              10,
+              8,
+              5,
+              4,
+              7,
+              9
+            ]
+          ],
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "2": 1,
+            "3": 2,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              10,
+              2,
+              1,
+              8,
+              6
+            ],
+            [
+              10,
+              8,
+              5,
+              4,
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            7,
+            4,
+            6,
+            9,
+            6,
+            5
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            6
+          ],
+          "rank_silent": false,
+          "seed": 20589360085,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 6,
+          "winning_joint_rows": 6,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 3,
+            "3": 2
+          },
+          "winning_suffix": [
+            [
+              7,
+              4,
+              8,
+              9,
+              6,
+              5
+            ],
+            [
+              8,
+              7,
+              6,
+              9,
+              7,
+              10
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 4,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          },
+          "champion_penultimate": [
+            7,
+            10,
+            8,
+            6,
+            7,
+            9
+          ],
+          "champion_target_after": 5,
+          "first_fatal_round": 4,
+          "first_target": 5,
+          "legal_joint_rows": 16,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            7
+          ],
+          "rank_silent": false,
+          "seed": 20589360092,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 2,
+          "winning_joint_rows": 2,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              9,
+              10,
+              8,
+              6,
+              7,
+              9
+            ],
+            [
+              7,
+              5,
+              10,
+              6,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            10,
+            8,
+            6,
+            7,
+            1,
+            10
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 64,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            10
+          ],
+          "rank_silent": false,
+          "seed": 20589360093,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 4,
+          "winning_joint_rows": 4,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1,
+            "4": 1,
+            "5": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              8,
+              6,
+              7,
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            3,
+            9,
+            5,
+            7,
+            8,
+            2
+          ],
+          "champion_target_after": 10,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [],
+          "rank_silent": true,
+          "seed": 20589360095,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 7,
+          "winning_joint_rows": 7,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              3,
+              9,
+              5,
+              7,
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            3,
+            8,
+            5,
+            7,
+            8,
+            7
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            8
+          ],
+          "rank_silent": false,
+          "seed": 20589360099,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 3,
+          "winning_joint_rows": 3,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1,
+            "3": 1
+          },
+          "winning_suffix": [
+            [
+              3,
+              8,
+              5,
+              7,
+              6,
+              7
+            ],
+            [
+              6,
+              10,
+              9,
+              7,
+              8,
+              6
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            10,
+            9,
+            4,
+            7,
+            2,
+            6
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 64,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360102,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 6,
+          "winning_joint_rows": 6,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1,
+            "4": 2,
+            "5": 2
+          },
+          "winning_suffix": [
+            [
+              10,
+              9,
+              8,
+              7,
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            6,
+            10,
+            2,
+            7,
+            6,
+            9
+          ],
+          "champion_target_after": 8,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360108,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              6,
+              10,
+              2,
+              7,
+              6,
+              8
+            ],
+            [
+              7,
+              10,
+              3,
+              2,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            10,
+            4,
+            8,
+            6,
+            8,
+            6
+          ],
+          "champion_target_after": 6,
+          "first_fatal_round": 4,
+          "first_target": 6,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            8
+          ],
+          "rank_silent": false,
+          "seed": 20589360114,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 3,
+          "winning_joint_rows": 3,
+          "winning_rows_by_distance": {
+            "1": 1,
+            "2": 1,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              10,
+              4,
+              7,
+              6,
+              8,
+              6
+            ],
+            [
+              9,
+              7,
+              8,
+              2,
+              10,
+              6
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 5,
+            "2": 10,
+            "3": 10,
+            "4": 5,
+            "5": 1
+          },
+          "champion_penultimate": [
+            10,
+            7,
+            6,
+            9,
+            8,
+            9
+          ],
+          "champion_target_after": 9,
+          "first_fatal_round": 4,
+          "first_target": 8,
+          "legal_joint_rows": 32,
+          "min_distance": 1,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360115,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              10,
+              7,
+              6,
+              4,
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            7,
+            9,
+            10,
+            9,
+            10,
+            7
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 4,
+          "first_target": 7,
+          "legal_joint_rows": 64,
+          "min_distance": 2,
+          "min_distance_tempos": {
+            "faster": 2
+          },
+          "minimal_winning_joint_rows": 2,
+          "players": 6,
+          "public_missing": [
+            7,
+            10
+          ],
+          "rank_silent": false,
+          "seed": 20589360116,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 8,
+          "winning_joint_rows": 8,
+          "winning_rows_by_distance": {
+            "2": 2,
+            "3": 4,
+            "4": 2
+          },
+          "winning_suffix": [
+            [
+              4,
+              9,
+              10,
+              9,
+              8,
+              7
+            ],
+            [
+              7,
+              8,
+              9,
+              5,
+              10,
+              2
+            ]
+          ]
+        },
+        {
+          "all_joint_rows_by_distance": {
+            "0": 1,
+            "1": 6,
+            "2": 15,
+            "3": 20,
+            "4": 15,
+            "5": 6,
+            "6": 1
+          },
+          "champion_penultimate": [
+            4,
+            9,
+            10,
+            5,
+            6,
+            9
+          ],
+          "champion_target_after": 7,
+          "first_fatal_round": 4,
+          "first_target": 4,
+          "legal_joint_rows": 64,
+          "min_distance": 2,
+          "min_distance_tempos": {
+            "equal": 1
+          },
+          "minimal_winning_joint_rows": 1,
+          "players": 6,
+          "public_missing": [
+            9
+          ],
+          "rank_silent": false,
+          "seed": 20589360119,
+          "slower_minimum_suffix": null,
+          "winning_final_sequences": 2,
+          "winning_joint_rows": 2,
+          "winning_rows_by_distance": {
+            "2": 1,
+            "4": 1
+          },
+          "winning_suffix": [
+            [
+              4,
+              10,
+              8,
+              5,
+              6,
+              9
+            ],
+            [
+              8,
+              9,
+              10,
+              6,
+              2,
+              7
+            ]
+          ]
+        }
+      ],
+      "cases_from_frozen_first_fatal_source": 30,
+      "experiment": "H597",
+      "first_seeds": {
+        "silent_coalition": 20589360029,
+        "silent_example": 20589360007,
+        "silent_large_coalition": 20589360029,
+        "silent_slower_minimum": 20589360051,
+        "visible_coalition": 20589360036,
+        "visible_example": 20589360008,
+        "visible_slower_minimum": 20589360045
+      },
+      "players": 6,
+      "scope": "Exact retrospective 2-row enumeration. Not a legal private-hand policy, general win rate, independent population sample or new champion. No untouched championship holdouts.",
+      "totals": {
+        "all_joint_rows": 1144,
+        "at_least_three": 1,
+        "at_least_two": 6,
+        "min_distance_1": 24,
+        "min_distance_2": 5,
+        "min_distance_3": 1,
+        "silent": 9,
+        "silent_at_least_two": 3,
+        "silent_faster_minimum": 5,
+        "silent_min_distance_1": 6,
+        "silent_min_distance_2": 2,
+        "silent_min_distance_3": 1,
+        "silent_slower_minimum": 3,
+        "total": 30,
+        "visible": 21,
+        "visible_at_least_two": 3,
+        "visible_faster_minimum": 14,
+        "visible_min_distance_1": 18,
+        "visible_min_distance_2": 3,
+        "visible_slower_minimum": 1,
+        "winning_joint_rows": 186
+      }
+    }
+  }
+}
