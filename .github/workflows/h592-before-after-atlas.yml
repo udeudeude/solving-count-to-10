@@ -1,0 +1,18 @@
+name: H592 pre-versus-post certified correction exact atlas
+on:
+  push:
+    paths:
+      - "h592_before_after_certificate_atlas.py"
+      - ".github/workflows/h592-before-after-atlas.yml"
+  workflow_dispatch:
+jobs:
+  original-independent-mathematical-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h589_exact_private_failure_oracle test_standard_four_five_six
+      - run: python -u h592_before_after_certificate_atlas.py
