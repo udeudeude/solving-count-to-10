@@ -1,0 +1,186 @@
+{
+  "experiment": "H591",
+  "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49010642519",
+  "job": 150748720893,
+  "source_status": "independent_physical_action_enumeration_success",
+  "uses_h589_h590_oracle": false,
+  "all_four_h590_original_witnesses_reproduced": true,
+  "cases": [
+    {
+      "chosen_changed_seats": [
+        0,
+        2
+      ],
+      "complete_win_rows": [
+        [
+          10,
+          9,
+          4,
+          7,
+          6
+        ],
+        [
+          9,
+          10,
+          6,
+          5,
+          8
+        ]
+      ],
+      "first_irreversible_round": 5,
+      "guard_posterior_fallbacks": 5,
+      "h589_h590_imported": false,
+      "independent_brute_forced": true,
+      "minimum_changed_seats": 2,
+      "mode": "bridge",
+      "original_actual_row": [
+        9,
+        9,
+        6,
+        7,
+        6
+      ],
+      "repaired_row": [
+        10,
+        9,
+        4,
+        7,
+        6
+      ],
+      "seed": 20588950215
+    },
+    {
+      "chosen_changed_seats": [
+        1
+      ],
+      "complete_win_rows": [
+        [
+          3,
+          10,
+          4,
+          5,
+          2
+        ],
+        [
+          10,
+          9,
+          6,
+          7,
+          8
+        ]
+      ],
+      "first_irreversible_round": 5,
+      "guard_posterior_fallbacks": 5,
+      "h589_h590_imported": false,
+      "independent_brute_forced": true,
+      "minimum_changed_seats": 1,
+      "mode": "shelter",
+      "original_actual_row": [
+        3,
+        9,
+        4,
+        5,
+        2
+      ],
+      "repaired_row": [
+        3,
+        10,
+        4,
+        5,
+        2
+      ],
+      "seed": 20588950215
+    },
+    {
+      "chosen_changed_seats": [
+        2
+      ],
+      "complete_win_rows": [
+        [
+          4,
+          7,
+          9,
+          5,
+          6
+        ],
+        [
+          9,
+          8,
+          6,
+          10,
+          1
+        ]
+      ],
+      "first_irreversible_round": 5,
+      "guard_posterior_fallbacks": 5,
+      "h589_h590_imported": false,
+      "independent_brute_forced": true,
+      "minimum_changed_seats": 1,
+      "mode": "bridge",
+      "original_actual_row": [
+        4,
+        7,
+        6,
+        5,
+        6
+      ],
+      "repaired_row": [
+        4,
+        7,
+        9,
+        5,
+        6
+      ],
+      "seed": 20588950290
+    },
+    {
+      "chosen_changed_seats": [
+        2
+      ],
+      "complete_win_rows": [
+        [
+          7,
+          7,
+          9,
+          5,
+          1
+        ],
+        [
+          4,
+          3,
+          5,
+          2,
+          6
+        ],
+        [
+          9,
+          8,
+          6,
+          10,
+          7
+        ]
+      ],
+      "first_irreversible_round": 4,
+      "guard_posterior_fallbacks": 0,
+      "h589_h590_imported": false,
+      "independent_brute_forced": true,
+      "minimum_changed_seats": 1,
+      "mode": "shelter",
+      "original_actual_row": [
+        7,
+        7,
+        5,
+        5,
+        1
+      ],
+      "repaired_row": [
+        7,
+        7,
+        9,
+        5,
+        1
+      ],
+      "seed": 20588950290
+    }
+  ]
+}
