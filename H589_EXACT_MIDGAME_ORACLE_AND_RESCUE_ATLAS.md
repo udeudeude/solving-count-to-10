@@ -41,3 +41,23 @@ For each baseline/bridge/shelter run: audit its first different public full row,
 ### Consequences for future research
 
 If H589 returns no positive corrected suffixes, the tested H223 solo veto is often *physically too late*: any useful change must include other participants in the divergent round or an earlier public legal action. If some are positive, there is a specific complete winning continuation to study for a legal public-history-conditioned coordination protocol. Either result is causal evidence beyond simply observing 0/27 H588 rescued games. A proof of pointwise nonregression does not imply any improvement. Three-player two-distinct-card strategy remains secondary, the seven-day pilot stays historically graded, and no virgin holdouts are used.
+
+
+## All original four-job source results independently completed
+
+[GitHub original-workflow run 49010156058: four of four jobs SUCCESS](https://github.com/udeudeude/solving-count-to-10/actions/runs/49010156058). The four jobs independently ran the exhaustive tiny-world skeptics and 600 original 30-card deals per player count, each with the original H384/H398/H196 champion plus lawful H588 bridge and shelter. Every changed first row was proved to carry an actual H223 private predecessor monopoly certificate, and every constructed omniscient winning continuation was physically independently replayed. All six source outputs, including full individual corrected-position witnesses and their rank-depletion status, are [archived without recomputing or cherry-picking](H589_CAPTURED_EXACT_RESIDUAL_ATLAS.json).
+
+| STANDARD variant | Original deals examined | Distinct first-H588-certificate games | Omniscient victory possible **after** corrected row | Physically impossible **after** corrected row |
+|---|---:|---:|---:|---:|
+| FOUR, original seven rounds | 600 | 4 | **0** | 4 |
+| FIVE, original six rounds | 600 | 7 | **2** | 5 |
+| SIX, original five rounds | 600 | 16 | **0** | 16 |
+| **Total** | **1,800** | **27** | **2** | **25** |
+
+For each of the 27 distinct changed deals, *both* bridge and shelter have the same yes/no exact future-winnability classification; for the two positive FIVE deals, both modes have their own physically valid winning continuation. Their original seeds are **20588950215** and **20588950290**. Importantly, both actual legally played guard continuations LOSE, so H589 separates an actual decentralized execution failure from the *existence* of a feasible alternative full-information continuation.
+
+Of the 25 irrecoverable corrected games, **23 have already exhausted all three copies of at least one still-needed number**, as reconstructed from independently attributed public plays, including every one of SIX's 16 corrected games and FIVE's five irrecoverable games. The remaining **two** are FOUR cases in which the correction occurs in the seventh and final permitted round and counting has not reached 11, despite no currently needed rank being publicly extinct. All four FOUR first changes occur in that final round, so no later repair can be executed. Thus there were **no unexplained residual Hall-type obstructions** among these particular frozen corrections, though the exact mathematical oracle permits such obstructions in principle.
+
+**Strong qualified negative test:** In all 1,800 original games the corrected private H588 policies delivered **zero additional game wins**, independently reported in [H588](H588_SELF_OCCLUSION_THEOREM_AND_PAIRED_STUDY.md). Of 27 points at which the original champion first proposed a provably fatal move, 25 were already beyond even perfect-information *future* rescue once the alternative was selected. The two exceptional FIVE cases identify a real but apparently difficult coordination opportunity. This is a **small selected diagnostic sample**, not an estimate of general perfect-information solvability (already universally proved for original 4/5/6 starts in H586), nor a general upper bound on a different protocol that also changes earlier or simultaneous other-seat actions.
+
+H590 [independently verified exact local joint-row intervention](H590_FIRST_IRREVERSIBLE_COORDINATION_RESULTS.md) follows these two FIVE positions into their actual subsequent histories, finding one trajectory where **two simultaneous seats must change** at the first later irreversible row. Next, test whether that barrier persists under correct policy-conditioned Bayesian continuation rather than the known H588 deterministic off-support fallback. No live strategy was allowed to read the oracle's full hands and no virgin championship holdouts were consumed.
