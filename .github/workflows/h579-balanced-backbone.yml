@@ -1,0 +1,35 @@
+name: H579 cross-variant balanced-backbone full-information theorem
+on:
+  push:
+    paths:
+      - "h579_balanced_backbone.py"
+      - "test_h579_balanced_backbone.py"
+      - "H579_BALANCED_BACKBONE_AND_HALL_CEILING_THEOREM.md"
+      - ".github/workflows/h579-balanced-backbone.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-canonical-original-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h579_balanced_backbone
+  separate-fresh-original-physical-cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        variant:
+          - {players: 4, deals: 12000, seed: 20579100000}
+          - {players: 5, deals: 12000, seed: 20579200000}
+          - {players: 6, deals: 6000, seed: 20579300000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h579_balanced_backbone.py --players ${{ matrix.variant.players }} --trials ${{ matrix.variant.deals }} --seed ${{ matrix.variant.seed }}
