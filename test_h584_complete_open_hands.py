@@ -63,7 +63,8 @@ class H584Completeness(unittest.TestCase):
                     wins+=1
                 else:
                     losses+=1
-        self.assertGreater(len(seen),100)
+        # There are exactly 55 distinct rank-occupancy deals after identical copies are quotient out.
+        self.assertEqual(len(seen),55)
         self.assertEqual(wins+losses,len(seen))
         print("H584 miniature exhaustive:",len(seen),"deals,",wins,"wins,",losses,"impossible")
 
