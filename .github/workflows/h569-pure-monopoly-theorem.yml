@@ -1,0 +1,27 @@
+name: H569 FIVE pure monopoly optimal-round mathematical theorem
+on:
+  push:
+    paths:
+      - "h569_pure_monopoly_pair_transversal.py"
+      - "test_h569_pure_monopoly_pair_transversal.py"
+      - ".github/workflows/h569-pure-monopoly-theorem.yml"
+  workflow_dispatch:
+jobs:
+  all-945-original-game-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h569_pure_monopoly_pair_transversal
+  standalone-enumeration-and-rational-count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h569_pure_monopoly_pair_transversal.py
