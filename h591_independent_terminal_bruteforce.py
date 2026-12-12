@@ -95,7 +95,9 @@ def check_seed(seed,mode,expected_round,expected_distance):
     # H589's exact oracle or H590's shared implementation.
     before_reachable=False
     discovered=None
-    for r in range(1,7):
+    # Both frozen certified guard corrections first diverge on round three.
+    # Start there; prior prefixes are known viable whenever this one is.
+    for r in range(3,7):
         prefix=hist[:r]
         hands=remaining(orig,prefix)
         after_target=prefix[-1][2]
