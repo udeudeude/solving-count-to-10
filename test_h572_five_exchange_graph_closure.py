@@ -73,6 +73,32 @@ class H572GraphExchanges(unittest.TestCase):
         self.assertEqual(result['constructed_winners'],
                          {x: 3780 for x in ('triangle', 'path4', 'cycle4')})
 
+    def test_five_edge_hall_failure_is_only_a_template_obstruction(self):
+        # Physically legal five swaps, with two copies max per original rank,
+        # but their fixed-rank-cut allowed-row sets are all identical 4-sets.
+        pairs = ((1, 4), (2, 5), (3, 6), (7, 8), (9, 10))
+        cut_boundaries = (3, 6, 7, 8, 9)
+        when = {r: sum(c < r for c in cut_boundaries)
+                for r in range(1, 11)}
+        edges = ((0, 1, 4, 2), (0, 2, 4, 3),
+                 (1, 0, 5, 1), (1, 2, 5, 3),
+                 (2, 0, 6, 1))
+        outgoing = [Counter() for _ in range(5)]
+        allowed = []
+        for u, v, x, y in edges:
+            outgoing[u][x] += 1
+            outgoing[v][y] += 1
+            other_u = next(r for r in pairs[u] if r != x)
+            other_v = next(r for r in pairs[v] if r != y)
+            allowed.append(tuple(t for t in range(6)
+                                 if t not in (when[other_u], when[other_v])))
+        self.assertTrue(all(outgoing[s][r] <= 2 for s in range(5)
+                            for r in pairs[s]))
+        self.assertEqual(allowed, [(2, 3, 4, 5)] * 5)
+        self.assertFalse(any(len(set(rows)) == 5 for rows in product(*allowed)))
+        # This says NOTHING about whether the redistributed deal can win
+        # with another chronological schedule; only the chosen template fails.
+
     def test_general_four_edge_graph_not_only_named_motifs(self):
         pairs = ((1, 10), (2, 9), (3, 8), (4, 7), (5, 6))
         # Four-edge graph with a triangular component and a pendant edge.
