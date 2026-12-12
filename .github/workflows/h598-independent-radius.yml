@@ -1,0 +1,39 @@
+name: H598 independent all-count terminal radius audit
+concurrency:
+  group: h598-independent-terminal-radius
+  cancel-in-progress: true
+on:
+  push:
+    paths:
+      - "h598_independent_terminal_radius_audit.py"
+      - "H597_CAPTURED_ORIGINAL_TERMINAL_RADIUS.json"
+      - ".github/workflows/h598-independent-radius.yml"
+  workflow_dispatch:
+jobs:
+  skeptic-four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h598_independent_terminal_radius_audit.py --players 4
+  skeptic-five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h598_independent_terminal_radius_audit.py --players 5
+  skeptic-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h598_independent_terminal_radius_audit.py --players 6
