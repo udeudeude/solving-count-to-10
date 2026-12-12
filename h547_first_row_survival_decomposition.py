@@ -27,7 +27,16 @@ def analyze_row(row):
     assert row["original_decks"] and row["one_card_per_seat"] and row["opening_only"]
     controls={key: flags(row,"champion",key) for key in KEYS}
     safe={key:flags(row,"low_extinction",key) for key in KEYS}
-    c=Counter()
+    # Explicit zeros matter: Counter omits absent keys from dict(c).
+    c=Counter({key:0 for key in (
+        "fatal_prevented", "fatal_introduced",
+        "prevented_and_candidate_through3", "prevented_and_candidate_through4",
+        "prevented_but_both_miss_through3",
+        "through3_rescues", "through3_regressions",
+        "through4_rescues", "through4_regressions",
+        "champion_through3", "champion_through4",
+        "risk_through3", "risk_through4",
+        "champion_fatal", "risk_fatal")})
     witness={}
     for i in range(games):
         get=lambda source,key:source[key][i]
