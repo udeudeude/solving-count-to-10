@@ -1,0 +1,19 @@
+name: H594 original physical 2x2 tempo matrix
+on:
+  push:
+    paths:
+      - H594_TWO_ACTOR_TEMPO_MATRIX.md
+      - test_h594_two_actor_tempo_matrix.py
+      - .github/workflows/h594-tempo-matrix.yml
+  workflow_dispatch:
+jobs:
+  skeptical_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently enumerate 12 original physical games
+        run: python -m unittest -v test_h593_withholding_paradox test_h594_two_actor_tempo_matrix
