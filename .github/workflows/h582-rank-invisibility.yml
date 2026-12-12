@@ -1,0 +1,23 @@
+name: H582 rank invisibility skeptical audit
+on:
+  push:
+    paths:
+      - 'h582_rank_invisibility.py'
+      - 'h582_physical_census.cpp'
+      - 'test_h582_rank_invisibility.py'
+      - '.github/workflows/h582-rank-invisibility.yml'
+  workflow_dispatch:
+jobs:
+  python_skeptic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest test_h582_rank_invisibility.py -v
+  independent_physical_census:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -O2 -std=c++17 -Wall -Wextra -pedantic h582_physical_census.cpp -o /tmp/h582_census && /tmp/h582_census
