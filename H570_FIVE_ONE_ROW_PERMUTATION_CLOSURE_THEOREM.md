@@ -53,6 +53,14 @@ The total number of equally likely physically labeled deals to five labeled six-
 
 That is approximately **one original deal in 29,838,299**. The new proven class has 405,145 times the original pure-monopoly family's physical probability (the latter is one in about 12.09 trillion). These are exact counts, not Monte Carlo estimates or legal hidden-hand victory rates. This class is still rare in ordinary random deals, and the theorem is only sufficient, not a characterization of all winnable FIVE deals.
 
+## The one-row argument is genuinely sharp
+
+There is a rigorous obstruction to simply repeating the proof for TWO freely selected simultaneous rows. Take the unique six-round pure-monopoly extremal deal with paired ranks (1,2),(3,4),(5,6),(7,8),(9,10), one pair per seat. Suppose both preselected exchange rows require **all five lower-numbered ranks** 1,3,5,7,9 to be played together.
+
+Every winning plan for this deal needs six counting rounds, by H569's five disjoint forced time boundaries. Consequently its rank-counting times are forced to the staircase: rank 1 in round 1, ranks 2 and 3 in round 2, ranks 4 and 5 in round 3, ranks 6 and 7 in round 4, ranks 8 and 9 in round 5, and rank 10 in round 6. Each of rounds 2 through 6 MUST contain the corresponding higher rank 2,4,6,8,10 from a different seat. Therefore an all-lower-ranks row can occur **at most once** (round 1), and two such rows cannot both appear in any winning six-round schedule.
+
+This does NOT prove that actual deals after two simultaneous row permutations are unwinnable; a different schedule may win. It proves only that the particularly elegant H570 certificate method cannot be extended to two arbitrary common rows without additional structure. For subsequent research, distinguish failure of a row-preserving transformation from genuine failure of the unrestricted game.
+
 ## Independent tests and reproducibility
 
 [Constructive H570 source](h570_one_row_permutation_closure.py) generates the common row, original winning schedule, actual exchanged hands, and exchanged winning rows, independently checking all physical-card counts, one action per seat per row, collision freedom and target 11. The source checks 945 pairings × 32 selected-rank patterns × four ownership permutations = **120,960** complete mathematical certificates locally. These are finite deterministic variants, not sampled winning rates.
