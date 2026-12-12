@@ -1,0 +1,22 @@
+name: H595 verified silent-fatal rank-capacity atlas
+on:
+  push:
+    paths:
+      - h595_silent_capacity_atlas.py
+      - H595_CAPTURED_H593_VERIFIED_SOURCE.json
+      - .github/workflows/h595-silent-atlas.yml
+  workflow_dispatch:
+jobs:
+  independent_audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h595_silent_capacity_atlas.py | tee h595.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h595-silent-source
+          path: h595.log
