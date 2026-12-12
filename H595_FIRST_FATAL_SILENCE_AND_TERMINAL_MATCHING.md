@@ -1,0 +1,134 @@
+# H595-H596: first mathematical failure, delayed public evidence, and terminal matching
+
+December 12, 2026. Original Hunter's Count to 10 STANDARD FOUR/FIVE/SIX only.
+This note builds on H593's preregistered source; it does **not** redescribe
+H589's previously proved exact residual solver as a new discovery.
+
+## Frozen champion source, now independently verified
+
+[Four-job H593 GitHub run 49016191579](https://github.com/udeudeude/solving-count-to-10/actions/runs/49016191579)
+completed **SUCCESS**. [H593's predeclared design](H593_FROZEN_FIRST_FATAL_STANDARD.md)
+preceded observation of the outcomes. The exact unmodified full JSON output,
+including all per-seed failures, all 120 win flags/count, oracle query counts,
+and all finite single-seat intervention results, is now archived as
+[H595_CAPTURED_H593_VERIFIED_SOURCE.json](H595_CAPTURED_H593_VERIFIED_SOURCE.json).
+Original decks have three copies per numerical rank and are divided
+8/8/7/7 (FOUR), 6/6/6/6/6 (FIVE), or 5/5/5/5/5/5 (SIX).
+The physical game uses respectively seven, six and five complete rows.
+No policy sees any unplayed opponent card; only retrospective mathematical
+diagnostics do. Virgin championship holdouts remain untouched.
+
+| STANDARD | Original deals | Champion victories | Defeats | First fatal row with publicly exhausted necessary rank | First fatal row with NO publicly exhausted necessary rank |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| FOUR H384 | 120 | 88 | 32 | 23 | 9 |
+| FIVE H398 | 120 | 63 | 57 | 49 | 8 |
+| SIX H196 | 120 | 22 | 98 | 87 | 11 |
+| TOTAL | 360 | 173 | 187 | 159 | **28** |
+
+A **rank-silent fatal row** is a complete played row after which the
+exact open-hand oracle proves no possible winning remaining schedule,
+despite at least one unspent physical card of every still-needed rank.
+Thus rank exhaustion, although a valid public necessary-loss warning,
+is an **incomplete diagnostic** of irreversibility. These are 28 cases in a
+frozen convenience cohort, not 28 additional losses beyond the 187.
+
+First fatal round distributions:
+
+- FOUR: round 2: 3, round 3: 6, round 4: 2, round 5: 7, round 6: 12, round 7: 2.
+- FIVE: round 1: 1, round 2: 10, round 3: 11, round 4: 20, round 5: 15.
+- SIX: round 1: 4, round 2: 31, round 3: 33, round 4: 30.
+
+Among the 28 silent cases, **21** happen in the penultimate round,
+leaving exactly one complete row: FOUR 8/9, FIVE 4/8, SIX 9/11.
+The remainder are FOUR 1, FIVE 4, SIX 2, all with two rounds left.
+The first visible rank extinction follows the silent fatal row by
+one round in FOUR 4 cases, FIVE all 8, SIX all 11; by two rounds in
+one FOUR case; the other four FOUR silent cases finish the seventh
+round without ever publicly extinguishing a still-needed rank.
+
+For uncertainty, the observed rank-silent share of *defeats*, not all
+deals, is FOUR 9/32=28.1% (95% Wilson 15.6%-45.4%),
+FIVE 8/57=14.0% (7.3%-25.3%), SIX 11/98=11.2%
+(6.4%-19.0%). This is approximate seed-sampling uncertainty; no
+population equivalence or causal difference between variants is claimed.
+
+## Constructive counterintuitive FIVE result: deliberately SLOWING down rescues
+
+H593 exhaustively considered every one-seat substitution in the first
+four losing source games per count, preserving all other players'
+same-row actions. On original FIVE seed **20589350003**, round five
+begins at target 7, and the champion's full simultaneous row is
+`(2,3,5,5,7)`, advancing to target 8 and making a complete win
+impossible even with open hands. Yet seat 4 changing its legally owned
+7 to a 10 gives `(2,3,5,5,10)`, **stalls the target at 7**, and the
+final complete row `(9,4,10,8,7)` reaches 11.
+The actual row changes by only ONE player. This is a strict, physically
+verified counterexample to the hypothesis that a winning single-seat
+repair must increase or preserve immediate count progress.
+It is NOT a protocol a live player could select from omniscient knowledge.
+
+The frozen convenience sample of 12 failed games audited in this way
+found 10 with at least one mathematically winning one-seat row
+replacement and two FIVE cases with none, but these 12 deliberately
+are the *first four losses per count* and **must not** be treated as an
+unbiased sample of all losses or advertised as a strategy success rate.
+
+## H595 prospective secondary mechanism audit
+
+[H595 source](h595_silent_capacity_atlas.py) independently replays
+all 360 original champion games from the immutable H593 source record,
+recomputes public rank exhaustion, then enumerates every subset of
+still-needed ranks to search for a **necessary Hall capacity cut**.
+For any subset S of still-needed ranks, let N(S) be the players holding
+at least one remaining copy of a rank in S, and let R be the remaining
+complete-round count. Every victory must reserve a distinct
+player-round slot for each rank; therefore
+
+`|S| <= R * |N(S)|`.
+
+A violation proves impossibility without relying on H589. Passing
+this necessary test is NOT sufficient for a chronological win, and
+rank-silent impossibility may lack a violated capacity cut. The source
+also uses [H591's independent physically exhaustive one-round action
+enumerator](h591_independent_terminal_bruteforce.py) to recheck the
+specific FIVE slower-rescue witness. [H595 independent GitHub workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/49022140145).
+Treat its case classifications as **unverified until the job succeeds**.
+
+## H596 terminal theorem and independent physical test
+
+When exactly ONE complete row remains, a win is possible if and only if
+the still-needed ranks `target..10` can be **injectively assigned**
+to different players each holding that rank, and every unassigned
+player has an *obsolete* rank below the current target to play as
+a filler. Necessity: each needed rank must occur exactly once in
+the final row and each player acts once; anyone not supplying a
+needed rank cannot legally play another needed copy without destroying
+uniqueness. Sufficiency: each assigned player plays its rank and each
+other player plays an obsolete filler, giving one occurrence of every
+needed rank, so the count reaches 11. This is an immediate special
+case of H589's broader theorem, NOT an original claim to a new universal
+existence result.
+
+[H596 source](h596_terminal_matching_atlas.py) tests this exact
+matching criterion against an independently enumerated **entire**
+possible final-row action space in all 21 original rank-silent H593
+penultimate failures. It distinguishes missing *rank-to-player matching*
+from matching available but too few obsolete filler choices.
+[H596 independent GitHub workflow](.github/workflows/h596-terminal-matching.yml).
+Do not claim numerical classifications until remote verification.
+
+## Research direction and limitations
+
+The strongest practical implication is that the team can forfeit
+mathematical solvability *before* the public transcript shows rank
+extinction; many observed failures become irreversible at the
+penultimate row. Public-history-conditioned proactive joint timing,
+not post hoc individual vetoes, is a serious experimental target.
+Changing a shared public action codebook requires correctly
+reconditioning any Bayesian model to the **new policy**; old H398
+posterior fallbacks must not be interpreted as valid posteriors.
+
+FOUR H384, FIVE H398 and SIX H196 remain champions. There is
+no new full-game legal policy improvement or untouched holdout result.
+THREE two-distinct-card mode remains secondary. The December 2-8
+pilot continues to be judged exclusively from contemporaneous outcomes.
