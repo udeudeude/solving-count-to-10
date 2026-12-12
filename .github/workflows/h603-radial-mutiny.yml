@@ -1,0 +1,19 @@
+name: H603 original frozen radial rescue geometry
+on:
+  push:
+    paths:
+      - "h603_radial_mutiny_census.py"
+      - "test_h603_radial_mutiny_census.py"
+      - ".github/workflows/h603-radial-mutiny.yml"
+  workflow_dispatch:
+jobs:
+  archived-four-five-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h603_radial_mutiny_census
+      - run: python -u h603_radial_mutiny_census.py
