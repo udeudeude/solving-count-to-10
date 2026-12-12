@@ -1,0 +1,57 @@
+name: H593 exact first-fatal STANDARD atlas
+on:
+  push:
+    paths:
+      - h593_champion_first_fatal.py
+      - test_h593_champion_first_fatal.py
+      - .github/workflows/h593-first-fatal.yml
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h593_champion_first_fatal
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h593_champion_first_fatal.py --players 4 --start 20589340000 --games 120 --repairs 4 --verify 10 | tee h593_four.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h593-four-source
+          path: h593_four.log
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h593_champion_first_fatal.py --players 5 --start 20589350000 --games 120 --repairs 4 --verify 10 | tee h593_five.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h593-five-source
+          path: h593_five.log
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h593_champion_first_fatal.py --players 6 --start 20589360000 --games 120 --repairs 4 --verify 10 | tee h593_six.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h593-six-source
+          path: h593_six.log
