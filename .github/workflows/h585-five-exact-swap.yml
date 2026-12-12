@@ -1,0 +1,27 @@
+name: H585 exhaustive adversarial FIVE swap-neighborhood certification
+on:
+  push:
+    paths:
+      - "h585_h583_exact_swap_neighborhood.py"
+      - "H585_ADVERSARIAL_NEIGHBORHOOD_RESULTS.md"
+      - ".github/workflows/h585-five-exact-swap.yml"
+  workflow_dispatch:
+jobs:
+  one-swap-complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h585_h583_exact_swap_neighborhood.py --distance 1
+  two-swap-complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h585_h583_exact_swap_neighborhood.py --distance 2
