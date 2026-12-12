@@ -91,6 +91,33 @@ class H584Completeness(unittest.TestCase):
         self.assertIsNotNone(found)
         verify(hands,found)
 
+    def test_collision_free_rows_can_be_chronologically_useless(self):
+        # Original FIVE deal: each seat monopolizes an adjacent rank pair.
+        hands=tuple(tuple([2*s+1]*3 + [2*s+2]*3) for s in range(5))
+        odd=(1,3,5,7,9)
+        even=(2,4,6,8,10)
+        bad=(odd,odd,odd,even,even,even)
+        # No duplicate number in ANY round and all thirty cards used.
+        self.assertTrue(all(max(Counter(row).values())==1 for row in bad))
+        for seat in range(5):
+            self.assertEqual(Counter(row[seat] for row in bad),Counter(hands[seat]))
+        # Reordering these six rows can never count ten ranks: each row
+        # contains only one parity, so counts at most ONE consecutive rank.
+        for even_positions in itertools.combinations(range(6),3):
+            rows=tuple(even if i in even_positions else odd for i in range(6))
+            target=1
+            for row in rows:
+                counts=Counter(row)
+                while target<=10 and counts[target]==1:
+                    target+=1
+            self.assertLessEqual(target,7)
+        good=((1,3,5,7,9),(2,3,5,7,10),(1,4,5,8,9),
+              (2,3,6,7,10),(1,4,6,8,9),(2,4,6,8,10))
+        self.assertTrue(verify(hands,good))
+        oracle=exact_winning_schedule(hands)
+        self.assertIsNotNone(oracle)
+        verify(hands,oracle)
+
     def test_original_four_five_one_card_game(self):
         for n in (4,5):
             for seed in range(20584000000,20584000100):
