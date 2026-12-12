@@ -124,6 +124,19 @@ Targets after rows: `4,5,7,9,11,11`. The game ends successfully by row five, but
 
 This counterexample refutes the idea that maximizing the *immediate* decrease in H586 Hall defects always minimizes the number of transfers. Maximum matching is an exact replacement. No champion is promoted on an offline mathematical improvement.
 
+## Prospective matched original physical-deal census (development only)
+
+To distinguish an exotic constructed trap from ordinary dealt-card experience, a frozen reproducible 40,000-deal comparison used **exactly the same deal, first H579 balanced counting owners and first H580 legal row cuts** for the greedy and exact-matching algorithms. Local independent implementations of these helper algorithms were cross-checked against the original formulations, and both methods constructed complete physical open-hand wins on every evaluated nonzero-defect deal.
+
+| Original STANDARD | Deterministic seed interval | No initial bad seats | One bad seat | Two bad seats | Greedy suboptimal |
+|---|---|---:|---:|---:|---:|
+| FOUR, 20,000 | 20587300000 to 20587319999 | 19,972 | 28 | 0 | 0 |
+| FIVE, 20,000 | 20587400000 to 20587419999 | 19,517 | 475 | 8 | 0 |
+
+All 28 FOUR defect cases and all 483 FIVE defect cases required **one optimal transfer**, even when TWO seats were initially bad (the eight FIVE examples permitted a two-seat donor transfer). No improvement in move count was observed from maximum matching over steepest descent in these ordinary shuffled development samples. The sharp path counterexample above remains a mathematical proof that such an improvement *can* occur. These figures are **offline constructor complexity statistics**, not win probabilities of legal hidden-hand players and not evidence that the champion strategies improved.
+
+Reproducible [paired census program](h587_paired_repair_census.py), frozen [summary data and seeds](H587_MATCHED_REPAIR_CENSUS.json), and new [FOUR/FIVE independent workflow shards](.github/workflows/h587-coupled-hall.yml). Do not call independent GitHub execution green until all jobs actually complete.
+
 ## Algorithm and scope
 
 [`h587_coupled_hall_repair.py`](h587_coupled_hall_repair.py) validates full original physical stock, balanced owners and nonempty short blocks, enumerates recipient/donor transfers, applies the *existing* strict-descent H586 lemma, and constructs complete rows with H579's independent residual matcher. [`test_h587_coupled_hall_repair.py`](test_h587_coupled_hall_repair.py) separately checks the physical deck, per-seat card consumption, actual canonical `game.play` counting sequence, two adversarial witnesses, 600 new shuffled original FOUR/FIVE games, and the canonical original 4/5/6 one-card rules. The standalone 1,500 original games per FOUR and FIVE use separate non-championship development seeds, without inspecting untouched holdouts. Results should be described as **remote verified** only after the [H587 workflow](https://github.com/udeudeude/solving-count-to-10/actions/workflows/h587-coupled-hall.yml) completes.
