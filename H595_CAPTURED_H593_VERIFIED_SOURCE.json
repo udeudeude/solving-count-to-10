@@ -1,0 +1,3272 @@
+{
+  "experiment": "H595_ARCHIVE_OF_H593",
+  "description": "Unmodified complete H593 source results, one per original standard player count. GitHub Actions 49016191579 four jobs success; predeclared seeds and code frozen before source.",
+  "repo_commit": "562a6e92d5fd1edeb538099b3d24761c21f613b0",
+  "run_id": 49016191579,
+  "job_ids": {
+    "four": 150766767467,
+    "five": 150766767364,
+    "six": 150766767316
+  },
+  "source": {
+    "four": {
+      "caveat": "Original STANDARD, all residual cards only in offline complete oracle; strictly retrospective, no changed strategy or untouched holdouts, no 3-player optimization.",
+      "champion": "H384",
+      "experiment": "H593",
+      "finite_one_seat_exhaustions": [
+        {
+          "action_progress_categories": {
+            "equal": 6
+          },
+          "after_missing": [
+            4
+          ],
+          "all_single_seat_options_checked": 13,
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 4,
+            "full_winner_rows": [
+              [
+                5,
+                4,
+                1,
+                2
+              ],
+              [
+                4,
+                9,
+                3,
+                6
+              ],
+              [
+                5,
+                6,
+                8,
+                7
+              ],
+              [
+                9,
+                10,
+                2,
+                3
+              ],
+              [
+                8,
+                9,
+                2,
+                1
+              ]
+            ],
+            "new_target": 3,
+            "seat": 0,
+            "slower": false,
+            "to_rank": 5
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340001,
+          "successful_single_seat_changes": 6,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "action_progress_categories": {
+            "faster": 1
+          },
+          "after_missing": [
+            9
+          ],
+          "all_single_seat_options_checked": 2,
+          "fatal_round": 7,
+          "first_public_death": 7,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 9,
+            "full_winner_rows": [
+              [
+                10,
+                8,
+                9,
+                7
+              ]
+            ],
+            "new_target": 11,
+            "seat": 0,
+            "slower": false,
+            "to_rank": 10
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 4,
+          "rank_silent": false,
+          "seed": 20589340010,
+          "successful_single_seat_changes": 1,
+          "target_after": 9,
+          "target_before": 7
+        },
+        {
+          "action_progress_categories": {
+            "equal": 5
+          },
+          "after_missing": [
+            6
+          ],
+          "all_single_seat_options_checked": 12,
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 6,
+            "full_winner_rows": [
+              [
+                3,
+                2,
+                7,
+                6
+              ],
+              [
+                4,
+                5,
+                6,
+                7
+              ],
+              [
+                9,
+                10,
+                7,
+                8
+              ],
+              [
+                4,
+                9,
+                10,
+                8
+              ],
+              [
+                4,
+                3,
+                10,
+                2
+              ]
+            ],
+            "new_target": 4,
+            "seat": 2,
+            "slower": false,
+            "to_rank": 7
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340015,
+          "successful_single_seat_changes": 5,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "action_progress_categories": {
+            "faster": 5
+          },
+          "after_missing": [
+            5
+          ],
+          "all_single_seat_options_checked": 12,
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 5,
+            "full_winner_rows": [
+              [
+                6,
+                5,
+                4,
+                7
+              ],
+              [
+                9,
+                10,
+                8,
+                3
+              ],
+              [
+                7,
+                2,
+                10,
+                8
+              ],
+              [
+                5,
+                1,
+                6,
+                3
+              ]
+            ],
+            "new_target": 8,
+            "seat": 0,
+            "slower": false,
+            "to_rank": 6
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340019,
+          "successful_single_seat_changes": 5,
+          "target_after": 5,
+          "target_before": 4
+        }
+      ],
+      "first_examples": {
+        "first_public_death": {
+          "after_missing": [
+            4
+          ],
+          "checks": [
+            {
+              "owner_leaves": 0,
+              "possible": false,
+              "prefix": 3,
+              "time_words": 0
+            },
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 1,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 2,
+              "time_words": 1
+            }
+          ],
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "round": 3,
+          "seed": 20589340001,
+          "target_after": 3,
+          "target_before": 2
+        },
+        "first_repair": {
+          "action_progress_categories": {
+            "equal": 6
+          },
+          "after_missing": [
+            4
+          ],
+          "all_single_seat_options_checked": 13,
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 4,
+            "full_winner_rows": [
+              [
+                5,
+                4,
+                1,
+                2
+              ],
+              [
+                4,
+                9,
+                3,
+                6
+              ],
+              [
+                5,
+                6,
+                8,
+                7
+              ],
+              [
+                9,
+                10,
+                2,
+                3
+              ],
+              [
+                8,
+                9,
+                2,
+                1
+              ]
+            ],
+            "new_target": 3,
+            "seat": 0,
+            "slower": false,
+            "to_rank": 5
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340001,
+          "successful_single_seat_changes": 6,
+          "target_after": 3,
+          "target_before": 2
+        },
+        "first_silent": {
+          "after_missing": [],
+          "checks": [
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 3,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 5,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 4,
+              "possible": false,
+              "prefix": 6,
+              "time_words": 1
+            }
+          ],
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "round": 6,
+          "seed": 20589340032,
+          "target_after": 9,
+          "target_before": 8
+        }
+      },
+      "first_mathematical_failure_rounds": {
+        "round_2": 3,
+        "round_3": 6,
+        "round_4": 2,
+        "round_5": 7,
+        "round_6": 12,
+        "round_7": 2
+      },
+      "flags_hex": "010001010101010101010001010101000101010001010100010101010101010100010100000101000101010001010100000101010100010000010101000100010101010100000101010001000101000000010101010100010101010101010100010101010000000100010101010100010001010101010101",
+      "games": 120,
+      "losses": 32,
+      "players": 4,
+      "sample_cases": [
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340001,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 7,
+          "first_public_death": 7,
+          "oracle_calls": 4,
+          "rank_silent": false,
+          "seed": 20589340010,
+          "target_after": 9,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340015,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340019,
+          "target_after": 5,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340023,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": 7,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340032,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 6,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340035,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340036,
+          "target_after": 4,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340039,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340043,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340047,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340048,
+          "target_after": 8,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340053,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            5,
+            6
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340055,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340056,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": 7,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340060,
+          "target_after": 10,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 7,
+          "first_public_death": 7,
+          "oracle_calls": 4,
+          "rank_silent": false,
+          "seed": 20589340062,
+          "target_after": 10,
+          "target_before": 10
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340068,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 6,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340069,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 6,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340073,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": 7,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340075,
+          "target_after": 10,
+          "target_before": 9
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": null,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340078,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340079,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 5,
+          "first_public_death": 7,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340080,
+          "target_after": 6,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340086,
+          "target_after": 5,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340095,
+          "target_after": 6,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340100,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": null,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340101,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 6,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589340102,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": 7,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340104,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": null,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340110,
+          "target_after": 7,
+          "target_before": 5
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 6,
+          "first_public_death": null,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589340112,
+          "target_after": 9,
+          "target_before": 8
+        }
+      ],
+      "start": 20589340000,
+      "totals": {
+        "champion_losses": 32,
+        "champion_wins": 88,
+        "oracle_queries": 98,
+        "publicly_missing_at_first_fatal": 23,
+        "rank_silent": 9,
+        "repair_cases": 4,
+        "repair_cases_with_single_success": 4,
+        "repair_cases_with_slower_success": 0
+      },
+      "wins": 88
+    },
+    "five": {
+      "caveat": "Original STANDARD, all residual cards only in offline complete oracle; strictly retrospective, no changed strategy or untouched holdouts, no 3-player optimization.",
+      "champion": "H398",
+      "experiment": "H593",
+      "finite_one_seat_exhaustions": [
+        {
+          "action_progress_categories": {},
+          "after_missing": [
+            7
+          ],
+          "all_single_seat_options_checked": 5,
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "first_slower_success": null,
+          "first_success": null,
+          "no_single_seat_repair_proved": true,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350000,
+          "successful_single_seat_changes": 0,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "action_progress_categories": {
+            "equal": 1,
+            "slower": 1
+          },
+          "after_missing": [],
+          "all_single_seat_options_checked": 5,
+          "fatal_round": 5,
+          "first_public_death": 6,
+          "first_slower_success": {
+            "from_rank": 7,
+            "full_winner_rows": [
+              [
+                2,
+                3,
+                5,
+                5,
+                10
+              ],
+              [
+                9,
+                4,
+                10,
+                8,
+                7
+              ]
+            ],
+            "new_target": 7,
+            "seat": 4,
+            "slower": true,
+            "to_rank": 10
+          },
+          "first_success": {
+            "from_rank": 5,
+            "full_winner_rows": [
+              [
+                2,
+                3,
+                10,
+                5,
+                7
+              ],
+              [
+                9,
+                4,
+                5,
+                8,
+                10
+              ]
+            ],
+            "new_target": 8,
+            "seat": 2,
+            "slower": false,
+            "to_rank": 10
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589350003,
+          "successful_single_seat_changes": 2,
+          "target_after": 8,
+          "target_before": 7
+        },
+        {
+          "action_progress_categories": {
+            "faster": 6
+          },
+          "after_missing": [
+            3
+          ],
+          "all_single_seat_options_checked": 14,
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 3,
+            "full_winner_rows": [
+              [
+                4,
+                6,
+                3,
+                2,
+                9
+              ],
+              [
+                8,
+                9,
+                6,
+                5,
+                7
+              ],
+              [
+                9,
+                8,
+                10,
+                5,
+                7
+              ],
+              [
+                4,
+                8,
+                10,
+                4,
+                7
+              ],
+              [
+                3,
+                1,
+                5,
+                1,
+                6
+              ]
+            ],
+            "new_target": 5,
+            "seat": 0,
+            "slower": false,
+            "to_rank": 4
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350006,
+          "successful_single_seat_changes": 6,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "action_progress_categories": {},
+          "after_missing": [
+            6
+          ],
+          "all_single_seat_options_checked": 5,
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "first_slower_success": null,
+          "first_success": null,
+          "no_single_seat_repair_proved": true,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350008,
+          "successful_single_seat_changes": 0,
+          "target_after": 6,
+          "target_before": 5
+        }
+      ],
+      "first_examples": {
+        "first_public_death": {
+          "after_missing": [
+            7
+          ],
+          "checks": [
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 3,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 4,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 0,
+              "possible": false,
+              "prefix": 5,
+              "time_words": 0
+            }
+          ],
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "round": 5,
+          "seed": 20589350000,
+          "target_after": 7,
+          "target_before": 7
+        },
+        "first_repair": {
+          "action_progress_categories": {},
+          "after_missing": [
+            7
+          ],
+          "all_single_seat_options_checked": 5,
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "first_slower_success": null,
+          "first_success": null,
+          "no_single_seat_repair_proved": true,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350000,
+          "successful_single_seat_changes": 0,
+          "target_after": 7,
+          "target_before": 7
+        },
+        "first_silent": {
+          "after_missing": [],
+          "checks": [
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 3,
+              "time_words": 2
+            },
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 4,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 2,
+              "possible": false,
+              "prefix": 5,
+              "time_words": 1
+            }
+          ],
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "round": 5,
+          "seed": 20589350003,
+          "target_after": 8,
+          "target_before": 7
+        },
+        "first_slower_rescue": {
+          "action_progress_categories": {
+            "equal": 1,
+            "slower": 1
+          },
+          "after_missing": [],
+          "all_single_seat_options_checked": 5,
+          "fatal_round": 5,
+          "first_public_death": 6,
+          "first_slower_success": {
+            "from_rank": 7,
+            "full_winner_rows": [
+              [
+                2,
+                3,
+                5,
+                5,
+                10
+              ],
+              [
+                9,
+                4,
+                10,
+                8,
+                7
+              ]
+            ],
+            "new_target": 7,
+            "seat": 4,
+            "slower": true,
+            "to_rank": 10
+          },
+          "first_success": {
+            "from_rank": 5,
+            "full_winner_rows": [
+              [
+                2,
+                3,
+                10,
+                5,
+                7
+              ],
+              [
+                9,
+                4,
+                5,
+                8,
+                10
+              ]
+            ],
+            "new_target": 8,
+            "seat": 2,
+            "slower": false,
+            "to_rank": 10
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589350003,
+          "successful_single_seat_changes": 2,
+          "target_after": 8,
+          "target_before": 7
+        }
+      },
+      "first_mathematical_failure_rounds": {
+        "round_1": 1,
+        "round_2": 10,
+        "round_3": 11,
+        "round_4": 20,
+        "round_5": 15
+      },
+      "flags_hex": "000101000101000100000100010101010001010101000000000000000100010101000101000100000000000001010101000101000101010001000100010001000100000000000001010101010100000001010001010100000001010101000100000000010000000000000101000100010001010101010101",
+      "games": 120,
+      "losses": 57,
+      "players": 5,
+      "sample_cases": [
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350000,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 5,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589350003,
+          "target_after": 8,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350006,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350008,
+          "target_after": 6,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350009,
+          "target_after": 7,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350011,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350016,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350021,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350022,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350023,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 5,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589350024,
+          "target_after": 7,
+          "target_before": 5
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 5,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589350025,
+          "target_after": 9,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350026,
+          "target_after": 9,
+          "target_before": 9
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350027,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350029,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350033,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350036,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350038,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 2,
+          "rank_silent": true,
+          "seed": 20589350039,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 2,
+          "rank_silent": true,
+          "seed": 20589350040,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350041,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350042,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350043,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350048,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350051,
+          "target_after": 10,
+          "target_before": 9
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350055,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350057,
+          "target_after": 6,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350059,
+          "target_after": 7,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350061,
+          "target_after": 4,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350063,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350065,
+          "target_after": 5,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350066,
+          "target_after": 9,
+          "target_before": 9
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350067,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 1,
+          "first_public_death": 1,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350068,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350069,
+          "target_after": 5,
+          "target_before": 4
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 2,
+          "rank_silent": true,
+          "seed": 20589350070,
+          "target_after": 5,
+          "target_before": 4
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 5,
+          "first_public_death": 6,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589350077,
+          "target_after": 7,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350078,
+          "target_after": 6,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350079,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 5,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350082,
+          "target_after": 6,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350086,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350087,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350088,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350093,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350095,
+          "target_after": 3,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350096,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350097,
+          "target_after": 6,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350098,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350100,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350101,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350102,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350103,
+          "target_after": 5,
+          "target_before": 4
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 2,
+          "rank_silent": true,
+          "seed": 20589350104,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350105,
+          "target_after": 5,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350108,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589350110,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4,
+            8
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589350112,
+          "target_after": 2,
+          "target_before": 2
+        }
+      ],
+      "start": 20589350000,
+      "totals": {
+        "champion_losses": 57,
+        "champion_wins": 63,
+        "oracle_queries": 150,
+        "publicly_missing_at_first_fatal": 49,
+        "rank_silent": 8,
+        "repair_cases": 4,
+        "repair_cases_with_single_success": 2,
+        "repair_cases_with_slower_success": 1
+      },
+      "wins": 63
+    },
+    "six": {
+      "caveat": "Original STANDARD, all residual cards only in offline complete oracle; strictly retrospective, no changed strategy or untouched holdouts, no 3-player optimization.",
+      "champion": "H196",
+      "experiment": "H593",
+      "finite_one_seat_exhaustions": [
+        {
+          "action_progress_categories": {
+            "faster": 1
+          },
+          "after_missing": [
+            4
+          ],
+          "all_single_seat_options_checked": 10,
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 1,
+            "full_winner_rows": [
+              [
+                4,
+                9,
+                6,
+                2,
+                3,
+                10
+              ],
+              [
+                6,
+                9,
+                8,
+                7,
+                1,
+                5
+              ],
+              [
+                3,
+                10,
+                8,
+                8,
+                7,
+                6
+              ]
+            ],
+            "new_target": 5,
+            "seat": 4,
+            "slower": false,
+            "to_rank": 3
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360000,
+          "successful_single_seat_changes": 1,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "action_progress_categories": {
+            "faster": 1
+          },
+          "after_missing": [
+            3,
+            5
+          ],
+          "all_single_seat_options_checked": 10,
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 3,
+            "full_winner_rows": [
+              [
+                7,
+                5,
+                6,
+                8,
+                4,
+                3
+              ],
+              [
+                9,
+                6,
+                8,
+                8,
+                10,
+                2
+              ],
+              [
+                10,
+                4,
+                9,
+                7,
+                3,
+                2
+              ]
+            ],
+            "new_target": 9,
+            "seat": 4,
+            "slower": false,
+            "to_rank": 4
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360001,
+          "successful_single_seat_changes": 1,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "action_progress_categories": {
+            "equal": 1,
+            "faster": 2
+          },
+          "after_missing": [
+            5
+          ],
+          "all_single_seat_options_checked": 12,
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 7,
+            "full_winner_rows": [
+              [
+                7,
+                3,
+                4,
+                5,
+                6,
+                10
+              ],
+              [
+                10,
+                9,
+                8,
+                4,
+                7,
+                2
+              ],
+              [
+                8,
+                6,
+                7,
+                1,
+                8,
+                9
+              ]
+            ],
+            "new_target": 8,
+            "seat": 2,
+            "slower": false,
+            "to_rank": 4
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360002,
+          "successful_single_seat_changes": 3,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "action_progress_categories": {
+            "equal": 6
+          },
+          "after_missing": [
+            5
+          ],
+          "all_single_seat_options_checked": 17,
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 5,
+            "full_winner_rows": [
+              [
+                2,
+                8,
+                2,
+                3,
+                4,
+                5
+              ],
+              [
+                7,
+                10,
+                1,
+                7,
+                2,
+                6
+              ],
+              [
+                4,
+                5,
+                7,
+                6,
+                3,
+                9
+              ],
+              [
+                6,
+                9,
+                1,
+                4,
+                8,
+                10
+              ]
+            ],
+            "new_target": 2,
+            "seat": 1,
+            "slower": false,
+            "to_rank": 8
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360003,
+          "successful_single_seat_changes": 6,
+          "target_after": 2,
+          "target_before": 2
+        }
+      ],
+      "first_examples": {
+        "first_public_death": {
+          "after_missing": [
+            4
+          ],
+          "checks": [
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 2,
+              "time_words": 5
+            },
+            {
+              "owner_leaves": 0,
+              "possible": false,
+              "prefix": 3,
+              "time_words": 0
+            }
+          ],
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "round": 3,
+          "seed": 20589360000,
+          "target_after": 3,
+          "target_before": 2
+        },
+        "first_repair": {
+          "action_progress_categories": {
+            "faster": 1
+          },
+          "after_missing": [
+            4
+          ],
+          "all_single_seat_options_checked": 10,
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "first_slower_success": null,
+          "first_success": {
+            "from_rank": 1,
+            "full_winner_rows": [
+              [
+                4,
+                9,
+                6,
+                2,
+                3,
+                10
+              ],
+              [
+                6,
+                9,
+                8,
+                7,
+                1,
+                5
+              ],
+              [
+                3,
+                10,
+                8,
+                8,
+                7,
+                6
+              ]
+            ],
+            "new_target": 5,
+            "seat": 4,
+            "slower": false,
+            "to_rank": 3
+          },
+          "no_single_seat_repair_proved": false,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360000,
+          "successful_single_seat_changes": 1,
+          "target_after": 3,
+          "target_before": 2
+        },
+        "first_silent": {
+          "after_missing": [],
+          "checks": [
+            {
+              "owner_leaves": 1,
+              "possible": true,
+              "prefix": 2,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 2,
+              "possible": true,
+              "prefix": 3,
+              "time_words": 1
+            },
+            {
+              "owner_leaves": 2,
+              "possible": false,
+              "prefix": 4,
+              "time_words": 1
+            }
+          ],
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "round": 4,
+          "seed": 20589360007,
+          "target_after": 7,
+          "target_before": 7
+        }
+      },
+      "first_mathematical_failure_rounds": {
+        "round_1": 4,
+        "round_2": 31,
+        "round_3": 33,
+        "round_4": 30
+      },
+      "flags_hex": "000000000101000000000000000000000000000000000000000001010000000000000000000000000000000000000000010000000101000100000001000101000100000000000100000001000101000000010000000000000001000000000100000000000000000001000000000001000000000000010000",
+      "games": 120,
+      "losses": 98,
+      "players": 6,
+      "sample_cases": [
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360000,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            3,
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360001,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360002,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360003,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360006,
+          "target_after": 4,
+          "target_before": 2
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360007,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360008,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360009,
+          "target_after": 3,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360010,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360011,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360012,
+          "target_after": 10,
+          "target_before": 10
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360013,
+          "target_after": 8,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360014,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360015,
+          "target_after": 5,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360016,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            3,
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360017,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360018,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360019,
+          "target_after": 6,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360020,
+          "target_after": 4,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            1
+          ],
+          "fatal_round": 1,
+          "first_public_death": 1,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360021,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360022,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360023,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360024,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            3,
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360025,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            3,
+            4,
+            8
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360028,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360029,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360030,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360031,
+          "target_after": 6,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360032,
+          "target_after": 5,
+          "target_before": 3
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 3,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": true,
+          "seed": 20589360033,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360034,
+          "target_after": 8,
+          "target_before": 7
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360035,
+          "target_after": 8,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360036,
+          "target_after": 8,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360037,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360038,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            2
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360039,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360040,
+          "target_after": 10,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            6,
+            7
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360041,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            1
+          ],
+          "fatal_round": 1,
+          "first_public_death": 1,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360042,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360043,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360044,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360045,
+          "target_after": 7,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360046,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 3,
+          "first_public_death": 4,
+          "oracle_calls": 2,
+          "rank_silent": true,
+          "seed": 20589360047,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360049,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360050,
+          "target_after": 4,
+          "target_before": 2
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360051,
+          "target_after": 10,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            7,
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360054,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360056,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360057,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360058,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360060,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360063,
+          "target_after": 8,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360065,
+          "target_after": 4,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360066,
+          "target_after": 3,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360067,
+          "target_after": 8,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360068,
+          "target_after": 4,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360069,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            4,
+            5,
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360071,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360072,
+          "target_after": 8,
+          "target_before": 8
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360073,
+          "target_after": 9,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360075,
+          "target_after": 2,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360078,
+          "target_after": 4,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360079,
+          "target_after": 3,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360080,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360082,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            2,
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360083,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360084,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360085,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360086,
+          "target_after": 3,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360087,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360088,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360090,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            1
+          ],
+          "fatal_round": 1,
+          "first_public_death": 1,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360091,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            7
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360092,
+          "target_after": 5,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360093,
+          "target_after": 9,
+          "target_before": 7
+        },
+        {
+          "after_missing": [],
+          "fatal_round": 4,
+          "first_public_death": 5,
+          "oracle_calls": 3,
+          "rank_silent": true,
+          "seed": 20589360095,
+          "target_after": 10,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360096,
+          "target_after": 6,
+          "target_before": 5
+        },
+        {
+          "after_missing": [
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360097,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            1
+          ],
+          "fatal_round": 1,
+          "first_public_death": 1,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360098,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360099,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            3,
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360100,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            10
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360101,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360102,
+          "target_after": 8,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            4,
+            5,
+            8
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360103,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            3,
+            4
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360105,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            3
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360106,
+          "target_after": 2,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            6,
+            7
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360107,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360108,
+          "target_after": 8,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            3,
+            4
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360109,
+          "target_after": 1,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            6
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360111,
+          "target_after": 4,
+          "target_before": 4
+        },
+        {
+          "after_missing": [
+            4,
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360112,
+          "target_after": 3,
+          "target_before": 2
+        },
+        {
+          "after_missing": [
+            5
+          ],
+          "fatal_round": 2,
+          "first_public_death": 2,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360113,
+          "target_after": 3,
+          "target_before": 1
+        },
+        {
+          "after_missing": [
+            8
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360114,
+          "target_after": 6,
+          "target_before": 6
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360115,
+          "target_after": 9,
+          "target_before": 8
+        },
+        {
+          "after_missing": [
+            7,
+            10
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360116,
+          "target_after": 7,
+          "target_before": 7
+        },
+        {
+          "after_missing": [
+            3,
+            4,
+            5
+          ],
+          "fatal_round": 3,
+          "first_public_death": 3,
+          "oracle_calls": 2,
+          "rank_silent": false,
+          "seed": 20589360118,
+          "target_after": 3,
+          "target_before": 3
+        },
+        {
+          "after_missing": [
+            9
+          ],
+          "fatal_round": 4,
+          "first_public_death": 4,
+          "oracle_calls": 3,
+          "rank_silent": false,
+          "seed": 20589360119,
+          "target_after": 7,
+          "target_before": 4
+        }
+      ],
+      "start": 20589360000,
+      "totals": {
+        "champion_losses": 98,
+        "champion_wins": 22,
+        "oracle_queries": 226,
+        "publicly_missing_at_first_fatal": 87,
+        "rank_silent": 11,
+        "repair_cases": 4,
+        "repair_cases_with_single_success": 4,
+        "repair_cases_with_slower_success": 0
+      },
+      "wins": 22
+    }
+  }
+}
