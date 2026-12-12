@@ -168,6 +168,7 @@ def original_deal(seed):
 if __name__ == "__main__":
     import sys
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 2000
+    offset = int(sys.argv[2]) if len(sys.argv) > 2 else 0
     for i in range(n):
-        open_hands_winning_schedule(original_deal(20601211000 + i))
+        open_hands_winning_schedule(original_deal(20601211000 + offset + i))
     print("PASS:", n, "six-player deals; all win under omniscient planning")
