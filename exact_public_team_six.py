@@ -23,7 +23,7 @@ from policy_conditioned_posterior import actual_shield
 
 
 @lru_cache(maxsize=64)
-def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old", weighting="legacy", starts="baseline", pair_polish=False):
+def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", reference_id="old", weighting="legacy", starts="baseline", pair_polish=False, triple_polish=False):
     """Return (seat-specific public hypothetical-pair tables, mass, statistics).
 
     statistics=(number of rank worlds, reference winning weighted mass,
@@ -35,6 +35,8 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         raise ValueError("six-player public third-round cut and fixed complexity")
     if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low","h210_parity_even_holder","h210_parity_odd_holder","h222_guard_obsolete","h222_guard_reroute","h230_mono_six","h230_two_six","h231_distance2","h231_distance3","h231_distance4","h247_one_shot","h248_elected_one_shot","h252_noisy_one","h265_rotate","h265_after_spender","h267_rotate_next","h268_least_exposed","h270_waiver","h270_force","h272_dual_certified","h276_shift_adjacent","h307_h295","h310_concentrated","h310_dispersed","h314_low","h314_high","h317_duplicate_cyclic","h317_low","h323_certificate","h323_mutex","h326_obsolete","h326_duplicate","h328_minimal","h331_phase","h340_public_card","h348_conserve","h348_promote2","h351_sparse2","h358_baseline_min4","h358_idle_min5","h358_idle_cycle5","h360_chain","h360_resource","h361_phase2","h361_phase23","h363_00","h363_01","h363_10","h363_11","h521_tri_heavy","h546_risk_safe"):
         raise ValueError("preagreed ordering and opening only")
+    if triple_polish and not pair_polish:
+        raise ValueError("third-order polishing builds on H438 pair polishing")
     if weighting not in ("legacy", "initial"):
         raise ValueError("preagreed posterior weighting only")
     if starts not in ("baseline", "portfolio", "portfolio_parity"):
@@ -45,7 +47,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         choices=("forward","reverse") if order=="best" else (
             "forward","reverse","even_odd","outside_in")
         results=[exact_public_team_plan_six(
-            history,cap,passes,direction,reference_id,weighting,starts,pair_polish)
+            history,cap,passes,direction,reference_id,weighting,starts,pair_polish,triple_polish)
                  for direction in choices]
         return max(results,key=lambda item:item[2][2])
     for _before,moves,_after in history:
@@ -552,6 +554,17 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
             raise AssertionError("H438 expected-score regression")
         best_tables, best_score = improved, polished_score
         best_flips += 2*pair_moves
+    if triple_polish:
+        # H599 original-physical posterior: ONLY simultaneous flips of
+        # THREE cooccurring *hypothetical private types*. Never actual
+        # opponent hands; opening, likelihood and old defaults unchanged.
+        from h599_triple_synergy_six import triple_polish_exact
+        improved, polished_score, triple_moves = triple_polish_exact(
+            options, world_indices, win, best_tables, max_swaps=2)
+        if polished_score < best_score:
+            raise AssertionError("H599 exact expected-score regression")
+        best_tables, best_score = improved, polished_score
+        best_flips += 3*triple_moves
     result=tuple({pair:pair[best_tables[seat][idx]]
                   for idx,(pair,_default) in enumerate(opts)}
                  for seat,opts in enumerate(options))
