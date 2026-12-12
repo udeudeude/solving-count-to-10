@@ -1,0 +1,21 @@
+name: H596 terminal matching falsification
+on:
+  push:
+    paths:
+      - h596_terminal_matching_atlas.py
+      - .github/workflows/h596-terminal-matching.yml
+  workflow_dispatch:
+jobs:
+  exact_terminal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h596_terminal_matching_atlas.py | tee h596.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h596-terminal-source
+          path: h596.log
