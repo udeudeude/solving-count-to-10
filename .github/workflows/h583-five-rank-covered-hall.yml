@@ -1,0 +1,22 @@
+name: H583 Five full-rank Hall obstruction
+on:
+  push:
+    paths:
+      - 'h583_rainbow_hall.py'
+      - 'test_h583_rainbow_hall.py'
+      - 'H583_RANK_COVERED_FIVE_HALL_OBSTRUCTION.md'
+      - '.github/workflows/h583-five-rank-covered-hall.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Original-engine and exact mathematical tests
+        run: python -m unittest -v test_h583_rainbow_hall
+      - name: Full profile atlas and one-swap census
+        run: python h583_rainbow_hall.py
