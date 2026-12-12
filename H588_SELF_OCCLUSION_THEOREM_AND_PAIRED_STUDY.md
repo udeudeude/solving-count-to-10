@@ -61,3 +61,16 @@ The prospectively frozen [H588 design](H588_FROZEN_SELF_OCCLUSION_GUARD.md) sche
 H587's previously queued four-job original mathematical repair census and earlier expanded exact matching workflow have separately now been verified remotely SUCCESS: [40,000-deal H587 audit](https://github.com/udeudeude/solving-count-to-10/actions/runs/48997840086) and [H587 matching audit](https://github.com/udeudeude/solving-count-to-10/actions/runs/48997614878). These measure *open-hand scheduler efficiency*, not legally playable hidden-hand wins.
 
 THREE two-distinct-card variant remains secondary with no new testing. The December 2–8 seven-day pilot is evaluated on contemporaneous achievements, not retroactively on these results.
+
+
+## Independently completed FOUR and FIVE qualified-champion blocks
+
+[H588 first independent workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/49003783990): independent skeptical tests **PASS**, both official original 300-deal FOUR source blocks **PASS**, both FIVE blocks **PASS**. The SIX game job was STILL IN PROGRESS at inspection. Archive with every per-seed win flag, physical replay counts and changed-action witness: [source flags JSON](H588_CAPTURED_ORIGINAL_SOURCE_FLAGS.json). Do not conflate success of a test job with actual strategy advancement.
+
+| Qualified variant | H384/H398 unmodified actual wins | H588 bridge wins | H588 shelter wins | Any guard-changed original games | Rescues / regressions |
+| --- | ---: | ---: | ---: | ---: | --- |
+| FOUR, 600 deals | 477 | 477 | 477 | 4 (1+3) | 0 / 0 |
+| FIVE, 600 deals | 293 | 293 | 293 | 7 (2+5) | 0 / 0 |
+| SIX | Pending | Pending | Pending | Pending | Pending |
+
+Each finished source block independently physically replayed 900 complete original one-card games and validated every altered first action's private predecessor certificate. FOUR and FIVE thus comprise 1,200 distinct physical deals, 3,600 verified full-game policy replays, and **no observed qualified champion improvement**. FOUR changed witness seed20588840244, seat1 last rank9 veto to8 in final seventh round, both losses; FIVE first changed witness20588850016, seat1 fourth-round rank4 veto to3, both losses. FIVE second block required 10 bridge and 5 shelter off-support incumbent-posterior fallbacks, which are deterministic legal actions, NOT true posterior inference. SIX results and the newer five-job source (including strict weak-original rescue and 6,000 weak-control deals) remain pending, so no premature completion claim.
