@@ -20,3 +20,8 @@ jobs:
         run: python -m unittest -v test_h583_rainbow_hall
       - name: Full profile atlas and one-swap census
         run: python h583_rainbow_hall.py
+      - name: Deterministically reproduce original adversarial search
+        run: |
+          g++ -std=c++17 -O3 h583_hall_annealer.cpp -o /tmp/h583_anneal
+          /tmp/h583_anneal 1 40000 | tee /tmp/h583_reproduction.txt
+          grep COUNTEREXAMPLE_FOUND /tmp/h583_reproduction.txt
