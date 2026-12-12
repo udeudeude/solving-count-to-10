@@ -45,19 +45,20 @@ The intermediate counts 528, 264 and 32 are exactly enumerated over all 945 matc
 
 ## Exact probability under original random dealing
 
-Uniformly shuffle the 30-card original deck (three physical copies of every rank) and deal six cards to each of five labeled seats. The probability that **every rank is monopolized by one seat** is exactly
+Uniformly shuffle the original thirty physical cards (with distinguishable copies for probability accounting) and deal six cards to each of five labeled seats. The number of distinct labeled **physical-card** partitions is 30! / (6!)^5. Each pure-monopoly rank-hand configuration specifies the destination of *all three physical copies* of each rank, giving exactly ONE corresponding physical-card partition. Thus the probability that **every rank is monopolized** is exactly
 
-    113400 * (6!)^5 * (3!)^10 / 30!
-      = 7558272 / 1511104682087
-      = 0.000005001818927303702...
+    113400 * (6!)^5 / 30!
+      = 1 / 12088837456696
+      = 0.00000000000008272094017163747...
 
-This is approximately **one in 199,927** uniformly random original deals. The exceptional six-round pairing, with any seat labeling, has exact probability
+This is approximately **one in 12.09 trillion** uniformly random original deals. The unique adjacent-pair six-round matching with any seat labeling has probability
 
-    (7558272 / 1511104682087) / 945
-      = 279936 / 52888663873045
-      = 0.000000005292930081802859...
+    (1 / 12088837456696) / 945
+      = 1 / 11423951396577720
 
-Approximately **one in 188,931,270** original deals. These probabilities concern the HAND STRUCTURE, not any legal hidden-hand strategy's success. Even the exceptional six-round deal has a complete winning schedule, so none of these are impossible deals.
+Approximately **one in 11.42 quadrillion** original deals.
+
+**Important counting trap:** It would be incorrect to multiply either numerator by (3!)^10. Such a factor does not represent additional physical-card ownership assignments when all three rank copies are in the *same* seat. Uniform random shuffles do NOT yield a uniform distribution on distinct rank-by-seat count matrices. Their multiplicities vary with the rank splitting. These are hand-structure probabilities, not playable hidden-hand strategy rates. The exceptional six-round configuration has an exact winning schedule, not an impossibility certificate.
 
 ## Reproducible source and skeptical audits
 
