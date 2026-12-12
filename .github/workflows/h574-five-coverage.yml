@@ -1,0 +1,28 @@
+name: H574 four-covered-seat FIVE exchange theorem
+on:
+  push:
+    paths:
+      - "h574_four_seat_exchange_coverage.py"
+      - "test_h574_four_seat_exchange_coverage.py"
+      - "H574_FIVE_FOUR_SEAT_COVERAGE_THEOREM.md"
+      - ".github/workflows/h574-five-coverage.yml"
+  workflow_dispatch:
+jobs:
+  independent-canonical-original-game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h574_four_seat_exchange_coverage
+  source-physical-construction-and-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h574_four_seat_exchange_coverage.py
