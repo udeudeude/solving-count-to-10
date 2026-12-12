@@ -1,0 +1,44 @@
+name: H577 eight-swap FIVE Alon-Tarsi theorem and physical audit
+on:
+  push:
+    paths:
+      - "h577_eight_swap_choosability.py"
+      - "test_h577_eight_swap_choosability.py"
+      - "H577_EIGHT_SWAP_FIVE_NULLSTELLENSATZ_THEOREM.md"
+      - ".github/workflows/h577-eight-swap-five.yml"
+  workflow_dispatch:
+
+jobs:
+  independent-polynomial-and-physical-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h577_eight_swap_choosability
+
+  independent-complete-194400-origin-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h577_eight_swap_choosability.py --census
+
+  fresh-physical-original-parent-certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        offset: [0, 100000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h577_eight_swap_choosability.py --trials 1200 --offset \${{ matrix.offset }}
