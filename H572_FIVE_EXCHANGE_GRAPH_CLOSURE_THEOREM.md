@@ -62,6 +62,28 @@ The new graph result **doubles** the cumulative H570+H571 certified count. Never
 
 There is no need for random six-round strategy success estimates to validate this result; its existence claim has a finite constructive proof and each described ownership class is counted exactly.
 
+## Skeptical sharpness witness: why five independent exchange rows are harder
+
+The four-edge threshold is **not** merely a loose abstract warning. Consider the pure-monopoly FIVE parent with hands
+
+    seat0: 111444
+    seat1: 222555
+    seat2: 333666
+    seat3: 777888
+    seat4: 999(10)(10)(10)
+
+Choose the five chronological rank cuts **3, 6, 7, 8, 9**, so ranks 1,2,3 must be counted in row 1 and ranks 4,5,6 in row 2. Consider these **five physical card swaps**, shown as (first seat/source rank) <-> (second seat/source rank):
+
+    seat0:4 <-> seat1:2
+    seat0:4 <-> seat2:3
+    seat1:5 <-> seat0:1
+    seat1:5 <-> seat2:3
+    seat2:6 <-> seat0:1
+
+Each seat selects at most two physical copies of each original rank, so the material-stock constraint is respected. For every edge, the source selected at the high-rank seat must avoid **row 1** (when that seat counts its other original low rank) and the low-rank seat source must avoid **row 2** (when that seat counts its other high rank). Consequently **every one of the five edges has exactly the same allowed rows {3,4,5,6}**. Five exchanges cannot be assigned distinct rows from that four-element union; Hall's condition fails. All five edges use only seats0,1,2, so two disjoint exchanges cannot be merged into one row either.
+
+This proves the limitation of **this fixed counting-time, one-exchange-per-row preservation certificate** at five edges. It does **not** prove that the final redistributed deal cannot win under a different chronological schedule. Investigating whether a different rank-cut selection can restore a six-round winner is a separate open problem.
+
 ## Research interpretation
 
 This is a temporal matching theorem, a connection to **school timetabling**: each exchange edge needs an appointment slot, and has at most two forbidden times. Four requests can never collide fatally among six slots. The non-obvious payoff is a mathematical operation that *transports* a known winning schedule across different initial deals without changing any public rank event.
