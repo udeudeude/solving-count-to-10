@@ -1,0 +1,197 @@
+{
+  "source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49010349165",
+  "source_job": 150747722482,
+  "status": "independently_completed_success",
+  "minimum_edits_are_exact": true,
+  "cohorts": "two frozen H588 original FIVE development seeds; both certified H589 open-hand-salvageable after correction",
+  "cases": [
+    {
+      "baseline_wins": false,
+      "disclaimer": "Offline full-hand diagnostic, not a legal private-hand strategy",
+      "exact_causal_row_repair": {
+        "changed_seats": [
+          0,
+          2
+        ],
+        "combinations_checked": 8,
+        "minimum_changed_seats": 2,
+        "original_actual_row": [
+          9,
+          9,
+          6,
+          7,
+          6
+        ],
+        "reconstructed_winner_len": 6,
+        "remaining_mathematical_rows": [
+          [
+            9,
+            10,
+            6,
+            5,
+            8
+          ]
+        ],
+        "repaired_row": [
+          10,
+          9,
+          4,
+          7,
+          6
+        ],
+        "target_after_repaired": 8,
+        "target_before": 6
+      },
+      "experiment": "H590",
+      "first_H588_certified_divergence_round": 3,
+      "first_irreversible_guard_round": 5,
+      "guard_wins": false,
+      "mathematical_rescue_before_irreversible_round": true,
+      "mode": "bridge",
+      "players": 5,
+      "seed": 20588950215
+    },
+    {
+      "baseline_wins": false,
+      "disclaimer": "Offline full-hand diagnostic, not a legal private-hand strategy",
+      "exact_causal_row_repair": {
+        "changed_seats": [
+          1
+        ],
+        "combinations_checked": 3,
+        "minimum_changed_seats": 1,
+        "original_actual_row": [
+          3,
+          9,
+          4,
+          5,
+          2
+        ],
+        "reconstructed_winner_len": 6,
+        "remaining_mathematical_rows": [
+          [
+            10,
+            9,
+            6,
+            7,
+            8
+          ]
+        ],
+        "repaired_row": [
+          3,
+          10,
+          4,
+          5,
+          2
+        ],
+        "target_after_repaired": 6,
+        "target_before": 2
+      },
+      "experiment": "H590",
+      "first_H588_certified_divergence_round": 3,
+      "first_irreversible_guard_round": 5,
+      "guard_wins": false,
+      "mathematical_rescue_before_irreversible_round": true,
+      "mode": "shelter",
+      "players": 5,
+      "seed": 20588950215
+    },
+    {
+      "baseline_wins": false,
+      "disclaimer": "Offline full-hand diagnostic, not a legal private-hand strategy",
+      "exact_causal_row_repair": {
+        "changed_seats": [
+          2
+        ],
+        "combinations_checked": 4,
+        "minimum_changed_seats": 1,
+        "original_actual_row": [
+          4,
+          7,
+          6,
+          5,
+          6
+        ],
+        "reconstructed_winner_len": 6,
+        "remaining_mathematical_rows": [
+          [
+            9,
+            8,
+            6,
+            10,
+            1
+          ]
+        ],
+        "repaired_row": [
+          4,
+          7,
+          9,
+          5,
+          6
+        ],
+        "target_after_repaired": 8,
+        "target_before": 4
+      },
+      "experiment": "H590",
+      "first_H588_certified_divergence_round": 3,
+      "first_irreversible_guard_round": 5,
+      "guard_wins": false,
+      "mathematical_rescue_before_irreversible_round": true,
+      "mode": "bridge",
+      "players": 5,
+      "seed": 20588950290
+    },
+    {
+      "baseline_wins": false,
+      "disclaimer": "Offline full-hand diagnostic, not a legal private-hand strategy",
+      "exact_causal_row_repair": {
+        "changed_seats": [
+          2
+        ],
+        "combinations_checked": 7,
+        "minimum_changed_seats": 1,
+        "original_actual_row": [
+          7,
+          7,
+          5,
+          5,
+          1
+        ],
+        "reconstructed_winner_len": 6,
+        "remaining_mathematical_rows": [
+          [
+            4,
+            3,
+            5,
+            2,
+            6
+          ],
+          [
+            9,
+            8,
+            6,
+            10,
+            7
+          ]
+        ],
+        "repaired_row": [
+          7,
+          7,
+          9,
+          5,
+          1
+        ],
+        "target_after_repaired": 2,
+        "target_before": 1
+      },
+      "experiment": "H590",
+      "first_H588_certified_divergence_round": 3,
+      "first_irreversible_guard_round": 4,
+      "guard_wins": false,
+      "mathematical_rescue_before_irreversible_round": true,
+      "mode": "shelter",
+      "players": 5,
+      "seed": 20588950290
+    }
+  ]
+}
