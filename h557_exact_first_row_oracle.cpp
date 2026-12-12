@@ -1,5 +1,6 @@
 // H557: exact private-deal, omniscient FIRST-ROW counting opportunity.
 // NOT a legal private-information strategy and NOT complete-game wins.
+#include <algorithm>
 #include <cassert>
 #include <cstdint>
 #include <iomanip>
