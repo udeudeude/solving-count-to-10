@@ -1,0 +1,49 @@
+name: H588 legal self-occlusion FOUR FIVE SIX
+on:
+  push:
+    paths:
+      - "h588_self_occlusion_guard.py"
+      - "test_h588_self_occlusion_guard.py"
+      - "H588_FROZEN_SELF_OCCLUSION_GUARD.md"
+      - ".github/workflows/h588-self-occlusion.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h588_self_occlusion_guard test_standard_four_five_six
+  four-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h588_self_occlusion_guard.py --players 4 --start 20588840000 --games 300 --audit 300
+      - run: python -u h588_self_occlusion_guard.py --players 4 --start 20588940000 --games 300 --audit 300
+  five-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h588_self_occlusion_guard.py --players 5 --start 20588850000 --games 300 --audit 300
+      - run: python -u h588_self_occlusion_guard.py --players 5 --start 20588950000 --games 300 --audit 300
+  six-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h588_self_occlusion_guard.py --players 6 --start 20588860000 --games 300 --audit 300
+      - run: python -u h588_self_occlusion_guard.py --players 6 --start 20588960000 --games 300 --audit 300
