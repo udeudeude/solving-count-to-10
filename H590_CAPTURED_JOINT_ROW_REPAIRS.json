@@ -45,6 +45,7 @@
       "experiment": "H590",
       "first_H588_certified_divergence_round": 3,
       "first_irreversible_guard_round": 5,
+      "guard_posterior_fallbacks": 5,
       "guard_wins": false,
       "mathematical_rescue_before_irreversible_round": true,
       "mode": "bridge",
@@ -90,6 +91,7 @@
       "experiment": "H590",
       "first_H588_certified_divergence_round": 3,
       "first_irreversible_guard_round": 5,
+      "guard_posterior_fallbacks": 5,
       "guard_wins": false,
       "mathematical_rescue_before_irreversible_round": true,
       "mode": "shelter",
@@ -135,6 +137,7 @@
       "experiment": "H590",
       "first_H588_certified_divergence_round": 3,
       "first_irreversible_guard_round": 5,
+      "guard_posterior_fallbacks": 5,
       "guard_wins": false,
       "mathematical_rescue_before_irreversible_round": true,
       "mode": "bridge",
@@ -187,11 +190,18 @@
       "experiment": "H590",
       "first_H588_certified_divergence_round": 3,
       "first_irreversible_guard_round": 4,
+      "guard_posterior_fallbacks": 0,
       "guard_wins": false,
       "mathematical_rescue_before_irreversible_round": true,
       "mode": "shelter",
       "players": 5,
       "seed": 20588950290
     }
-  ]
+  ],
+  "posterior_fallback_audit": {
+    "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49010577266",
+    "job": 150748484809,
+    "status": "passed",
+    "disclaimer": "Actual H588 bridge and shelter continuation might use deterministic legal but uncalibrated baseline posterior fallbacks after deviating off original policy support. Exact offline local repair lower bounds are true for fixed physical action history and NOT an intrinsic multi-actor-information lower bound."
+  }
 }
