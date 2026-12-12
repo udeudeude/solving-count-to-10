@@ -69,7 +69,8 @@ def investigate(players, seed, mode):
     original=deal(players,Random(seed))
     base_won,base=play(original,champion_standard(players),
                             Random(seed+10_000_000),trace=True)
-    actual_won,hist=play(original,H588Guard(players,mode),
+    guard=H588Guard(players,mode)
+    actual_won,hist=play(original,guard,
                             Random(seed+10_000_000),trace=True)
     first, changed=first_change_certificate(original,base,hist)
     assert first is not None and changed and not base_won and not actual_won
@@ -93,6 +94,7 @@ def investigate(players, seed, mode):
             first_H588_certified_divergence_round=first+1,
             first_irreversible_guard_round=j+1,
             baseline_wins=base_won,guard_wins=actual_won,
+            guard_posterior_fallbacks=guard.fallbacks,
             mathematical_rescue_before_irreversible_round=True,
             exact_causal_row_repair=result,
             disclaimer="Offline full-hand diagnostic, not a legal private-hand strategy")
