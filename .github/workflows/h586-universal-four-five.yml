@@ -1,0 +1,37 @@
+name: H586 constructive universal perfect-information FOUR/FIVE theorem
+on:
+  push:
+    paths:
+      - "h586_universal_four_five.py"
+      - "test_h586_universal_four_five.py"
+      - "H586_UNIVERSAL_FOUR_FIVE_WIN_THEOREM.md"
+      - ".github/workflows/h586-universal-four-five.yml"
+  workflow_dispatch:
+jobs:
+  independent-original-game-and-monopoly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h586_universal_four_five
+  original-four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h586_universal_four_five.py --players 4 --trials 10000 --seed 20586400000
+  original-five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h586_universal_four_five.py --players 5 --trials 10000 --seed 20586500000
