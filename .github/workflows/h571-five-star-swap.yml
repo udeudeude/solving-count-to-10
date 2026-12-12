@@ -1,0 +1,28 @@
+name: H571 FIVE multirow star-exchange universal winning theorem
+on:
+  push:
+    paths:
+      - "h571_five_star_swap_closure.py"
+      - "test_h571_five_star_swap_closure.py"
+      - "H571_FIVE_STAR_SWAP_CLOSURE_THEOREM.md"
+      - ".github/workflows/h571-five-star-swap.yml"
+  workflow_dispatch:
+jobs:
+  independent-18900-physical-constructive-cases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h571_five_star_swap_closure.py
+  canonical-original-game-physical-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h571_five_star_swap_closure
