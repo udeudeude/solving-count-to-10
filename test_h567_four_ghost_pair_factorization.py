@@ -17,14 +17,11 @@ class H567GhostFour(unittest.TestCase):
             rows, unused, ghost = pair_separated_rows(hands)
             self.assertEqual(len(rows), 7)
             self.assertEqual(len(ghost), 7)
-            self.assertEqual(sorted(Counter(ghost).values()),
-                             sorted([1 + ((rank-1)//2 == group)
-                                     * sum((rank-1)//2 == group
-                                           for rank in unused)
-                                     for group in range(5)
-                                     for rank in []]) if False else
-                             sorted([1 + sum((rank-1)//2 == group for rank in unused)
-                                     for group in range(5)]))
+            self.assertEqual(
+                Counter(ghost),
+                Counter({group: 1 + sum((rank-1)//2 == group
+                                        for rank in unused)
+                         for group in range(5)}))
             for row in rows:
                 self.assertEqual(len(row), 4)
                 self.assertEqual(len(set(row)), 4)
