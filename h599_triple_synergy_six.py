@@ -60,8 +60,8 @@ def triple_polish_exact(options, worlds, winner, original_tables, max_swaps=2):
                 raise AssertionError("malformed original physical posterior")
             movable = [s for s in range(n)
                        if options[s][ix[s]][0][0] != options[s][ix[s]][0][1]]
-            if len(movable) < 3:
-                continue
+            # All worlds contribute lower-order effects, even when fewer
+            # than three seats can change in this particular world.
             baseline_actions = tuple(
                 options[s][ix[s]][0][tables[s][ix[s]]] for s in range(n))
             other_actions = tuple(
