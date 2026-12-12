@@ -1,0 +1,51 @@
+name: H589 exact partial-game rescue atlas FOUR FIVE SIX
+concurrency:
+  group: h589-exact-rescue-atlas
+  cancel-in-progress: true
+on:
+  push:
+    paths:
+      - "h589_exact_private_failure_oracle.py"
+      - "test_h589_exact_private_failure_oracle.py"
+      - ".github/workflows/h589-exact-rescue-atlas.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h589_exact_private_failure_oracle test_standard_four_five_six
+  four-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h589_exact_private_failure_oracle.py --players 4 --start 20588840000 --games 300
+      - run: python -u h589_exact_private_failure_oracle.py --players 4 --start 20588940000 --games 300
+  five-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h589_exact_private_failure_oracle.py --players 5 --start 20588850000 --games 300
+      - run: python -u h589_exact_private_failure_oracle.py --players 5 --start 20588950000 --games 300
+  six-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h589_exact_private_failure_oracle.py --players 6 --start 20588860000 --games 300
+      - run: python -u h589_exact_private_failure_oracle.py --players 6 --start 20588960000 --games 300
