@@ -1,0 +1,21 @@
+name: H590 first irreversible joint-action FIVE case studies
+on:
+  push:
+    paths:
+      - "h590_first_irreversible_row.py"
+      - ".github/workflows/h590-first-irreversible-row.yml"
+  workflow_dispatch:
+jobs:
+  two-independent-original-witnesses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h589_exact_private_failure_oracle test_standard_four_five_six
+      - run: python -u h590_first_irreversible_row.py --players 5 --seed 20588950215 --mode bridge
+      - run: python -u h590_first_irreversible_row.py --players 5 --seed 20588950215 --mode shelter
+      - run: python -u h590_first_irreversible_row.py --players 5 --seed 20588950290 --mode bridge
+      - run: python -u h590_first_irreversible_row.py --players 5 --seed 20588950290 --mode shelter
