@@ -1,0 +1,38 @@
+name: H580 FOUR/FIVE rank-window mathematical and original-game audit
+on:
+  push:
+    paths:
+      - "h580_rank_window_certificate.py"
+      - "test_h580_rank_window_certificate.py"
+      - "H580_FOUR_FIVE_RANK_WINDOW_CERTIFICATE.md"
+      - ".github/workflows/h580-rank-window-cert.yml"
+  workflow_dispatch:
+jobs:
+  independent-mathematical-and-canonical-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h580_rank_window_certificate
+      - run: python h580_rank_window_certificate.py --word-proof
+  separate-four-original-cohort:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h580_rank_window_certificate.py --players 4 --trials 10000 --seed 20580100000
+  separate-five-original-cohort:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h580_rank_window_certificate.py --players 5 --trials 10000 --seed 20580200000
