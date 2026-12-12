@@ -2,7 +2,14 @@
 
 December 12, 2026. Primary research: original one-card FOUR/FIVE/SIX STANDARD. This is a legal hidden-hand strategy study, separate from H586's omniscient existence theorem.
 
-## Proven necessary-loss certificate
+
+## Critical novelty correction: H223 already proved this certificate
+
+A skeptical search of the repository after implementing H588 found [H223's December 7 certified-doomed-play theorem](H223_CERTIFIED_DOOMED_PLAY_THEOREM.md). Its second, explicitly named **private predecessor monopoly** case is mathematically IDENTICAL to H588's self-occlusion premise and conclusion, including the first-divergence pointwise-nonregression corollary. H223 also includes a separate public capacity-gap condition that H588 does NOT implement. The theorem and dominance argument must therefore be attributed to H223, **not claimed as new in H588**. The H223 finite audit had already independently exhausted 204,930 monopoly scenarios. Its [original full-game H223 trial](H223_COMPLETED_RESULTS.md) tested a *penultimate-round-only* two-card veto against then-current FOUR H220, FIVE H216 and SIX H196 and found **zero rescues among 3,000 paired games** despite 201 changed traces. H224 then showed that 199 of those changed positions were already omnisciently unsalvageable at the final-two-round cut, and the two salvageable FIVE positions required changes by multiple seats. [H224 causal analysis](H224_COMPLETED_RESULTS.md).
+
+**H588's actual incremental contribution** is the all-round, any-hand-size application of that already-proved H223 certificate, two alternative shelter/bridge repairs rather than H223's unique alternate terminal card, newer qualified champions FOUR H384 and FIVE H398, preregistered complete-game cohorts, and one reconstructed full original FOUR winning witness against a weak highest-card policy. These are algorithmic/empirical investigations, not a new mathematical theorem. The shelter witness and its exact physical replay remain valid. This correction precedes all H588 source results and prohibits any inflated novelty or championship claim.
+
+## Previously proven necessary-loss certificate (H223)
 
 At a simultaneous round with public target t, suppose player s proposes rank r greater than t. Exactly two copies of r have been publicly spent, so the proposed card is its final unplayed copy. Suppose the same player privately holds ALL unplayed copies of some still-needed rank q in the interval from t to r-1. Then choosing r is provably fatal: nobody else can play q in this round, so counting cannot reach r now, and its third/final copy is permanently exhausted without counting. No subsequent round can reach eleven.
 
