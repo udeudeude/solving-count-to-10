@@ -65,7 +65,7 @@ def run():
     with open("H589_CAPTURED_EXACT_RESIDUAL_ATLAS.json",encoding="utf-8") as f:
         archive=json.load(f)
     assert archive["status"]=="independent_all_four_workflow_jobs_success"
-    source_cases={(c["players"],c["seed"],c["mode"]):c
+    source_cases={(cohort["players"],c["seed"],c["mode"]):c
                   for cohort in archive["cohorts"] for c in cohort["cases"]}
     assert len(source_cases)==54
     all_cases=[]
