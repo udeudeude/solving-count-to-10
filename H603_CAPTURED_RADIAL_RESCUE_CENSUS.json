@@ -1,0 +1,555 @@
+{
+  "experiment": "H603",
+  "analysis_type": "posthoc radial reanalysis; no new source deal sample",
+  "source_run": 49027772439,
+  "independent_original_reenumeration_run": 49028011968,
+  "source_file": "H597_CAPTURED_ORIGINAL_TERMINAL_RADIUS.json",
+  "source_mirror": "H598_VERIFIED_ORIGINAL_TERMINAL_RADIUS.json",
+  "variants": {
+    "four": {
+      "players": 4,
+      "cases": 12,
+      "all": 296,
+      "winning": 93,
+      "at_maximal_deviation": {
+        "all": 30,
+        "winning": 0
+      },
+      "radial": [
+        {
+          "changed_seats": 0,
+          "all": 12,
+          "good": 0,
+          "rate": 0
+        },
+        {
+          "changed_seats": 1,
+          "all": 59,
+          "good": 21,
+          "rate": 0.3559322033898305
+        },
+        {
+          "changed_seats": 2,
+          "all": 109,
+          "good": 45,
+          "rate": 0.41284403669724773
+        },
+        {
+          "changed_seats": 3,
+          "all": 89,
+          "good": 27,
+          "rate": 0.30337078651685395
+        },
+        {
+          "changed_seats": 4,
+          "all": 27,
+          "good": 0,
+          "rate": 0
+        }
+      ],
+      "cases_data": [
+        {
+          "seed": 20589340032,
+          "maximal_deviation": 4,
+          "farthest_rows": 4,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340035,
+          "maximal_deviation": 3,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340060,
+          "maximal_deviation": 4,
+          "farthest_rows": 4,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340069,
+          "maximal_deviation": 4,
+          "farthest_rows": 2,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340073,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340075,
+          "maximal_deviation": 4,
+          "farthest_rows": 4,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340078,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340101,
+          "maximal_deviation": 4,
+          "farthest_rows": 4,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340102,
+          "maximal_deviation": 4,
+          "farthest_rows": 4,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340104,
+          "maximal_deviation": 4,
+          "farthest_rows": 2,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340110,
+          "maximal_deviation": 3,
+          "farthest_rows": 2,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589340112,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        }
+      ]
+    },
+    "five": {
+      "players": 5,
+      "cases": 15,
+      "all": 400,
+      "winning": 67,
+      "at_maximal_deviation": {
+        "all": 15,
+        "winning": 0
+      },
+      "radial": [
+        {
+          "changed_seats": 0,
+          "all": 15,
+          "good": 0,
+          "rate": 0
+        },
+        {
+          "changed_seats": 1,
+          "all": 70,
+          "good": 18,
+          "rate": 0.2571428571428571
+        },
+        {
+          "changed_seats": 2,
+          "all": 130,
+          "good": 23,
+          "rate": 0.17692307692307693
+        },
+        {
+          "changed_seats": 3,
+          "all": 120,
+          "good": 18,
+          "rate": 0.15
+        },
+        {
+          "changed_seats": 4,
+          "all": 55,
+          "good": 8,
+          "rate": 0.14545454545454545
+        },
+        {
+          "changed_seats": 5,
+          "all": 10,
+          "good": 0,
+          "rate": 0
+        }
+      ],
+      "cases_data": [
+        {
+          "seed": 20589350000,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350003,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350008,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350009,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350023,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350024,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350025,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350026,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350051,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350057,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350059,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350066,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350077,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350078,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589350082,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        }
+      ]
+    },
+    "six": {
+      "players": 6,
+      "cases": 30,
+      "all": 1144,
+      "winning": 186,
+      "at_maximal_deviation": {
+        "all": 30,
+        "winning": 0
+      },
+      "radial": [
+        {
+          "changed_seats": 0,
+          "all": 30,
+          "good": 0,
+          "rate": 0
+        },
+        {
+          "changed_seats": 1,
+          "all": 152,
+          "good": 32,
+          "rate": 0.21052631578947367
+        },
+        {
+          "changed_seats": 2,
+          "all": 318,
+          "good": 60,
+          "rate": 0.18867924528301888
+        },
+        {
+          "changed_seats": 3,
+          "all": 351,
+          "good": 57,
+          "rate": 0.1623931623931624
+        },
+        {
+          "changed_seats": 4,
+          "all": 215,
+          "good": 32,
+          "rate": 0.14883720930232558
+        },
+        {
+          "changed_seats": 5,
+          "all": 69,
+          "good": 5,
+          "rate": 0.07246376811594203
+        },
+        {
+          "changed_seats": 6,
+          "all": 9,
+          "good": 0,
+          "rate": 0
+        }
+      ],
+      "cases_data": [
+        {
+          "seed": 20589360007,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360008,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360012,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360013,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360029,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360034,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360035,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360036,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360040,
+          "maximal_deviation": 3,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360043,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360045,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360051,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360054,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360056,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360063,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360067,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360071,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360072,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360073,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360085,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360092,
+          "maximal_deviation": 4,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360093,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360095,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360099,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360102,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360108,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360114,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360115,
+          "maximal_deviation": 5,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360116,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        },
+        {
+          "seed": 20589360119,
+          "maximal_deviation": 6,
+          "farthest_rows": 1,
+          "farthest_winning": 0
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "cases": 57,
+    "all": 1840,
+    "winning": 346,
+    "at_maximal_deviation": {
+      "all": 75,
+      "winning": 0
+    },
+    "radial": [
+      {
+        "changed_seats": 0,
+        "all": 57,
+        "good": 0,
+        "rate": 0
+      },
+      {
+        "changed_seats": 1,
+        "all": 281,
+        "good": 71,
+        "rate": 0.2526690391459075
+      },
+      {
+        "changed_seats": 2,
+        "all": 557,
+        "good": 128,
+        "rate": 0.22980251346499103
+      },
+      {
+        "changed_seats": 3,
+        "all": 560,
+        "good": 102,
+        "rate": 0.18214285714285713
+      },
+      {
+        "changed_seats": 4,
+        "all": 297,
+        "good": 40,
+        "rate": 0.13468013468013468
+      },
+      {
+        "changed_seats": 5,
+        "all": 79,
+        "good": 5,
+        "rate": 0.06329113924050633
+      },
+      {
+        "changed_seats": 6,
+        "all": 9,
+        "good": 0,
+        "rate": 0
+      }
+    ]
+  }
+}
