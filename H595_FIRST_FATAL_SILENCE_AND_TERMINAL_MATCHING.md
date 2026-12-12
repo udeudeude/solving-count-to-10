@@ -92,7 +92,7 @@ rank-silent impossibility may lack a violated capacity cut. The source
 also uses [H591's independent physically exhaustive one-round action
 enumerator](h591_independent_terminal_bruteforce.py) to recheck the
 specific FIVE slower-rescue witness. [H595 independent GitHub workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/49022140145).
-Treat its case classifications as **unverified until the job succeeds**.
+Its job has now completed **SUCCESS** with independent full physical-game replay and result capture.
 
 ## H596 terminal theorem and independent physical test
 
@@ -115,7 +115,7 @@ possible final-row action space in all 21 original rank-silent H593
 penultimate failures. It distinguishes missing *rank-to-player matching*
 from matching available but too few obsolete filler choices.
 [H596 independent GitHub workflow](.github/workflows/h596-terminal-matching.yml).
-Do not claim numerical classifications until remote verification.
+Remote verification subsequently completed SUCCESS; see verified results below.
 
 ## Research direction and limitations
 
@@ -174,3 +174,52 @@ penultimate row may prevent some future forced-rank collisions.
 A prospective private-hand protocol must test the full legal game on
 fresh paired seeds; no retrospective hand knowledge or inferred
 individual causal effect from these 21 selected losses is permitted.
+
+
+## Completed H595 independent rank-holder Hall-capacity audit
+
+[H595 independent GitHub run 49022140145](https://github.com/udeudeude/solving-count-to-10/actions/runs/49022140145)
+also finished **SUCCESS**, independently replaying **all 360 original 30-card
+champion games**, checking source outcome flags and public-death
+timing, and exhaustively enumerating the relevant rank subsets in each
+of the **28** silent first-fatal residual positions.
+
+| Standard | Rank-silent fatal cases | Necessary rank-owner Hall capacity violation | No rank-owner Hall capacity violation |
+| --- | ---: | ---: | ---: |
+| FOUR | 9 | 2 | 7 |
+| FIVE | 8 | 0 | 8 |
+| SIX | 11 | 0 | 11 |
+| **TOTAL** | **28** | **2** | **26** |
+
+Two new exact original-physical midgame capacity certificates
+are found, both FOUR. In seed **20589340080**, after round five at
+target 6 with two rounds left, required ranks **6, 7, 9** are held
+only by seat 1, which has just two future actions: a Hall deficit
+of one. In seed **20589340110**, after round six at target 7 with one
+round left, needed ranks **7, 8, 10** are collectively held only by
+seats 0 and 1, which collectively have two future actions: again
+a deficit of one. All original per-seed physical test results are
+reproducible with the committed source.
+
+Conversely, **26 of 28** non-extinct first-fatal losses violate
+**no** simple rank-owner capacity cut, notwithstanding exact
+mathematical impossibility. They arise from richer constraints:
+simultaneous filler availability (20 directly identified among
+the 21 final-row cases), and/or compulsory chronological rank
+appointments. Thus neither public rank extinction nor the
+simplest owner-Hall criterion detects most mathematically fatal
+positions in this specific original champion cohort.
+
+The FIVE slower-rescue seed **20589350003** independently passed
+a *different* brute-force physical last-row enumerator:
+baseline row `(2,3,5,5,7)` at target7 goes to8 and has **zero**
+winning original final rows; replacing only seat4 with 10 makes row
+`(2,3,5,5,10)`, target remains7, and has **exactly ONE**
+winning final row, `(9,4,10,8,7)`.
+This extra verification does not reuse the H589 exact oracle.
+
+[Full immutable H595 and H596 per-seed independently captured results](H595_H596_CAPTURED_INDEPENDENT_AUDITS.json).
+Both verification workflows passed on December 12, 2026. No
+original FULL-hidden-hand strategy improvement, no untouched
+championship holdout, and no new initially impossible deal
+was claimed.
