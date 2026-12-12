@@ -2,8 +2,9 @@
 
 Offline perfect-information existence certificates, not playable private policies.
 Any five physical pair-swaps from a pure two-rank-monopoly five-seat parent
-remain winnable if the five edges include a 3- or 5-cycle whose vertices
-each send DIFFERENT original rank types along its two cycle edges.
+remain winnable when all five seats participate twice and each sends one
+copy of each of its two original rank types. The only possible loopless
+exchange multigraphs are a five-cycle or a triangle plus a double edge.
 """
 from collections import Counter
 from fractions import Fraction
@@ -112,9 +113,11 @@ def find_rows(allowed):
 def odd_cycle_schedule(pairs, edges, cycle_indices):
     """Create an actual physical five-player six-row win after 5 swaps.
 
-    The odd-cycle premise guarantees Hall matching for ALL five exchanges:
-    four allowed positions/edge, and identical four-sets would make the
-    odd cycle alternately 2-edge-colorable, an impossibility.
+    The all-seat two-rank coverage guarantees Hall matching for all five:
+    each edge has >=4 allowed rows. Failure would force all forbidden
+    rows into the same TWO times, impossible because every original rank
+    is represented at its own counting time and six different counting
+    times occur across the ten ranks.
     """
     pairs = tuple(tuple(p) for p in pairs)
     edges = tuple(tuple(e) for e in edges)
@@ -135,7 +138,8 @@ def odd_cycle_schedule(pairs, edges, cycle_indices):
     allowed, time = available_rows(pairs, edges)
     assert min(map(len, allowed)) >= 4
     # Hall can fail among 5 sets only if their entire union has 4 members.
-    # Odd-cycle parity makes that impossible (formal proof in H573 report).
+    # All ten ranks contribute forbidden times; these cover six distinct
+    # counting rounds, not just two (formal proof in H573 report).
     assert len(set().union(*map(set, allowed))) >= 5
     rows_for_edges = find_rows(allowed)
 
