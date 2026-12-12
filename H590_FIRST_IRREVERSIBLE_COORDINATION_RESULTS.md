@@ -35,3 +35,17 @@ The alternative **shelter** policy on the *same original deal* needs only seat 1
 4. This study examines **two post-selected developmental FIVE deals and four corrected histories**, not a random estimate of how often two-player repairs are required, and not a new private-hand champion. Universal omniscient initial solvability H586 remains separate. FOUR H384, FIVE H398, SIX H196 and untouched championship holdouts remain unchanged.
 
 **Unorthodox hypothesis for subsequent prospective testing:** Treat simultaneous decisions as a distributed fault-tolerant system with an explicit public action-codebook and bounded joint-error correction, rather than applying independent local vetoes. Test whether conveying a rank's *urgency* early through ordinary attributable plays can make a two-actor repair discoverable without illegal communication. Any new full-game protocol must condition its private posterior on its own actual action-selection mechanism, test fresh matched original seeds separately for 4/5/6, and preserve zero virgin-holdout use until promotion criteria are met.
+
+
+## Independent recalibration audit: essential causal qualification
+
+After obtaining the exact four original physical repair distances, a separately committed [H590 instrumented source run completed SUCCESS](https://github.com/udeudeude/solving-count-to-10/actions/runs/49010577266), reporting the number of **legal but uncalibrated off-support H398 posterior fallbacks** in each actual H588 policy game. Repeated source winners and H590 exact repair distances remained identical, but the fallback counts expose an important confound:
+
+| Original FIVE seed | H588 mode | Original-trajectory fallback calls | Exact local repair distance |
+|---|---|---:|---:|
+| 20588950215 | bridge | **5** | 2 |
+| 20588950215 | shelter | **5** | 1 |
+| 20588950290 | bridge | **5** | 1 |
+| 20588950290 | shelter | **0** | 1 |
+
+Because H588's deterministic fallback applies whenever the qualified original H398 posterior machinery rejects a public history created by the guard, this result is **not sufficient evidence that two well-calibrated decentralized players must fail to coordinate**. It proves a two-actor necessity **relative to one recorded physical row and prefix**, and that specific continuation may be influenced by an off-support fallback. This ambiguity does not invalidate the exact mathematical lower bound or the original full winning reconstruction; it limits interpretation as a general information-theoretic barrier. Designing a correctly reconditioned posterior is a more promising next practical experiment than optimizing an action after its posterior has become invalid. [Machine-readable audited fallback fields](H590_CAPTURED_JOINT_ROW_REPAIRS.json).
