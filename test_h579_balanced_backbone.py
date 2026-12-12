@@ -105,10 +105,15 @@ class Skeptic(unittest.TestCase):
                     self.assertIn(rank,hands[s])
 
     def test_deterministic_alternate_assignment_rescue(self):
-        # One initial balanced assignment needs a different choice.
+        # A real physical original deal for which EVERY one of the 126
+        # chronological cuts fails under the FIRST balanced representative.
+        from h579_balanced_backbone import admissible, times_for_cuts
         hands=deal(5,20579056682)
+        first=next(possible_representatives(hands))
+        self.assertFalse(any(admissible(hands,first,times_for_cuts(cuts))
+                             for cuts in cuts_for(5)))
         out=self.assert_winner(hands)
-        self.assertGreaterEqual(out['assignments_checked'],1)
+        self.assertEqual(out['assignments_checked'],2)
 
 
 if __name__=='__main__':
