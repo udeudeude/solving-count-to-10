@@ -6,6 +6,7 @@ per-row counts; highlight the observed maximum-distance 'mutiny' failure.
 """
 import json
 from collections import Counter
+from math import comb, log2
 
 SOURCE="H597_CAPTURED_ORIGINAL_TERMINAL_RADIUS.json"
 MIRROR="H598_VERIFIED_ORIGINAL_TERMINAL_RADIUS.json"
@@ -38,6 +39,15 @@ def compute():
             assert sum(by_good.values())==rec["winning_joint_rows"]
             assert all(0<=by_good.get(k,0)<=v for k,v in by_all.items())
             assert by_all[0]==1 and by_good.get(0,0)==0
+            if variant in ("five", "six"):
+                # Each residual hand has either one or two distinct choices.
+                # Thus the exact distance histogram is a binomial cube.
+                movable=log2(rec["legal_joint_rows"])
+                assert movable.is_integer()
+                m=int(movable)
+                assert all(by_all.get(k,0)==comb(m,k)
+                           for k in range(m+1))
+                assert all(k<=m for k in by_all)
             max_d=max(by_all)
             max_w=by_good.get(max_d,0)
             extreme_rows+=by_all[max_d]
