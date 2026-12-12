@@ -75,6 +75,8 @@ def atlas():
             result[str(n)][label]={"mask":mask,"seats":seats,
                 "mean_rank4_mutual_information_bits":sum(s["rank_information"]["4"]["mutual_information_bits"] for s in seats)/n,
                 "mean_rank4_retained_probability":sum(s["rank_information"]["4"]["prob_retained"] for s in seats)/n,
+                "mean_rank4_prior_entropy_bits":sum(s["rank_information"]["4"]["prior_entropy_bits"] for s in seats)/n,
+                "mean_rank4_conditional_entropy_bits":sum(s["rank_information"]["4"]["conditional_entropy_bits"] for s in seats)/n,
                 "mean_rank4_play_probability":sum(s["prob_plays_rank4"] for s in seats)/n}
         if n==4:
             assert result[str(n)]["risk"] == result[str(n)]["throughput"]
