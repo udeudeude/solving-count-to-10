@@ -1,0 +1,21 @@
+name: H547 archived opening survival-stratification audit
+on:
+  push:
+    paths:
+      - "h547_first_row_survival_decomposition.py"
+      - "test_h547_first_row_survival_decomposition.py"
+      - "H547_SURVIVAL_VERSUS_PROGRESS_DIAGNOSTIC.md"
+      - "H544_CAPTURED_H543_ORIGINAL_OPENINGS.json"
+      - ".github/workflows/h547-opening-survival-audit.yml"
+  workflow_dispatch:
+jobs:
+  source-and-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h547_first_row_survival_decomposition
+      - run: python -u h547_first_row_survival_decomposition.py
