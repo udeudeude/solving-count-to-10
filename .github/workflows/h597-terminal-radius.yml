@@ -1,0 +1,61 @@
+name: H597 exact standard terminal coordination radius
+concurrency:
+  group: h597-terminal-radius
+  cancel-in-progress: true
+on:
+  push:
+    paths:
+      - "h597_terminal_coordination_radius.py"
+      - "test_h597_terminal_coordination_radius.py"
+      - "H597_FROZEN_TERMINAL_COORDINATION_RADIUS.md"
+      - ".github/workflows/h597-terminal-radius.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h597_terminal_coordination_radius
+  four-terminal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h597_terminal_coordination_radius.py --players 4 | tee h597_four.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h597-four-original-results
+          path: h597_four.jsonl
+  five-terminal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h597_terminal_coordination_radius.py --players 5 | tee h597_five.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h597-five-original-results
+          path: h597_five.jsonl
+  six-terminal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h597_terminal_coordination_radius.py --players 6 | tee h597_six.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h597-six-original-results
+          path: h597_six.jsonl
