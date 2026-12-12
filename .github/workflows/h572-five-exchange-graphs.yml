@@ -1,0 +1,29 @@
+name: H572 FIVE graph-exchange Hall closure and exact disjoint counting
+on:
+  push:
+    paths:
+      - "h572_five_exchange_graph_closure.py"
+      - "test_h572_five_exchange_graph_closure.py"
+      - "h571_five_star_swap_closure.py"
+      - "H572_FIVE_EXCHANGE_GRAPH_CLOSURE_THEOREM.md"
+      - ".github/workflows/h572-five-exchange-graphs.yml"
+  workflow_dispatch:
+jobs:
+  source-11340-constructive-winners:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h572_five_exchange_graph_closure.py
+  physical-original-game-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h572_five_exchange_graph_closure
