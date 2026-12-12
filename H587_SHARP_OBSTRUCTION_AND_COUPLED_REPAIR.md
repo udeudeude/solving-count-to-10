@@ -2,7 +2,7 @@
 
 2026-12-12. Original STANDARD FOUR and FIVE, one simultaneous card per active seat, no discussion after dealing. This is an **open-hand theorem and adversarial stress test**, not a legal hidden-hand policy. SIX remains a primary research count, but its omniscient existence is separately proved in H560; this particular obstruction analysis applies only to H586's FOUR/FIVE balanced short-block construction.
 
-## Theorem A: at most TWO original FOUR and FOUR original FIVE bad seats, and both bounds are sharp
+## Theorem A: at most TWO bad seats for FOUR, FOUR for FIVE, and both bounds are sharp
 
 Consider a valid H586/H579 balanced rank-to-seat representative assignment and a legal H580 timetable of exactly R=11-n *nonempty*, consecutive counting blocks, each of size at most three, each rank in precisely one block, and each counting seat represented at most once per block. A seat is initially **bad** if its counting appointments leave an otherwise free row B and *all* its unreserved physical cards are ranks of block B. Such a seat is exactly the single-row Hall obstruction of H579.
 
@@ -82,6 +82,47 @@ Independent card-assignment verification gives a true six-row winning original-p
 ```
 
 Counting targets after rows: `4,5,8,9,10,11`.
+
+## Theorem B: exact minimum owner transfers = bad seats minus maximum matching
+
+The arbitrary transfer H586 uses is always safe, and H587's first algorithm greedily chooses the transfer removing most immediate Hall obstructions. But is that **globally optimal**? No. This problem has an unexpected exact graph-theoretic normal form.
+
+Construct a graph G on the **initially bad seats**, joining distinct bad seats u,v when one can donate a designated counting rank in the other's blocked row. An edge records an authorized transfer that fixes **both** endpoints simultaneously. Every transfer involving a non-bad donor fixes only its one initially bad recipient. Any transfer affects no other seat's designated row or remaining hand; no new bad seats arise by the original H586 lemma. All double-fixing transfers therefore constitute a **matching** of this initial graph. Conversely, any matching is realizable as independent double-fixing transfers, because matched pairs have disjoint seats, and every remaining unmatched bad seat still has a valid single-fixing transfer. If k is the initial number of bad seats and nu(G) is its maximum matching cardinality, the **exact minimum number of rank-owner transfers for this fixed backbone** is
+
+`k - nu(G)`.
+
+This is a pen-and-paper theorem on top of H586's strict-descent lemma; it does NOT assert that a player can identify G without illicit access to others' hands. [`optimal_repair`](h587_coupled_hall_repair.py) computes the exact maximum matching exhaustively, at most four bad vertices for FIVE and two for FOUR. It is therefore tiny and independently auditable, not a heuristic.
+
+### Adversarial legal FIVE deal where greedy fails
+
+A third physical deal has six-card hands:
+
+```
+s0=(1,3,3,4,4,5)
+s1=(3,5,5,6,6,7)
+s2=(1,1,2,2,4,9)
+s3=(6,7,7,8,8,10)
+s4=(2,8,9,9,10,10)
+```
+
+Counting owners ranks1..10 `(0,4,1,2,0,3,1,4,2,3)`, times `(0,0,1,1,2,2,3,3,4,5)`. All five original physical six-card hands are valid; seats 0,1,2,3 are bad in distinct rows. The double-transfer eligibility graph is precisely the three edges `{0-1,0-2,1-3}`: a four-vertex path `2-0-1-3`.
+
+The local steepest-descent algorithm chooses edge 0-1 first (rank3, donor1 -> recipient0), leaving seats2 and3 disconnected, so it needs **three transfers** in total. Exact maximum matching instead chooses disjoint edges 0-2 and 1-3: transfer **rank1 from seat0 to seat2** and **rank6 from seat3 to seat1**. Both make four formerly bad seats good in exactly **two transfers**. Because each transfer changes at most two bad seats, two is the global optimum for this fixed backbone.
+
+A separately reconstructed and rank-stock-checked six-row full winning schedule for that optimum is
+
+```
+(3,5,1,7,2)
+(1,3,4,7,9)
+(5,6,1,8,10)
+(3,7,2,6,8)
+(4,5,9,8,10)
+(4,6,2,10,9)
+```
+
+Targets after rows: `4,5,7,9,11,11`. The game ends successfully by row five, but the mathematical certificate also fills all six original scheduled rows. The canonical game engine should stop after achieving rank 11 at the end of row five, rather than continue with the sixth row; this distinction matters when implementing the replay test.
+
+This counterexample refutes the idea that maximizing the *immediate* decrease in H586 Hall defects always minimizes the number of transfers. Maximum matching is an exact replacement. No champion is promoted on an offline mathematical improvement.
 
 ## Algorithm and scope
 
