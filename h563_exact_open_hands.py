@@ -112,7 +112,7 @@ def exact_schedule(hands, rainbow=False, time_limit=12.0):
     assert target == 11, ("MILP designated counting witnesses misordered", schedule)
     assert sum(sum(h.values()) for h in remaining) == (2 if n == 4 else 0)
     if n == 4:
-        assert sum(remaining[s].values() for s in (0, 1)) == 2
+        assert [sum(remaining[s].values()) for s in range(4)] == [1, 1, 0, 0]
         assert all(not +remaining[s] for s in (2, 3))
     return {"status": int(result.status), "solver_message": result.message,
             "rainbow_required": rainbow, "schedule": schedule,
