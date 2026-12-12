@@ -76,9 +76,8 @@ def trial(n,games=N):
         metrics[key]={"risk":counts["risk"][j],"priority":counts["priority"][j],
                       "rescues":rescues,"regressions":regressions,
                       "exact_p":exact_p(rescues,regressions),
-                      "blocks":[[sum(b[start:start+games//2]),
-                                 sum(a[start:start+games//2])]
-                                for start in (0,games//2)]}
+                      "blocks":[[sum(b[lo:hi]),sum(a[lo:hi])]
+                                for lo,hi in ((0,games//2),(games//2,games))]}
     result={"n":n,"start":START[n],"games":games,"opening_only":True,
             "original_physical_30_card_decks":True,
             "predealt_private_priority":PRIORITY[n],
