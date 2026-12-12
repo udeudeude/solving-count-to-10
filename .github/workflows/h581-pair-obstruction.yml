@@ -1,0 +1,20 @@
+name: H581 exhaustive pair atlas and global Hall obstruction
+on:
+  push:
+    paths:
+      - "h581_pair_atlas.py"
+      - "test_h581_pair_obstruction.py"
+      - "H581_GLOBAL_PAIR_RANK_OBSTRUCTION.md"
+      - ".github/workflows/h581-pair-obstruction.yml"
+  workflow_dispatch:
+jobs:
+  independent-complete-physical-original-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h581_pair_obstruction
+      - run: python -u h581_pair_atlas.py
