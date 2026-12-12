@@ -77,3 +77,19 @@ Each finished source block independently physically replayed 900 complete origin
 
 
 **Exact frozen-development opportunity ceilings (not achieved gains):** In the FOUR 600-game qualified cohort, only 4 distinct baseline deals ever reach the first H223-monopoly certificate, so even an omniscient repair constrained to change *only at that first certificate* could rescue at most **4/600 = 0.667 percentage points**. FIVE has only 7 such deals, ceiling **7/600 = 1.167 points**. Of the 123 losing FOUR qualified games, 4 (3.25%) reached the certificate; of 307 losing FIVE qualified games, 7 (2.28%). These are conditional empirical opportunities on the frozen development seeds, **not population upper bounds**, and actual H588 rescues in both variants were **zero**. This directly supports pivoting effort to earlier team-level appointment coordination rather than further tweaking this already-known H223 single-seat veto.
+
+
+## Final closed FOUR/FIVE/SIX original champion trial (December 12)
+
+The initial 4-job [source run 49003783990](https://github.com/udeudeude/solving-count-to-10/actions/runs/49003783990) now has **all four jobs SUCCESS**, including its initially pending SIX job. Multiple later five-job source repeats also completed SUCCESS, but the first immutable source run supplies all qualified outcome claims. All SIX source logs were decoded and both full 300-seed blocks were added to [the original result archive](H588_CAPTURED_ORIGINAL_SOURCE_FLAGS.json), alongside the FOUR/FIVE source blocks. A separate read-only audit of that archive checked every literal 0/1 winner flag, per-cohort count and equality of each candidate's 300 physical winner flags to its champion.
+
+| Original standard | Qualified champion wins | Bridge wins | Shelter wins | First-guard-changed original deals | Exact wins rescued / lost |
+|---|---:|---:|---:|---:|---:|
+| FOUR (600, 7 legal full rounds) | H384 477 | 477 | 477 | 4 | 0 / 0 |
+| FIVE (600, 6 legal full rounds) | H398 293 | 293 | 293 | 7 | 0 / 0 |
+| SIX (600, 5 legal full rounds) | H196 **150** (81 + 69) | **150** | **150** | **16** (9 + 7) | 0 / 0 |
+| **Total, 1,800 physical deals** | **920** | **920** | **920** | **27** | **0 / 0** |
+
+Every one of the **5,400** individual policy game histories was physically independently replayed in the original source jobs. The archive contains all six per-seed arrays, and each of the 3,600 bridge/shelter winning flags matches its corresponding champion flag, not merely its aggregate. SIX earliest changed source seed20588860024, fourth round, seat4 last rank8 vetoed to private monopoly rank4, but still a loss. The **finite observed opportunity ceiling** for intervening only at the first H223 certificate is FOUR4/600, FIVE7/600, SIX16/600; the attained improvement is zero. No untouched championship holdout used.
+
+This is a clear all-count qualified **negative result**, not evidence that H223's certificate is wrong and not a novel H588 theorem. The H223 originality correction stands. H589/H590 further investigate whether the corrected games can be recovered by **omniscient later coordinated actions**; they do not retrofit a privately legal improved winner.
