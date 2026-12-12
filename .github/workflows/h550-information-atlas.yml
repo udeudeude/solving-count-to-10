@@ -1,0 +1,19 @@
+name: H550 exact FOUR FIVE SIX public-action information
+on:
+  push:
+    paths:
+      - "h550_public_action_information_atlas.py"
+      - "test_h550_public_action_information_atlas.py"
+      - ".github/workflows/h550-information-atlas.yml"
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h550_public_action_information_atlas
+      - run: python -u h550_public_action_information_atlas.py --compact
