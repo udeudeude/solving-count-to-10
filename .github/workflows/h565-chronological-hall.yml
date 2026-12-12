@@ -1,0 +1,31 @@
+name: H565 exact Hall interval obstruction original 4 5 6
+on:
+  push:
+    paths:
+      - "h565_chronological_hall_lower_bound.py"
+      - "test_h565_chronological_hall_lower_bound.py"
+      - ".github/workflows/h565-chronological-hall.yml"
+  workflow_dispatch:
+jobs:
+  independent-exhaustive-interval-matching:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h565_chronological_hall_lower_bound
+  original-physical-cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h565_chronological_hall_lower_bound.py --players ${{ matrix.players }} --games 30000
