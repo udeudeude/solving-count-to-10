@@ -1,0 +1,47 @@
+name: H566 FIVE pair factorization and staircase skeptical challenge
+on:
+  push:
+    paths:
+      - "h566_five_pair_math.py"
+      - "h566_five_staircase_milp.py"
+      - "h566_targeted_staircase_stress.py"
+      - "test_h566_five_pair_math.py"
+      - "test_h566_five_staircase_milp.py"
+      - "H566_FIVE_PAIR_STAIRCASE_STRESS_TEST.md"
+      - ".github/workflows/h566-five-pair-staircase.yml"
+  workflow_dispatch:
+jobs:
+  exact-proof-and-physical-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h566_five_pair_math
+  strict-scheduler-and-physical-fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy>=1.24,<3" "scipy>=1.11,<2"
+      - run: python -m unittest -v test_h566_five_staircase_milp
+      - run: python -u h566_targeted_staircase_stress.py
+  original-deal-staircase-shards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20601232000, 20601237000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy>=1.24,<3" "scipy>=1.11,<2"
+      - run: python -u h566_five_staircase_milp.py --start ${{ matrix.start }} --games 5000 --timeout 2.0
