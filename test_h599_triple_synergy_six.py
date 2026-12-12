@@ -50,6 +50,22 @@ class TripleSynergyTests(unittest.TestCase):
         self.assertLessEqual(count, 2)
         self.assertTrue(all(x in (0, 1) for row in changed for x in row))
 
+    def test_lower_order_effects_even_in_nontriple_worlds(self):
+        # A triple candidate cooccurs in the first world. The second
+        # weighted world has only TWO movable types, but changing the same
+        # two public private-type instructions loses there. Omitting that
+        # second world's single/pair effects yields a false triple rescue.
+        opts = ((((1,2),0),), (((1,2),0),),
+                (((1,2),0), ((3,3),0)))
+        worlds = [((0,0,0),2), ((0,0,1),3)]
+        winner = lambda moves: int(moves in ((2,2,2),(1,1,3)))
+        before = [[0], [0], [0,0]]
+        after, score, accepted = triple_polish_exact(
+            opts, worlds, winner, before)
+        self.assertEqual(score, 3)
+        self.assertEqual(accepted, 0)
+        self.assertEqual(after, before)
+
     def test_duplicate_cards_and_bad_shape(self):
         opts = ((((2, 2), 0),), (((1, 3), 0),),
                 (((4, 5), 0),))
