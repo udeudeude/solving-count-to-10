@@ -45,7 +45,7 @@ class H559Tests(unittest.TestCase):
                     for seat,v in moves:leftover[seat].remove(v)
                 if public[-1][2]<=10:
                     tables,info=h559_plan(tuple(public))
-                    self.assertTrue(0<=info[1]<=info[2])
+                    self.assertTrue(0 <= info[2] <= info[1], msg=info)
                     for seat in (0,1):
                         self.assertIn(tuple(sorted(leftover[seat])),tables[seat])
 
