@@ -1,0 +1,19 @@
+name: H552 exact standard rank-information Pareto
+on:
+  push:
+    paths:
+      - "h552_rank_information_pareto.py"
+      - "test_h552_rank_information_pareto.py"
+      - ".github/workflows/h552-pareto.yml"
+  workflow_dispatch:
+jobs:
+  math:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h552_rank_information_pareto
+      - run: python -u h552_rank_information_pareto.py
