@@ -1,0 +1,41 @@
+name: H576 seven-swap five-player edge-coloring theorem
+on:
+  push:
+    paths:
+      - "h576_seven_swap_edge_coloring.py"
+      - "test_h576_seven_swap_edge_coloring.py"
+      - "H576_SEVEN_SWAP_FIVE_EDGE_COLORING_THEOREM.md"
+      - ".github/workflows/h576-seven-swap-five.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-original-game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h576_seven_swap_edge_coloring
+  independent-numerical-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h576_seven_swap_edge_coloring.py --census
+  fresh-original-parent-certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        offset: [0, 100000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h576_seven_swap_edge_coloring.py --trials 4000 --offset ${{ matrix.offset }}
