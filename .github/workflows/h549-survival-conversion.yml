@@ -1,0 +1,31 @@
+name: H549 complete-game survival conversion postmortem
+on:
+  push:
+    paths:
+      - "h549_h546_survival_to_victory.py"
+      - "test_h549_h546_survival_to_victory.py"
+      - ".github/workflows/h549-survival-conversion.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h549_h546_survival_to_victory test_standard_four_five_six
+  original-paired-survival:
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20412160000,20412161000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h549_h546_survival_to_victory.py --start ${{ matrix.start }}
