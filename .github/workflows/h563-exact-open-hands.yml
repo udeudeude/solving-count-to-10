@@ -1,0 +1,33 @@
+name: H563 exact original 4 5 6 open-hands integer scheduler
+on:
+  push:
+    paths:
+      - "h563_exact_open_hands.py"
+      - "test_h563_exact_open_hands.py"
+      - ".github/workflows/h563-exact-open-hands.yml"
+  workflow_dispatch:
+jobs:
+  skeptic-physical-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "scipy>=1.11"
+      - run: python -m unittest -v test_h563_exact_open_hands
+  new-original-cohorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "scipy>=1.11"
+      - run: python -u h563_exact_open_hands.py --players ${{ matrix.players }} --games 100 --timeout 8
