@@ -1,0 +1,28 @@
+name: H584 exact complete open-hands oracle and collision-free theorem
+on:
+  push:
+    paths:
+      - "h584_complete_open_hands.py"
+      - "test_h584_complete_open_hands.py"
+      - "H584_COMPLETE_OPEN_HANDS_NORMAL_FORM.md"
+      - ".github/workflows/h584-complete-open-hands.yml"
+  workflow_dispatch:
+jobs:
+  exhaustive-miniature-and-original-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h584_complete_open_hands
+  original-physical-four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h584_complete_open_hands.py
