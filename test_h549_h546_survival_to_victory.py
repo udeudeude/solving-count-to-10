@@ -27,6 +27,6 @@ class H549Tests(unittest.TestCase):
         r=analyze(20412160000,games=1)
         self.assertEqual(r["games"],1)
         self.assertTrue(r["source_full_game_winner_bits_replayed"])
-        self.assertEqual(sum(x["games"] for x in r["matched_opening_groups"].values()),1)
+        self.assertEqual(sum(x.get("games",0) for x in r["matched_opening_groups"].values()),1)
 
 if __name__=="__main__":unittest.main()
