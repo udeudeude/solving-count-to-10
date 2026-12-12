@@ -138,6 +138,12 @@ class H573OddCycles(unittest.TestCase):
         edges = ((0, 1, 4, 2), (0, 2, 4, 3), (1, 0, 5, 1),
                  (1, 2, 5, 3), (2, 0, 6, 1))
         self.assertFalse(odd_cycle_witness(pairs, edges, range(5)))
+        # Crucial adversary: three of these five edges DO form a triangle
+        # exchanging opposite original rank types at its vertices.
+        # Oddness alone would incorrectly certify a known Hall failure.
+        self.assertTrue(odd_cycle_witness(pairs, edges, (0, 3, 4)))
+        with self.assertRaises(AssertionError):
+            odd_cycle_schedule(pairs, edges, (0, 3, 4))
         with self.assertRaises(AssertionError):
             odd_cycle_schedule(pairs, edges, range(5))
         # This is NOT an impossible game deal.
