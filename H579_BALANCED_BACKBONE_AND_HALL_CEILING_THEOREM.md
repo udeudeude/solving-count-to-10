@@ -64,3 +64,16 @@ Seeds for each player count: 20579000000 through 20579099999 for FOUR and FIVE, 
 5. **Separate legal strategy track:** Qualified original hidden-hand champions remain FOUR H384, FIVE H398 and SIX H196; nothing about this full-information theorem uses permitted live private-hand inputs alone. Holdouts remain untouched. Retain paired-seed qualified championship and policy-conditioned Bayesian standards for any future playable protocol.
 
 **Research-method assessment:** This approach supersedes attempts to enlarge a tiny pure-monopoly exchange subclass as the primary *existence* direction, because it builds constructive actual winning schedules from essentially all sampled original hands rather than only those visibly close to an extreme family. That is qualitative progress, but an adversarial or mathematical universal proof is still required.
+
+
+## Independent GitHub verification: COMPLETED, all four jobs succeeded
+
+[Exact H579 independent GitHub run 48973872727](https://github.com/udeudeude/solving-count-to-10/actions/runs/48973872727) completed with **4/4 job success**, on December 12, 2026. Five skeptical canonical-engine tests passed, including ALL 945 numerical-monopoly five-player pairings, ALL 1,350 concentrated rank-pair 5-player completions, reproduction of original 4/5/6 deal/round rules, and full-original-game replays. Three separately seeded **new** entire physical original cohorts also succeeded, each with **zero** uncertified deals:
+
+| Newly checked independent original cohort | Fully certified wins | First balanced rank assignment | Alternate assignment rescues |
+|---|---:|---:|---:|
+| FOUR, starting seed 20579100000 | **12,000/12,000** | 12,000 | 0 |
+| FIVE, starting seed 20579200000 | **12,000/12,000** | 12,000 | 0 |
+| SIX, starting seed 20579300000 | **6,000/6,000** | 5,986 | 14 |
+
+Combining the original 220,000 local **different seed/count deal** certificates and the 30,000 new independent remote certificates gives **250,000 physically legal open-hand winners found and verified**, including **112,000 FOUR, 112,000 FIVE and 26,000 SIX**. This is a finite sample of complete ORIGINAL winning schedules plus an independently proven universal **Hall-only** upper bound. It is still NOT a proof of universal full-information winning for FOUR or FIVE, and no private-information strategy promotion is authorized.
