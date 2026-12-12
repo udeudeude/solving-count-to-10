@@ -70,6 +70,28 @@ class H588SkepticalTests(unittest.TestCase):
         self.assertEqual(self_occluded_gap([8,10,6,7,9],4,public,8), ())
         self.assertEqual(self_occluded_gap(own,4,public,8), (4,))
 
+    def test_strict_original_four_rescue_against_highest_control(self):
+        # Frozen original deck, actual seven-round physical game.
+        # This proves that the local certificate is nonvacuous, not that
+        # the qualified H384 champion can be improved on this seed.
+        from game import highest
+        from final_round_reservation import independent_replay
+        seed = 20588641724
+        hands = deal(4, Random(seed))
+        old_win, old = play(hands, highest, Random(seed+10000000),
+                            cards_per_turn=1, trace=True)
+        guard = H588Guard(4,"shelter")
+        guard.incumbent = highest
+        new_win, new = play(hands, guard, Random(seed+10000000),
+                            cards_per_turn=1, trace=True)
+        self.assertFalse(old_win)
+        self.assertTrue(new_win)
+        self.assertEqual(len(new), 7)
+        self.assertEqual(first_change_certificate(hands,old,new),
+                         (1, [(0,10,1,(9,))]))
+        self.assertEqual((independent_replay(hands, old)>10), old_win)
+        self.assertEqual((independent_replay(hands, new)>10), new_win)
+
     def test_original_four_five_six_engine_and_legal_candidate(self):
         for players in (4,5,6):
             hands = deal(players, Random(20588810000 + players))
