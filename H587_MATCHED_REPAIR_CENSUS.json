@@ -1,0 +1,41 @@
+{
+  "H587_local_original_development_only": {
+    "sample_assumptions": "Independent deterministic Python Random shuffles of the original 30-card three-copies-per-rank physical deck. Not private-hand performance, not championship holdouts.",
+    "algorithms": "Same H579 first balanced ownership and H580 first short row partition per deal; compare H587 greedy maximum immediate Hall reduction against H587 exact graph-matching minimum. Distinct seeds from prior studies.",
+    "four": {
+      "players": 4,
+      "seed": 20587300000,
+      "trials": 20000,
+      "initial_bad_seats": {
+        "0": 19972,
+        "1": 28
+      },
+      "optimum_transfers_conditional_on_bad": {
+        "1": 28
+      },
+      "greedy_minus_optimal_conditional_on_bad": {
+        "0": 28
+      },
+      "strict_witnesses": []
+    },
+    "five": {
+      "players": 5,
+      "seed": 20587400000,
+      "trials": 20000,
+      "initial_bad_seats": {
+        "0": 19517,
+        "1": 475,
+        "2": 8
+      },
+      "optimum_transfers_conditional_on_bad": {
+        "1": 483
+      },
+      "greedy_minus_optimal_conditional_on_bad": {
+        "0": 483
+      },
+      "strict_witnesses": []
+    },
+    "run_command": "python h587_paired_repair_census.py --players 4 --seed 20587300000 --trials 20000 ; python h587_paired_repair_census.py --players 5 --seed 20587400000 --trials 20000",
+    "status": "Local independent reimplementation of H579/H580/H586 helper logic passed; H587 remote source run pending at time of archival. Verify in Actions before claiming independent remote pass."
+  }
+}
