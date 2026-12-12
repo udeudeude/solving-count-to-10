@@ -1,0 +1,32 @@
+name: H560 universal six-player mathematical theorem
+on:
+  push:
+    paths:
+      - "h560_six_universal_flow.py"
+      - "test_h560_six_universal_flow.py"
+      - "H560_SIX_PLAYER_UNIVERSAL_THEOREM.md"
+      - ".github/workflows/h560-six-universal-theorem.yml"
+  workflow_dispatch:
+jobs:
+  physical-replay-and-adversarial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h560_six_universal_flow
+  new-original-deals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        offset: [0, 10000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h560_six_universal_flow.py 10000
