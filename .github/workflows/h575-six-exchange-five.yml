@@ -1,0 +1,32 @@
+name: H575 six-exchange FIVE mathematical certification
+on:
+  push:
+    paths:
+      - "h575_six_exchange_pair_flow.py"
+      - "test_h575_six_exchange_pair_flow.py"
+      - "H575_SIX_EXCHANGE_FIVE_TIMETABLE_THEOREM.md"
+      - ".github/workflows/h575-six-exchange-five.yml"
+  workflow_dispatch:
+jobs:
+  exact-cut-inverse-physical-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h575_six_exchange_pair_flow
+  independent-new-parents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        count: [3000, 7000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h575_six_exchange_pair_flow.py ${{ matrix.count }}
