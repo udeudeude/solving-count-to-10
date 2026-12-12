@@ -50,7 +50,7 @@ For all 30 physically distinguishable cards uniformly dealt six per labeled seat
 
     525788739000 / (30!/(6!)^5)
       = 4636585 / 12088837456696
-      = 0.000000383545...  (approximately one in 2,607,272)
+      = 0.0000003835426703857...  (approximately one in 2,607,272)
 
 The new graph result **doubles** the cumulative H570+H571 certified count. Nevertheless, the covered fraction is tiny compared with all initial deals and says nothing about whether general FIVE deals have an impossible example.
 
