@@ -47,3 +47,5 @@ jobs:
           python-version: "3.11"
       - run: python -u h580_exception_recovery.py --players 4 --trials 30000 --seed 20580000000
       - run: python -u h580_exception_recovery.py --players 5 --trials 30000 --seed 20580000000
+      - run: python -u h580_exception_recovery.py --players 4 --trials 10000 --seed 20580100000
+      - run: python -u h580_exception_recovery.py --players 5 --trials 10000 --seed 20580200000
