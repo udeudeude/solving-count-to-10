@@ -1,0 +1,2177 @@
+{
+  "experiment": "H589",
+  "workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49010156058",
+  "source_jobs": {
+    "four": 150747103289,
+    "five": 150747103038,
+    "six": 150747103353
+  },
+  "status": "independent_all_four_workflow_jobs_success",
+  "scope": "1,800 frozen H588 ORIGINAL 4/5/6 development deals; two corrected H588 private policies each; no virgin holdouts",
+  "summary": {
+    "4": {
+      "deals": 600,
+      "changed": 4,
+      "salvageable": 0,
+      "impossible": 4,
+      "missing_rank_at_first_guard": 2,
+      "no_rounds_left": 4,
+      "viable_seeds": []
+    },
+    "5": {
+      "deals": 600,
+      "changed": 7,
+      "salvageable": 2,
+      "impossible": 5,
+      "missing_rank_at_first_guard": 5,
+      "no_rounds_left": 0,
+      "viable_seeds": [
+        20588950215,
+        20588950290
+      ]
+    },
+    "6": {
+      "deals": 600,
+      "changed": 16,
+      "salvageable": 0,
+      "impossible": 16,
+      "missing_rank_at_first_guard": 16,
+      "no_rounds_left": 0,
+      "viable_seeds": []
+    }
+  },
+  "cohorts": [
+    {
+      "actual_champion_games": 300,
+      "cases": [
+        {
+          "changed": [
+            [
+              1,
+              9,
+              8,
+              [
+                8
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            10
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588840244,
+          "target_after_new_row": 9
+        },
+        {
+          "changed": [
+            [
+              1,
+              9,
+              8,
+              [
+                8
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            10
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588840244,
+          "target_after_new_row": 9
+        }
+      ],
+      "changed_counts": {
+        "bridge_changed": 1,
+        "bridge_omnisciently_impossible": 1,
+        "bridge_publicly_missing_rank": 1,
+        "shelter_changed": 1,
+        "shelter_omnisciently_impossible": 1,
+        "shelter_publicly_missing_rank": 1
+      },
+      "experiment": "H589",
+      "first_examples": {
+        "bridge_impossible": {
+          "changed": [
+            [
+              1,
+              9,
+              8,
+              [
+                8
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            10
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588840244,
+          "target_after_new_row": 9
+        },
+        "shelter_impossible": {
+          "changed": [
+            [
+              1,
+              9,
+              8,
+              [
+                8
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            10
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588840244,
+          "target_after_new_row": 9
+        }
+      },
+      "first_seed": 20588840000,
+      "games": 300,
+      "no_championship_holdouts": true,
+      "players": 4,
+      "status": "EXACT offline mathematical reachability, NOT a legal playing policy"
+    },
+    {
+      "actual_champion_games": 300,
+      "cases": [
+        {
+          "changed": [
+            [
+              1,
+              10,
+              9,
+              [
+                9
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940058,
+          "target_after_new_row": 8
+        },
+        {
+          "changed": [
+            [
+              1,
+              10,
+              9,
+              [
+                9
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940058,
+          "target_after_new_row": 8
+        },
+        {
+          "changed": [
+            [
+              1,
+              10,
+              8,
+              [
+                8
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940072,
+          "target_after_new_row": 10
+        },
+        {
+          "changed": [
+            [
+              1,
+              10,
+              8,
+              [
+                8
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940072,
+          "target_after_new_row": 10
+        },
+        {
+          "changed": [
+            [
+              0,
+              10,
+              9,
+              [
+                9
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940129,
+          "target_after_new_row": 10
+        },
+        {
+          "changed": [
+            [
+              0,
+              10,
+              9,
+              [
+                9
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940129,
+          "target_after_new_row": 10
+        }
+      ],
+      "changed_counts": {
+        "bridge_changed": 3,
+        "bridge_omnisciently_impossible": 3,
+        "bridge_publicly_missing_rank": 1,
+        "shelter_changed": 3,
+        "shelter_omnisciently_impossible": 3,
+        "shelter_publicly_missing_rank": 1
+      },
+      "experiment": "H589",
+      "first_examples": {
+        "bridge_impossible": {
+          "changed": [
+            [
+              1,
+              10,
+              9,
+              [
+                9
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940058,
+          "target_after_new_row": 8
+        },
+        "shelter_impossible": {
+          "changed": [
+            [
+              1,
+              10,
+              9,
+              [
+                9
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 7,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 0,
+          "seed": 20588940058,
+          "target_after_new_row": 8
+        }
+      },
+      "first_seed": 20588940000,
+      "games": 300,
+      "no_championship_holdouts": true,
+      "players": 4,
+      "status": "EXACT offline mathematical reachability, NOT a legal playing policy"
+    },
+    {
+      "actual_champion_games": 300,
+      "cases": [
+        {
+          "changed": [
+            [
+              1,
+              4,
+              3,
+              [
+                3
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588850016,
+          "target_after_new_row": 4
+        },
+        {
+          "changed": [
+            [
+              1,
+              4,
+              3,
+              [
+                3
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588850016,
+          "target_after_new_row": 4
+        },
+        {
+          "changed": [
+            [
+              3,
+              4,
+              3,
+              [
+                3
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            2,
+            3
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588850032,
+          "target_after_new_row": 2
+        },
+        {
+          "changed": [
+            [
+              3,
+              4,
+              3,
+              [
+                3
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            2,
+            3
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588850032,
+          "target_after_new_row": 2
+        }
+      ],
+      "changed_counts": {
+        "bridge_changed": 2,
+        "bridge_omnisciently_impossible": 2,
+        "bridge_publicly_missing_rank": 2,
+        "shelter_changed": 2,
+        "shelter_omnisciently_impossible": 2,
+        "shelter_publicly_missing_rank": 2
+      },
+      "experiment": "H589",
+      "first_examples": {
+        "bridge_impossible": {
+          "changed": [
+            [
+              1,
+              4,
+              3,
+              [
+                3
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588850016,
+          "target_after_new_row": 4
+        },
+        "shelter_impossible": {
+          "changed": [
+            [
+              1,
+              4,
+              3,
+              [
+                3
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588850016,
+          "target_after_new_row": 4
+        }
+      },
+      "first_seed": 20588850000,
+      "games": 300,
+      "no_championship_holdouts": true,
+      "players": 5,
+      "status": "EXACT offline mathematical reachability, NOT a legal playing policy"
+    },
+    {
+      "actual_champion_games": 300,
+      "cases": [
+        {
+          "changed": [
+            [
+              4,
+              7,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950092,
+          "target_after_new_row": 7
+        },
+        {
+          "changed": [
+            [
+              4,
+              7,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950092,
+          "target_after_new_row": 7
+        },
+        {
+          "changed": [
+            [
+              2,
+              6,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            7,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950187,
+          "target_after_new_row": 6
+        },
+        {
+          "changed": [
+            [
+              2,
+              6,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            7,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950187,
+          "target_after_new_row": 6
+        },
+        {
+          "changed": [
+            [
+              3,
+              10,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            7,
+            8,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950189,
+          "target_after_new_row": 6
+        },
+        {
+          "changed": [
+            [
+              3,
+              10,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            7,
+            8,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950189,
+          "target_after_new_row": 6
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              2,
+              [
+                2
+              ]
+            ]
+          ],
+          "counting_rows": [
+            [
+              3,
+              4,
+              5,
+              7,
+              6
+            ],
+            [
+              9,
+              10,
+              6,
+              5,
+              8
+            ],
+            [
+              10,
+              9,
+              4,
+              1,
+              1
+            ]
+          ],
+          "first_changed_round": 3,
+          "missing_future_ranks": [],
+          "mode": "bridge",
+          "open_hand_suffix_exists": true,
+          "oracle_stats": {
+            "owner_leaves": 1,
+            "time_words": 1
+          },
+          "rounds_left": 3,
+          "seed": 20588950215,
+          "target_after_new_row": 3
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              1,
+              [
+                2
+              ]
+            ]
+          ],
+          "counting_rows": [
+            [
+              3,
+              4,
+              5,
+              1,
+              2
+            ],
+            [
+              9,
+              10,
+              6,
+              7,
+              8
+            ],
+            [
+              10,
+              9,
+              4,
+              5,
+              6
+            ]
+          ],
+          "first_changed_round": 3,
+          "missing_future_ranks": [],
+          "mode": "shelter",
+          "open_hand_suffix_exists": true,
+          "oracle_stats": {
+            "owner_leaves": 1,
+            "time_words": 1
+          },
+          "rounds_left": 3,
+          "seed": 20588950215,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              3,
+              10,
+              2,
+              [
+                2
+              ]
+            ]
+          ],
+          "counting_rows": [
+            [
+              4,
+              3,
+              6,
+              5,
+              7
+            ],
+            [
+              9,
+              8,
+              5,
+              10,
+              6
+            ],
+            [
+              7,
+              7,
+              9,
+              1,
+              1
+            ]
+          ],
+          "first_changed_round": 3,
+          "missing_future_ranks": [],
+          "mode": "bridge",
+          "open_hand_suffix_exists": true,
+          "oracle_stats": {
+            "owner_leaves": 1,
+            "time_words": 1
+          },
+          "rounds_left": 3,
+          "seed": 20588950290,
+          "target_after_new_row": 3
+        },
+        {
+          "changed": [
+            [
+              3,
+              10,
+              1,
+              [
+                2
+              ]
+            ]
+          ],
+          "counting_rows": [
+            [
+              4,
+              3,
+              5,
+              2,
+              1
+            ],
+            [
+              9,
+              8,
+              6,
+              10,
+              7
+            ],
+            [
+              7,
+              7,
+              9,
+              5,
+              6
+            ]
+          ],
+          "first_changed_round": 3,
+          "missing_future_ranks": [],
+          "mode": "shelter",
+          "open_hand_suffix_exists": true,
+          "oracle_stats": {
+            "owner_leaves": 1,
+            "time_words": 1
+          },
+          "rounds_left": 3,
+          "seed": 20588950290,
+          "target_after_new_row": 1
+        }
+      ],
+      "changed_counts": {
+        "bridge_changed": 5,
+        "bridge_omnisciently_impossible": 3,
+        "bridge_omnisciently_rescuable": 2,
+        "bridge_publicly_missing_rank": 3,
+        "shelter_changed": 5,
+        "shelter_omnisciently_impossible": 3,
+        "shelter_omnisciently_rescuable": 2,
+        "shelter_publicly_missing_rank": 3
+      },
+      "experiment": "H589",
+      "first_examples": {
+        "bridge_impossible": {
+          "changed": [
+            [
+              4,
+              7,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950092,
+          "target_after_new_row": 7
+        },
+        "bridge_possible": {
+          "changed": [
+            [
+              4,
+              8,
+              2,
+              [
+                2
+              ]
+            ]
+          ],
+          "counting_rows": [
+            [
+              3,
+              4,
+              5,
+              7,
+              6
+            ],
+            [
+              9,
+              10,
+              6,
+              5,
+              8
+            ],
+            [
+              10,
+              9,
+              4,
+              1,
+              1
+            ]
+          ],
+          "first_changed_round": 3,
+          "missing_future_ranks": [],
+          "mode": "bridge",
+          "open_hand_suffix_exists": true,
+          "oracle_stats": {
+            "owner_leaves": 1,
+            "time_words": 1
+          },
+          "rounds_left": 3,
+          "seed": 20588950215,
+          "target_after_new_row": 3
+        },
+        "shelter_impossible": {
+          "changed": [
+            [
+              4,
+              7,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 5,
+          "missing_future_ranks": [
+            8,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588950092,
+          "target_after_new_row": 7
+        },
+        "shelter_possible": {
+          "changed": [
+            [
+              4,
+              8,
+              1,
+              [
+                2
+              ]
+            ]
+          ],
+          "counting_rows": [
+            [
+              3,
+              4,
+              5,
+              1,
+              2
+            ],
+            [
+              9,
+              10,
+              6,
+              7,
+              8
+            ],
+            [
+              10,
+              9,
+              4,
+              5,
+              6
+            ]
+          ],
+          "first_changed_round": 3,
+          "missing_future_ranks": [],
+          "mode": "shelter",
+          "open_hand_suffix_exists": true,
+          "oracle_stats": {
+            "owner_leaves": 1,
+            "time_words": 1
+          },
+          "rounds_left": 3,
+          "seed": 20588950215,
+          "target_after_new_row": 1
+        }
+      },
+      "first_seed": 20588950000,
+      "games": 300,
+      "no_championship_holdouts": true,
+      "players": 5,
+      "status": "EXACT offline mathematical reachability, NOT a legal playing policy"
+    },
+    {
+      "actual_champion_games": 300,
+      "cases": [
+        {
+          "changed": [
+            [
+              4,
+              8,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860024,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860024,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              3,
+              7,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860060,
+          "target_after_new_row": 3
+        },
+        {
+          "changed": [
+            [
+              3,
+              7,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860060,
+          "target_after_new_row": 3
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            4,
+            6,
+            7
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860088,
+          "target_after_new_row": 4
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            4,
+            6,
+            7
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860088,
+          "target_after_new_row": 4
+        },
+        {
+          "changed": [
+            [
+              3,
+              6,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860100,
+          "target_after_new_row": 2
+        },
+        {
+          "changed": [
+            [
+              3,
+              6,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860100,
+          "target_after_new_row": 2
+        },
+        {
+          "changed": [
+            [
+              2,
+              10,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860141,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              2,
+              10,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860141,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860159,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860159,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              0,
+              8,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860192,
+          "target_after_new_row": 5
+        },
+        {
+          "changed": [
+            [
+              0,
+              8,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860192,
+          "target_after_new_row": 5
+        },
+        {
+          "changed": [
+            [
+              3,
+              7,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860195,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              3,
+              7,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860195,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              5,
+              9,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860235,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              5,
+              9,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860235,
+          "target_after_new_row": 1
+        }
+      ],
+      "changed_counts": {
+        "bridge_changed": 9,
+        "bridge_omnisciently_impossible": 9,
+        "bridge_publicly_missing_rank": 9,
+        "shelter_changed": 9,
+        "shelter_omnisciently_impossible": 9,
+        "shelter_publicly_missing_rank": 9
+      },
+      "experiment": "H589",
+      "first_examples": {
+        "bridge_impossible": {
+          "changed": [
+            [
+              4,
+              8,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860024,
+          "target_after_new_row": 1
+        },
+        "shelter_impossible": {
+          "changed": [
+            [
+              4,
+              8,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588860024,
+          "target_after_new_row": 1
+        }
+      },
+      "first_seed": 20588860000,
+      "games": 300,
+      "no_championship_holdouts": true,
+      "players": 6,
+      "status": "EXACT offline mathematical reachability, NOT a legal playing policy"
+    },
+    {
+      "actual_champion_games": 300,
+      "cases": [
+        {
+          "changed": [
+            [
+              2,
+              7,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 3,
+          "missing_future_ranks": [
+            3,
+            5
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588960010,
+          "target_after_new_row": 2
+        },
+        {
+          "changed": [
+            [
+              2,
+              7,
+              4,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 3,
+          "missing_future_ranks": [
+            3,
+            4
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588960010,
+          "target_after_new_row": 2
+        },
+        {
+          "changed": [
+            [
+              1,
+              5,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960047,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              1,
+              5,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960047,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              5,
+              9,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            4,
+            6,
+            7
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960138,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              5,
+              9,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            4,
+            6,
+            7
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960138,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            5,
+            7
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960177,
+          "target_after_new_row": 4
+        },
+        {
+          "changed": [
+            [
+              4,
+              8,
+              7,
+              [
+                7
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            5,
+            7
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960177,
+          "target_after_new_row": 4
+        },
+        {
+          "changed": [
+            [
+              3,
+              7,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960180,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              3,
+              7,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960180,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              4,
+              9,
+              4,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 3,
+          "missing_future_ranks": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588960183,
+          "target_after_new_row": 1
+        },
+        {
+          "changed": [
+            [
+              4,
+              9,
+              1,
+              [
+                4
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 3,
+          "missing_future_ranks": [
+            3,
+            6
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588960183,
+          "target_after_new_row": 3
+        },
+        {
+          "changed": [
+            [
+              5,
+              9,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            2,
+            6,
+            10
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960186,
+          "target_after_new_row": 2
+        },
+        {
+          "changed": [
+            [
+              5,
+              9,
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 4,
+          "missing_future_ranks": [
+            2,
+            6,
+            10
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 1,
+          "seed": 20588960186,
+          "target_after_new_row": 2
+        }
+      ],
+      "changed_counts": {
+        "bridge_changed": 7,
+        "bridge_omnisciently_impossible": 7,
+        "bridge_publicly_missing_rank": 7,
+        "shelter_changed": 7,
+        "shelter_omnisciently_impossible": 7,
+        "shelter_publicly_missing_rank": 7
+      },
+      "experiment": "H589",
+      "first_examples": {
+        "bridge_impossible": {
+          "changed": [
+            [
+              2,
+              7,
+              5,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 3,
+          "missing_future_ranks": [
+            3,
+            5
+          ],
+          "mode": "bridge",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588960010,
+          "target_after_new_row": 2
+        },
+        "shelter_impossible": {
+          "changed": [
+            [
+              2,
+              7,
+              4,
+              [
+                5
+              ]
+            ]
+          ],
+          "counting_rows": null,
+          "first_changed_round": 3,
+          "missing_future_ranks": [
+            3,
+            4
+          ],
+          "mode": "shelter",
+          "open_hand_suffix_exists": false,
+          "oracle_stats": {
+            "owner_leaves": 0,
+            "time_words": 0
+          },
+          "rounds_left": 2,
+          "seed": 20588960010,
+          "target_after_new_row": 2
+        }
+      },
+      "first_seed": 20588960000,
+      "games": 300,
+      "no_championship_holdouts": true,
+      "players": 6,
+      "status": "EXACT offline mathematical reachability, NOT a legal playing policy"
+    }
+  ]
+}
