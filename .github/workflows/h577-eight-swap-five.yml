@@ -41,4 +41,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -u h577_eight_swap_choosability.py --trials 1200 --offset \${{ matrix.offset }}
+      - run: python -u h577_eight_swap_choosability.py --trials 1200 --offset ${{ matrix.offset }}
