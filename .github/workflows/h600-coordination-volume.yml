@@ -1,0 +1,18 @@
+name: H600 independent archived coordination volume arithmetic
+on:
+  push:
+    paths:
+      - "h600_coordination_entropy_atlas.py"
+      - "H600_COORDINATION_VOLUME_VERSUS_RADIUS.md"
+      - ".github/workflows/h600-coordination-volume.yml"
+  workflow_dispatch:
+jobs:
+  all-standard-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h600_coordination_entropy_atlas.py
