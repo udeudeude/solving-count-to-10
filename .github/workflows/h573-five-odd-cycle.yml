@@ -1,0 +1,28 @@
+name: H573 five-swap odd cycle mathematical theorem
+on:
+  push:
+    paths:
+      - "h573_odd_cycle_five_exchange.py"
+      - "test_h573_odd_cycle_five_exchange.py"
+      - "H573_FIVE_ODD_CYCLE_EXCHANGE_THEOREM.md"
+      - ".github/workflows/h573-five-odd-cycle.yml"
+  workflow_dispatch:
+jobs:
+  independent-real-game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h573_odd_cycle_five_exchange
+  constructive-all-matching-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h573_odd_cycle_five_exchange.py
