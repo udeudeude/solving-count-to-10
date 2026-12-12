@@ -12,7 +12,7 @@ Seat 3: 4 4 7 8 8 9
 Seat 4: 1 1 1 2 3 10
 ```
 
-A neighbor is formed by exchanging exactly one numerical card from one player's hand with a different numerical card in another's. This preserves all physical copies, original five-card? **Correction:** original FIVE means **five players holding six cards each**, and all six standard simultaneous one-card rounds. Numerical states are canonicalized by sorting each seat's hand. The search exhausts ALL distinct states at exchange distance 0, 1, or 2; it does not sample.
+A neighbor is formed by exchanging exactly one numerical card from one player's hand with a different numerical card in another's. This preserves all physical copies, original **five-player game with six cards per player** and six standard simultaneous one-card rounds. Numerical states are canonicalized by sorting each seat's hand. The search exhausts ALL distinct states at exchange distance 0, 1, or 2; it does not sample.
 
 | Complete neighborhood | Distinct original physical numerical deals | H580 restricted window cert succeeds | H580 fails but complete H584 oracle constructs win | Actual complete wins constructed |
 |---|---:|---:|---:|---:|
