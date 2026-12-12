@@ -15,6 +15,8 @@ This is a perfect-information existential proof, NOT a legal private policy.
 """
 from collections import Counter
 from itertools import combinations
+from fractions import Fraction
+from math import factorial
 import json
 
 
@@ -121,8 +123,14 @@ def census():
     expected = {2: 120, 3: 528, 4: 264, 5: 32, 6: 1}
     assert dict(distribution) == expected
     assert examples[6] == ((1, 2), (3, 4), (5, 6), (7, 8), (9, 10))
+    physical_probability = Fraction(
+        113400 * factorial(6)**5 * factorial(3)**10, factorial(30))
+    assert physical_probability == Fraction(7558272, 1511104682087)
+    unique_six_probability = physical_probability / 945
     return {
         "study": "H569",
+        "pure_monopoly_original_five_deal_probability": str(physical_probability),
+        "unique_six_round_matching_original_probability": str(unique_six_probability),
         "unlabeled_pairings_exhaustively_proved": total,
         "labeled_seat_deals_by_permutation": total * 120,
         "minimum_rounds_distribution": dict(sorted(distribution.items())),
