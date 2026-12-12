@@ -1,0 +1,53 @@
+{
+  "experiment": "H598 second independently implemented source audit of all H597 original physical certificates",
+  "run_id": 49028011968,
+  "conclusion": "success",
+  "independent_code": "h598_independent_terminal_radius_audit.py",
+  "no_h597_solver_imports": true,
+  "no_untouched_championship_holds": true,
+  "results": {
+    "six": {
+      "job_id": 150805053332,
+      "distributions": {
+        "distance_1": 24,
+        "distance_2": 5,
+        "distance_3": 1,
+        "silent_1": 6,
+        "silent_2": 2,
+        "silent_3": 1,
+        "total": 30,
+        "visible_1": 18,
+        "visible_2": 3
+      },
+      "players": 6,
+      "provenance": "Independent physical original-deal re-enumeration, no H597 imports; open-hand postgame audit, not live policy",
+      "verified": 30
+    },
+    "four": {
+      "job_id": 150805053541,
+      "distributions": {
+        "distance_1": 12,
+        "silent_1": 8,
+        "total": 12,
+        "visible_1": 4
+      },
+      "players": 4,
+      "provenance": "Independent physical original-deal re-enumeration, no H597 imports; open-hand postgame audit, not live policy",
+      "verified": 12
+    },
+    "five": {
+      "job_id": 150805053679,
+      "distributions": {
+        "distance_1": 13,
+        "distance_2": 2,
+        "silent_1": 4,
+        "total": 15,
+        "visible_1": 9,
+        "visible_2": 2
+      },
+      "players": 5,
+      "provenance": "Independent physical original-deal re-enumeration, no H597 imports; open-hand postgame audit, not live policy",
+      "verified": 15
+    }
+  }
+}
