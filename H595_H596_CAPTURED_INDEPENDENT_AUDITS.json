@@ -1,0 +1,503 @@
+{
+  "source_runs": {
+    "h595": 49022140145,
+    "h596": 49022269191
+  },
+  "verified_independent_jobs_success": true,
+  "original_capture": "H595_CAPTURED_H593_VERIFIED_SOURCE.json",
+  "audits": {
+    "h595": {
+      "five": {
+        "capacity_cut_count": {
+          "no_hall_cut": 8
+        },
+        "first_fatal_visible": 49,
+        "games": 120,
+        "losses": 57,
+        "players": 5,
+        "silent": 8,
+        "silent_examples": [
+          {
+            "first_public_death": 6,
+            "hall_rank_cut": null,
+            "round": 5,
+            "rounds_remaining": 1,
+            "seed": 20589350003,
+            "target_after": 8
+          },
+          {
+            "first_public_death": 6,
+            "hall_rank_cut": null,
+            "round": 5,
+            "rounds_remaining": 1,
+            "seed": 20589350024,
+            "target_after": 7
+          },
+          {
+            "first_public_death": 6,
+            "hall_rank_cut": null,
+            "round": 5,
+            "rounds_remaining": 1,
+            "seed": 20589350025,
+            "target_after": 9
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 2,
+            "seed": 20589350039,
+            "target_after": 3
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 2,
+            "seed": 20589350040,
+            "target_after": 5
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 2,
+            "seed": 20589350070,
+            "target_after": 5
+          },
+          {
+            "first_public_death": 6,
+            "hall_rank_cut": null,
+            "round": 5,
+            "rounds_remaining": 1,
+            "seed": 20589350077,
+            "target_after": 7
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 2,
+            "seed": 20589350104,
+            "target_after": 4
+          }
+        ],
+        "wins": 63
+      },
+      "five_slow_witness": {
+        "example_final": [
+          9,
+          4,
+          10,
+          8,
+          7
+        ],
+        "last_row_win_count": 1,
+        "new_penultimate": [
+          2,
+          3,
+          5,
+          5,
+          10
+        ],
+        "new_target": 7,
+        "old_penultimate": [
+          2,
+          3,
+          5,
+          5,
+          7
+        ],
+        "old_target": 8,
+        "seed": 20589350003
+      },
+      "four": {
+        "capacity_cut_count": {
+          "hall_cut": 2,
+          "no_hall_cut": 7
+        },
+        "first_fatal_visible": 23,
+        "games": 120,
+        "losses": 32,
+        "players": 4,
+        "silent": 9,
+        "silent_examples": [
+          {
+            "first_public_death": 7,
+            "hall_rank_cut": null,
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340032,
+            "target_after": 9
+          },
+          {
+            "first_public_death": 7,
+            "hall_rank_cut": null,
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340060,
+            "target_after": 10
+          },
+          {
+            "first_public_death": 7,
+            "hall_rank_cut": null,
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340075,
+            "target_after": 10
+          },
+          {
+            "first_public_death": null,
+            "hall_rank_cut": null,
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340078,
+            "target_after": 9
+          },
+          {
+            "first_public_death": 7,
+            "hall_rank_cut": {
+              "deficit": 1,
+              "holders": [
+                1
+              ],
+              "ranks": [
+                6,
+                7,
+                9
+              ],
+              "remaining_rounds": 2
+            },
+            "round": 5,
+            "rounds_remaining": 2,
+            "seed": 20589340080,
+            "target_after": 6
+          },
+          {
+            "first_public_death": null,
+            "hall_rank_cut": null,
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340101,
+            "target_after": 9
+          },
+          {
+            "first_public_death": 7,
+            "hall_rank_cut": null,
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340104,
+            "target_after": 9
+          },
+          {
+            "first_public_death": null,
+            "hall_rank_cut": {
+              "deficit": 1,
+              "holders": [
+                0,
+                1
+              ],
+              "ranks": [
+                7,
+                8,
+                10
+              ],
+              "remaining_rounds": 1
+            },
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340110,
+            "target_after": 7
+          },
+          {
+            "first_public_death": null,
+            "hall_rank_cut": null,
+            "round": 6,
+            "rounds_remaining": 1,
+            "seed": 20589340112,
+            "target_after": 9
+          }
+        ],
+        "wins": 88
+      },
+      "six": {
+        "capacity_cut_count": {
+          "no_hall_cut": 11
+        },
+        "first_fatal_visible": 87,
+        "games": 120,
+        "losses": 98,
+        "players": 6,
+        "silent": 11,
+        "silent_examples": [
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360007,
+            "target_after": 7
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360029,
+            "target_after": 6
+          },
+          {
+            "first_public_death": 4,
+            "hall_rank_cut": null,
+            "round": 3,
+            "rounds_remaining": 2,
+            "seed": 20589360033,
+            "target_after": 6
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360035,
+            "target_after": 8
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360040,
+            "target_after": 10
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360043,
+            "target_after": 7
+          },
+          {
+            "first_public_death": 4,
+            "hall_rank_cut": null,
+            "round": 3,
+            "rounds_remaining": 2,
+            "seed": 20589360047,
+            "target_after": 3
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360051,
+            "target_after": 10
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360063,
+            "target_after": 8
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360073,
+            "target_after": 9
+          },
+          {
+            "first_public_death": 5,
+            "hall_rank_cut": null,
+            "round": 4,
+            "rounds_remaining": 1,
+            "seed": 20589360095,
+            "target_after": 10
+          }
+        ],
+        "wins": 22
+      }
+    },
+    "h596": {
+      "five": {
+        "examples": [
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 5,
+            "rows_possible": 1,
+            "seed": 20589350003,
+            "target": 8
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 5,
+            "rows_possible": 1,
+            "seed": 20589350024,
+            "target": 7
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 5,
+            "rows_possible": 1,
+            "seed": 20589350025,
+            "target": 9
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 5,
+            "rows_possible": 1,
+            "seed": 20589350077,
+            "target": 7
+          }
+        ],
+        "final_round_silent_cases": 4,
+        "mechanisms": {
+          "unavoidable_filler": 4
+        },
+        "players": 5
+      },
+      "four": {
+        "examples": [
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 6,
+            "rows_possible": 4,
+            "seed": 20589340032,
+            "target": 9
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 6,
+            "rows_possible": 4,
+            "seed": 20589340060,
+            "target": 10
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 6,
+            "rows_possible": 4,
+            "seed": 20589340075,
+            "target": 10
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 6,
+            "rows_possible": 2,
+            "seed": 20589340078,
+            "target": 9
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 6,
+            "rows_possible": 4,
+            "seed": 20589340101,
+            "target": 9
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 6,
+            "rows_possible": 4,
+            "seed": 20589340104,
+            "target": 9
+          },
+          {
+            "mechanism": "rank_assignment",
+            "round": 6,
+            "rows_possible": 4,
+            "seed": 20589340110,
+            "target": 7
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 6,
+            "rows_possible": 2,
+            "seed": 20589340112,
+            "target": 9
+          }
+        ],
+        "final_round_silent_cases": 8,
+        "mechanisms": {
+          "rank_assignment": 1,
+          "unavoidable_filler": 7
+        },
+        "players": 4
+      },
+      "six": {
+        "examples": [
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360007,
+            "target": 7
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360029,
+            "target": 6
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360035,
+            "target": 8
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360040,
+            "target": 10
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360043,
+            "target": 7
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360051,
+            "target": 10
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360063,
+            "target": 8
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360073,
+            "target": 9
+          },
+          {
+            "mechanism": "unavoidable_filler",
+            "round": 4,
+            "rows_possible": 1,
+            "seed": 20589360095,
+            "target": 10
+          }
+        ],
+        "final_round_silent_cases": 9,
+        "mechanisms": {
+          "unavoidable_filler": 9
+        },
+        "players": 6
+      }
+    }
+  }
+}
