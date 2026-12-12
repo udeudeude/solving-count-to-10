@@ -132,3 +132,45 @@ FOUR H384, FIVE H398 and SIX H196 remain champions. There is
 no new full-game legal policy improvement or untouched holdout result.
 THREE two-distinct-card mode remains secondary. The December 2-8
 pilot continues to be judged exclusively from contemporaneous outcomes.
+
+
+## H596 remote-verified exact result: excess LIVE cards, not missing ranks
+
+[H596 independent GitHub run 49022269191](https://github.com/udeudeude/solving-count-to-10/actions/runs/49022269191)
+finished **SUCCESS**. Its matcher independently agrees with direct
+enumeration of every possible final simultaneous row in all **21**
+rank-silent H593 cases with only one round remaining.
+
+| Variant | One-round-left silent failures | No rank-to-player assignment | Rank assignment exists, but no valid obsolete fillers |
+| --- | ---: | ---: | ---: |
+| FOUR | 8 | 1 | 7 |
+| FIVE | 4 | 0 | 4 |
+| SIX | 9 | 0 | 9 |
+| TOTAL | **21** | **1** | **20** |
+
+This is a stronger concrete mechanism than merely saying the final
+needed ranks were not extinct: in **20 of 21** cases one can assign
+distinct holders to EVERY still-needed rank, but the mandatory
+remaining players cannot all contribute harmless obsolete cards.
+The decisive counterintuitive feature is an **excess of still-live
+cards in compulsory player slots**, not insufficient required ranks.
+FIVE and SIX have only one physical card remaining per player at this
+point, so the final simultaneous row is fully forced.
+FOUR's sole pure rank-assignment failure is original seed
+**20589340110**, at target 7 with one round remaining; FOUR's other
+seven terminal silent cases fail the filler condition.
+
+**Originality limit:** The importance of obsolete fillers and the
+live-card/obsolete-filler conservation law were established previously
+in [H446](H446_PUBLIC_SURPLUS_FILLER_CONSERVATION_THEOREM.md), and
+[H589](H589_EXACT_MIDGAME_ORACLE_AND_RESCUE_ATLAS.md) already proved
+the more general exact feasibility criterion. H596 contributes a
+new independently verified **empirical classification** of genuinely
+observed champion failures, not the first proof that fillers matter.
+
+**New falsifiable intervention hypothesis:** preserving at least one
+obsolete card in a player with discretionary hand size before the
+penultimate row may prevent some future forced-rank collisions.
+A prospective private-hand protocol must test the full legal game on
+fresh paired seeds; no retrospective hand knowledge or inferred
+individual causal effect from these 21 selected losses is permitted.
