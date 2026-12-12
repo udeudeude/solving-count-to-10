@@ -32,6 +32,19 @@ FIVE_HANDS = (
 FIVE_OWNERS = (1, 3, 0, 2, 1, 3, 0, 2, 4, 4)
 FIVE_TIMES = (0, 0, 1, 1, 2, 2, 3, 3, 4, 5)
 
+# A different four-bad FIVE deal with transfer graph 2--0--1--3.
+# Local greedy descent fixes only one pair and needs 3 transfers; the
+# exact maximum-matching algorithm fixes two pairs with 2 transfers.
+GREEDY_TRAP_HANDS = (
+    (1, 3, 3, 4, 4, 5),
+    (3, 5, 5, 6, 6, 7),
+    (1, 1, 2, 2, 4, 9),
+    (6, 7, 7, 8, 8, 10),
+    (2, 8, 9, 9, 10, 10),
+)
+GREEDY_TRAP_OWNERS = (0, 4, 1, 2, 0, 3, 1, 4, 2, 3)
+GREEDY_TRAP_TIMES = FIVE_TIMES
+
 
 def check_backbone(hands, owners, times):
     """Independently reject illegal input and validate H580 short row blocks."""
@@ -95,6 +108,88 @@ def canonical_coupled_schedule(hands, detailed=False):
     times=find_short_blocks(owners,n)
     assert times is not None
     return coupled_repair(hands, owners, times, detailed)
+
+
+
+def optimal_repair(hands, owners, times, detailed=False):
+    """Minimize the NUMBER of H586 transfers exactly using graph matching.
+
+    Initially blocked seats are vertices. An edge between two vertices exists
+    iff one seat can be the donor for the other's blocked counting row. Such a
+    transfer fixes both bad seats. Each vertex can be fixed only once, so
+    disjoint pairs form a matching. Every unmatched vertex can be fixed alone.
+    Thus the EXACT optimum is |bad| - (maximum matching cardinality).
+    Complete hands are used; this is NOT an acceptable private-hand policy.
+    """
+    hands = tuple(tuple(h) for h in hands)
+    owners = list(owners)
+    times = tuple(times)
+    check_backbone(hands, owners, times)
+    first = bad_seats(hands, owners, times)
+    bad_ids = tuple(seat for seat, _, _ in first)
+    eligible = {}
+    for recipient, block, _ in first:
+        for index, donor in enumerate(owners):
+            if donor not in bad_ids or donor == recipient:
+                continue
+            if times[index] == block and index+1 in hands[recipient]:
+                pair = tuple(sorted((recipient, donor)))
+                candidate = (index+1, donor, recipient)
+                if pair not in eligible or candidate < eligible[pair]:
+                    eligible[pair] = candidate
+
+    def best_matching(vertices):
+        if not vertices:
+            return ()
+        vertex = vertices[0]
+        result = best_matching(vertices[1:])
+        for other in vertices[1:]:
+            key = (min(vertex, other), max(vertex, other))
+            if key in eligible:
+                sub = best_matching(tuple(x for x in vertices[1:] if x != other))
+                candidate = (eligible[key],) + sub
+                if len(candidate) > len(result) or (len(candidate) == len(result)
+                        and candidate < result):
+                    result = candidate
+        return result
+
+    matched_moves = best_matching(bad_ids)
+    theoretical_minimum = len(bad_ids) - len(matched_moves)
+    transfers = []
+    for rank, donor, recipient in matched_moves:
+        before = bad_seats(hands, owners, times)
+        assert recipient in (b[0] for b in before)
+        assert donor in (b[0] for b in before)
+        assert owners[rank-1] == donor
+        owners[rank-1] = recipient
+        after = bad_seats(hands, owners, times)
+        assert len(after) == len(before)-2
+        transfers.append((rank, donor, recipient, len(before), len(after)))
+
+    # By maximality of the matching, no remaining bad seats are adjacent.
+    while True:
+        before = bad_seats(hands, owners, times)
+        if not before:
+            break
+        recipient, block, _ = before[0]
+        candidate = next((rank for rank, donor in enumerate(owners, 1)
+                          if times[rank-1] == block and donor != recipient
+                          and rank in hands[recipient]), None)
+        assert candidate is not None
+        donor = owners[candidate-1]
+        owners[candidate-1] = recipient
+        after = bad_seats(hands, owners, times)
+        assert len(after) == len(before)-1
+        transfers.append((candidate, donor, recipient, len(before), len(after)))
+    assert len(transfers) == theoretical_minimum, (transfers, theoretical_minimum)
+    rows = schedule_residual(hands, tuple(owners), times)
+    assert verify(hands, rows, tuple(owners), times)
+    if detailed:
+        return dict(rows=rows, initial_bad=first, transfers=tuple(transfers),
+                    initial_edges=eligible, matching=matched_moves,
+                    minimum_transfers=theoretical_minimum,
+                    final_owners=tuple(owners), times=times)
+    return rows
 
 
 if __name__ == '__main__':
