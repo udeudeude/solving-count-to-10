@@ -131,7 +131,10 @@ def odd_cycle_schedule(pairs, edges, cycle_indices):
         assert x in pairs[u] and y in pairs[v]
         selected[u][x] += 1
         selected[v][y] += 1
-    assert all(selected[s][rank] <= 2
+    # Crucial: a 3-cycle by itself is NOT sufficient. The H572
+    # counterexample has such a cycle but leaves two seats inactive.
+    # Every seat must send one card of EACH of its two original ranks.
+    assert all(selected[s][rank] == 1
                for s, pair in enumerate(pairs) for rank in pair)
     assert odd_cycle_witness(pairs, edges, cycle_indices)
 
