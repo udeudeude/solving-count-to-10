@@ -1,0 +1,28 @@
+name: H570 FIVE one-row permutation universal winning theorem
+on:
+  push:
+    paths:
+      - "h570_one_row_permutation_closure.py"
+      - "test_h570_one_row_permutation_closure.py"
+      - "h569_pure_monopoly_pair_transversal.py"
+      - ".github/workflows/h570-one-row-permutation.yml"
+  workflow_dispatch:
+jobs:
+  exact-121k-constructive-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h570_one_row_permutation_closure.py
+  original-game-independent-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h570_one_row_permutation_closure
