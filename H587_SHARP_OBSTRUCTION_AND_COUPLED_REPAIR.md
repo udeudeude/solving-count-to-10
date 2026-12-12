@@ -1,0 +1,90 @@
+# H587: sharp bounds on simultaneous H586 Hall obstructions and coupled repair
+
+2026-12-12. Original STANDARD FOUR and FIVE, one simultaneous card per active seat, no discussion after dealing. This is an **open-hand theorem and adversarial stress test**, not a legal hidden-hand policy. SIX remains a primary research count, but its omniscient existence is separately proved in H560; this particular obstruction analysis applies only to H586's FOUR/FIVE balanced short-block construction.
+
+## Theorem A: at most TWO original FOUR and FOUR original FIVE bad seats, and both bounds are sharp
+
+Consider a valid H586/H579 balanced rank-to-seat representative assignment and a legal H580 timetable of exactly R=11-n *nonempty*, consecutive counting blocks, each of size at most three, each rank in precisely one block, and each counting seat represented at most once per block. A seat is initially **bad** if its counting appointments leave an otherwise free row B and *all* its unreserved physical cards are ranks of block B. Such a seat is exactly the single-row Hall obstruction of H579.
+
+Each seat initially has at least four unreserved cards (balanced representatives). A block with b target ranks has exactly 2b unreserved cards **globally**, because there are exactly three physical cards of each rank, one of each already reserved. A bad seat therefore needs b>=2. Moreover, *two* bad seats cannot target the same block: each would require >=4 cards, while 2b<=6. Thus each bad seat consumes a distinct block of size two or three.
+
+- **FIVE** has six nonempty blocks holding ten ranks: total excess sum(b-1)=4. At most four blocks have b>=2, hence at most **four bad seats**.
+- **FOUR** has seven blocks holding ten ranks: total excess is 3. If any block has b=3, then at most two blocks have b>=2. Otherwise all nontrivial blocks have b=2, with only four unreserved cards each. A bad seat of such a block must have **exactly four** unreserved cards. FOUR's original hand sizes and balanced representative quotas imply only the two seven-card seats (each holding three counting representatives) can have four leftover cards; eight-card seats have at least five. Thus at most **two bad seats**.
+
+These sharpen H586's prior generic at-most-n repair-iteration bound for the original initial backbone. Later transfers decrease the bad-seat set and cannot introduce new bad seats, so **at most two transfers suffice for FOUR and four for FIVE**, whatever the H586 move choices. These are upper bounds on this mathematical constructor, not claims of minimal communication or hidden-hand play.
+
+## Sharp original FOUR witness: two distinct blocked rows
+
+Valid 8/8/7/7 original physical rank hands, seats 0..3:
+
+```
+s0 = (1,3,5,6,7,8,9,10)
+s1 = (2,4,5,6,7,8,9,10)
+s2 = (1,1,2,2,5,7,9)
+s3 = (3,3,4,4,6,8,10)
+```
+
+All ranks 1..10 occur exactly three times. Assign counting owners for ranks 1..10 as
+`(0,1,0,1,2,3,2,3,2,3)` and row indices `(0,0,1,1,2,2,3,4,5,6)`.
+All four quotas and collision-free counting appointments are valid.
+
+The four unreserved cards of s2 are `(1,1,2,2)` and counting row 0 is unreserved by s2. The four unreserved cards of s3 are `(3,3,4,4)` and row 1 is unreserved by s3. Both are independently Hall-bad. All eligible rank owner donors in rows 0 and 1 are seats 0 and 1, **neither of which is bad**. Hence any single owner-transfer move can fix at most one bad seat: two transfers are **necessary** for this fixed backbone. New exact coupled repair achieves two:
+
+```
+(1: seat0 -> seat2), (3: seat0 -> seat3)
+```
+
+A physical seven-row winning schedule independently reconstructed by per-seat forbidden-row matching:
+
+```
+(9,2,1,3)
+(5,4,1,3)
+(1,7,5,6)
+(3,9,7,4)
+(6,5,2,8)
+(7,6,9,4)
+(8,8,2,10)
+```
+
+Counting targets after rows: `4,6,8,8,9,10,11`. The two original eight-card seats retain one genuinely **unplayed** card each.
+
+## Sharp original FIVE witness: four simultaneous blocked rows
+
+Valid 6/6/6/6/6 original physical rank hands:
+
+```
+s0 = (1,1,2,2,3,7)
+s1 = (1,3,3,4,4,5)
+s2 = (4,5,5,6,6,8)
+s3 = (2,6,7,7,8,8)
+s4 = (9,9,9,10,10,10)
+```
+
+Owners `(1,3,0,2,1,3,0,2,4,4)` and rows `(0,0,1,1,2,2,3,3,4,5)`.
+Seats 0,1,2,3 are respectively blocked by ranks (1,2), (3,4), (5,6), (7,8); seat4 legitimately holds all three copies of both ranks9 and10. **FOUR bad seats really can coexist** without violating balanced quotas or legal physical dealing.
+
+An owner-transfer changes only the recipient and donor's Hall status, so cannot eliminate more than two bad seats. At least two transfers are necessary to eliminate all four. A new **coupled descent** algorithm examines every currently eligible transfer, recomputes exact obstructions, and selects the move removing the most bad seats. It finds the **optimal two-transfer solution**:
+
+```
+(1: seat1 -> seat0) fixes both seats 0 and 1
+(6: seat3 -> seat2) fixes both seats 2 and 3
+```
+
+Independent card-assignment verification gives a true six-row winning original-physical schedule:
+
+```
+(1,3,5,2,9)
+(3,1,4,7,9)
+(1,5,6,7,10)
+(7,3,8,6,10)
+(2,4,5,8,9)
+(2,4,6,8,10)
+```
+
+Counting targets after rows: `4,5,8,9,10,11`.
+
+## Algorithm and scope
+
+[`h587_coupled_hall_repair.py`](h587_coupled_hall_repair.py) validates full original physical stock, balanced owners and nonempty short blocks, enumerates recipient/donor transfers, applies the *existing* strict-descent H586 lemma, and constructs complete rows with H579's independent residual matcher. [`test_h587_coupled_hall_repair.py`](test_h587_coupled_hall_repair.py) separately checks the physical deck, per-seat card consumption, actual canonical `game.play` counting sequence, two adversarial witnesses, 600 new shuffled original FOUR/FIVE games, and the canonical original 4/5/6 one-card rules. The standalone 1,500 original games per FOUR and FIVE use separate non-championship development seeds, without inspecting untouched holdouts. Results should be described as **remote verified** only after the [H587 workflow](https://github.com/udeudeude/solving-count-to-10/actions/workflows/h587-coupled-hall.yml) completes.
+
+**Counterintuitive finding:** a source of trouble may be precisely the *best* person from whom to reassign responsibility. Choosing a currently blocked donor can solve two independent constraints with one transfer. However this is **offline cheating/open-hand calculation**, not a prescription to have players disclose their private hands or revise H384/H398/H196 based on untested reasoning. FOUR/FIVE/SIX universal open-hand solvability is already proved; subsequent research must prioritize playable decentralized strategies and genuine complete-game paired seeds. THREE remains a secondary reference, championship holdouts remain untouched, and the December 2–8 pilot retains its historical evaluation.
