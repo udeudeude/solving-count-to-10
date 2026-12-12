@@ -124,8 +124,8 @@ def census():
     assert dict(distribution) == expected
     assert examples[6] == ((1, 2), (3, 4), (5, 6), (7, 8), (9, 10))
     physical_probability = Fraction(
-        113400 * factorial(6)**5 * factorial(3)**10, factorial(30))
-    assert physical_probability == Fraction(7558272, 1511104682087)
+        113400 * factorial(6)**5, factorial(30))
+    assert physical_probability == Fraction(1, 12088837456696)
     unique_six_probability = physical_probability / 945
     return {
         "study": "H569",
