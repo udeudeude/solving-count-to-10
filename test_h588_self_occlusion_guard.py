@@ -56,7 +56,7 @@ class H588SkepticalTests(unittest.TestCase):
             self.assertEqual(shown[8], 3)
             self.assertNotIn(4, (8,a,b,c))
         old = public + ((4, ((0,8),(1,left[1][0]),(2,left[2][0]),(3,left[3][0])), 4),)
-        new = public + ((4, ((0,4),(1,left[1][0]),(2,left[2][0]),(3,left[3][0])), 5),)
+        new = public + ((4, ((0,4),(1,left[1][0]),(2,left[2][0]),(3,left[3][0])), 6),)
         i, changed = first_change_certificate(hands,old,new)
         self.assertEqual(i, 2)
         self.assertEqual(changed, [(0,8,4,(4,))])
