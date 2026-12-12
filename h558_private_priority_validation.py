@@ -82,6 +82,9 @@ def trial(n,games=N):
             "original_physical_30_card_decks":True,
             "predealt_private_priority":PRIORITY[n],
             "metrics":metrics,"witness":witness,
+            "flags_hex":{label:{key:bytes(flags[label][j]).hex()
+                                 for j,key in enumerate(("through4","through3","fatal"))}
+                         for label in ("risk","priority")},
             "no_championship_holdout":True}
     return result
 
