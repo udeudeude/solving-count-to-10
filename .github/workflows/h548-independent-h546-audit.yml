@@ -1,0 +1,33 @@
+name: H548 independent H546 physical and archival audit
+on:
+  push:
+    paths:
+      - "h548_independent_h546_physical_audit.py"
+      - "test_h548_independent_h546_physical_audit.py"
+      - "H548_CAPTURED_H546_ORIGINAL_FULL_GAMES.json"
+      - ".github/workflows/h548-independent-h546-audit.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h548_independent_h546_physical_audit
+      - run: python -u h548_independent_h546_physical_audit.py --skeptic
+  independent-original-mirror:
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20412160000,20412161000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h548_independent_h546_physical_audit.py --start ${{ matrix.start }}
