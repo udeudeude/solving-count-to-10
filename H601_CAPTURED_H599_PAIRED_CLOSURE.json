@@ -1,0 +1,184 @@
+{
+  "experiment": "H601 independent H599 source-log closure",
+  "date": "2026-12-12",
+  "source_run": 49034803869,
+  "source_jobs": [
+    150826994216,
+    150826993780,
+    150826994099
+  ],
+  "source_skeptical_tests": "7 passed",
+  "blocks": [
+    {
+      "job_id": 150826994216,
+      "H599_vs_H438": {
+        "delta_pp": 0,
+        "exact_two_sided_p": 1,
+        "regressions": 0,
+        "rescues": 0
+      },
+      "comparison": {
+        "H438": {
+          "delta_pp": -1.6666666666666667,
+          "exact_two_sided_p": 1,
+          "regressions": 1,
+          "rescues": 0
+        },
+        "H599": {
+          "delta_pp": -1.6666666666666667,
+          "exact_two_sided_p": 1,
+          "regressions": 1,
+          "rescues": 0
+        }
+      },
+      "experiment": "H599",
+      "first_witnesses": {
+        "H438_regresses_H196": 20589960019,
+        "H599_regresses_H196": 20589960019
+      },
+      "flags_hex": {
+        "H196": "000000000001000100000001000000000000000101000001000101010000000000010100000100000000000000010000010100000000000000000000",
+        "H438": "000000000001000100000001000000000000000001000001000101010000000000010100000100000000000000010000010100000000000000000000",
+        "H599": "000000000001000100000001000000000000000001000001000101010000000000010100000100000000000000010000010100000000000000000000"
+      },
+      "games": 60,
+      "mechanism": {
+        "accepted_triple_flips": 1,
+        "eligible": 25,
+        "fallback": 35,
+        "posterior_worlds": 49165,
+        "strict_posterior_gain_over_H196": 8,
+        "strict_posterior_gain_over_pair": 1,
+        "traces_changed_H599_vs_H196": 1,
+        "traces_changed_H599_vs_H438": 0
+      },
+      "players": 6,
+      "scope": "Frozen SIX development original 30-card games, no hidden hands, no untouched championship holdouts, exact posterior nonregression is not pointwise outcome nonregression.",
+      "start": 20589960000,
+      "wins": {
+        "H196": 15,
+        "H438": 14,
+        "H599": 14
+      }
+    },
+    {
+      "job_id": 150826993780,
+      "H599_vs_H438": {
+        "delta_pp": -1.6666666666666667,
+        "exact_two_sided_p": 1,
+        "regressions": 1,
+        "rescues": 0
+      },
+      "comparison": {
+        "H438": {
+          "delta_pp": 0,
+          "exact_two_sided_p": 1,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "H599": {
+          "delta_pp": -1.6666666666666667,
+          "exact_two_sided_p": 1,
+          "regressions": 1,
+          "rescues": 0
+        }
+      },
+      "experiment": "H599",
+      "first_witnesses": {
+        "H599_regresses_H196": 20589961059,
+        "H599_regresses_H438": 20589961059
+      },
+      "flags_hex": {
+        "H196": "000100000101000100000000000001000001010000010000000001010100010000000000000001000001010000000000000000000001000000000001",
+        "H438": "000100000101000100000000000001000001010000010000000001010100010000000000000001000001010000000000000000000001000000000001",
+        "H599": "000100000101000100000000000001000001010000010000000001010100010000000000000001000001010000000000000000000001000000000000"
+      },
+      "games": 60,
+      "mechanism": {
+        "accepted_triple_flips": 9,
+        "eligible": 22,
+        "fallback": 36,
+        "posterior_worlds": 54332,
+        "strict_posterior_gain_over_H196": 7,
+        "strict_posterior_gain_over_pair": 3,
+        "traces_changed_H599_vs_H196": 2,
+        "traces_changed_H599_vs_H438": 2
+      },
+      "players": 6,
+      "scope": "Frozen SIX development original 30-card games, no hidden hands, no untouched championship holdouts, exact posterior nonregression is not pointwise outcome nonregression.",
+      "start": 20589961000,
+      "wins": {
+        "H196": 17,
+        "H438": 17,
+        "H599": 16
+      }
+    }
+  ],
+  "pooled": {
+    "games": 120,
+    "wins": {
+      "H196": 32,
+      "H438": 31,
+      "H599": 30
+    },
+    "versus_H196": {
+      "H438": {
+        "rescues": 0,
+        "regressions": 1,
+        "delta_pp": -0.8333333333333334,
+        "exact_two_sided_p": 1
+      },
+      "H599": {
+        "rescues": 0,
+        "regressions": 2,
+        "delta_pp": -1.6666666666666667,
+        "exact_two_sided_p": 0.5
+      }
+    },
+    "H599_vs_H438": {
+      "rescues": 0,
+      "regressions": 1,
+      "delta_pp": -0.8333333333333334,
+      "exact_two_sided_p": 1
+    }
+  },
+  "mechanism": {
+    "accepted_triple_flips": 10,
+    "eligible": 47,
+    "fallback": 71,
+    "posterior_worlds": 103497,
+    "strict_posterior_gain_over_H196": 15,
+    "strict_posterior_gain_over_pair": 4,
+    "traces_changed_H599_vs_H196": 3,
+    "traces_changed_H599_vs_H438": 2
+  },
+  "discordances": {
+    "H599_vs_H196": [
+      {
+        "seed": 20589960019,
+        "was": 1,
+        "now": 0
+      },
+      {
+        "seed": 20589961059,
+        "was": 1,
+        "now": 0
+      }
+    ],
+    "H599_vs_H438": [
+      {
+        "seed": 20589961059,
+        "was": 1,
+        "now": 0
+      }
+    ],
+    "H438_vs_H196": [
+      {
+        "seed": 20589960019,
+        "was": 1,
+        "now": 0
+      }
+    ]
+  },
+  "scientific_scope": "This is independent arithmetic parsed from independently passed original-game GitHub logs; source policy and original physical replays were checked in those jobs. H599 SIX-only development results do not establish a superior legal policy or generalize to FOUR/FIVE. Championship holdouts untouched."
+}
