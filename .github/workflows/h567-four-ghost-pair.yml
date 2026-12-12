@@ -1,0 +1,32 @@
+name: H567 FOUR ghost-seat pair-factorization theorem
+on:
+  push:
+    paths:
+      - "h567_four_ghost_pair_factorization.py"
+      - "test_h567_four_ghost_pair_factorization.py"
+      - "H567_FOUR_GHOST_PAIR_FACTORIZATION_AND_SEAM_OBSTRUCTION.md"
+      - ".github/workflows/h567-four-ghost-pair.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-original-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h567_four_ghost_pair_factorization
+  independent-adversarial-four-originals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20601270000, 20601290000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -c "from h567_four_ghost_pair_factorization import sample_original; print(sample_original(10000, ${{ matrix.start }}))"
