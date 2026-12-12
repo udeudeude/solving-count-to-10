@@ -1,0 +1,56 @@
+# H588: private self-occlusion theorem and first exact FOUR rescue
+
+December 12, 2026. Primary research: original one-card FOUR/FIVE/SIX STANDARD. This is a legal hidden-hand strategy study, separate from H586's omniscient existence theorem.
+
+## Proven necessary-loss certificate
+
+At a simultaneous round with public target t, suppose player s proposes rank r greater than t. Exactly two copies of r have been publicly spent, so the proposed card is its final unplayed copy. Suppose the same player privately holds ALL unplayed copies of some still-needed rank q in the interval from t to r-1. Then choosing r is provably fatal: nobody else can play q in this round, so counting cannot reach r now, and its third/final copy is permanently exhausted without counting. No subsequent round can reach eleven.
+
+**Pointwise policy theorem:** Replace a deterministic incumbent's choice only on this certificate, using any different legal own-hand card. On the first deviation, the incumbent has necessarily lost; therefore a modified policy cannot turn a formerly winning incumbent game into a loss. This is a mathematical nonregression statement, **not a statement that the replacement wins**, nor a guarantee that a Bayesian incumbent's original posterior remains calibrated after a changed public prefix. The live test policy is restricted to own hand, public attributable plays, current target and acting seat. Its off-support original-posterior fallback is deterministic and explicitly not Bayesian.
+
+Two precommitted modes: **bridge** plays the least monopolized q; **shelter** plays q only when it equals the current target, otherwise prefers obsolete filler, then a non-monopolized future duplicate, then q. Wild cross-disciplinary idea: a seat's own future action can self-jam the acknowledgment needed to make that future card count.
+
+## Real legal FOUR rescue against a deliberately weak control
+
+Original deal at seed 20588641724 has exactly three physical copies of every rank and four hands of sizes 8/8/7/7:
+
+| Seat | Initial cards |
+| --- | --- |
+| 0 | 10, 9, 1, 7, 7, 2, 9, 10 |
+| 1 | 4, 1, 6, 4, 6, 8, 8, 9 |
+| 2 | 3, 7, 5, 2, 5, 8, 4 |
+| 3 | 2, 10, 6, 3, 1, 5, 3 |
+
+Weak highest-number-first baseline opens (10,9,8,10). Two tens are now spent. Seat0 next holds the last ten and both unplayed nines, yet would play ten. Because the only holder of nine is instead playing ten, ten cannot count in that round and is exhausted forever. The strict H588 shelter modification plays seat0's rank one instead, producing this actual seven-row winning trajectory:
+
+| Full round | Physical cards by seats 0,1,2,3 | Target afterwards |
+| --- | --- | ---: |
+| 1 | 10,9,8,10 | 1 |
+| 2 | 1,8,7,6 | 2 |
+| 3 | 2,1,5,5 | 3 |
+| 4 | 7,4,5,3 | 6 |
+| 5 | 7,6,4,3 | 8 |
+| 6 | 9,8,3,2 | 10 |
+| 7 | 10,6,2,1 | 11 |
+
+One card from each of the original eight-card hands remains unplayed. Local independent physical replay proves highest loses and shelter wins; canonical independent source replay is committed in a skeptic test, with its remote workflow result still pending at writing. **This is a rigorous existence witness for improving a weak strategy, not evidence of improving qualified FOUR H384.**
+
+## Local matched 6,000-deal weak-baseline control
+
+Two thousand fresh original deals per player count, each replayed with the same seed under weak highest, bridge, shelter and independent lowest-useful reference. Below are local independently reproduced one-card-engine observations, not yet remote-verified GitHub source results:
+
+| STANDARD | Weak highest wins | Bridge wins | Shelter wins | Shelter/bridge divergence games (same count) | Lowest-useful reference wins |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| FOUR | 0/2,000 | 0 | 1 | 1,318 | 150 |
+| FIVE | 0/2,000 | 0 | 0 | 940 | 46 |
+| SIX | 0/2,000 | 0 | 0 | 719 | 21 |
+
+Zero regressions against the trivial highest baseline. The remarkably poor rescue yield cautions against equating mathematical elimination of hopeless actions with practical coordination improvement.
+
+## Frozen genuine qualified-champion full-game study
+
+The prospectively frozen [H588 design](H588_FROZEN_SELF_OCCLUSION_GUARD.md) schedules two disjoint 300-game development blocks per variant, totaling 1,800 new full original deals and **5,400** complete champion/bridge/shelter game replays across FOUR H384, FIVE H398 and SIX H196. All compared policies see their own private cards and same public attributed history; an independent original-physical replay and first-divergence proof audit checks every outcome. No untouched championship holdouts and no postdeal discussion. Source: [legal policy](h588_self_occlusion_guard.py), [independent skeptics](test_h588_self_occlusion_guard.py), [weak-control replication](h588_naive_negative_control.py), [five-job workflow](.github/workflows/h588-self-occlusion.yml). Until all actual source jobs complete, no new champion, actual qualified win rates or remote pass may be claimed.
+
+H587's previously queued four-job original mathematical repair census and earlier expanded exact matching workflow have separately now been verified remotely SUCCESS: [40,000-deal H587 audit](https://github.com/udeudeude/solving-count-to-10/actions/runs/48997840086) and [H587 matching audit](https://github.com/udeudeude/solving-count-to-10/actions/runs/48997614878). These measure *open-hand scheduler efficiency*, not legally playable hidden-hand wins.
+
+THREE two-distinct-card variant remains secondary with no new testing. The December 2–8 seven-day pilot is evaluated on contemporaneous achievements, not retroactively on these results.
