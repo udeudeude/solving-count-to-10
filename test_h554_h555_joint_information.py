@@ -9,7 +9,7 @@ from game import deal as original_deal
 from h543_four_rank_mask_trial import role_pick
 from h550_public_action_information_atlas import seat_information
 from h554_independent_rank4_zonotope import atlas, compositions, pick, stats, point
-from h555_joint_mask_original import deal, pick as h553_pick, score, block, select, family, RISK
+from h555_joint_mask_original import deal, pick as h555_pick, score, block, select, family, RISK
 
 
 class H554H555Skeptic(unittest.TestCase):
@@ -57,7 +57,7 @@ class H554H555Skeptic(unittest.TestCase):
                                  Counter({v:3 for v in range(1,11)}))
                 for mask in (0,RISK[n],(1<<n)-1):
                     for seat,hand in enumerate(hands):
-                        self.assertEqual(h553_pick(hand,seat,n,mask),
+                        self.assertEqual(h555_pick(hand,seat,n,mask),
                                          role_pick(hand,seat,n,mask))
                     before=score(hands,n,mask)
                     self.assertEqual(len(before[3]),n)
