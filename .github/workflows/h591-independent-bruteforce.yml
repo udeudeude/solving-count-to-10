@@ -1,0 +1,17 @@
+name: H591 independent exhaustive FIVE physical replay skeptic
+on:
+  push:
+    paths:
+      - "h591_independent_terminal_bruteforce.py"
+      - ".github/workflows/h591-independent-bruteforce.yml"
+  workflow_dispatch:
+jobs:
+  independent-no-matching-brute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h591_independent_terminal_bruteforce.py
