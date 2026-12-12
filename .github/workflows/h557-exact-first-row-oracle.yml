@@ -1,0 +1,38 @@
+name: H557 exact FIRST ROW Hall oracle cross-count audit
+on:
+  push:
+    paths:
+      - "h557_exact_first_row_oracle.cpp"
+      - "test_h557_first_row_oracle.py"
+      - ".github/workflows/h557-exact-first-row-oracle.yml"
+  workflow_dispatch:
+jobs:
+  independent-physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Independent combinatorial, brute-action and 60k physical checks
+        run: python -u test_h557_first_row_oracle.py
+  exact-integers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recompute every 4/5/6 exact weighted rank-seat count
+        run: |
+          g++ -std=c++17 -O3 -Wall -Wextra -pedantic h557_exact_first_row_oracle.cpp -o /tmp/h557
+          /tmp/h557
+  one-card-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Original game engine rules and no-hand-leak tests
+        run: python -m unittest -v test_game
