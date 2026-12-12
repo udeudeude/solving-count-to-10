@@ -1,0 +1,71 @@
+name: H578 FIVE complete exchange graph exact theorem
+on:
+  push:
+    paths:
+      - "h578_ten_swap_atlas.cpp"
+      - "h578_nine_ten_census.cpp"
+      - "h578_complete_exchange_constructor.py"
+      - "test_h578_complete_exchange_constructor.py"
+      - "H578_COMPLETE_FIVE_EXCHANGE_GRAPH_THEOREM.md"
+      - ".github/workflows/h578-complete-five-swap.yml"
+  workflow_dispatch:
+jobs:
+  exhaustive-k5-appointment-theorem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -O3 -std=c++17 -Wall -Wextra h578_ten_swap_atlas.cpp -o /tmp/h578_atlas
+      - run: /tmp/h578_atlas | tee /tmp/h578_atlas.out
+      - run: grep -q "H578_COMPLETE exact_cases=7348320 impossible_colorings=0 matching_classes=945" /tmp/h578_atlas.out
+  independently-coded-inverse-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -O3 -std=c++17 -Wall -Wextra h578_nine_ten_census.cpp -o /tmp/h578_census
+      - run: /tmp/h578_census | tee /tmp/h578_census.out
+      - run: grep -q "H578_INVERSE_CENSUS swaps=10 descriptions=7776 distinct_per_parent=7776" /tmp/h578_census.out
+      - run: grep -q "H578_INVERSE_CENSUS swaps=9 descriptions=77760 distinct_per_parent=77760" /tmp/h578_census.out
+      - name: Exact rational reverse-origin audit
+        run: |
+          python - <<'PY'
+          from fractions import Fraction
+          from math import factorial
+          import re
+          s=open('/tmp/h578_census.out').read()
+          parts=re.split(r'H578_INVERSE_CENSUS swaps=',s)[1:]
+          expected={9:35952825452544000,10:3410147207577600}
+          for text in parts:
+              swaps=int(text.split()[0])
+              data={int(a):int(b) for a,b in re.findall(r'inverse_parents=(\d+) descriptions=(\d+)',text)}
+              n=sum(Fraction(v,k) for k,v in data.items())
+              parents=factorial(10)//2**5
+              factor=6**8 * 3**2 if swaps==9 else 6**10
+              result=parents*n*factor
+              assert result.denominator==1 and int(result)==expected[swaps],(swaps,result)
+          assert len(parts)==2
+          print('H578 EXACT PHYSICAL CENSUS PASS', expected)
+          PY
+  skeptical-canonical-original-game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h578_complete_exchange_constructor
+  fresh-monopoly-source-certificate-shards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        offset: [0, 100000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h578_complete_exchange_constructor.py --trials 3000 --offset ${{ matrix.offset }}
