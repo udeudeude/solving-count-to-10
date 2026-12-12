@@ -72,7 +72,8 @@ def summarize():
         c=Counter()
         for row in rows:
             if row["players"]==n:c.update(row["stats"])
-        combined[n]=dict(c)
+        # Counter.update drops zero-valued keys, but zero is a measured outcome.
+        combined[n]={key:c[key] for key in rows[0]["stats"]}
     # Source-verified, reproducible reference counts, not calculated assumptions.
     assert combined[4]["fatal_prevented"]==0
     assert combined[5]["fatal_prevented"]==5
