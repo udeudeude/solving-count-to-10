@@ -6,16 +6,16 @@
 - **H629 SIX legal whole-game**: on 600 paired games, new one-nominee policy 141 wins, H196 136; rescues 62, regressions 57, exact paired p=0.714. H314 won 146 on the same deals. Not evidence of improvement.
 - **H626**: three capacity/doom vetoes equaled the 4/5/6 champions across 300 original games each; zero rescued games. This general intervention family has low expected value.
 - **H637/H642**: important exact and sampled *first-row* risk improvements. H642 FOUR mask 9 counts through rank4 with probability 16.489% at fatal first-row future-rank risk 0.0000973%, versus mask5's 5.550% / 0.0001098%. **No evidence yet that it wins more complete games.**
-- **H638 SIX**: frozen, coherent, correct-opening-posterior legal whole-game comparison of H196/H314/H348/H638 on two disjoint 300-deal cohorts. **Status not resolved at register creation; verify actual GitHub results before reporting.**
+- **H638 SIX CLOSED (verified December 13)**: [original 600-game report](H638_VERIFIED_COMPLETE_GAME_NEGATIVE.md) + [literal archived paired flags](H638_CAPTURED_VERIFIED_ORIGINAL_SIX.json): H638 129/600 vs H196 138/600, H314 160/600, H348 160/600; versus H196 **94 rescues, 103 regressions, exact p=0.5688**, both 300-game blocks negative. FIRST-ROW through4 improved 39->83 but whole-game wins fell. All three independent original-source jobs passed; no holdouts. No promotion.
 - Universal perfect-information FOUR and FIVE remains unproved. SIX already proved. Past proxy proofs do not resolve this. The original 2-8 December pilot is not retroactively rescored.
 
 ## Priority decisions (review daily, eliminate weak branches)
 
-### FIRST: Close H638; decide whether H642 is worth a complete-game FOUR test
-- **Question:** Do the mathematically striking early survival and counting numbers translate into legal full-game victories?
-- **Minimum next action:** Inspect actual H638 verification and two literal paired outcome blocks. If positive, apply already frozen champion qualification; if negative, close SIX alternating-filler branch. For H642 choose a new original-policy-conditioned FOUR continuation before any result viewing.
+### H638 CLOSED; H642 complete-game decision requires a coherent FOUR continuation
+- **Decisive answer for SIX H638:** NO, despite first-through4 83 versus incumbent39, final wins 129 versus138/600. **Abandon simple parity filler SIX family**, rather than treating its opening-proxy theorem as motivation for further mask sweeps.
+- **H642 FOUR next action (conditional):** Build a new exact original-deal, first-action-conditioned FOUR policy continuation, or **do not run** a complete-game trial. Do not transplant H384's posterior. No H642 champion claim based on opening proxies.
 - **Killer test:** True original-deal paired complete games. If the new opening yields no net complete-game improvement in an initial disjoint cohort, do not iterate over all 16 masks merely to manufacture a winner.
-- **Status:** OPEN, but H642 mathematical proxy is not a champion.
+- **Status:** H638 CLOSED negative. H642 candidate NOT QUALIFIED for a coherent whole-game test yet. The two radically different research bets below take priority.
 
 ### NEW BET A: Train a decentralized TEAM policy, not individual last-minute patches
 - **Hypothesis:** Earlier *jointly trained* seat-specific policies over (own hand, attributable history, predealt public roles) can improve eventual team victory even if greedier single-player action corrections fail.
@@ -36,3 +36,6 @@ Each 24-hour review: record **(1) actual legally verified win-rate change per co
 
 ## Campaign end condition
 On **December 20** summarize which of the two new bets survived, all legal wins/uncertainty, all central proofs/counterexamples and reproducibility. Even if a success is obtained, **do not continue hourly automatically**; seek a fresh user decision.
+
+## December 13 decisive negative
+H638 resolved and closed with literal paired records and independent full-game original replay; this is a **useful falsification**, not a new qualified win. Baseline qualification unchanged. Next run should execute outcome-based joint team-policy learning or the corrected adversarial FOUR/FIVE exact existence attack. Avoid additional SIX filler color variations. [Report](H638_VERIFIED_COMPLETE_GAME_NEGATIVE.md).
