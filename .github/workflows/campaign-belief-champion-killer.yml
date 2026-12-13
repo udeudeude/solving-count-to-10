@@ -1,0 +1,22 @@
+name: Campaign belief versus qualified champions
+on:
+  push:
+    paths:
+      - campaign_belief_election_champion_killer.py
+      - .github/workflows/campaign-belief-champion-killer.yml
+  workflow_dispatch:
+jobs:
+  genuine-original-games:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen original-30-card paired complete games and independent physical replay
+        run: python campaign_belief_election_champion_killer.py --players ${{ matrix.players }}
