@@ -1,0 +1,21 @@
+name: H631 independent original H629 source archive and first-row replay skepticism
+on:
+  push:
+    paths:
+      - 'H629_CAPTURED_VERIFIED_ORIGINAL.json'
+      - 'h631_h629_source_archive_audit.py'
+      - 'test_h631_h629_source_archive_audit.py'
+      - 'H629_VERIFIED_COMPLETE_ORIGINAL_RESULTS.md'
+      - '.github/workflows/h631-h629-independent-source-audit.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h631_h629_source_archive_audit
+      - run: python -u h631_h629_source_archive_audit.py
