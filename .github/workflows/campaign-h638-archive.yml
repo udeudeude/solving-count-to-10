@@ -1,0 +1,19 @@
+name: Campaign H638 immutable source flags skeptic
+on:
+  push:
+    paths:
+      - 'test_campaign_h638_archive.py'
+      - 'H638_CAPTURED_VERIFIED_ORIGINAL_SIX.json'
+      - '.github/workflows/campaign-h638-archive.yml'
+  workflow_dispatch:
+jobs:
+  archived-original-game-outcomes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_campaign_h638_archive
+      - run: python test_campaign_h638_archive.py
