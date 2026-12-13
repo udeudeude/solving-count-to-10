@@ -1,0 +1,10 @@
+# H608 frozen post-hoc H607 singleton-tempo intervention forensics
+
+**December 12, 2026.** H607 360 original matched 4/5/6 prospective games are fully completed, immutable per-seed flags archived and seven dedicated source jobs passed. This analysis is a SECONDARY causal audit of those same 360 previously frozen development deals, not a new sample, new live protocol, or fresh confirmation.
+
+## Preregistered questions before inspecting individual intervention records
+
+1. For every H607 penultimate change, is the replaced other card **obsolete** (rank below public target) or **future** (above target)? Are FIVE's 19 reserve regressions and sole rescue concentrated in one of these groups? The established H509 exact obsolete-card dominance theorem predicts that a compulsory-two-row baseline loss cannot become a win solely by **deferring** a certified unique target in favor of an obsolete card. This is a **prior theorem under test**, not an H608 invention.
+2. How often does a one-player swap at the penultimate row change the **immediate count** and each completed game's ultimate success? Quantify exact first public target before and after, terminal outcome, and source-card category. For FIVE/SIX, independently enumerate the compulsory last row, checking counterfactual results without using the H607 policy code as a win oracle. For FOUR, flag that its two longer hands may change their final Bayesian decisions when the public penultimate action changes; an offline fixed-last-row counterfactual need not match actual live policy.
+3. Verify every per-seed H607 source flag against a fresh full physical replay, including all hands partitioning original rank triples, one attributed card per active seat, correct 7/6/5 rounds and FOUR long-hand unused cards.
+4. Preserve ALL individual intervention records and exact category breakdown separately for FOUR/FIVE/SIX, as well as the skeptical independent checks. Do not promote any H607 arm; untouched championship holdouts remain untouched; THREE two-card is only a historical reference; no revision of the Dec 2-8 pilot.
