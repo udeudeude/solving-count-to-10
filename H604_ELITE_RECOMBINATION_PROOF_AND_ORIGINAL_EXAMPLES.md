@@ -47,7 +47,7 @@ H602's [four-job original-game verification SUCCESS](https://github.com/udeudeud
 
 These probabilities are **exact properties of the two fully successful hypothetical joint plans**, not randomized estimates or private-strategy win rates.
 
-For SIX `20589360092`, H602 independently found 16 legal penultimate joint rows, exactly 2 successful, zero adjacent successful pairs and **no nontrivial seat fixed across the successful rows**. Four seats have exactly two distinct card choices; their two winning tuples differ at all four. At best, unconstrained independent imitation of those two perfect teams has 1/8 success probability. The other 7/8 independently assembled combinations have no possible full-information winning final row.
+For SIX `20589360092`, H602 independently found 16 legal penultimate joint rows, exactly 2 successful, zero adjacent successful pairs and **no nontrivial seat fixed across the successful rows**. Four seats have exactly two distinct card choices; their two winning tuples differ at all four. Under the **precisely specified equal-frequency independent imitation procedure**, recombination has exactly 1/8 success probability. An arbitrarily chosen independent deterministic action combination is a different procedure and could select one winning team; no broader optimality bound is claimed. The other 7/8 independently assembled combinations have no possible full-information winning final row.
 
 As a coarser cross-case exact bound, H602 found the winning graph disconnected in at least FOUR 8/12, FIVE 7/15 and SIX 27/30 selected cases, totaling **42/57** original first-fatal champion positions where independent recombination has strictly positive failure probability. These are not representative randomly selected deals.
 
