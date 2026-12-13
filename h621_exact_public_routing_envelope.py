@@ -56,7 +56,16 @@ def exact_envelope(n, archive):
         raise AssertionError("source blocks and exact score buckets disagree")
     if sum(row["n"] for row in buckets.values()) != dataset["n_train"]:
         raise AssertionError("training partition not exhaustive")
+    ineligible = buckets.get("None", {"n":0, "scores":{"champion":{"wins":0}}})
+    ineligible_losses = ineligible["n"] - ineligible["scores"]["champion"]["wins"]
+    eligible_games = dataset["n_train"] - ineligible["n"]
+    eligible_losses = (dataset["n_train"] - base) - ineligible_losses
+    if eligible_losses < 0 or eligible_losses > eligible_games:
+        raise AssertionError("inconsistent eligible original-game outcomes")
     return dict(players=n, train_games=dataset["n_train"], champion_wins=base,
+                eligible_games=eligible_games, eligible_champion_losses=eligible_losses,
+                immutable_ineligible_champion_losses=ineligible_losses,
+                unrealistic_all_eligible_rescued_ceiling=base+eligible_losses,
                 public_bucket_oracle_wins=best, in_sample_gain=best-base,
                 total_possible_six_key_maps=len(allowed)**6,
                 best_arm_by_public_key=chosen, details=details,
