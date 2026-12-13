@@ -28,3 +28,7 @@ The H607 reserve arm always replaced a proposed current-target singleton with an
 - All preregistered blocks are included, without cherry-picking rescues. The observed paired win/loss results are **empirical**, not a universal theorem.
 - Follow-up should classify the intervention's **other-card rank** as obsolete versus future, and investigate whether damage comes from moving an actually required future rank, terminal card collisions, or destruction of final-round obsolete filler supply. For FOUR also test terminal posterior effect independently of the earlier change. Use these causal findings to design a different, earlier legal coordination protocol.
 - Champions remain **FOUR H384, FIVE H398, SIX H196**; championship holdouts untouched; THREE remains a secondary reference. Historical Dec 2-8 pilot assessment is unchanged.
+
+## Separate general test-suite limitation
+
+The repository's long-running **legacy full test workflow is not green** and should not be confused with H607's focused seven-job source verification. Even the PRE-H607 commit `74c8706a5` had [24 failed historical tests and one error](https://github.com/udeudeude/solving-count-to-10/actions/runs/49050947635), including a test that still incorrectly demands an eighth FOUR round. H607's 11 focused skeptical/engine tests and six paired-source jobs all passed. No legacy historical assumptions were silently changed in this study; the global suite's outstanding failures warrant separate reconciliation rather than being concealed.
