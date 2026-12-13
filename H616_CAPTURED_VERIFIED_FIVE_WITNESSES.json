@@ -1,0 +1,695 @@
+{
+  "source": "H616 independently verified actual original source",
+  "run_id": 49071905693,
+  "job_id": 150947210716,
+  "original_replay": true,
+  "checked_against": "H614 original FIVE frozen per-seed source winner flags for all 6 original seeds * 4 policies",
+  "data": {
+    "cases": [
+      {
+        "changed_seats": {
+          "global": [
+            {
+              "challenger": 5,
+              "champion": 7,
+              "seat": 2
+            }
+          ],
+          "obsolete_only": [
+            {
+              "challenger": 5,
+              "champion": 7,
+              "seat": 2
+            }
+          ],
+          "source": []
+        },
+        "physically_independent_replay": true,
+        "public_penultimate": {
+          "champion": {
+            "after": 9,
+            "before": 7,
+            "final_play": [
+              2,
+              7,
+              5,
+              10,
+              9
+            ],
+            "needed_rank_exhaustion": [],
+            "plays": [
+              6,
+              4,
+              7,
+              8,
+              10
+            ],
+            "wins": true
+          },
+          "global": {
+            "after": 7,
+            "before": 7,
+            "final_play": [
+              2,
+              7,
+              7,
+              10,
+              9
+            ],
+            "needed_rank_exhaustion": [
+              8
+            ],
+            "plays": [
+              6,
+              4,
+              5,
+              8,
+              10
+            ],
+            "wins": false
+          },
+          "obsolete_only": {
+            "after": 7,
+            "before": 7,
+            "final_play": [
+              2,
+              7,
+              7,
+              10,
+              9
+            ],
+            "needed_rank_exhaustion": [
+              8
+            ],
+            "plays": [
+              6,
+              4,
+              5,
+              8,
+              10
+            ],
+            "wins": false
+          },
+          "source": {
+            "after": 9,
+            "before": 7,
+            "final_play": [
+              2,
+              7,
+              5,
+              10,
+              9
+            ],
+            "needed_rank_exhaustion": [],
+            "plays": [
+              6,
+              4,
+              7,
+              8,
+              10
+            ],
+            "wins": true
+          }
+        },
+        "seed": 20614050014
+      },
+      {
+        "changed_seats": {
+          "global": [
+            {
+              "challenger": 7,
+              "champion": 1,
+              "seat": 0
+            }
+          ],
+          "obsolete_only": [
+            {
+              "challenger": 7,
+              "champion": 1,
+              "seat": 0
+            }
+          ],
+          "source": []
+        },
+        "physically_independent_replay": true,
+        "public_penultimate": {
+          "champion": {
+            "after": 7,
+            "before": 7,
+            "final_play": [
+              7,
+              8,
+              1,
+              10,
+              7
+            ],
+            "needed_rank_exhaustion": [
+              9
+            ],
+            "plays": [
+              1,
+              8,
+              2,
+              9,
+              10
+            ],
+            "wins": false
+          },
+          "global": {
+            "after": 11,
+            "before": 7,
+            "final_play": null,
+            "needed_rank_exhaustion": [],
+            "plays": [
+              7,
+              8,
+              2,
+              9,
+              10
+            ],
+            "wins": true
+          },
+          "obsolete_only": {
+            "after": 11,
+            "before": 7,
+            "final_play": null,
+            "needed_rank_exhaustion": [],
+            "plays": [
+              7,
+              8,
+              2,
+              9,
+              10
+            ],
+            "wins": true
+          },
+          "source": {
+            "after": 7,
+            "before": 7,
+            "final_play": [
+              7,
+              8,
+              1,
+              10,
+              7
+            ],
+            "needed_rank_exhaustion": [
+              9
+            ],
+            "plays": [
+              1,
+              8,
+              2,
+              9,
+              10
+            ],
+            "wins": false
+          }
+        },
+        "seed": 20614050198
+      },
+      {
+        "changed_seats": {
+          "global": [
+            {
+              "challenger": 9,
+              "champion": 4,
+              "seat": 2
+            },
+            {
+              "challenger": 4,
+              "champion": 8,
+              "seat": 3
+            }
+          ],
+          "obsolete_only": [
+            {
+              "challenger": 4,
+              "champion": 8,
+              "seat": 3
+            }
+          ],
+          "source": [
+            {
+              "challenger": 9,
+              "champion": 4,
+              "seat": 2
+            }
+          ]
+        },
+        "physically_independent_replay": true,
+        "public_penultimate": {
+          "champion": {
+            "after": 9,
+            "before": 4,
+            "final_play": [
+              8,
+              10,
+              9,
+              4,
+              3
+            ],
+            "needed_rank_exhaustion": [],
+            "plays": [
+              5,
+              7,
+              4,
+              8,
+              6
+            ],
+            "wins": true
+          },
+          "global": {
+            "after": 8,
+            "before": 4,
+            "final_play": [
+              8,
+              10,
+              4,
+              8,
+              3
+            ],
+            "needed_rank_exhaustion": [
+              9
+            ],
+            "plays": [
+              5,
+              7,
+              9,
+              4,
+              6
+            ],
+            "wins": false
+          },
+          "obsolete_only": {
+            "after": 4,
+            "before": 4,
+            "final_play": [
+              8,
+              10,
+              9,
+              8,
+              3
+            ],
+            "needed_rank_exhaustion": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "plays": [
+              5,
+              7,
+              4,
+              4,
+              6
+            ],
+            "wins": false
+          },
+          "source": {
+            "after": 4,
+            "before": 4,
+            "final_play": [
+              8,
+              10,
+              4,
+              4,
+              3
+            ],
+            "needed_rank_exhaustion": [
+              5,
+              6,
+              7,
+              9
+            ],
+            "plays": [
+              5,
+              7,
+              9,
+              8,
+              6
+            ],
+            "wins": false
+          }
+        },
+        "seed": 20614150018
+      },
+      {
+        "changed_seats": {
+          "global": [
+            {
+              "challenger": 7,
+              "champion": 8,
+              "seat": 0
+            }
+          ],
+          "obsolete_only": [
+            {
+              "challenger": 7,
+              "champion": 8,
+              "seat": 0
+            }
+          ],
+          "source": [
+            {
+              "challenger": 7,
+              "champion": 8,
+              "seat": 0
+            }
+          ]
+        },
+        "physically_independent_replay": true,
+        "public_penultimate": {
+          "champion": {
+            "after": 7,
+            "before": 7,
+            "final_play": [
+              7,
+              10,
+              4,
+              9,
+              7
+            ],
+            "needed_rank_exhaustion": [
+              8
+            ],
+            "plays": [
+              8,
+              3,
+              9,
+              5,
+              3
+            ],
+            "wins": false
+          },
+          "global": {
+            "after": 8,
+            "before": 7,
+            "final_play": [
+              8,
+              10,
+              4,
+              9,
+              7
+            ],
+            "needed_rank_exhaustion": [],
+            "plays": [
+              7,
+              3,
+              9,
+              5,
+              3
+            ],
+            "wins": true
+          },
+          "obsolete_only": {
+            "after": 8,
+            "before": 7,
+            "final_play": [
+              8,
+              10,
+              4,
+              9,
+              7
+            ],
+            "needed_rank_exhaustion": [],
+            "plays": [
+              7,
+              3,
+              9,
+              5,
+              3
+            ],
+            "wins": true
+          },
+          "source": {
+            "after": 8,
+            "before": 7,
+            "final_play": [
+              8,
+              10,
+              4,
+              9,
+              7
+            ],
+            "needed_rank_exhaustion": [],
+            "plays": [
+              7,
+              3,
+              9,
+              5,
+              3
+            ],
+            "wins": true
+          }
+        },
+        "seed": 20614150123
+      },
+      {
+        "changed_seats": {
+          "global": [
+            {
+              "challenger": 7,
+              "champion": 4,
+              "seat": 0
+            },
+            {
+              "challenger": 8,
+              "champion": 7,
+              "seat": 2
+            }
+          ],
+          "obsolete_only": [
+            {
+              "challenger": 7,
+              "champion": 4,
+              "seat": 0
+            }
+          ],
+          "source": []
+        },
+        "physically_independent_replay": true,
+        "public_penultimate": {
+          "champion": {
+            "after": 8,
+            "before": 7,
+            "final_play": [
+              7,
+              5,
+              8,
+              2,
+              10
+            ],
+            "needed_rank_exhaustion": [
+              9
+            ],
+            "plays": [
+              4,
+              10,
+              7,
+              5,
+              9
+            ],
+            "wins": false
+          },
+          "global": {
+            "after": 11,
+            "before": 7,
+            "final_play": null,
+            "needed_rank_exhaustion": [],
+            "plays": [
+              7,
+              10,
+              8,
+              5,
+              9
+            ],
+            "wins": true
+          },
+          "obsolete_only": {
+            "after": 7,
+            "before": 7,
+            "final_play": [
+              4,
+              5,
+              8,
+              2,
+              10
+            ],
+            "needed_rank_exhaustion": [
+              7,
+              9
+            ],
+            "plays": [
+              7,
+              10,
+              7,
+              5,
+              9
+            ],
+            "wins": false
+          },
+          "source": {
+            "after": 8,
+            "before": 7,
+            "final_play": [
+              7,
+              5,
+              8,
+              2,
+              10
+            ],
+            "needed_rank_exhaustion": [
+              9
+            ],
+            "plays": [
+              4,
+              10,
+              7,
+              5,
+              9
+            ],
+            "wins": false
+          }
+        },
+        "seed": 20614150166
+      },
+      {
+        "changed_seats": {
+          "global": [
+            {
+              "challenger": 7,
+              "champion": 8,
+              "seat": 1
+            },
+            {
+              "challenger": 9,
+              "champion": 8,
+              "seat": 2
+            }
+          ],
+          "obsolete_only": [
+            {
+              "challenger": 7,
+              "champion": 8,
+              "seat": 1
+            }
+          ],
+          "source": [
+            {
+              "challenger": 7,
+              "champion": 8,
+              "seat": 1
+            },
+            {
+              "challenger": 9,
+              "champion": 8,
+              "seat": 2
+            }
+          ]
+        },
+        "physically_independent_replay": true,
+        "public_penultimate": {
+          "champion": {
+            "after": 8,
+            "before": 8,
+            "final_play": [
+              7,
+              7,
+              9,
+              10,
+              6
+            ],
+            "needed_rank_exhaustion": [
+              8
+            ],
+            "plays": [
+              9,
+              8,
+              8,
+              9,
+              1
+            ],
+            "wins": false
+          },
+          "global": {
+            "after": 8,
+            "before": 8,
+            "final_play": [
+              7,
+              8,
+              8,
+              10,
+              6
+            ],
+            "needed_rank_exhaustion": [
+              9
+            ],
+            "plays": [
+              9,
+              7,
+              9,
+              9,
+              1
+            ],
+            "wins": false
+          },
+          "obsolete_only": {
+            "after": 9,
+            "before": 8,
+            "final_play": [
+              7,
+              8,
+              9,
+              10,
+              6
+            ],
+            "needed_rank_exhaustion": [],
+            "plays": [
+              9,
+              7,
+              8,
+              9,
+              1
+            ],
+            "wins": true
+          },
+          "source": {
+            "after": 8,
+            "before": 8,
+            "final_play": [
+              7,
+              8,
+              8,
+              10,
+              6
+            ],
+            "needed_rank_exhaustion": [
+              9
+            ],
+            "plays": [
+              9,
+              7,
+              9,
+              9,
+              1
+            ],
+            "wins": false
+          }
+        },
+        "seed": 20614150195
+      }
+    ],
+    "experiment": "H616 selected retrospective original FIVE witness audit",
+    "global_mask": 9,
+    "limitations": "Selected original physical deals, NO new win-rate estimate and no hidden-hand live leak.",
+    "source": "Frozen H614 flags (selection AFTER outcome inspection)",
+    "source_masks": [
+      9,
+      13,
+      6,
+      3,
+      9
+    ]
+  }
+}
