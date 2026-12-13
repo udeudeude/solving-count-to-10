@@ -1,0 +1,28 @@
+name: H622 independently audit every SIX routed champion discordance
+on:
+  push:
+    paths:
+      - "H622_FROZEN_H620_SIX_DISCORDANT_FORENSICS.md"
+      - "h622_h620_six_discordant_forensics.py"
+      - "test_h622_h620_six_discordant_forensics.py"
+      - ".github/workflows/h622-six-routed-forensics.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-original-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h622_h620_six_discordant_forensics test_game
+  original-complete-discordance-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h622_h620_six_discordant_forensics.py
