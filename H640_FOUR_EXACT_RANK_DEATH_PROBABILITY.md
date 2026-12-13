@@ -10,7 +10,7 @@ December 13, 2026. **NEW EXACT result, not a strategy success rate.** H639 disco
 | HIGH all seats | 0.00392664895694 | 94.2396 | 99 |
 | ALTERNATING even LOW/odd HIGH | **0.000001098144022741** | **0.02636** | **0** |
 
-Thus alternating reduces the exact marginal first-row rank4..10 death risk by approximately **3575.6-fold** compared with uniform LOW/HIGH, under the **specific fixed H637 predeal rank1..3 charters**. Its risk is **not zero**: H639 constructs a valid rank5 triple-death original deal. The probability of observing zero deaths in 24,000 independently shuffled games at the exact alternating rate is approximately 97.4%, fully explaining H637's observed zero without claiming an impossible event.
+Thus alternating reduces the exact marginal first-row rank4..10 death risk by approximately **3575.7-fold** compared with uniform LOW/HIGH, under the **specific fixed H637 predeal rank1..3 charters**. Its risk is **not zero**: H639 constructs a valid rank5 triple-death original deal. The probability of observing zero deaths in 24,000 independently shuffled games at the exact alternating rate is approximately 97.4%, fully explaining H637's observed zero without claiming an impossible event.
 
 ## Proof and arithmetic
 
