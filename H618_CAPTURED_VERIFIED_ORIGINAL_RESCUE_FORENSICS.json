@@ -1,0 +1,2542 @@
+{
+  "experiment": "H618",
+  "workflow_run": 49076413588,
+  "job_id": 150961365987,
+  "verification": "all four tests and independent original games passed",
+  "results": [
+    {
+      "cases": [
+        {
+          "actual_winning_alternatives": [
+            "global",
+            "parity"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            0,
+            1
+          ],
+          "public_emitter": 3,
+          "public_target": 8,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                8,
+                9
+              ],
+              "final_row": [
+                3,
+                10,
+                10,
+                2,
+                5
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                8,
+                8,
+                9,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "8": 3,
+                "9": 3,
+                "10": 1
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                3,
+                8,
+                10,
+                2,
+                5
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                8,
+                10,
+                9,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                8,
+                9
+              ],
+              "final_row": [
+                3,
+                10,
+                10,
+                2,
+                5
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                8,
+                8,
+                9,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "8": 3,
+                "9": 3,
+                "10": 1
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": [
+                3,
+                8,
+                10,
+                2,
+                5
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                8,
+                10,
+                9,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            },
+            "source": {
+              "dead_needed_after": [
+                8,
+                9
+              ],
+              "final_row": [
+                3,
+                10,
+                10,
+                2,
+                5
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                8,
+                8,
+                9,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "8": 3,
+                "9": 3,
+                "10": 1
+              },
+              "target_after": 8,
+              "winner": false
+            }
+          },
+          "seed": 20614050047
+        },
+        {
+          "actual_winning_alternatives": [
+            "source",
+            "global",
+            "parity"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            3,
+            4
+          ],
+          "public_emitter": 0,
+          "public_target": 9,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                4,
+                7,
+                8,
+                10,
+                10
+              ],
+              "final_target": 9,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                10,
+                8,
+                9,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "9": 3,
+                "10": 1
+              },
+              "target_after": 9,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                4,
+                7,
+                8,
+                10,
+                9
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                4,
+                10,
+                8,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [
+                9
+              ],
+              "spent_at_penultimate": {
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                4,
+                7,
+                8,
+                10,
+                10
+              ],
+              "final_target": 9,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                10,
+                8,
+                9,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "9": 3,
+                "10": 1
+              },
+              "target_after": 9,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": [
+                4,
+                7,
+                8,
+                10,
+                9
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                4,
+                10,
+                8,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [
+                9
+              ],
+              "spent_at_penultimate": {
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                4,
+                7,
+                8,
+                10,
+                9
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                4,
+                10,
+                8,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [
+                9
+              ],
+              "spent_at_penultimate": {
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            }
+          },
+          "seed": 20614050050
+        },
+        {
+          "actual_winning_alternatives": [
+            "source",
+            "global"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            0,
+            4
+          ],
+          "public_emitter": 4,
+          "public_target": 6,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                6,
+                7
+              ],
+              "final_row": [
+                10,
+                8,
+                9,
+                5,
+                9
+              ],
+              "final_target": 6,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                6,
+                8,
+                7,
+                5,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 3,
+                "7": 3,
+                "8": 2,
+                "9": 1,
+                "10": 2
+              },
+              "target_after": 6,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                10,
+                8,
+                9,
+                5,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                6,
+                8,
+                7,
+                5,
+                9
+              ],
+              "saved_required_copies_vs_champion": [
+                6
+              ],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                6,
+                7
+              ],
+              "final_row": [
+                10,
+                8,
+                9,
+                5,
+                9
+              ],
+              "final_target": 6,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                6,
+                8,
+                7,
+                5,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 3,
+                "7": 3,
+                "8": 2,
+                "9": 1,
+                "10": 2
+              },
+              "target_after": 6,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [
+                6,
+                7
+              ],
+              "final_row": [
+                10,
+                8,
+                9,
+                5,
+                9
+              ],
+              "final_target": 6,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                6,
+                8,
+                7,
+                5,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 3,
+                "7": 3,
+                "8": 2,
+                "9": 1,
+                "10": 2
+              },
+              "target_after": 6,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                10,
+                8,
+                9,
+                5,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                6,
+                8,
+                7,
+                5,
+                9
+              ],
+              "saved_required_copies_vs_champion": [
+                6
+              ],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            }
+          },
+          "seed": 20614050169
+        },
+        {
+          "actual_winning_alternatives": [
+            "global",
+            "obsolete_only"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            0,
+            4
+          ],
+          "public_emitter": 2,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                7,
+                8,
+                1,
+                10,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                1,
+                8,
+                2,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": null,
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                7,
+                8,
+                2,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 11,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [],
+              "final_row": null,
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                7,
+                8,
+                2,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 11,
+              "winner": true
+            },
+            "parity": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                7,
+                8,
+                1,
+                10,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                1,
+                8,
+                2,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                7,
+                8,
+                1,
+                10,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                1,
+                8,
+                2,
+                9,
+                10
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            }
+          },
+          "seed": 20614050198
+        },
+        {
+          "actual_winning_alternatives": [
+            "parity"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            0,
+            3
+          ],
+          "public_emitter": 0,
+          "public_target": 10,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                10
+              ],
+              "final_row": [
+                7,
+                8,
+                9,
+                9,
+                7
+              ],
+              "final_target": 10,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                10,
+                4,
+                8,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "10": 3
+              },
+              "target_after": 10,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [
+                10
+              ],
+              "final_row": [
+                7,
+                8,
+                9,
+                9,
+                7
+              ],
+              "final_target": 10,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                10,
+                4,
+                8,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "10": 3
+              },
+              "target_after": 10,
+              "winner": false
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                10
+              ],
+              "final_row": [
+                7,
+                8,
+                9,
+                9,
+                7
+              ],
+              "final_target": 10,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                10,
+                4,
+                8,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "10": 3
+              },
+              "target_after": 10,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": null,
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                10,
+                4,
+                8,
+                9,
+                6
+              ],
+              "saved_required_copies_vs_champion": [
+                10
+              ],
+              "spent_at_penultimate": {
+                "10": 2
+              },
+              "target_after": 11,
+              "winner": true
+            },
+            "source": {
+              "dead_needed_after": [
+                10
+              ],
+              "final_row": [
+                7,
+                8,
+                9,
+                9,
+                7
+              ],
+              "final_target": 10,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                10,
+                4,
+                8,
+                10,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "10": 3
+              },
+              "target_after": 10,
+              "winner": false
+            }
+          },
+          "seed": 20614150117
+        },
+        {
+          "actual_winning_alternatives": [
+            "source",
+            "global",
+            "obsolete_only"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            0,
+            4
+          ],
+          "public_emitter": 3,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                8
+              ],
+              "final_row": [
+                7,
+                10,
+                4,
+                9,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                8,
+                3,
+                9,
+                5,
+                3
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                8,
+                10,
+                4,
+                9,
+                7
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                7,
+                3,
+                9,
+                5,
+                3
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [],
+              "final_row": [
+                8,
+                10,
+                4,
+                9,
+                7
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                7,
+                3,
+                9,
+                5,
+                3
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": true
+            },
+            "parity": {
+              "dead_needed_after": [
+                8
+              ],
+              "final_row": [
+                7,
+                10,
+                4,
+                9,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                8,
+                3,
+                9,
+                5,
+                3
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                8,
+                10,
+                4,
+                9,
+                7
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                7,
+                3,
+                9,
+                5,
+                3
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": true
+            }
+          },
+          "seed": 20614150123
+        },
+        {
+          "actual_winning_alternatives": [
+            "global"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            0,
+            2
+          ],
+          "public_emitter": 2,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                7,
+                5,
+                8,
+                2,
+                10
+              ],
+              "final_target": 9,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                10,
+                7,
+                5,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": null,
+              "final_target": 11,
+              "progress_delta_vs_champion": 3,
+              "row": [
+                7,
+                10,
+                8,
+                5,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 3,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 11,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                7,
+                9
+              ],
+              "final_row": [
+                4,
+                5,
+                8,
+                2,
+                10
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": -1,
+              "row": [
+                7,
+                10,
+                7,
+                5,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 3,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [
+                8,
+                9
+              ],
+              "final_row": [
+                7,
+                5,
+                7,
+                2,
+                10
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": -1,
+              "row": [
+                4,
+                10,
+                8,
+                5,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 3,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                7,
+                5,
+                8,
+                2,
+                10
+              ],
+              "final_target": 9,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                10,
+                7,
+                5,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            }
+          },
+          "seed": 20614150166
+        },
+        {
+          "actual_winning_alternatives": [
+            "obsolete_only",
+            "parity"
+          ],
+          "count": 5,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            1,
+            2
+          ],
+          "public_emitter": 4,
+          "public_target": 8,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                8
+              ],
+              "final_row": [
+                7,
+                7,
+                9,
+                10,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                8,
+                8,
+                9,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                7,
+                8,
+                8,
+                10,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                7,
+                9,
+                9,
+                1
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "8": 1,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "obsolete_only": {
+              "dead_needed_after": [],
+              "final_row": [
+                7,
+                8,
+                9,
+                10,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                9,
+                7,
+                8,
+                9,
+                1
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 9,
+              "winner": true
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": [
+                7,
+                8,
+                9,
+                10,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 1,
+              "row": [
+                9,
+                7,
+                8,
+                9,
+                1
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 9,
+              "winner": true
+            },
+            "source": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                7,
+                8,
+                8,
+                10,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                7,
+                9,
+                9,
+                1
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "8": 1,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            }
+          },
+          "seed": 20614150195
+        }
+      ],
+      "count": 5,
+      "experiment": "H618 exact retrospective original physical",
+      "limits": "Selected H614 outcome-rescue cases ONLY; all real policies legal but offline oracle and holder labels ILLEGAL as live information. No fresh efficacy test.",
+      "stats": {
+        "source_only_any_saved_needed_rank": 0,
+        "source_only_cases": 0,
+        "source_only_faster": 0,
+        "source_only_ownership_types": {},
+        "source_only_same_tempo": 0,
+        "source_only_slower": 0
+      }
+    },
+    {
+      "cases": [
+        {
+          "actual_winning_alternatives": [
+            "source"
+          ],
+          "count": 6,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            1,
+            4
+          ],
+          "public_emitter": 2,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                8,
+                7,
+                10,
+                6,
+                8,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                3,
+                9,
+                9,
+                5,
+                7,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 1,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                8,
+                7,
+                10,
+                6,
+                8,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                3,
+                9,
+                9,
+                5,
+                7,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 1,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                8,
+                7,
+                10,
+                6,
+                8,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                3,
+                9,
+                9,
+                5,
+                7,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 1,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [
+                9
+              ],
+              "final_row": [
+                8,
+                7,
+                10,
+                6,
+                8,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                3,
+                9,
+                9,
+                5,
+                7,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 1,
+                "9": 3,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                8,
+                9,
+                10,
+                6,
+                7,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                3,
+                7,
+                9,
+                5,
+                8,
+                1
+              ],
+              "saved_required_copies_vs_champion": [
+                9
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            }
+          },
+          "seed": 20614060097
+        },
+        {
+          "actual_winning_alternatives": [
+            "parity"
+          ],
+          "count": 6,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            4,
+            5
+          ],
+          "public_emitter": 4,
+          "public_target": 6,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                7
+              ],
+              "final_row": [
+                8,
+                9,
+                10,
+                4,
+                6,
+                6
+              ],
+              "final_target": 6,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                10,
+                7,
+                4,
+                8,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 1,
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 6,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                8,
+                9,
+                10,
+                4,
+                8,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                9,
+                10,
+                7,
+                4,
+                6,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 1,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "obsolete_only": {
+              "dead_needed_after": [],
+              "final_row": [
+                8,
+                9,
+                10,
+                4,
+                8,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                9,
+                10,
+                7,
+                4,
+                6,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 1,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": null,
+              "final_target": 11,
+              "progress_delta_vs_champion": 5,
+              "row": [
+                9,
+                10,
+                7,
+                4,
+                8,
+                6
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 2,
+                "9": 1,
+                "10": 2
+              },
+              "target_after": 11,
+              "winner": true
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                8,
+                9,
+                10,
+                4,
+                8,
+                6
+              ],
+              "final_target": 8,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                9,
+                10,
+                7,
+                4,
+                6,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 1,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": false
+            }
+          },
+          "seed": 20614060145
+        },
+        {
+          "actual_winning_alternatives": [
+            "source",
+            "global",
+            "obsolete_only",
+            "parity"
+          ],
+          "count": 6,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            3,
+            4
+          ],
+          "public_emitter": 1,
+          "public_target": 6,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                7,
+                8
+              ],
+              "final_row": [
+                10,
+                9,
+                5,
+                6,
+                6,
+                3
+              ],
+              "final_target": 6,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                7,
+                10,
+                10,
+                8,
+                3,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 1,
+                "7": 3,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 6,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                10,
+                9,
+                5,
+                6,
+                3,
+                3
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                7,
+                10,
+                10,
+                8,
+                6,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [],
+              "final_row": [
+                10,
+                9,
+                5,
+                6,
+                3,
+                3
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                7,
+                10,
+                10,
+                8,
+                6,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": [
+                10,
+                9,
+                5,
+                8,
+                6,
+                3
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                7,
+                10,
+                10,
+                6,
+                3,
+                9
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": true
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                10,
+                9,
+                5,
+                8,
+                6,
+                3
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                7,
+                10,
+                10,
+                6,
+                3,
+                9
+              ],
+              "saved_required_copies_vs_champion": [
+                8
+              ],
+              "spent_at_penultimate": {
+                "6": 2,
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 8,
+              "winner": true
+            }
+          },
+          "seed": 20614060175
+        },
+        {
+          "actual_winning_alternatives": [
+            "source"
+          ],
+          "count": 6,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            3,
+            5
+          ],
+          "public_emitter": 5,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                7
+              ],
+              "final_row": [
+                3,
+                9,
+                8,
+                6,
+                10,
+                10
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                6,
+                8,
+                7,
+                3,
+                7
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 1
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                3,
+                9,
+                8,
+                7,
+                10,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                6,
+                8,
+                6,
+                3,
+                10
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "obsolete_only": {
+              "dead_needed_after": [],
+              "final_row": [
+                3,
+                9,
+                8,
+                7,
+                10,
+                10
+              ],
+              "final_target": 10,
+              "progress_delta_vs_champion": 3,
+              "row": [
+                9,
+                6,
+                8,
+                6,
+                3,
+                7
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 1
+              },
+              "target_after": 10,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": [
+                3,
+                9,
+                8,
+                7,
+                10,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                6,
+                8,
+                6,
+                3,
+                10
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": null,
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                9,
+                6,
+                8,
+                7,
+                3,
+                10
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 11,
+              "winner": true
+            }
+          },
+          "seed": 20614160027
+        },
+        {
+          "actual_winning_alternatives": [
+            "source"
+          ],
+          "count": 6,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            3,
+            5
+          ],
+          "public_emitter": 5,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                8
+              ],
+              "final_row": [
+                9,
+                10,
+                5,
+                7,
+                6,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                8,
+                4,
+                4,
+                3,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [
+                8
+              ],
+              "final_row": [
+                9,
+                10,
+                5,
+                7,
+                6,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                8,
+                4,
+                4,
+                3,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                8
+              ],
+              "final_row": [
+                9,
+                10,
+                5,
+                7,
+                6,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                8,
+                4,
+                4,
+                3,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [
+                8
+              ],
+              "final_row": [
+                9,
+                10,
+                5,
+                7,
+                6,
+                7
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                9,
+                8,
+                4,
+                4,
+                3,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 1,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                9,
+                10,
+                5,
+                4,
+                6,
+                7
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 3,
+              "row": [
+                9,
+                8,
+                4,
+                7,
+                3,
+                1
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 3,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 10,
+              "winner": true
+            }
+          },
+          "seed": 20614160057
+        },
+        {
+          "actual_winning_alternatives": [
+            "source",
+            "global",
+            "obsolete_only",
+            "parity"
+          ],
+          "count": 6,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            0,
+            3
+          ],
+          "public_emitter": 2,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                7
+              ],
+              "final_row": [
+                5,
+                9,
+                10,
+                2,
+                8,
+                6
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                7,
+                8,
+                10,
+                7,
+                3,
+                2
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [],
+              "final_row": [
+                5,
+                9,
+                10,
+                7,
+                8,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                7,
+                8,
+                10,
+                2,
+                3,
+                2
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 9,
+              "winner": true
+            },
+            "obsolete_only": {
+              "dead_needed_after": [],
+              "final_row": [
+                5,
+                9,
+                10,
+                7,
+                8,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                7,
+                8,
+                10,
+                2,
+                3,
+                2
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 9,
+              "winner": true
+            },
+            "parity": {
+              "dead_needed_after": [],
+              "final_row": [
+                5,
+                9,
+                10,
+                7,
+                8,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                7,
+                8,
+                10,
+                2,
+                3,
+                2
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 9,
+              "winner": true
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": [
+                5,
+                9,
+                10,
+                7,
+                8,
+                6
+              ],
+              "final_target": 11,
+              "progress_delta_vs_champion": 2,
+              "row": [
+                7,
+                8,
+                10,
+                2,
+                3,
+                2
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 9,
+              "winner": true
+            }
+          },
+          "seed": 20614160095
+        },
+        {
+          "actual_winning_alternatives": [
+            "source"
+          ],
+          "count": 6,
+          "offline_remaining_target_ownership": "split",
+          "offline_target_holders": [
+            2,
+            4
+          ],
+          "public_emitter": 1,
+          "public_target": 7,
+          "rows": {
+            "champion": {
+              "dead_needed_after": [
+                7
+              ],
+              "final_row": [
+                5,
+                10,
+                8,
+                4,
+                6,
+                9
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                8,
+                7,
+                10,
+                7,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "global": {
+              "dead_needed_after": [
+                7
+              ],
+              "final_row": [
+                5,
+                10,
+                8,
+                4,
+                6,
+                9
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                8,
+                7,
+                10,
+                7,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "obsolete_only": {
+              "dead_needed_after": [
+                7
+              ],
+              "final_row": [
+                5,
+                10,
+                8,
+                4,
+                6,
+                9
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                8,
+                7,
+                10,
+                7,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "parity": {
+              "dead_needed_after": [
+                7
+              ],
+              "final_row": [
+                5,
+                10,
+                8,
+                4,
+                6,
+                9
+              ],
+              "final_target": 7,
+              "progress_delta_vs_champion": 0,
+              "row": [
+                4,
+                8,
+                7,
+                10,
+                7,
+                9
+              ],
+              "saved_required_copies_vs_champion": [],
+              "spent_at_penultimate": {
+                "7": 3,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 7,
+              "winner": false
+            },
+            "source": {
+              "dead_needed_after": [],
+              "final_row": null,
+              "final_target": 11,
+              "progress_delta_vs_champion": 4,
+              "row": [
+                4,
+                8,
+                7,
+                10,
+                6,
+                9
+              ],
+              "saved_required_copies_vs_champion": [
+                7
+              ],
+              "spent_at_penultimate": {
+                "7": 2,
+                "8": 2,
+                "9": 2,
+                "10": 2
+              },
+              "target_after": 11,
+              "winner": true
+            }
+          },
+          "seed": 20614160190
+        }
+      ],
+      "count": 6,
+      "experiment": "H618 exact retrospective original physical",
+      "limits": "Selected H614 outcome-rescue cases ONLY; all real policies legal but offline oracle and holder labels ILLEGAL as live information. No fresh efficacy test.",
+      "stats": {
+        "source_only_any_saved_needed_rank": 3,
+        "source_only_cases": 4,
+        "source_only_faster": 4,
+        "source_only_ownership_types": {
+          "split": 4
+        },
+        "source_only_same_tempo": 0,
+        "source_only_slower": 0
+      }
+    }
+  ]
+}
