@@ -1,0 +1,41 @@
+name: H641 canonical research handoff with exact FOUR risk and permanent original archives
+on:
+  push:
+    paths:
+      - 'h641_canonical_handoff.py'
+      - '.github/workflows/h641-canonical-handoff.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  append-and-commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Make sure all edits start from latest main to avoid stale runner head
+        run: |
+          git fetch origin main
+          git checkout -B main origin/main
+      - name: Independently regenerate original H637 outcomes and append H637 H638 H639 H640 full handoffs
+        run: python h641_canonical_handoff.py
+      - name: Commit verified original flags, exact tables and append-only handoff
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md RECURRING_RESEARCH.md RESEARCH_LOG.md UNORTHODOX_HYPOTHESES_LEDGER.md H637_CAPTURED_VERIFIED_EXACT.jsonl H637_CAPTURED_VERIFIED_ORIGINAL_FLAGS.jsonl
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo 'Idempotent: no new research handoff'
+          else
+            git commit -m 'H637-H640: append canonical evidence and preserve 72k literal original-deal flags'
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
