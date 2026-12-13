@@ -1,0 +1,66 @@
+{
+  "experiment": "campaign_h398_terminal_pointwise_dominance",
+  "date": "2026-12-13",
+  "source_run_id": 49154501472,
+  "source_run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49154501472",
+  "skeptical_job": 151208768055,
+  "original_games": 50,
+  "skeptically_replayed_games": 100,
+  "observed_post_four_prefixes": 46,
+  "qualified_champions_unchanged": true,
+  "results": [
+    {
+      "diagnostics": {
+        "no_dominance": 23
+      },
+      "exact_p": 1,
+      "flags_hex": {
+        "H398": "00000000000001000000000100010001010000010001010101",
+        "dominance": "00000000000001000000000100010001010000010001010101"
+      },
+      "games": 25,
+      "regressions": 0,
+      "rescues": 0,
+      "start": 20713120000,
+      "wins": {
+        "H398": 10,
+        "dominance": 10
+      },
+      "witnesses": {},
+      "source_job_id": 151208825297,
+      "independent_audit": {
+        "recomputed_champion_wins": 10,
+        "recomputed_challenger_wins": 10,
+        "recomputed_rescues": 0,
+        "recomputed_regressions": 0
+      }
+    },
+    {
+      "diagnostics": {
+        "no_dominance": 23
+      },
+      "exact_p": 1,
+      "flags_hex": {
+        "H398": "01000000000101000001000101010100000000000000000001",
+        "dominance": "01000000000101000001000101010100000000000000000001"
+      },
+      "games": 25,
+      "regressions": 0,
+      "rescues": 0,
+      "start": 20713130000,
+      "wins": {
+        "H398": 9,
+        "dominance": 9
+      },
+      "witnesses": {},
+      "source_job_id": 151208825300,
+      "independent_audit": {
+        "recomputed_champion_wins": 9,
+        "recomputed_challenger_wins": 9,
+        "recomputed_rescues": 0,
+        "recomputed_regressions": 0
+      }
+    }
+  ],
+  "conclusion": "NO strict safe swap identified in 46 eligible original public prefixes; all 50 legal games match incumbent; family stopped by prespecified killer."
+}
