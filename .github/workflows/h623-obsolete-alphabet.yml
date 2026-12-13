@@ -1,0 +1,46 @@
+name: H623 original obsolete alphabet audit
+on:
+  push:
+    paths:
+      - 'h623_obsolete_alphabet_atlas.py'
+      - 'test_h623_obsolete_alphabet_atlas.py'
+      - 'H623_FROZEN_OBSOLETE_ALPHABET.md'
+      - '.github/workflows/h623-obsolete-alphabet.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h623_obsolete_alphabet_atlas test_standard_four_five_six
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h623_obsolete_alphabet_atlas.py --players 4
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h623_obsolete_alphabet_atlas.py --players 5
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h623_obsolete_alphabet_atlas.py --players 6
