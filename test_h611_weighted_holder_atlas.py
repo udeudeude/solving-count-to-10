@@ -69,6 +69,9 @@ class H611Skeptics(unittest.TestCase):
         self.assertEqual(len(by), n)
         self.assertTrue(all(0 <= x < 1 << n for x in by))
         model = LearnedTurnstile(n, tuple([0] * n))
+        # Artificial public tuples lack the champion's fourth-round flag;
+        # replace ONLY the unrelated champion proposal in this gate unit.
+        model.base = lambda hand, target, history, seat, rng: target
         history = tuple((1, tuple((s, 7 if s == 0 and t == 0 else 10)
                                   for s in range(n)), 1)
                         for t in range(CAP[n] - 2))
