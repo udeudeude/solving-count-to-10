@@ -14,9 +14,9 @@ Train a deterministic policy router using *previously exposed* H609 FOUR (120) a
 | --- | ---: | ---: | ---: | ---: | ---: |
 | FOUR H384 | 120 | 95 | **0** | **117/117** of 150 | **114/114** of 150 |
 | FIVE H398 | 400 | 199 | **0** | **85/85** of 150 | **91/91** of 150 |
-| SIX H196 | 400 | pending source verification | pending | pending | pending |
+| SIX H196 | 400 | 94 | **1** (`band1_source1` to H611 source) | **38/36** of 150 | **28/27** of 150 |
 
-The FOUR and FIVE router deliberately never made a nonchampion selection; the zero paired change is a mathematically necessary consequence of the learned empty tables, not an independent replicate of a useful new action. No new champion or empirical improvement is claimed.
+FOUR and FIVE selected no alternative arms and therefore produced exactly zero changed games, a controlled null. **SIX was the genuinely active test**: the public category target band 5-7 and odd source seat chose the H611 source-specific arm after training showed four rescues and two regressions on 28 exposed deals. On the 300 newly frozen deals, this arm was selected for 17 games and changed 13 actual transcripts. It rescued **one** H196 defeat but caused **four** regressions. H196 won **66/300** versus router **63/300**, both independent blocks negative (38 vs 36; 28 vs 27). Combined paired exact two-sided binomial p = **0.375**. The claimed training uplift (+2 wins) failed to generalize prospectively, with insufficient evidence of a population difference and certainly no champion promotion. [Complete literal verified SIX original cards and flags](H620_CAPTURED_ORIGINAL_SIX.json).
 
 ## New exact finite-sample theorem: six-key public router's maximal opportunity
 
@@ -30,9 +30,9 @@ Applied to the independently archived H620 original training source, the result 
 | --- | ---: | ---: | ---: |
 | FOUR, champion and 2 H609 modes, at most 3^6 public tables | 95/120 | **95/120** | **0** |
 | FIVE, champion plus 5 challengers, at most 6^6 public tables | 199/400 | **200/400** | **+1** |
-| SIX, champion plus 5 challengers | pending | pending | pending |
+| SIX, champion plus 5 challengers, all 6^6 maps | 94/400 | **96/400** | **+2** |
 
-Independent exhaustive enumerations cover all 81 actually populated FOUR key choices and all **46,656** FIVE six-key arm choices, matching the factorized maximum. The FIVE maximal gain is exactly one extra victory, achieved only by routing target band 5–7 and odd public source seat to the H611 learned source arm; this subgroup had just 7 cases, and correctly failed H620's predefined 12-case/2-net-win evidence threshold. It is not a justified prospective improvement.
+Independent exhaustive enumerations cover all 81 actually populated FOUR key choices and all **46,656** FIVE and **46,656 SIX** six-key arm choices, matching the factorized maximum. The FIVE maximal gain is exactly one extra victory, achieved only by routing target band 5–7 and odd public source seat to the H611 learned source arm; this subgroup had just 7 cases and failed H620's predefined 12-case/2-net-win evidence threshold. SIX's maximum +2 on its earlier 400 training deals is attained by the **same source arm and public category** (28 cases, four rescues/two regressions). The router therefore used precisely the *in-sample optimal* SIX table, but lost three net wins on fresh paired deals. This is concrete evidence of feature-level overfitting, not proof that all source-aware late coordination is doomed. It is not a justified prospective improvement.
 
 For contrast, the *illegal* H617 selector with perfect knowledge of each deal's final outcomes raised the same FIVE 400-deal H614 portfolio from 199 to 207 wins. The difference illustrates why finding a retrospectively winning arm is not enough: the tested lawful **coarse public history** identifies almost none of those opportunities without offsetting regressions. This conclusion is confined to six public features and the specified existing late-arm portfolio.
 
@@ -42,7 +42,7 @@ For contrast, the *illegal* H617 selector with perfect knowledge of each deal's 
 
 The previously pending H619 original FOUR counterfeited eighth-round count [verification job](https://github.com/udeudeude/solving-count-to-10/actions/runs/49077125814) has now completed successfully. H619 proves a false *schedule certificate*, not an unwinnable initial deal, and does not affect correctly run H384 legal results.
 
-**SIX H620 original game job remained in progress** when this note was written; no outcomes from it are claimed. Once it completes, archive its literal original source, compute the independent 6^6 public-key envelope, inspect the six-player test for unintended private-data access or off-support likelihood, then report the verified complete three-variant result.
+All **four** H620 source jobs completed successfully, including SIX's two original 150-deal complete-game physical replays and the independent 22-test skeptical suite ([verified job run](https://github.com/udeudeude/solving-count-to-10/actions/runs/49081933583)). Every 300-game test cohort was frozen independently of training before outcomes. [SIX full literal source archive](H620_CAPTURED_ORIGINAL_SIX.json). H621 dedicated FOUR/FIVE exact audit passed [here](https://github.com/udeudeude/solving-count-to-10/actions/runs/49082300304); all-count dedicated six-player replay of the exact public-key ceiling was queued [here](https://github.com/udeudeude/solving-count-to-10/actions/runs/49082463581) when appended, so separate SIX exhaustive 46,656-table JavaScript enumeration is independently reported but not yet claimed to have passed H621's dedicated remote job.
 
 Next different research direction: early, publicly attributable signaling *via otherwise useful or obsolete card choices* that actually changes the information available to the team before penultimate, while preserving a fully policy-conditioned posterior. Do not simply broaden the late holder-permission mask and expect a gain. Original championship holdouts untouched, H384/H398/H196 remain; the historical December 2–8 seven-day pilot is not retroactively rescored, and three-player two-card work remains secondary.
 
@@ -50,3 +50,7 @@ Next different research direction: early, publicly attributable signaling *via o
 
 Only games with exactly one previously publicly spent current-target card admit any alternative H620 arm action. In the FOUR training sample, **36/120** games are eligible; the champion has **8 defeats among those 36** and **17 defeats among 84 ineligible games**. In FIVE, **76/400** games are eligible; the champion has **29 defeats among those 76**, while **172 defeats among 324 ineligible games** cannot possibly be changed by *any* arm in this restricted portfolio. These are exact source counts, **not probabilities of rescues**: most eligible defeats may still be unrecoverable by the available arms. They explain one severe coverage bottleneck in addition to the near-zero public-key aggregate advantage. [H621 code](h621_exact_public_routing_envelope.py) now independently verifies these quantities.
 
+
+## Additional original physical eligibility bottleneck, SIX
+
+Of the 400 prior SIX training deals, **91** reach one of the eligible public keys; the remaining **309** use the forced champion arm. Of **306 H196 defeats**, **244 (79.7%)** lie in these ineligible games and hence cannot be rescued by *this particular restricted H620 late-arm router*, no matter how accurately its key-to-arm lookup is trained. Only **62** champion defeats are even eligible for alteration. These counts concern a fixed historical development sample and public key scheme, not all possible private-information strategies. Across FOUR/FIVE/SIX the ineligible champion defeats are respectively **17/25**, **172/201** and **244/306** in training. The reason for null is thus not only arm quality: this narrow feature seldom even triggers when losses occur.
