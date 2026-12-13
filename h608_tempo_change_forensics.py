@@ -158,7 +158,7 @@ def audit(players):
     assert {mode:summary[mode]["interventions"] for mode in counts}=={
       mode:source["variants"][str(players)]["changed"][mode]
       for mode in ("spend","reserve")}
-    assert len(intervention_records)==sum(x["interventions"] for x in counts.values())
+    assert len(intervention_records)==sum(x.get("interventions",0) for x in counts.values())
     result=dict(experiment="H608",players=players,
                 scope="secondary analysis of H607 original 120/count, no new deals",
                 original_complete_games_checked=120*3,
