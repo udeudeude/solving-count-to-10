@@ -1,0 +1,53 @@
+name: H635 exact success-filtered information and physical selection check
+on:
+  push:
+    paths:
+      - "h635_success_filtered_future_channel.py"
+      - "test_h635_success_filtered_future_channel.py"
+      - ".github/workflows/h635-success-filtered-future.yml"
+      - "h634_future_block_channel.py"
+  workflow_dispatch:
+jobs:
+  original-slots-and-independent-kl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Skeptical all-4060 slot and KL conditional independence tests
+        run: python -m unittest -v test_h635_success_filtered_future_channel
+  exact-selection-flip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact nine-block output, conditional populations and sign checks
+        run: |
+          python h635_success_filtered_future_channel.py > h635-results.jsonl
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=Path('h635-results.jsonl').read_text()
+          assert s.startswith('H635_EXACT ')
+          x=json.loads(s.split(' ',1)[1])
+          assert len(x['cases'])==4
+          for c in x['cases']:
+              assert len(c['curve'])==9
+              assert sum(c['paired_rank_one'].values())==4060
+              if c['players'] in (5,6):
+                  assert all(r['difference']<0 for r in c['curve'][:-1])
+                  assert c['curve'][-1]['difference']>0
+              else:
+                  assert all(r['difference']>0 for r in c['curve'])
+          print("H635 exact original selection flips validated")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h635-exact-success-filtered-curve
+          path: h635-results.jsonl
+          retention-days: 90
