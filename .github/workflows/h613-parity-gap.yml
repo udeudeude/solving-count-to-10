@@ -1,0 +1,26 @@
+name: H613 exact source-conditioned prior parity gap
+on:
+  push:
+    paths:
+      - "h613_public_parity_prior_gap.py"
+      - "test_h613_public_parity_prior_gap.py"
+      - "H613_EXACT_UNIFORM_PHYSICAL_PARITY_GAP.md"
+      - ".github/workflows/h613-parity-gap.yml"
+  workflow_dispatch:
+jobs:
+  independent-406-slot-enumerator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h613_public_parity_prior_gap
+  original-three-count-sharp-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h613_public_parity_prior_gap.py
