@@ -1,0 +1,44 @@
+name: Campaign third-row legal original SIX complete-game killer
+on:
+  push:
+    paths:
+      - 'campaign_third_belief_six.py'
+      - 'test_campaign_third_belief_six.py'
+      - 'exact_public_team_six.py'
+      - '.github/workflows/campaign-third-belief-six.yml'
+  workflow_dispatch:
+jobs:
+  original-physical-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Syntax check source and validate original physical likelihood
+        run: |
+          python -m py_compile campaign_third_belief_six.py exact_public_team_six.py test_campaign_third_belief_six.py
+          python -m unittest -v test_campaign_third_belief_six
+  original-paired-cohort:
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20817060000, 20817160000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Replay twelve original full games, champion and new-policy same deals
+        run: |
+          python -u campaign_third_belief_six.py --start ${{ matrix.start }} --games 12 > cohort-${{ matrix.start }}.jsonl
+          cat cohort-${{ matrix.start }}.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: campaign-third-six-${{ matrix.start }}-original
+          path: cohort-${{ matrix.start }}.jsonl
+          retention-days: 90
