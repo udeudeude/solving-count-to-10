@@ -1,0 +1,80 @@
+name: H637 original-deck tiered filler information and paired audits
+on:
+  push:
+    paths:
+      - 'h637_original_slot_weights.py'
+      - 'h637_tiered_filler_information.py'
+      - 'h637_original_opening_census.py'
+      - 'test_h637_tiered.py'
+      - '.github/workflows/h637-tiered-filler.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Original 142506 SIX physical slots, all-count legality and true-game replay
+        run: python -m unittest -v test_h637_tiered
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact original physical rank4-7 channel
+        run: |
+          python h637_tiered_filler_information.py > h637-exact.jsonl
+          python - <<'PY'
+          import json
+          a=[json.loads(x[len('H637_EXACT '):]) for x in open('h637-exact.jsonl')]
+          assert len(a)==9
+          for n in (4,5,6):
+              d={x['filler']:x for x in a if x['players']==n}
+              assert d['low']['mean_ranks_4_to_7']>d['alternating']['mean_ranks_4_to_7']>d['high']['mean_ranks_4_to_7']
+          print('Exact original weighted future-stock information verified')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h637-original-physical-exact
+          path: h637-exact.jsonl
+          retention-days: 90
+  cohorts:
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4,5,6]
+        start: [20643000000,20643100000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Original 12000 shuffled paired physical first rows
+        run: |
+          python h637_original_opening_census.py --players ${{ matrix.players }} --start ${{ matrix.start }} > h637-results.jsonl
+          python - <<'PY'
+          import json
+          r=json.loads(open('h637-results.jsonl').read()[len('H637_COHORT '):])
+          assert r['games']==12000
+          a=r['stats']
+          assert a['low']['through3']==a['high']['through3']==a['alternating']['through3']
+          assert a['alternating']['extinct']<a['low']['extinct']
+          assert a['alternating']['extinct']<a['high']['extinct']
+          for mode in ('low','high','alternating'):
+              for metric in ('through3','through4','extinct'):
+                  assert len(bytes.fromhex(r['flags_hex'][mode][metric]))==12000
+          print('Physical paired first-row replay checks pass')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h637-original-${{ matrix.players }}-${{ matrix.start }}
+          path: h637-results.jsonl
+          retention-days: 90
