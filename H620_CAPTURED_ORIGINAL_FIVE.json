@@ -1,0 +1,353 @@
+{
+  "source_job_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49081933583",
+  "source_job_id": 150978695309,
+  "source_commit": "da9607d9aa7175bec0a325212d243aee9ba0161e",
+  "extracted_unmodified": {
+    "evaluation": [
+      {
+        "champion_wins": 85,
+        "changed_public_transcripts": 0,
+        "exact_physical_replay": true,
+        "examples": {},
+        "flags_hex": {
+          "champion": "010001010100010101010001000101010101010100010100010101000001010001010100000101010001000101010000000001010001010001000001000001000100010001010000010100010000000000010001010101010101010000010100000000000100010101010000000001010001010101010100000000010100010000000101000101000101000100010100000101000000",
+          "router": "010001010100010101010001000101010101010100010100010101000001010001010100000101010001000101010000000001010001010001000001000001000100010001010000010100010000000000010001010101010101010000010100000000000100010101010000000001010001010101010100000000010100010000000101000101000101000100010100000101000000"
+        },
+        "games": 150,
+        "n": 5,
+        "paired": {
+          "delta_pp": 0,
+          "exact_p_two_sided": 1,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "public_arm_selections": {
+          "champion": 150
+        },
+        "router_wins": 85,
+        "start": 20620050000
+      },
+      {
+        "champion_wins": 91,
+        "changed_public_transcripts": 0,
+        "exact_physical_replay": true,
+        "examples": {},
+        "flags_hex": {
+          "champion": "000001010000000101000101000000010001010001010100000100010100000100010100010101010101010001000101010100000001010100000001010101010001010001010000000100010101010001000000010101010001010101010000000101010001010000010100010000000101000001010001000101010001010100010100010101010101010101000001000101000100",
+          "router": "000001010000000101000101000000010001010001010100000100010100000100010100010101010101010001000101010100000001010100000001010101010001010001010000000100010101010001000000010101010001010101010000000101010001010000010100010000000101000001010001000101010001010100010100010101010101010101000001000101000100"
+        },
+        "games": 150,
+        "n": 5,
+        "paired": {
+          "delta_pp": 0,
+          "exact_p_two_sided": 1,
+          "regressions": 0,
+          "rescues": 0
+        },
+        "public_arm_selections": {
+          "champion": 150
+        },
+        "router_wins": 91,
+        "start": 20620150000
+      }
+    ],
+    "experiment": "H620",
+    "limits": "Development comparison, not promotion; no virgin holdouts or hidden-hand access",
+    "masks": {
+      "pooled": 9,
+      "source": [
+        9,
+        13,
+        6,
+        3,
+        9
+      ]
+    },
+    "n": 5,
+    "rule": "A public route, shared by every seat and fixed before the penultimate row",
+    "training": {
+      "blocks": [
+        {
+          "games": 200,
+          "start": 20614050000,
+          "wins": {
+            "champion": 94,
+            "global": 90,
+            "obsolete": 89,
+            "source": 88,
+            "suppress": 84,
+            "turnstile": 86
+          }
+        },
+        {
+          "games": 200,
+          "start": 20614150000,
+          "wins": {
+            "champion": 105,
+            "global": 88,
+            "obsolete": 94,
+            "source": 91,
+            "suppress": 89,
+            "turnstile": 93
+          }
+        }
+      ],
+      "buckets": {
+        "None": {
+          "n": 324,
+          "scores": {
+            "champion": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 152
+            },
+            "global": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 152
+            },
+            "obsolete": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 152
+            },
+            "source": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 152
+            },
+            "suppress": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 152
+            },
+            "turnstile": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 152
+            }
+          },
+          "selected": "champion"
+        },
+        "band0_source0": {
+          "n": 4,
+          "scores": {
+            "champion": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 0
+            },
+            "global": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 0
+            },
+            "obsolete": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 0
+            },
+            "source": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 0
+            },
+            "suppress": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 0
+            },
+            "turnstile": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 0
+            }
+          },
+          "selected": "champion"
+        },
+        "band0_source1": {
+          "n": 3,
+          "scores": {
+            "champion": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 2
+            },
+            "global": {
+              "regressions": 2,
+              "rescues": 0,
+              "wins": 0
+            },
+            "obsolete": {
+              "regressions": 2,
+              "rescues": 0,
+              "wins": 0
+            },
+            "source": {
+              "regressions": 2,
+              "rescues": 0,
+              "wins": 0
+            },
+            "suppress": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 2
+            },
+            "turnstile": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 2
+            }
+          },
+          "selected": "champion"
+        },
+        "band1_source0": {
+          "n": 30,
+          "scores": {
+            "champion": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 16
+            },
+            "global": {
+              "regressions": 9,
+              "rescues": 3,
+              "wins": 10
+            },
+            "obsolete": {
+              "regressions": 6,
+              "rescues": 1,
+              "wins": 11
+            },
+            "source": {
+              "regressions": 8,
+              "rescues": 1,
+              "wins": 9
+            },
+            "suppress": {
+              "regressions": 7,
+              "rescues": 0,
+              "wins": 9
+            },
+            "turnstile": {
+              "regressions": 10,
+              "rescues": 0,
+              "wins": 6
+            }
+          },
+          "selected": "champion"
+        },
+        "band1_source1": {
+          "n": 7,
+          "scores": {
+            "champion": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 2
+            },
+            "global": {
+              "regressions": 1,
+              "rescues": 1,
+              "wins": 2
+            },
+            "obsolete": {
+              "regressions": 1,
+              "rescues": 1,
+              "wins": 2
+            },
+            "source": {
+              "regressions": 0,
+              "rescues": 1,
+              "wins": 3
+            },
+            "suppress": {
+              "regressions": 2,
+              "rescues": 0,
+              "wins": 0
+            },
+            "turnstile": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 2
+            }
+          },
+          "selected": "champion"
+        },
+        "band2_source0": {
+          "n": 15,
+          "scores": {
+            "champion": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 11
+            },
+            "global": {
+              "regressions": 4,
+              "rescues": 1,
+              "wins": 8
+            },
+            "obsolete": {
+              "regressions": 4,
+              "rescues": 1,
+              "wins": 8
+            },
+            "source": {
+              "regressions": 4,
+              "rescues": 1,
+              "wins": 8
+            },
+            "suppress": {
+              "regressions": 9,
+              "rescues": 3,
+              "wins": 5
+            },
+            "turnstile": {
+              "regressions": 6,
+              "rescues": 3,
+              "wins": 8
+            }
+          },
+          "selected": "champion"
+        },
+        "band2_source1": {
+          "n": 17,
+          "scores": {
+            "champion": {
+              "regressions": 0,
+              "rescues": 0,
+              "wins": 16
+            },
+            "global": {
+              "regressions": 11,
+              "rescues": 1,
+              "wins": 6
+            },
+            "obsolete": {
+              "regressions": 6,
+              "rescues": 0,
+              "wins": 10
+            },
+            "source": {
+              "regressions": 9,
+              "rescues": 0,
+              "wins": 7
+            },
+            "suppress": {
+              "regressions": 12,
+              "rescues": 1,
+              "wins": 5
+            },
+            "turnstile": {
+              "regressions": 8,
+              "rescues": 1,
+              "wins": 9
+            }
+          },
+          "selected": "champion"
+        }
+      },
+      "n_train": 400,
+      "route": {}
+    }
+  }
+}
