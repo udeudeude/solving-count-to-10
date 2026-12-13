@@ -89,9 +89,14 @@ def audit_game(n,seed):
                                   for s,v in row)
                     assert count_target(before,changed)==after
                     assert value<before and alternative<before
-                    # Both plays leave all ranks >= before unspent.
-                    assert Counter(v for v in hand if v>=before)==Counter(
-                        v for v in hand if v>=before)
+                    # Both choices preserve every currently or subsequently
+                    # needed physical rank, not merely the immediate count.
+                    baseline_left=Counter(hand)
+                    alternate_left=Counter(hand)
+                    baseline_left[value]-=1
+                    alternate_left[alternative]-=1
+                    assert all(baseline_left[v]==alternate_left[v]
+                               for v in range(before,11))
                     sites+=1
                     target_sites+=int(before in hand)
                     alphabet[len(obsolete)]+=1
