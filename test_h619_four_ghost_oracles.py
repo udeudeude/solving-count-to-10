@@ -66,6 +66,31 @@ class H619OriginalStandardGhostTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             omniscient_plan(GHOST_HANDS,count_by_round=8,time_limit=.05)
 
+
+    def test_two_rank_ghost_is_sharp_and_original_physical(self):
+        # Two unplayed long-seat cards can counterfeit TWO counting ranks.
+        rows=(
+            (1,2,3,4),(5,6,7,8),(9,9,10,10),
+            (1,1,2,2),(3,3,4,4),(5,5,6,6),(7,7,8,8),
+            (9,10),  # ILLEGAL eighth two-seat extension
+        )
+        physical=[[row[p] for row in rows if p<len(row)] for p in range(4)]
+        self.assertEqual(list(map(len,physical)),[8,8,7,7])
+        self.assertEqual(Counter(v for h in physical for v in h),
+                         Counter({v:3 for v in range(1,11)}))
+        self.assertEqual(independent_count(rows[:7]),9)
+        self.assertEqual(independent_count(rows),11)
+        def scripted(hand,target,history,seat,rng):
+            return rows[len(history)][seat]
+        won,history=play(physical,scripted,Random(8),
+                         trace=True,cards_per_turn=1)
+        self.assertFalse(won)
+        self.assertEqual(len(history),7)
+        self.assertEqual(history[-1][2],9)
+        self.assertFalse(replay_schedule(
+            physical,tuple(tuple(enumerate(row)) for row in rows)))
+        self.assertEqual(independent_replay(physical,rows),9)
+
     def test_five_six_limit_unchanged(self):
         for n,expected in ((5,6),(6,5)):
             hands=deal(n,Random(161900000+n))

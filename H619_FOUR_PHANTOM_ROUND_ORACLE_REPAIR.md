@@ -36,3 +36,22 @@ Committed atomic source changes to all three independently implemented oracle pa
 **Scientific impact:** This is a *certified validator/decision-rule defect*, not a measured degradation of the FOUR H384 legal champion, whose actual champion evaluation already uses a separate original seven-row engine. Earlier numerical FOUR omniscient feasibility claims that passed through one of the uncorrected all-eight-round solvers need fresh source verification; this bug does not tell us how many previous random deals were misclassified (possibly zero), nor does it invalidate appropriately deadline-constrained earlier results.
 
 No FIVE/SIX change in allowed rounds, no protected championship holds consumed, no retroactive seven-day pilot credit, no THREE two-distinct-card optimization. The next strongest research after verification is original FOUR exact physical oracle checks and newly precommitted legal, earlier cooperative protocols rather than retrospective false wins.
+
+## Sharp mathematical bound on the ghost's possible counting damage
+
+An eighth FOUR bookkeeping extension involves exactly **two** long-seat cards, so an illegal extra row can advance the target through **at most two** consecutive ranks. Consequently if a formerly unrestricted eight-row validator has a false-positive win that relies on its extra row, the legal seventh-row target must have been **9 or 10**, never 8 or below. This is a *necessary condition for that validator's false-positive witness*, not a sufficient condition for an entire original hand to be seven-round-infeasible.
+
+The bound is sharp using another exact original 30-card schedule:
+
+| Row | Seats 0–3, except the last row | Target afterward |
+| --- | --- | --- |
+| 1 | 1, 2, 3, 4 | 5 |
+| 2 | 5, 6, 7, 8 | 9 |
+| 3 | 9, 9, 10, 10 | 9 |
+| 4 | 1, 1, 2, 2 | 9 |
+| 5 | 3, 3, 4, 4 | 9 |
+| 6 | 5, 5, 6, 6 | 9 |
+| 7 | 7, 7, 8, 8 | **9: real game loses** |
+| 8, ILLEGAL | 9, 10 from seats0–1 | 11, *two false counting ranks* |
+
+Direct independent 30-card tally: every rank1..10 occurs exactly three times and the long-seat sizes remain8/8 versus7/7. The added skeptical unit test requires both oracles to report **failure** after seven legal FOUR rounds, despite the completed eighth-row bookkeeping target reaching11. This is sharper than the preregistered single-rank ghost and is a mathematical extension discovered afterward.
