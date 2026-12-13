@@ -1,0 +1,52 @@
+name: H633 exact rank-two information original physical audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "h633_rank_two_channel.py"
+      - "test_h633_rank_two_channel.py"
+      - ".github/workflows/h633-rank-two-channel.yml"
+jobs:
+  independent-original-physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently cross-count both three-rank occupancy enumerators
+        run: python -m unittest -v test_h633_rank_two_channel
+  literal-theorem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate exact original physical report
+        run: |
+          python h633_rank_two_channel.py > h633-results.jsonl
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=Path("h633-results.jsonl").read_text()
+          assert s.startswith("H633_EXACT ")
+          obj=json.loads(s.split(" ",1)[1])
+          assert obj["physical_rank1_rank2_placements"]==11875500
+          for row in obj["cases"]:
+              assert row["change_rank1_info_bits"] > 100*row["change_rank2_info_bits"]
+              assert row["change_rank2_info_bits"] > 0
+              assert row["old_given_unique"]["physical_mass"]==row["old"]["rank1_unique"]
+              assert row["new_given_unique"]["physical_mass"]==row["new"]["rank1_unique"]
+          assert len(obj["cases"])==4
+          assert obj["cases"][-1]["change_rank2_info_given_unique_bits"]<0
+          assert obj["cases"][-2]["change_rank2_info_given_unique_bits"]<0
+          print("H633 independent results validated",len(obj["cases"]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h633-original-rank2-exact
+          path: h633-results.jsonl
+          retention-days: 90
