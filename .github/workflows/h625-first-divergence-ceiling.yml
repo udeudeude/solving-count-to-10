@@ -1,0 +1,21 @@
+name: H625 exact original first-divergence theorem and physical skeptic
+on:
+  push:
+    paths:
+      - 'H625_FROZEN_FIRST_DIVERGENCE_CEILING.md'
+      - 'h625_first_divergence_ceiling.py'
+      - 'test_h625_first_divergence_ceiling.py'
+      - 'H623_CAPTURED_VERIFIED_OBSOLETE_ALPHABET.json'
+      - '.github/workflows/h625-first-divergence-ceiling.yml'
+  workflow_dispatch:
+jobs:
+  mathematical-and-physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h625_first_divergence_ceiling test_standard_four_five_six
+      - run: python -u h625_first_divergence_ceiling.py
