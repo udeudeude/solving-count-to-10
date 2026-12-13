@@ -48,6 +48,39 @@ class H622Tests(unittest.TestCase):
         self.assertIn((20620060040,1,0),diffs)
         self.assertIn((20620160102,1,0),diffs)
 
+
+    def test_archived_all_five_physical_fatality_certificates(self):
+        # Independent post-hoc audit: rank 1..10 each has only three copies.
+        # If all three of a STILL-NEEDED rank are public, no continuation
+        # from that partial physical history can ever complete the count.
+        raw=json.loads(Path(
+            "H622_CAPTURED_ORIGINAL_FIVE_DISCORDANCES.json").read_text())
+        witnesses=raw["extracted_unmodified"]["all_discordant_physical_witnesses"]
+        self.assertEqual(len(witnesses),5)
+        self.assertEqual(sum(w["champion_won"] for w in witnesses),4)
+        self.assertEqual(sum(w["routed_won"] for w in witnesses),1)
+        for w in witnesses:
+            hands=deal(6,Random(w["seed"]))
+            self.assertEqual(hands,w["initial_real_hands"])
+            for arm in ("champion","routed"):
+                hist=w[arm+"_complete_public_rows"]
+                self.assertEqual(independent_replay(hands,hist)>10,
+                                 w[arm+"_won"])
+                # First divergent prefix: prove actual physical impossibility
+                # from PUBLIC conservation alone, not from a policy forecast.
+                prefix=hist[:w["first_different_round_one_based"]]
+                target=prefix[-1][2]
+                spent=Counter(v for _before,row,_after in prefix
+                              for _seat,v in row)
+                fatal=tuple(v for v in range(target,11) if spent[v]==3)
+                self.assertEqual(list(fatal),
+                    w[arm+"_needed_rank_extinction_after_divergence"])
+                if arm=="routed" and not w["routed_won"]:
+                    self.assertTrue(fatal)
+                    self.assertLessEqual(target,10)
+                if arm=="routed" and w["routed_won"]:
+                    self.assertGreater(target,10)
+
     def test_source_chosen_rescue_and_regression_are_genuine_original(self):
         a=self.archive()
         masks=(a["masks"]["pooled"],tuple(a["masks"]["source"]))
