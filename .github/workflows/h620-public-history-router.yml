@@ -1,0 +1,46 @@
+name: H620 public-history full-game router original STANDARD
+on:
+  push:
+    paths:
+      - "H620_FROZEN_PUBLIC_HISTORY_ROUTER.md"
+      - "h620_public_history_router.py"
+      - "test_h620_public_history_router.py"
+      - ".github/workflows/h620-public-history-router.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h620_public_history_router test_game
+  original-four-paired-blocks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h620_public_history_router.py --players 4 --block 2 --games 150
+  original-five-paired-blocks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h620_public_history_router.py --players 5 --block 2 --games 150
+  original-six-paired-blocks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h620_public_history_router.py --players 6 --block 2 --games 150
