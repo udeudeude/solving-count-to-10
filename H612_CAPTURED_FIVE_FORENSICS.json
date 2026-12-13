@@ -1,0 +1,1945 @@
+{
+  "experiment": "H612",
+  "source_run_id": 49066591409,
+  "source_job_id": 150930247421,
+  "source_commit": "334b428436c05331735ffe024ad3fd6c4ab971ec",
+  "skeptical_source_job": "queued at archive",
+  "source_output": {
+    "all_games_original_physical_independent_replay": true,
+    "caveat": "same frozen H611 test deals; offline hidden ownership ONLY for diagnosis; no new strategy or trial",
+    "comparison": {
+      "delta_pp": -6,
+      "exact_p": 0.007537841796875,
+      "regressions": 15,
+      "rescues": 3
+    },
+    "experiment": "H612 retrospective H611 FIVE source forensics",
+    "games": 200,
+    "individual_changed_games": [
+      {
+        "champion_after_target": 10,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            3,
+            6,
+            1
+          ]
+        ],
+        "learned_after_target": 6,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          7
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 6,
+        "seed": 20611150409
+      },
+      {
+        "champion_after_target": 11,
+        "champion_penultimate": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            3,
+            9,
+            10
+          ]
+        ],
+        "learned_after_target": 9,
+        "learned_penultimate": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 9,
+        "seed": 20611150421
+      },
+      {
+        "champion_after_target": 8,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            3,
+            3,
+            8
+          ]
+        ],
+        "learned_after_target": 6,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          8
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 3,
+        "seed": 20611150422
+      },
+      {
+        "champion_after_target": 11,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            1,
+            5,
+            8
+          ],
+          [
+            2,
+            8,
+            9
+          ]
+        ],
+        "learned_after_target": 9,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          9
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 8,
+        "seed": 20611150427
+      },
+      {
+        "champion_after_target": 9,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            2,
+            4,
+            8
+          ]
+        ],
+        "learned_after_target": 4,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          5,
+          7,
+          8
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 4,
+        "seed": 20611150433
+      },
+      {
+        "champion_after_target": 11,
+        "champion_penultimate": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            3,
+            8,
+            10
+          ]
+        ],
+        "learned_after_target": 10,
+        "learned_penultimate": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          10
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 10,
+        "seed": 20611150437
+      },
+      {
+        "champion_after_target": 2,
+        "champion_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            1,
+            2,
+            7
+          ]
+        ],
+        "learned_after_target": 3,
+        "learned_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [
+          2,
+          5,
+          9
+        ],
+        "new_dead_needed_learned": [
+          5,
+          7,
+          9
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 2,
+        "seed": 20611150440
+      },
+      {
+        "champion_after_target": 6,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            0,
+            7,
+            6
+          ]
+        ],
+        "learned_after_target": 7,
+        "learned_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [
+          8,
+          10
+        ],
+        "new_dead_needed_learned": [
+          8,
+          10
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 6,
+        "seed": 20611150443
+      },
+      {
+        "champion_after_target": 10,
+        "champion_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            4,
+            8,
+            2
+          ]
+        ],
+        "learned_after_target": 8,
+        "learned_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          9
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 8,
+        "seed": 20611150450
+      },
+      {
+        "champion_after_target": 10,
+        "champion_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            0,
+            2,
+            7
+          ]
+        ],
+        "learned_after_target": 7,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          7
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 7,
+        "seed": 20611150471
+      },
+      {
+        "champion_after_target": 8,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            1,
+            6,
+            8
+          ]
+        ],
+        "learned_after_target": 6,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [
+          9
+        ],
+        "new_dead_needed_learned": [
+          7,
+          8,
+          9
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 6,
+        "seed": 20611150476
+      },
+      {
+        "champion_after_target": 9,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            2,
+            6,
+            4
+          ],
+          [
+            3,
+            10,
+            6
+          ]
+        ],
+        "learned_after_target": 9,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 6,
+        "seed": 20611150479
+      },
+      {
+        "champion_after_target": 8,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            0,
+            7,
+            6
+          ],
+          [
+            4,
+            6,
+            9
+          ]
+        ],
+        "learned_after_target": 7,
+        "learned_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          9
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 6,
+        "seed": 20611150494
+      },
+      {
+        "champion_after_target": 7,
+        "champion_penultimate": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            0,
+            9,
+            6
+          ],
+          [
+            4,
+            6,
+            7
+          ]
+        ],
+        "learned_after_target": 10,
+        "learned_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "learned_win": true,
+        "new_dead_needed_champion": [
+          9
+        ],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "rescue",
+        "pre_target": 6,
+        "seed": 20611150498
+      },
+      {
+        "champion_after_target": 11,
+        "champion_penultimate": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            0,
+            8,
+            7
+          ]
+        ],
+        "learned_after_target": 7,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          7,
+          9
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 7,
+        "seed": 20611150502
+      },
+      {
+        "champion_after_target": 10,
+        "champion_penultimate": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            3,
+            7,
+            10
+          ]
+        ],
+        "learned_after_target": 7,
+        "learned_penultimate": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          10
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 7,
+        "seed": 20611150509
+      },
+      {
+        "champion_after_target": 11,
+        "champion_penultimate": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            3,
+            9,
+            10
+          ]
+        ],
+        "learned_after_target": 10,
+        "learned_penultimate": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          10
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 10,
+        "seed": 20611150512
+      },
+      {
+        "champion_after_target": 11,
+        "champion_penultimate": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            3,
+            6,
+            10
+          ],
+          [
+            4,
+            10,
+            2
+          ]
+        ],
+        "learned_after_target": 11,
+        "learned_penultimate": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "learned_win": true,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 10,
+        "seed": 20611150525
+      },
+      {
+        "champion_after_target": 11,
+        "champion_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            2,
+            9,
+            8
+          ]
+        ],
+        "learned_after_target": 9,
+        "learned_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          10
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 9,
+        "seed": 20611150531
+      },
+      {
+        "champion_after_target": 5,
+        "champion_penultimate": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            4,
+            5,
+            2
+          ]
+        ],
+        "learned_after_target": 9,
+        "learned_penultimate": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 5,
+        "seed": 20611150537
+      },
+      {
+        "champion_after_target": 8,
+        "champion_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            3,
+            10,
+            8
+          ]
+        ],
+        "learned_after_target": 9,
+        "learned_penultimate": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 8,
+        "seed": 20611150545
+      },
+      {
+        "champion_after_target": 6,
+        "champion_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            1,
+            6,
+            7
+          ],
+          [
+            4,
+            6,
+            7
+          ]
+        ],
+        "learned_after_target": 6,
+        "learned_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [
+          6
+        ],
+        "new_dead_needed_learned": [
+          7
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 6,
+        "seed": 20611150546
+      },
+      {
+        "champion_after_target": 10,
+        "champion_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            0,
+            2,
+            7
+          ],
+          [
+            1,
+            7,
+            5
+          ]
+        ],
+        "learned_after_target": 10,
+        "learned_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "learned_win": true,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 7,
+        "seed": 20611150548
+      },
+      {
+        "champion_after_target": 7,
+        "champion_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            4,
+            6,
+            9
+          ]
+        ],
+        "learned_after_target": 6,
+        "learned_penultimate": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [
+          8
+        ],
+        "new_dead_needed_learned": [
+          8,
+          9
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 6,
+        "seed": 20611150570
+      },
+      {
+        "champion_after_target": 9,
+        "champion_penultimate": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            2,
+            9,
+            7
+          ]
+        ],
+        "learned_after_target": 10,
+        "learned_penultimate": [
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "learned_win": true,
+        "new_dead_needed_champion": [
+          9
+        ],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "rescue",
+        "pre_target": 9,
+        "seed": 20611150574
+      },
+      {
+        "champion_after_target": 8,
+        "champion_penultimate": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "champion_win": true,
+        "changed_seats": [
+          [
+            0,
+            7,
+            10
+          ],
+          [
+            1,
+            1,
+            7
+          ]
+        ],
+        "learned_after_target": 8,
+        "learned_penultimate": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [
+          10
+        ],
+        "offline_true_holder_type": "split",
+        "outcome": "regression",
+        "pre_target": 7,
+        "seed": 20611150587
+      },
+      {
+        "champion_after_target": 10,
+        "champion_penultimate": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            1,
+            10,
+            8
+          ],
+          [
+            4,
+            10,
+            1
+          ]
+        ],
+        "learned_after_target": 10,
+        "learned_penultimate": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "learned_win": false,
+        "new_dead_needed_champion": [
+          10
+        ],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "no_win_change",
+        "pre_target": 10,
+        "seed": 20611150591
+      },
+      {
+        "champion_after_target": 10,
+        "champion_penultimate": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "champion_win": false,
+        "changed_seats": [
+          [
+            3,
+            7,
+            10
+          ]
+        ],
+        "learned_after_target": 11,
+        "learned_penultimate": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "learned_win": true,
+        "new_dead_needed_champion": [],
+        "new_dead_needed_learned": [],
+        "offline_true_holder_type": "split",
+        "outcome": "rescue",
+        "pre_target": 10,
+        "seed": 20611150596
+      }
+    ],
+    "masks": [
+      9,
+      13,
+      6,
+      3,
+      9
+    ],
+    "players": 5,
+    "source_study": "H611",
+    "starts": [
+      20611150000,
+      20611150400
+    ],
+    "summary": {
+      "any_changed": 28,
+      "champ_newly_dead_needed": 9,
+      "changed_seats": 38,
+      "forced_target": 15,
+      "future_rank_involved": 20,
+      "learned_newly_dead_needed": 18,
+      "learned_target_advanced_less": 15,
+      "learned_target_advanced_more": 7,
+      "no_win_change": 10,
+      "obsolete_rank_involved": 18,
+      "regression": 15,
+      "rescue": 3,
+      "split_no_win_change": 10,
+      "split_regression": 15,
+      "split_rescue": 3,
+      "states_early_end": 14,
+      "states_other_public_multiplicity": 147,
+      "states_private_double": 4,
+      "states_split": 35,
+      "suppressed_target": 23
+    },
+    "train_status": {
+      "early_end": 12,
+      "other_public_multiplicity": 145,
+      "private_double": 4,
+      "split": 39
+    }
+  }
+}
