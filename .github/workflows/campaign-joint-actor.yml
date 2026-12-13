@@ -1,0 +1,40 @@
+name: Campaign outcome-trained decentralized actor all standard
+on:
+  push:
+    paths:
+      - 'campaign_joint_actor_killer.py'
+      - 'test_campaign_joint_actor_killer.py'
+      - '.github/workflows/campaign-joint-actor.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-legal-observations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_campaign_joint_actor_killer
+  legal-complete-original-team-games:
+    needs: skeptical-legal-observations
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Optimize ONLY on frozen training deals, then test two new complete-game development blocks
+        run: |
+          python -u campaign_joint_actor_killer.py --players ${{ matrix.players }} > campaign-joint-${{ matrix.players }}.jsonl
+          grep 'JOINT_ACTOR_' campaign-joint-${{ matrix.players }}.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: campaign-joint-actor-${{ matrix.players }}
+          path: campaign-joint-*.jsonl
+          retention-days: 90
