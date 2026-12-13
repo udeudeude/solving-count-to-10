@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "study": "CAMPAIGN_THIRD_BELIEF_SIX",
+  "date": "2026-12-13",
+  "source_run_id": 49167732678,
+  "source_run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49167732678",
+  "frozen_before_results": true,
+  "number_of_players": 6,
+  "rounds": 5,
+  "original_deck": {
+    "ranks": 10,
+    "copies_per_rank": 3,
+    "initial_cards_per_player": 5
+  },
+  "cohorts": [
+    {
+      "start": 20817060000,
+      "games": 12,
+      "job_id": 151251076889,
+      "conclusion": "success",
+      "wins": {
+        "H196": 2,
+        "new_third": 2
+      },
+      "flags_hex": {
+        "H196": "000000010000000000000001",
+        "new_third": "000000010000000000000001"
+      },
+      "rescues": 0,
+      "regressions": 0,
+      "paired_exact_p": 1,
+      "diagnostics": {
+        "actual_third_row_changed": 1,
+        "capped": 0,
+        "plan_accepted": 2,
+        "post_third_true_support_checked": 12,
+        "prefixes": 12,
+        "third_types_changed": 11
+      },
+      "witnesses": {
+        "first_changed_third_row": 20817060007
+      }
+    },
+    {
+      "start": 20817160000,
+      "games": 12,
+      "job_id": 151251076858,
+      "conclusion": "success",
+      "wins": {
+        "H196": 0,
+        "new_third": 0
+      },
+      "flags_hex": {
+        "H196": "000000000000000000000000",
+        "new_third": "000000000000000000000000"
+      },
+      "rescues": 0,
+      "regressions": 0,
+      "paired_exact_p": 1,
+      "diagnostics": {
+        "capped": 0,
+        "plan_accepted": 0,
+        "post_third_true_support_checked": 12,
+        "prefixes": 12,
+        "third_types_changed": 0
+      },
+      "witnesses": {}
+    }
+  ],
+  "skeptical_job_id": 151251076624,
+  "skeptical_conclusion": "success",
+  "skeptical_tests": 4,
+  "original_physical_replay": true,
+  "real_hypothetical_policy_likelihood_replayed": true,
+  "championship_qualification_holds_used": false,
+  "pooled": {
+    "games": 24,
+    "champion_wins": 2,
+    "challenger_wins": 2,
+    "rescues": 0,
+    "regressions": 0,
+    "accepted_public_plans": 2,
+    "actual_third_rows_changed": 1,
+    "post_third_true_support_checked": 24
+  }
+}
