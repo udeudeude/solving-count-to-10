@@ -31,6 +31,7 @@ def independent_replay(hands, schedule):
     """Independent public-reveal auditor; returns target and validates cards."""
     remaining = [Counter(h) for h in hands]
     target = 1
+    legal_rounds = min(map(len, hands)) if len(hands) == 4 else max(map(len, hands))
     for r, revealed in enumerate(schedule):
         active = [p for p, h in enumerate(hands) if r < len(h)]
         if len(active) != len(revealed):
@@ -39,6 +40,8 @@ def independent_replay(hands, schedule):
             if remaining[player][value] < 1:
                 raise AssertionError("used unavailable card")
             remaining[player][value] -= 1
+        if r >= legal_rounds:
+            continue  # FOUR's extra long-seat cards never count in the game.
         freq = Counter(revealed)
         while target <= 10 and freq[target] == 1:
             target += 1
@@ -63,10 +66,11 @@ def omniscient_plan(hands, time_limit=1.0, count_by_round=None):
         raise ValueError("must partition three copies of 1..10")
     if max(map(len, hands)) - min(map(len, hands)) > 1:
         raise ValueError("expected balanced initial deal")
-    rounds = max(map(len, hands))
-    deadline = rounds if count_by_round is None else count_by_round
-    if not isinstance(deadline, int) or not 1 <= deadline <= rounds:
-        raise ValueError('count_by_round must be between 1 and final round')
+    rounds = max(map(len, hands))  # full 30-card bookkeeping extension
+    legal_rounds = min(map(len, hands)) if players == 4 else rounds
+    deadline = legal_rounds if count_by_round is None else count_by_round
+    if not isinstance(deadline, int) or not 1 <= deadline <= legal_rounds:
+        raise ValueError('count_by_round must end within legal simultaneous rounds')
     copies = [Counter(hand) for hand in hands]
     x, counted = {}, {}
     n = 0

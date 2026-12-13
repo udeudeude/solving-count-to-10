@@ -78,7 +78,10 @@ def _fill_from_counting_events(hands, events):
             v: 3 for v in range(1, 11)}):
         raise AssertionError("lost or duplicated cards in matching")
     target = 1
-    for reveal in schedule:
+    # A FOUR extension schedules the two unplayed long-seat cards only
+    # as bookkeeping, never as a possible eighth counting round.
+    legal_rounds = min(map(len, hands)) if n == 4 else max(map(len, hands))
+    for reveal in schedule[:legal_rounds]:
         counts = Counter(reveal)
         while target <= 10 and counts[target] == 1:
             target += 1
@@ -96,7 +99,7 @@ def exact_matching_plan(hands, node_budget=200000):
     """
     minimum, _ = relaxed_counting_bound(hands)
     n = len(hands)
-    last_round = max(map(len, hands))
+    last_round = min(map(len, hands)) if n == 4 else max(map(len, hands))
     owners = [tuple(p for p, h in enumerate(hands) if value in h)
               for value in range(1, 11)]
     nodes = 0

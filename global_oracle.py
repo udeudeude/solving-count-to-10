@@ -38,7 +38,10 @@ def replay_schedule(hands, schedule, max_number=10):
             assert remaining[p][v] > 0
             remaining[p][v] -= 1
     assert all(not any(h.values()) for h in remaining)
-    return replay_prefix(schedule, max_number)
+    # The last two FOUR cards of the long seats are bookkeeping ONLY.
+    # The real game ends after seven full simultaneous four-seat rounds.
+    legal_rounds = min(map(len, hands)) if len(hands) == 4 else max(map(len, hands))
+    return replay_prefix(schedule[:legal_rounds], max_number)
 
 
 @dataclass
@@ -64,9 +67,12 @@ def solve_oracle(hands, max_number=10, time_limit=5., *,
     counts = [Counter(h) for h in hands]
     if {v for h in hands for v in h} != set(range(1, max_number+1)):
         raise ValueError("invalid number universe")
-    rounds = max(map(len, hands))
-    if max_win_rounds is not None and not 1 <= max_win_rounds <= rounds:
-        raise ValueError("invalid deadline")
+    rounds = max(map(len, hands))  # all original cards scheduled for bookkeeping
+    legal_rounds = min(map(len, hands)) if players == 4 else rounds
+    if max_win_rounds is None:
+        max_win_rounds = legal_rounds
+    if not 1 <= max_win_rounds <= legal_rounds:
+        raise ValueError("deadline exceeds legal STANDARD play rounds")
 
     x, y, col = {}, {}, 0
     for p in range(players):
