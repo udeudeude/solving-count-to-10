@@ -1,0 +1,49 @@
+name: H614 prospectively frozen pooled holder STANDARD original games
+on:
+  push:
+    paths:
+      - "h614_pooled_obsolete_original.py"
+      - "test_h614_pooled_obsolete_original.py"
+      - "H614_FROZEN_POOLED_OBSOLETE.md"
+      - ".github/workflows/h614-pooled-obsolete-original.yml"
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h614_pooled_obsolete_original test_standard_four_five_six test_h611_weighted_holder_atlas
+  original-four-observational:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h614_pooled_obsolete_original.py --players 4 --block 0
+      - run: python h614_pooled_obsolete_original.py --players 4 --block 1
+  original-five-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h614_pooled_obsolete_original.py --players 5 --block 0
+      - run: python h614_pooled_obsolete_original.py --players 5 --block 1
+  original-six-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h614_pooled_obsolete_original.py --players 6 --block 0
+      - run: python h614_pooled_obsolete_original.py --players 6 --block 1
