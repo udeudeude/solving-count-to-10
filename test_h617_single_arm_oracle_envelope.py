@@ -35,7 +35,7 @@ class H617Tests(unittest.TestCase):
         self.assertEqual(len(six["exclusive_rescues_by_arm"]["parity"]),1)
         five=analyze(5)
         self.assertIn(20614150166,five["exclusive_rescues_by_arm"]["global"])
-        self.assertIn(20614150195,five["all_champion_loss_rescues"])
+        self.assertIn("20614150195",five["all_champion_loss_rescues"])
         self.assertEqual(set(five["all_champion_loss_rescues"]["20614150195"]),
                          {"obsolete_only","parity"})
 
