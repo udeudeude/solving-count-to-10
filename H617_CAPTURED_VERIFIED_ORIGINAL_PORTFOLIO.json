@@ -1,0 +1,157 @@
+{
+  "experiment": "H617",
+  "run_id": 49076355621,
+  "independent_source_passed": true,
+  "results": [
+    {
+      "all_champion_loss_rescues": {
+        "20614050047": [
+          "global",
+          "parity"
+        ],
+        "20614050050": [
+          "source",
+          "global",
+          "parity"
+        ],
+        "20614050169": [
+          "source",
+          "global"
+        ],
+        "20614050198": [
+          "global",
+          "obsolete_only"
+        ],
+        "20614150117": [
+          "parity"
+        ],
+        "20614150123": [
+          "source",
+          "global",
+          "obsolete_only"
+        ],
+        "20614150166": [
+          "global"
+        ],
+        "20614150195": [
+          "obsolete_only",
+          "parity"
+        ]
+      },
+      "all_minimum_rescue_covers": [
+        [
+          "global",
+          "parity"
+        ]
+      ],
+      "best_subset_size": 2,
+      "exclusive_rescues_by_arm": {
+        "global": [
+          20614150166
+        ],
+        "obsolete_only": [],
+        "parity": [
+          20614150117
+        ],
+        "source": []
+      },
+      "experiment": "H617 retrospective single-arm oracle envelope",
+      "hindsight_single_arm_oracle_wins": 207,
+      "max_additional_rescues_in_this_frozen_portfolio": 8,
+      "n_original_development_deals": 400,
+      "observed_wins": {
+        "champion": 199,
+        "global": 178,
+        "obsolete_only": 183,
+        "parity": 179,
+        "source": 179
+      },
+      "players": 5,
+      "rescues_by_arm": {
+        "global": 6,
+        "obsolete_only": 3,
+        "parity": 4,
+        "source": 3
+      },
+      "seed_blocks": [
+        20614050000,
+        20614150000
+      ],
+      "warning": "Oracle sees the actual outcomes and is ILLEGAL as a live policy. This is an exact descriptive maximum for selecting ONE of five already-run complete-game policies for each of these 400 deals, not a population upper bound, not a bound on hybrids, not an independent holdout or evidence of achievable oracle gain."
+    },
+    {
+      "all_champion_loss_rescues": {
+        "20614060097": [
+          "source"
+        ],
+        "20614060145": [
+          "parity"
+        ],
+        "20614060175": [
+          "source",
+          "global",
+          "obsolete_only",
+          "parity"
+        ],
+        "20614160027": [
+          "source"
+        ],
+        "20614160057": [
+          "source"
+        ],
+        "20614160095": [
+          "source",
+          "global",
+          "obsolete_only",
+          "parity"
+        ],
+        "20614160190": [
+          "source"
+        ]
+      },
+      "all_minimum_rescue_covers": [
+        [
+          "source",
+          "parity"
+        ]
+      ],
+      "best_subset_size": 2,
+      "exclusive_rescues_by_arm": {
+        "global": [],
+        "obsolete_only": [],
+        "parity": [
+          20614060145
+        ],
+        "source": [
+          20614060097,
+          20614160027,
+          20614160057,
+          20614160190
+        ]
+      },
+      "experiment": "H617 retrospective single-arm oracle envelope",
+      "hindsight_single_arm_oracle_wins": 101,
+      "max_additional_rescues_in_this_frozen_portfolio": 7,
+      "n_original_development_deals": 400,
+      "observed_wins": {
+        "champion": 94,
+        "global": 85,
+        "obsolete_only": 87,
+        "parity": 88,
+        "source": 89
+      },
+      "players": 6,
+      "rescues_by_arm": {
+        "global": 2,
+        "obsolete_only": 2,
+        "parity": 3,
+        "source": 6
+      },
+      "seed_blocks": [
+        20614060000,
+        20614160000
+      ],
+      "warning": "Oracle sees the actual outcomes and is ILLEGAL as a live policy. This is an exact descriptive maximum for selecting ONE of five already-run complete-game policies for each of these 400 deals, not a population upper bound, not a bound on hybrids, not an independent holdout or evidence of achievable oracle gain."
+    }
+  ]
+}
