@@ -1,0 +1,7056 @@
+{
+  "experiment": "H605",
+  "source_run": 49050678557,
+  "source_head": "75366048b1d83f714a015ba920ce826f5f7ca2cf",
+  "source_jobs": {
+    "4": 150878753210,
+    "5": 150878752776,
+    "6": 150878753323
+  },
+  "independent_tests_job": 150878752979,
+  "independent_tests_pass": true,
+  "scope": "Selected H597 first-fatal original complete-information positions, not new random deal sample, not legal hidden-hand policy",
+  "variants": {
+    "4": {
+      "all_cases": [
+        {
+          "all_rectangles": 50,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340032,
+          "winning_rows": 14,
+          "witness_boxes": [
+            [
+              [
+                5,
+                8,
+                9
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                5,
+                8,
+                9
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                3,
+                6,
+                9
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                3,
+                6,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 8,
+          "players": 4,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589340035,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 19,
+          "bits": 2,
+          "components": 3,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340060,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                6,
+                9
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                3,
+                5,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6,
+                7
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 25,
+          "bits": 2,
+          "components": 3,
+          "exceeds_component_bound": false,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 24,
+          "players": 4,
+          "rank_silent": false,
+          "search_states": 4,
+          "seed": 20589340069,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                4,
+                6,
+                8
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589340073,
+          "winning_rows": 3,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                1
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                3,
+                10
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 82,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589340075,
+          "winning_rows": 17,
+          "witness_boxes": [
+            [
+              [
+                4,
+                5,
+                9
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                4,
+                5,
+                9
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 27,
+          "bits": 2,
+          "components": 1,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 4,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589340078,
+          "winning_rows": 10,
+          "witness_boxes": [
+            [
+              [
+                8,
+                10
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8,
+                10
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                10
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 14,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589340101,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                2,
+                3,
+                7
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                2,
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 15,
+          "bits": 1,
+          "components": 1,
+          "exceeds_component_bound": true,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589340102,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                7,
+                10
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                2
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 30,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 24,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589340104,
+          "winning_rows": 10,
+          "witness_boxes": [
+            [
+              [
+                6,
+                10
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                6,
+                10
+              ],
+              [
+                3,
+                7,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 3,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 12,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 2,
+          "seed": 20589340110,
+          "winning_rows": 2,
+          "witness_boxes": [
+            [
+              [
+                8,
+                10
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340112,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                6,
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6,
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                3,
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5
+              ],
+              [
+                3,
+                10
+              ]
+            ]
+          ]
+        }
+      ],
+      "at_least_two_bit_cases": 6,
+      "cases": 12,
+      "gap_cases": 6,
+      "gap_examples": [
+        {
+          "all_rectangles": 50,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340032,
+          "winning_rows": 14,
+          "witness_boxes": [
+            [
+              [
+                5,
+                8,
+                9
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                5,
+                8,
+                9
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                3,
+                6,
+                9
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                3,
+                6,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 19,
+          "bits": 2,
+          "components": 3,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340060,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                6,
+                9
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                3,
+                5,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6,
+                7
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 82,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589340075,
+          "winning_rows": 17,
+          "witness_boxes": [
+            [
+              [
+                4,
+                5,
+                9
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                4,
+                5,
+                9
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 27,
+          "bits": 2,
+          "components": 1,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 4,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589340078,
+          "winning_rows": 10,
+          "witness_boxes": [
+            [
+              [
+                8,
+                10
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8,
+                10
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                10
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 15,
+          "bits": 1,
+          "components": 1,
+          "exceeds_component_bound": true,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589340102,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                7,
+                10
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                2
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340112,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                6,
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6,
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                3,
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5
+              ],
+              [
+                3,
+                10
+              ]
+            ]
+          ]
+        }
+      ],
+      "maximal_mode_examples": [
+        {
+          "all_rectangles": 50,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340032,
+          "winning_rows": 14,
+          "witness_boxes": [
+            [
+              [
+                5,
+                8,
+                9
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                5,
+                8,
+                9
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                3,
+                6,
+                9
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                3,
+                6,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 19,
+          "bits": 2,
+          "components": 3,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340060,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                6,
+                9
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                3,
+                5,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6,
+                7
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589340112,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                6,
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                6,
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                3,
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5
+              ],
+              [
+                3,
+                10
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 25,
+          "bits": 2,
+          "components": 3,
+          "exceeds_component_bound": false,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 24,
+          "players": 4,
+          "rank_silent": false,
+          "search_states": 4,
+          "seed": 20589340069,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                4,
+                6,
+                8
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                6
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 82,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589340075,
+          "winning_rows": 17,
+          "witness_boxes": [
+            [
+              [
+                4,
+                5,
+                9
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                7,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                4,
+                5,
+                9
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 27,
+          "bits": 2,
+          "components": 1,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 4,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589340078,
+          "winning_rows": 10,
+          "witness_boxes": [
+            [
+              [
+                8,
+                10
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8,
+                10
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                10
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 16,
+          "players": 4,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589340073,
+          "winning_rows": 3,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                1
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                3,
+                10
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 14,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 36,
+          "players": 4,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589340101,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                2,
+                3,
+                7
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                2,
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        }
+      ],
+      "minimum_mode_histogram": {
+        "1": 2,
+        "2": 4,
+        "3": 3,
+        "4": 3
+      },
+      "original_rows": 296,
+      "players": 4,
+      "single_mode_cases": 2,
+      "sum_components": 22,
+      "sum_minimum_modes": 31,
+      "winning_rows": 93
+    },
+    "5": {
+      "all_cases": [
+        {
+          "all_rectangles": 12,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589350000,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                7,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 18,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589350003,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350008,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 16,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350009,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 9,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350023,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                4,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 2,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 16,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589350024,
+          "winning_rows": 2,
+          "witness_boxes": [
+            [
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                1
+              ],
+              [
+                9
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                5
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 6,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589350025,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 30,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589350026,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589350051,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                9
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                3
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                3
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                8
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350057,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 16,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350059,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 54,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589350066,
+          "winning_rows": 16,
+          "witness_boxes": [
+            [
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 16,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 2,
+          "seed": 20589350077,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                5
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350078,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 16,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350082,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ]
+            ]
+          ]
+        }
+      ],
+      "at_least_two_bit_cases": 3,
+      "cases": 15,
+      "gap_cases": 2,
+      "gap_examples": [
+        {
+          "all_rectangles": 18,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589350003,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 30,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589350026,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        }
+      ],
+      "maximal_mode_examples": [
+        {
+          "all_rectangles": 30,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589350026,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589350051,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                9
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                3
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                3
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                8
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 18,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 4,
+          "seed": 20589350003,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589350000,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                7,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 2,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 16,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589350024,
+          "winning_rows": 2,
+          "witness_boxes": [
+            [
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                1
+              ],
+              [
+                9
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                5
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 6,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589350025,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 54,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589350066,
+          "winning_rows": 16,
+          "witness_boxes": [
+            [
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 32,
+          "players": 5,
+          "rank_silent": false,
+          "search_states": 2,
+          "seed": 20589350008,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        }
+      ],
+      "minimum_mode_histogram": {
+        "1": 8,
+        "2": 4,
+        "3": 1,
+        "4": 2
+      },
+      "original_rows": 400,
+      "players": 5,
+      "single_mode_cases": 8,
+      "sum_components": 24,
+      "sum_minimum_modes": 27,
+      "winning_rows": 67
+    },
+    "6": {
+      "all_cases": [
+        {
+          "all_rectangles": 6,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589360007,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360008,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 54,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360012,
+          "winning_rows": 16,
+          "witness_boxes": [
+            [
+              [
+                4
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                2,
+                8
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 54,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360013,
+          "winning_rows": 16,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 1,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 16,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 2,
+          "seed": 20589360029,
+          "winning_rows": 1,
+          "witness_boxes": [
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 13,
+          "bits": 3,
+          "components": 5,
+          "exceeds_component_bound": true,
+          "k": 7,
+          "maximal_rectangles": 8,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 8,
+          "seed": 20589360034,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 3,
+          "components": 4,
+          "exceeds_component_bound": true,
+          "k": 6,
+          "maximal_rectangles": 6,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 7,
+          "seed": 20589360035,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9,
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9,
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 3,
+          "components": 4,
+          "exceeds_component_bound": true,
+          "k": 5,
+          "maximal_rectangles": 5,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 6,
+          "seed": 20589360036,
+          "winning_rows": 7,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 6,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 8,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589360040,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 6,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 16,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589360043,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360045,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 3,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 16,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 2,
+          "seed": 20589360051,
+          "winning_rows": 2,
+          "witness_boxes": [
+            [
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 24,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360054,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                6,
+                9
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                6,
+                9
+              ],
+              [
+                3
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 18,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360056,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 6,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 16,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 3,
+          "seed": 20589360063,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 30,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360067,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                1,
+                8
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 2,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360071,
+          "winning_rows": 2,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 18,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360072,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                2,
+                6
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 9,
+          "bits": 0,
+          "components": 1,
+          "exceeds_component_bound": false,
+          "k": 1,
+          "maximal_rectangles": 1,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 2,
+          "seed": 20589360073,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360085,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                5
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 2,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 16,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360092,
+          "winning_rows": 2,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 6,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360093,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                9
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                2
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                7
+              ],
+              [
+                1
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 5,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589360095,
+          "winning_rows": 7,
+          "witness_boxes": [
+            [
+              [
+                3
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                10
+              ]
+            ],
+            [
+              [
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360099,
+          "winning_rows": 3,
+          "witness_boxes": [
+            [
+              [
+                3,
+                6
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 9,
+          "bits": 2,
+          "components": 3,
+          "exceeds_component_bound": false,
+          "k": 3,
+          "maximal_rectangles": 3,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 4,
+          "seed": 20589360102,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360108,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360114,
+          "winning_rows": 3,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360115,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                10
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                6
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360116,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                8
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 2,
+          "bits": 1,
+          "components": 2,
+          "exceeds_component_bound": false,
+          "k": 2,
+          "maximal_rectangles": 2,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 3,
+          "seed": 20589360119,
+          "winning_rows": 2,
+          "witness_boxes": [
+            [
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                2
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        }
+      ],
+      "at_least_two_bit_cases": 13,
+      "cases": 30,
+      "gap_cases": 6,
+      "gap_examples": [
+        {
+          "all_rectangles": 13,
+          "bits": 3,
+          "components": 5,
+          "exceeds_component_bound": true,
+          "k": 7,
+          "maximal_rectangles": 8,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 8,
+          "seed": 20589360034,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 3,
+          "components": 4,
+          "exceeds_component_bound": true,
+          "k": 6,
+          "maximal_rectangles": 6,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 7,
+          "seed": 20589360035,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9,
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9,
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 3,
+          "components": 4,
+          "exceeds_component_bound": true,
+          "k": 5,
+          "maximal_rectangles": 5,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 6,
+          "seed": 20589360036,
+          "winning_rows": 7,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 30,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360067,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                1,
+                8
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360085,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                5
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 5,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 5,
+          "seed": 20589360095,
+          "winning_rows": 7,
+          "witness_boxes": [
+            [
+              [
+                3
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                10
+              ]
+            ],
+            [
+              [
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            [
+              [
+                3,
+                7
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        }
+      ],
+      "maximal_mode_examples": [
+        {
+          "all_rectangles": 13,
+          "bits": 3,
+          "components": 5,
+          "exceeds_component_bound": true,
+          "k": 7,
+          "maximal_rectangles": 8,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 8,
+          "seed": 20589360034,
+          "winning_rows": 9,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 12,
+          "bits": 3,
+          "components": 4,
+          "exceeds_component_bound": true,
+          "k": 6,
+          "maximal_rectangles": 6,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": true,
+          "search_states": 7,
+          "seed": 20589360035,
+          "winning_rows": 8,
+          "witness_boxes": [
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                9,
+                10
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                9,
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 3,
+          "components": 4,
+          "exceeds_component_bound": true,
+          "k": 5,
+          "maximal_rectangles": 5,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 6,
+          "seed": 20589360036,
+          "winning_rows": 7,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                2
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                10
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360008,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                6
+              ],
+              [
+                10
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                6
+              ],
+              [
+                6
+              ],
+              [
+                3
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 4,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360045,
+          "winning_rows": 4,
+          "witness_boxes": [
+            [
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                10
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 24,
+          "bits": 2,
+          "components": 4,
+          "exceeds_component_bound": false,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 64,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360054,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                6,
+                9
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                8
+              ],
+              [
+                7
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                6,
+                9
+              ],
+              [
+                3
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                7
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 30,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360067,
+          "winning_rows": 12,
+          "witness_boxes": [
+            [
+              [
+                1,
+                8
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                8
+              ],
+              [
+                9
+              ],
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "all_rectangles": 10,
+          "bits": 2,
+          "components": 2,
+          "exceeds_component_bound": true,
+          "k": 4,
+          "maximal_rectangles": 4,
+          "original_total_rows": 32,
+          "players": 6,
+          "rank_silent": false,
+          "search_states": 5,
+          "seed": 20589360085,
+          "winning_rows": 6,
+          "witness_boxes": [
+            [
+              [
+                7
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            [
+              [
+                7
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                6
+              ],
+              [
+                5
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            [
+              [
+                8
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6
+              ],
+              [
+                9
+              ],
+              [
+                7
+              ],
+              [
+                5
+              ]
+            ]
+          ]
+        }
+      ],
+      "minimum_mode_histogram": {
+        "1": 3,
+        "2": 14,
+        "3": 1,
+        "4": 9,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      },
+      "original_rows": 1144,
+      "players": 6,
+      "single_mode_cases": 3,
+      "sum_components": 77,
+      "sum_minimum_modes": 88,
+      "winning_rows": 186
+    }
+  }
+}
