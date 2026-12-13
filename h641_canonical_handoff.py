@@ -99,4 +99,94 @@ def main():
     put('RECURRING_RESEARCH.md',SUMMARY,True)
     put('RESEARCH_LOG.md',LOG)
     put('UNORTHODOX_HYPOTHESES_LEDGER.md',LEDGER)
-if __name__=='__main__':main()
+H642_MARK='2026-12-13 H642 exact all-16 FOUR charter Pareto frontier'
+H642_SHORT=('**DECEMBER 13 H642 NEW EXACT original FOUR 16-chart Pareto theorem '
+            '(registered independent GitHub verification):** '
+            '[complete mathematical and physically weighted original-card '
+            'report](H642_FOUR_EXACT_COLOR_PARETO_FRONTIER.md), '
+            '[all-16 reproducible exact code](h642_four_color_frontier.py), '
+            '[skeptical tests](test_h642_four_color_frontier.py). '
+            'Under the fixed H637 private role certificates, all 16 preagreed '
+            'LOW/HIGH seat assignments were exhaustively measured for BOTH '
+            'FIRST-ROW irreversible rank4..10 triple extinction and counting '
+            'through rank4. Earlier alternating LOW seats(0,2) has fatal '
+            'risk1.098144e-6 and through4 probability0.0554962. A NEW '
+            'LOW-seat pair (0,3) STRICTLY improves both: fatal risk '
+            '**9.72694568134e-7** and through4 probability **0.1648937759**. '
+            'This lowers fatal risk **4036.9-fold** vs uniform LOW '
+            '(risk0.003926649) while counting through4 on 16.49% rather '
+            'than 5.55% of all original FOUR deals. Exact five-chart '
+            'first-row Pareto frontier mask IDs 9/11/13/14/15, '
+            'not full-game success. This is a rigorously bounded charter '
+            'family, not proof of game optimality. No virgin championship '
+            'holdouts consumed, FOUR H384/FIVE H398/SIX H196 unchanged.\n\n')
+H642_LOG='''
+## 2026-12-13 H642 all-16 original FOUR first-row Pareto frontier (independent CI registered)
+
+After H639 confirmed first-row triple-extinction feasibility and H640 computed
+its exact original-physical probability, H642 exhaustively evaluated ALL 16
+preagreed LOW/HIGH fallback patterns across FOUR's original 8/8/7/7 hands
+with unchanged private rank1..3 H637 nominations and two-copy certificates.
+An integer dynamic program considers all original 30 labelled rank slots,
+counting both (1) first-row fatal triple extinction for ranks4..10 and
+(2) counting through rank4 in the first row (exactly one 1,2,3,4).
+The latter sums 24 mutually exclusive public seat permutations of ranks1..4.
+The former sums 28 disjoint rank and triple-seat extinction patterns.
+Same denominator 30!/(3!)^10 as H640, all exact integers.
+
+**Found a surprising strict TWO-OBJECTIVE marginal domination.** The original
+H637 alternating chart LOW seats0+2 has p(death)=0.00000109814402274
+and p(reach4)=0.0554962219540. Change ONLY the two LOW seats to 0+3:
+p(death)=**0.000000972694568134**, p(reach4)=**0.164893775907**.
+This is **2.971 times greater** rank4 progress at **11.42% less** risk
+of fatal future-rank triple extinction, and **4036.9-fold** less extinction
+than uniform LOW. Exact restricted Pareto frontier consists of masks
+9,11,13,14,15 (bit s denotes LOW seat s).
+A 50,000-shuffled-original-deal independent local diagnostic matched predicted
+first-row trends (mask9 8236 through4 versus predicted8245; mask5 2689
+versus predicted2775). These are new opening calculations, NOT actual
+whole-game wins, nor a pointwise superiority guarantee across all hands.
+H642 dedicated skeptical GitHub workflow is registered; do NOT report
+independent Actions PASS until checked. Next: separate genuinely coherent
+FOUR whole-game test with exact charter-conditioned posterior, not H262/H384
+tables transplanted under a different opening.
+
+Reproducible code: h642_four_color_frontier.py, skeptical physical engine
+checks: test_h642_four_color_frontier.py, full report:
+H642_FOUR_EXACT_COLOR_PARETO_FRONTIER.md. Strict legal seven FOUR rounds
+preserved; no championship holds or historic pilot rescoring; THREE secondary.
+'''
+H642_LEDGER='''
+### 2026-12-13 H642: re-color the communication graph, not its alphabet
+
+Counterintuitive exact result: among all 16 first-row LOW/HIGH assignments
+under H637 private rank1..3 charter, changing LOW seats from (0,2) to (0,3)
+in FOUR improves immediate rank4 count probability by 2.971-fold AND
+reduces first-row fatal needed-rank death by 11.42%; risk drops 4036.9-fold
+relative to universal LOW. Why? Player roles and unequal 8/8/7/7 hand
+sizes matter even when the action alphabet is unchanged. This is exact
+limited-original-deal first-row Pareto dominance, NOT complete-game
+dominance. Five marginally nondominated masks: 9,11,13,14,15.
+The proposed next falsifier uses new original paired complete-game
+FOUR deals, fully reconditioned original 30-card fourth/final row beliefs.
+Source: H642_FOUR_EXACT_COLOR_PARETO_FRONTIER.md.
+'''
+
+def append_h642(name,content,prepend=False):
+    p=ROOT/name
+    old=p.read_text(encoding='utf-8')
+    if H642_MARK in old:
+        print('H642_ALREADY_PRESENT',name)
+        return
+    p.write_text((H642_MARK+'\n'+content+'\n'+old) if prepend
+                 else (old+'\n'+H642_MARK+'\n'+content),encoding='utf-8')
+    print('H642_APPENDED',name)
+
+def main_all():
+    main()
+    append_h642('README.md',H642_SHORT,True)
+    append_h642('RECURRING_RESEARCH.md',H642_SHORT,True)
+    append_h642('RESEARCH_LOG.md',H642_LOG)
+    append_h642('UNORTHODOX_HYPOTHESES_LEDGER.md',H642_LEDGER)
+if __name__=='__main__':main_all()
+
