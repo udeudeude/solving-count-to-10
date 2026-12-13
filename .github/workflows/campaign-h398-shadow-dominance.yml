@@ -1,0 +1,40 @@
+name: Campaign FIVE H398 exact counterfactual dominance killer
+on:
+  push:
+    paths:
+      - campaign_h398_terminal_dominance.py
+      - test_campaign_h398_terminal_dominance.py
+      - .github/workflows/campaign-h398-shadow-dominance.yml
+  workflow_dispatch:
+
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify actual H398 fourth-row memory, real original deals, physical terminal payoff
+        run: python -m unittest -v test_campaign_h398_terminal_dominance
+  original-deal-killer:
+    needs: skeptical
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20713120000, 20713130000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run all 25 previously frozen complete original FIVE games with independent physical replay
+        run: python -u campaign_h398_terminal_dominance.py --start ${{ matrix.start }} --games 25 | tee h398-dominance-${{ matrix.start }}.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h398-dominance-${{ matrix.start }}
+          path: h398-dominance-${{ matrix.start }}.txt
+          retention-days: 90
