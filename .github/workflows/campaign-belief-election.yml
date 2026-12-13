@@ -1,0 +1,33 @@
+name: Campaign nonlinear belief election skeptical development
+on:
+  push:
+    paths:
+      - campaign_belief_election.py
+      - campaign_belief_election_development.py
+      - test_campaign_belief_election.py
+      - .github/workflows/campaign-belief-election.yml
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest test_campaign_belief_election.py -v
+  actual-original-games:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently replay two disjoint 300-deal development cohorts
+        run: python campaign_belief_election_development.py --players \${{ matrix.players }}
