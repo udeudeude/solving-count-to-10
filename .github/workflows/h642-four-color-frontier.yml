@@ -1,0 +1,26 @@
+name: H642 all sixteen exact FOUR future-rank risk and rank-four progress Pareto charts
+on:
+  push:
+    paths:
+      - 'h642_four_color_frontier.py'
+      - 'test_h642_four_color_frontier.py'
+      - '.github/workflows/h642-four-color-frontier.yml'
+  workflow_dispatch:
+jobs:
+  exact-and-independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test integer original-slot weights, exact sixteen-chart frontier, independent shuffles
+        run: python -m unittest -v test_h642_four_color_frontier
+      - name: Export complete all-sixteen exact probability table
+        run: python h642_four_color_frontier.py > h642-four-color-frontier.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h642-four-original-exact-sixteen-color-charts
+          path: h642-four-color-frontier.jsonl
+          retention-days: 90
