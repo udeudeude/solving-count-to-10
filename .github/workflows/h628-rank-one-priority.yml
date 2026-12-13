@@ -1,0 +1,37 @@
+name: H628 exact rank-one opening and original first-row comparison
+on:
+  push:
+    paths:
+      - 'h628_exact_rank_one_priority.py'
+      - 'test_h628_exact_rank_one_priority.py'
+      - 'H628_FROZEN_RANK_ONE_PRIORITY.md'
+      - '.github/workflows/h628-rank-one-priority.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_standard_four_five_six test_h628_exact_rank_one_priority
+  experiments:
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [4, 5, 6]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h628_exact_rank_one_priority.py --players ${{ matrix.n }} --games 10000 --output H628_RUNTIME_${{ matrix.n }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: H628-original-${{ matrix.n }}-two-blocks
+          path: H628_RUNTIME_${{ matrix.n }}.json
+          retention-days: 90
