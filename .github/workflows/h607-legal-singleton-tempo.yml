@@ -1,0 +1,73 @@
+name: H607 legal singleton tempo on original 4-5-6 STANDARD
+on:
+  push:
+    paths:
+      - "H607_FROZEN_LEGAL_SINGLETON_TEMPO.md"
+      - "h607_singleton_tempo.py"
+      - "test_h607_singleton_tempo.py"
+      - ".github/workflows/h607-legal-singleton-tempo.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_standard_four_five_six test_h607_singleton_tempo
+  four-block-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h607_singleton_tempo.py --players 4 --start 20607040000 --games 60
+  four-block-b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h607_singleton_tempo.py --players 4 --start 20607040100 --games 60
+  five-block-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h607_singleton_tempo.py --players 5 --start 20607050000 --games 60
+  five-block-b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h607_singleton_tempo.py --players 5 --start 20607050100 --games 60
+  six-block-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h607_singleton_tempo.py --players 6 --start 20607060000 --games 60
+  six-block-b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h607_singleton_tempo.py --players 6 --start 20607060100 --games 60
