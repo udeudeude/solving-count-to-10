@@ -1,0 +1,27 @@
+name: H621 exact public-router empirical envelope
+on:
+  push:
+    paths:
+      - "h621_exact_public_routing_envelope.py"
+      - "test_h621_exact_public_routing_envelope.py"
+      - "H620_CAPTURED_ORIGINAL_FOUR.json"
+      - "H620_CAPTURED_ORIGINAL_FIVE.json"
+      - "H620_CAPTURED_ORIGINAL_SIX.json"
+      - ".github/workflows/h621-exact-public-router-envelope.yml"
+  workflow_dispatch:
+jobs:
+  exact-independent-source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h621_exact_public_routing_envelope
+      - run: python -u h621_exact_public_routing_envelope.py --players 4 5
+      - name: Original SIX when captured
+        run: |
+          if test -f H620_CAPTURED_ORIGINAL_SIX.json; then
+            python -u h621_exact_public_routing_envelope.py --players 4 5 6
+          fi
