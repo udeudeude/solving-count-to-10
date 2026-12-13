@@ -247,6 +247,12 @@ class CampaignThirdCoherentSix:
         if len(history) < 3:
             return CampaignThirdOpening()(hand,target,history,seat,rng)
         if len(history) == 3 and len(hand) == 2:
+            # If the entire publicly agreed third table is empty, the third
+            # charter is IDENTICAL to H196 for every compatible private hand.
+            # Retain its proven original-policy-conditioned endgame exactly.
+            third_table,_third_meta = shared_third_plan(tuple(history[:2]))
+            if not third_table:
+                return champion_standard(6)(hand,target,history,seat,rng)
             from exact_public_team_six import exact_public_team_plan_six
             tables,mass,stats = exact_public_team_plan_six(
                 tuple(history),10000,2,"best",
