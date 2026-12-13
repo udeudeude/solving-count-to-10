@@ -1,6 +1,6 @@
 # H619: genuine FOUR STANDARD illegal eighth-count certificate, corrected omniscient oracles
 
-December 13, 2026. [Frozen before implementation](H619_FROZEN_FOUR_GHOST_ORACLE_RULE_AUDIT.md) · [source unit tests](test_h619_four_ghost_oracles.py) · [dedicated GitHub independent oracle checks](https://github.com/udeudeude/solving-count-to-10/actions/runs/49076805529).
+December 13, 2026. [Frozen before implementation](H619_FROZEN_FOUR_GHOST_ORACLE_RULE_AUDIT.md) · [source unit tests](test_h619_four_ghost_oracles.py) · [dedicated GitHub independent oracle checks](https://github.com/udeudeude/solving-count-to-10/actions/runs/49077125814).
 
 ## Exact physically valid counterexample against a *schedule validator*
 
@@ -31,7 +31,7 @@ Committed atomic source changes to all three independently implemented oracle pa
 2. Both mixed-integer oracle searches may retain the eighth row solely to place unused long-seat cards for internal mathematical convenience, but their last allowed *counted* round defaults to **7**, and callers requesting `max_win_rounds=8` or `count_by_round=8` for FOUR receive a clear exception.
 3. The pure-standard-library exhaustive scheduler bounds FOUR counting-event search to seven, and its independent constructed-schedule replay ignores the noncounting bookkeeping row8.
 
-[H619 atomic three-oracle patch](https://github.com/udeudeude/solving-count-to-10/commit/e2687fd946d73a80209d02a9bc784f1c7cb3b029) · [dedicated skeptical source workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/49076805529). New tests include the exact counterfeit witness, original `game.play` refusal of illegal eighth play, explicit eight-round deadline rejection, and a previously established genuinely legal seven-row win with a full-deck extension. The dedicated run must PASS before attributing independent test verification.
+[H619 atomic three-oracle patch](https://github.com/udeudeude/solving-count-to-10/commit/eafa896435d2ac126f5ff7310734fcd55f3997d6) · [dedicated skeptical source workflow](https://github.com/udeudeude/solving-count-to-10/actions/runs/49077125814). New tests include the exact counterfeit witness, original `game.play` refusal of illegal eighth play, explicit eight-round deadline rejection, and a previously established genuinely legal seven-row win with a full-deck extension. The dedicated run must PASS before attributing independent test verification.
 
 **Scientific impact:** This is a *certified validator/decision-rule defect*, not a measured degradation of the FOUR H384 legal champion, whose actual champion evaluation already uses a separate original seven-row engine. Earlier numerical FOUR omniscient feasibility claims that passed through one of the uncorrected all-eight-round solvers need fresh source verification; this bug does not tell us how many previous random deals were misclassified (possibly zero), nor does it invalidate appropriately deadline-constrained earlier results.
 
@@ -55,3 +55,5 @@ The bound is sharp using another exact original 30-card schedule:
 | 8, ILLEGAL | 9, 10 from seats0–1 | 11, *two false counting ranks* |
 
 Direct independent 30-card tally: every rank1..10 occurs exactly three times and the long-seat sizes remain8/8 versus7/7. The added skeptical unit test requires both oracles to report **failure** after seven legal FOUR rounds, despite the completed eighth-row bookkeeping target reaching11. This is sharper than the preregistered single-rank ghost and is a mathematical extension discovered afterward.
+
+**Implementation provenance correction:** An initial code-assembly commit placed the patched content under extensionless filenames, leaving the actual Python modules unchanged; this was detected by independently fetching the repository paths and **corrected in commit [eafa896](https://github.com/udeudeude/solving-count-to-10/commit/eafa896435d2ac126f5ff7310734fcd55f3997d6)**, which verifies all three actual .py paths contain the seven-round logic and deletes the three accidental files. The correct new [CI run 49077125814](https://github.com/udeudeude/solving-count-to-10/actions/runs/49077125814) must be assessed before declaring independently passed testing; earlier runs checked an unpatched source state.
