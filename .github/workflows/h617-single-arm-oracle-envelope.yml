@@ -1,0 +1,21 @@
+name: H617 exact hindsight original FIVE SIX portfolio envelope
+on:
+  push:
+    paths:
+      - "h617_single_arm_oracle_envelope.py"
+      - "test_h617_single_arm_oracle_envelope.py"
+      - "H614_CAPTURED_VERIFIED_SIX.json"
+      - "H614_CAPTURED_VERIFIED_FOUR_FIVE.json"
+      - ".github/workflows/h617-single-arm-oracle-envelope.yml"
+  workflow_dispatch:
+jobs:
+  exact-and-skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h617_single_arm_oracle_envelope
+      - run: python h617_single_arm_oracle_envelope.py
