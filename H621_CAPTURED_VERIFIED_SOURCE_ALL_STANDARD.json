@@ -1,0 +1,333 @@
+{
+  "source_job_id": 150980343752,
+  "source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49082463581",
+  "independently_executed_python_unit_tests": 4,
+  "source_sha": "12661bab2f32442cecd633bd9b85848a9027d96b",
+  "original_program_output": {
+    "experiment": "H621",
+    "original_verified_source": true,
+    "variants": [
+      {
+        "best_arm_by_public_key": {
+          "None": "champion",
+          "band1_source0": "champion",
+          "band1_source1": "champion",
+          "band2_source0": "champion",
+          "band2_source1": "champion"
+        },
+        "champion_wins": 95,
+        "details": {
+          "None": {
+            "arm_deltas": {
+              "champion": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 67,
+            "best_arm": "champion",
+            "champion": 67,
+            "n": 84
+          },
+          "band1_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 6,
+            "best_arm": "champion",
+            "champion": 6,
+            "n": 9
+          },
+          "band1_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 3,
+            "best_arm": "champion",
+            "champion": 3,
+            "n": 4
+          },
+          "band2_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 12,
+            "best_arm": "champion",
+            "champion": 12,
+            "n": 15
+          },
+          "band2_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 7,
+            "best_arm": "champion",
+            "champion": 7,
+            "n": 8
+          }
+        },
+        "eligible_champion_losses": 8,
+        "eligible_games": 36,
+        "immutable_ineligible_champion_losses": 17,
+        "in_sample_gain": 0,
+        "players": 4,
+        "public_bucket_oracle_wins": 95,
+        "scope": "exact *in-sample* ceiling for 6-key constant-arm maps, not an oracle for novel policies, private hands or new deals",
+        "total_possible_six_key_maps": 729,
+        "train_games": 120,
+        "unrealistic_all_eligible_rescued_ceiling": 103
+      },
+      {
+        "best_arm_by_public_key": {
+          "None": "champion",
+          "band0_source0": "champion",
+          "band0_source1": "champion",
+          "band1_source0": "champion",
+          "band1_source1": "source",
+          "band2_source0": "champion",
+          "band2_source1": "champion"
+        },
+        "champion_wins": 199,
+        "details": {
+          "None": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": 0,
+              "obsolete": 0,
+              "source": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 152,
+            "best_arm": "champion",
+            "champion": 152,
+            "n": 324
+          },
+          "band0_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": 0,
+              "obsolete": 0,
+              "source": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 0,
+            "best_arm": "champion",
+            "champion": 0,
+            "n": 4
+          },
+          "band0_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": -2,
+              "obsolete": -2,
+              "source": -2,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 2,
+            "best_arm": "champion",
+            "champion": 2,
+            "n": 3
+          },
+          "band1_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": -6,
+              "obsolete": -5,
+              "source": -7,
+              "suppress": -7,
+              "turnstile": -10
+            },
+            "best": 16,
+            "best_arm": "champion",
+            "champion": 16,
+            "n": 30
+          },
+          "band1_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": 0,
+              "obsolete": 0,
+              "source": 1,
+              "suppress": -2,
+              "turnstile": 0
+            },
+            "best": 3,
+            "best_arm": "source",
+            "champion": 2,
+            "n": 7
+          },
+          "band2_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": -3,
+              "obsolete": -3,
+              "source": -3,
+              "suppress": -6,
+              "turnstile": -3
+            },
+            "best": 11,
+            "best_arm": "champion",
+            "champion": 11,
+            "n": 15
+          },
+          "band2_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": -10,
+              "obsolete": -6,
+              "source": -9,
+              "suppress": -11,
+              "turnstile": -7
+            },
+            "best": 16,
+            "best_arm": "champion",
+            "champion": 16,
+            "n": 17
+          }
+        },
+        "eligible_champion_losses": 29,
+        "eligible_games": 76,
+        "immutable_ineligible_champion_losses": 172,
+        "in_sample_gain": 1,
+        "players": 5,
+        "public_bucket_oracle_wins": 200,
+        "scope": "exact *in-sample* ceiling for 6-key constant-arm maps, not an oracle for novel policies, private hands or new deals",
+        "total_possible_six_key_maps": 46656,
+        "train_games": 400,
+        "unrealistic_all_eligible_rescued_ceiling": 228
+      },
+      {
+        "best_arm_by_public_key": {
+          "None": "champion",
+          "band0_source0": "champion",
+          "band0_source1": "champion",
+          "band1_source0": "champion",
+          "band1_source1": "source",
+          "band2_source0": "champion",
+          "band2_source1": "champion"
+        },
+        "champion_wins": 94,
+        "details": {
+          "None": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": 0,
+              "obsolete": 0,
+              "source": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 65,
+            "best_arm": "champion",
+            "champion": 65,
+            "n": 309
+          },
+          "band0_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": 0,
+              "obsolete": 0,
+              "source": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 0,
+            "best_arm": "champion",
+            "champion": 0,
+            "n": 6
+          },
+          "band0_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": 0,
+              "obsolete": 0,
+              "source": 0,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 0,
+            "best_arm": "champion",
+            "champion": 0,
+            "n": 9
+          },
+          "band1_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": -5,
+              "obsolete": -3,
+              "source": -4,
+              "suppress": -1,
+              "turnstile": -3
+            },
+            "best": 11,
+            "best_arm": "champion",
+            "champion": 11,
+            "n": 35
+          },
+          "band1_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": -1,
+              "obsolete": -1,
+              "source": 2,
+              "suppress": -5,
+              "turnstile": 0
+            },
+            "best": 13,
+            "best_arm": "source",
+            "champion": 11,
+            "n": 28
+          },
+          "band2_source0": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": 0,
+              "obsolete": 0,
+              "source": -1,
+              "suppress": 0,
+              "turnstile": 0
+            },
+            "best": 1,
+            "best_arm": "champion",
+            "champion": 1,
+            "n": 1
+          },
+          "band2_source1": {
+            "arm_deltas": {
+              "champion": 0,
+              "global": -3,
+              "obsolete": -3,
+              "source": -2,
+              "suppress": -4,
+              "turnstile": -3
+            },
+            "best": 6,
+            "best_arm": "champion",
+            "champion": 6,
+            "n": 12
+          }
+        },
+        "eligible_champion_losses": 62,
+        "eligible_games": 91,
+        "immutable_ineligible_champion_losses": 244,
+        "in_sample_gain": 2,
+        "players": 6,
+        "public_bucket_oracle_wins": 96,
+        "scope": "exact *in-sample* ceiling for 6-key constant-arm maps, not an oracle for novel policies, private hands or new deals",
+        "total_possible_six_key_maps": 46656,
+        "train_games": 400,
+        "unrealistic_all_eligible_rescued_ceiling": 156
+      }
+    ]
+  }
+}
