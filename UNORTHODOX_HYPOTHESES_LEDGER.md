@@ -1816,3 +1816,52 @@ This probability equals one **if and only if** W is the complete Cartesian produ
 ## December 13 H626: Move the proven fatality veto earlier, not later (FALSIFIED on new original deals)
 
 This is an explicit *contrarian hypothesis*, not a new proof: perhaps the first early action guaranteed to destroy the baseline's victory is the safest opportunity to change course. Earlier H223 proved the local sole-copy capacity/private-predecessor fatality certificate, and H382 late application found no rescues. H626 applied that certificate to first rounds of each PRIMARY FOUR/FIVE/SIX STANDARD variant, with three precommitted legal arms and TWO separate NEW 150-deal original blocks/count. Every one of the seven source/test jobs PASSED: [full original and tests](https://github.com/udeudeude/solving-count-to-10/actions/runs/49098166089) · [complete verified report](H626_VERIFIED_EARLY_DOOM_NEGATIVE_RESULTS.md) · [per-seed literal archive](H626_CAPTURED_VERIFIED_ORIGINAL_STANDARD.json). Wins FOUR235/300, FIVE158/300, SIX67/300 for incumbent and all 3 challengers, zero rescues/regressions. Capacity-gap veto actually changed 0,3,2 games by count; no obsolete-only changes. FIVE had 15 attempted invalid-old-posterior fallback actions per gap/dual arm. **Outcome: failed to improve any qualified champion**, even moving the certificate earlier. No virgin holdout or historical seven-day pilot changed. **Next unconventional direction:** proactive, deliberately nonmyopic information-bearing openings that alter *the distribution of later inferences*, with explicit public attribution and a properly conditioned original-deal Bayesian continuation. Rather than protecting the last copy, try shaping which players can infer one another's candidate ranks BEFORE the collision. THREE 2-card remains secondary.
+
+
+
+### 2026-12-13 H637/H638: seat coloring as an error-dispersing resource code
+
+Hypothesis: borrow frequency-reuse coloring from communication networks.
+Predeal even seats spend low filler, odd seats high filler, rather than every
+player spending from the same side. Exact local ownership-information ranks
+LOW > MIXED > HIGH on all FOUR/FIVE/SIX, yet SIX first-row rank4 progress is
+MIXED 2898 > LOW 2513 > HIGH 5, while fatal future-rank extinction falls
+from LOW 3893 or HIGH 3751 to MIXED 406 out of 24,000 same-deal originals.
+FOUR is an immediate counterexample to indiscriminate generalization:
+through4 collapses LOW 5295 -> MIXED 1351, even though future extinction
+falls 92 -> 0. **Status:** empirically promising SIX first-row mechanism,
+not actual whole-game victory. Full correct-posterior H638 test preregistered
+on fresh seeds, pending verified outcomes. Source: H637_TIERED_FILLER_INFORMATION_AND_COLLISION_ATLAS.md.
+
+2026-12-13 H639/H640 exact physical FOUR first-row extinction probability
+
+### 2026-12-13 H639/H640: near-perfect error-avoiding frequency-reuse is not zero error
+
+The H637 even/odd low/high filler code yielded ZERO rank4..10 triple
+deaths in 24,000 sampled FOUR openings. Tempting but false conjecture:
+mixed seat frequency coloring prevents all fatal rank exhaustion. H639
+constructs a genuine 8/8/7/7 counterexample (5,1,5,5) with rank5
+irreversibly dead, and proves only seven of 28 rank/triple-seat patterns
+remain feasible. H640 exact weighted physical-card allocation proves
+alternating risk 1.098144e-6 vs uniform 3.926649e-3, about 3575.7
+times lower, so zero sample events are unsurprising rather than a
+guarantee. Information and conservation gains can oppose rapid counting
+(FOUR H637 rank4 progress 1351 vs 5295/24000). Formal risk theorem
+does not establish complete-game wins; corroborating independent
+H639/H640 Actions jobs pending. Source: H640_FOUR_EXACT_RANK_DEATH_PROBABILITY.md.
+
+2026-12-13 H642 exact all-16 FOUR charter Pareto frontier
+
+### 2026-12-13 H642: re-color the communication graph, not its alphabet
+
+Counterintuitive exact result: among all 16 first-row LOW/HIGH assignments
+under H637 private rank1..3 charter, changing LOW seats from (0,2) to (0,3)
+in FOUR improves immediate rank4 count probability by 2.971-fold AND
+reduces first-row fatal needed-rank death by 11.42%; risk drops 4036.9-fold
+relative to universal LOW. Why? Player roles and unequal 8/8/7/7 hand
+sizes matter even when the action alphabet is unchanged. This is exact
+limited-original-deal first-row Pareto dominance, NOT complete-game
+dominance. Five marginally nondominated masks: 9,11,13,14,15.
+The proposed next falsifier uses new original paired complete-game
+FOUR deals, fully reconditioned original 30-card fourth/final row beliefs.
+Source: H642_FOUR_EXACT_COLOR_PARETO_FRONTIER.md.

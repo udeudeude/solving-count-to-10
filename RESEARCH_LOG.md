@@ -9278,3 +9278,138 @@ At this run's start inspected README, RECURRING_RESEARCH, RESEARCH_LOG, current 
 
 
 **H635 remote closeout on December 13:** Both dedicated source jobs, `original-slots-and-independent-kl` and `exact-selection-flip`, returned **SUCCESS** in [GitHub Actions run 49115032433](https://github.com/udeudeude/solving-count-to-10/actions/runs/49115032433). All four literal all-count physical skeptics and the independent SIX near-future direct Kullback-Leibler calculation passed, so the pending warning above is resolved. Distinct H634 augmented direct-information verification also passed both jobs in [run 49114858944](https://github.com/udeudeude/solving-count-to-10/actions/runs/49114858944). Neither is complete-game performance evidence; no championship holdouts consumed.
+
+
+
+## 2026-12-13 H637/H638 verified opening atlas and prospective SIX protocol
+
+**Files read at start:** README.md, RECURRING_RESEARCH.md, RESEARCH_LOG.md,
+the corrected STANDARD 4/5/6 one-card engine and its tests, recent H629–H635
+exact posterior/selection studies and H196/H384/H398 champions.
+
+H637 is a new **exact marginal information** experiment plus **empirical original
+opening**, distinct from a game-winning experiment. Weighted original rank-count
+multisets and an independent literal enumeration of all 142,506 five-card
+physical slot subsets give matching seat2 rank4 ownership/action tables.
+All eight jobs (6 separate 12k original-cohort physical audits, exact weighted
+information and independent skeptical tests, including original full-game
+replay and FOUR seven-round legality) passed on
+https://github.com/udeudeude/solving-count-to-10/actions/runs/49121513560 .
+
+Exact information per seat per rank averaged across ranks4..7, conditioning
+on the public fact of whether that seat spent the rank, but NOT conditioning
+on receiver's own hand or entire public first row:
+
+| Players | Low | Alternating | High |
+| --- | ---: | ---: | ---: |
+| FOUR | .044395 | .026336 | .019364 |
+| FIVE | .062522 | .048481 | .023163 |
+| SIX | .072752 | .049823 | .026894 |
+
+Empirical TWO genuinely disjoint 12,000-original-deal blocks per count
+(72,000 distinct deals, three same-deal counterfactual first-row actions each):
+FOUR future needed rank4..10 extinction low92, high99, mixed0; first-row
+through4 low5295, high0, mixed1351. FIVE extinction low1137, high1103,
+mixed141; through4 low3986, high0, mixed3624. SIX extinction low3893,
+high3751, mixed406; through4 low2513, high5, mixed2898. Across every
+paired deal, the three policies give identical rank1..3 actions and therefore
+identical target progress through3; first-round rank extinction prevents
+any later successful counting. Exactly TWO cards remain unused after seven
+FOUR full rounds; FIVE/SIX have six/five full rounds. No THREE optimization.
+All H637 original outcomes are **FIRST ROW ONLY**, so no champion promotion.
+
+Unorthodox hypothesis: alternating seat colorings (spatial frequency
+reuse) can diversify filler ranks sufficiently to reduce triple expenditure
+without sacrificing local rank4 progress; it worked especially on SIX but
+FOUR demonstrates large rank4-opportunity loss. Lower information
+about marginal future-rank holdings can coexist with both improved immediate
+count and improved physical resource conservation. These are matched empirical
+opening effects and exact rank information, not an end-to-end theorem about
+winning probabilities. Avoid treating this as policy-independent.
+
+H638 prospectively registers SIX coherent whole-game follow-up, two entirely
+new 300-deal cohorts, comparing H196/H314-low/H348-conserve/H638; its fourth
+round uses an original-deal Bayesian likelihood RECONSTRUCTED by replaying
+H638's own first three rows, not H196/H314 opening. Per-seed complete-game
+outcomes and independent physical replay must pass before any claim.
+H638 registration: H638_FROZEN_COHERENT_ALTERNATING_SIX.md. Separate
+championship holdouts untouched. Next: inspect H638 prospective outcomes,
+test full receiver-conditioned information against own hand and complete
+attributed row, and design distinct all-count coherent protocols.
+
+2026-12-13 H639/H640 exact physical FOUR first-row extinction probability
+
+## 2026-12-13 H639/H640 exact FOUR physical extinction probability (skeptical CI pending)
+
+H639 independently searched all 84 (three filler charts x seven future ranks x
+four different triple-seat sets) exact integer-capacity patterns for initial
+private hands 8/8/7/7. For a given future rank k and chosen three seats,
+their first actions all choose k exactly when (i) they each hold one k,
+(ii) none can instead claim rank1/2/3 via the predeal singleton nominations
+or own private two-copy certificate, and (iii) no smaller/higher future
+alternative exists under each seat's chosen low/high filler rule. Exact
+bounded-card DP finds 8 feasible triple-rank first-row deaths under uniform
+LOW, 8 under uniform HIGH, and 7 under ALTERNATING. A valid constructed
+original physical deal with seat actions (5,1,5,5) proves alternating
+FOUR can exhaust all three rank-5 cards in the first row. The exact
+FOUR game is seven 4-seat rounds, never an illegal eighth two-seat round.
+[H639 proof and literal physical witness](H639_FOUR_EXACT_FATAL_PATTERN_COUNTEREXAMPLE.md).
+
+H640 then independently counts the weight of EVERY rank+seat death pattern
+using finite combinatorics over the original 30 distinguishable deal slots.
+The exact sample space 30!/(3!)^10 = 4,386,797,336,285,844,480,000,000
+is recovered by a separate unrestricted weighted DP. Numerators and
+probabilities for any first-row fatal triple of rank4..10:
+LOW=HIGH 17,225,413,184,855,715,840,000, p=0.003926648956944954;
+ALTERNATING 4,817,335,273,820,160,000, p=0.000001098144022741392.
+The three-seat triple-death events are pairwise disjoint because only FOUR
+cards are played in a row. Thus the exact relative extinction-risk reduction
+is approximately 3575.7-fold for this fixed H637 first-row role charter.
+The 24k H637 original paired observations (LOW92, HIGH99, ALT0) align
+with predicted counts (94.24, 94.24, 0.0264). Under independent sampling,
+probability of no alternating first-row deaths is 97.3989%.
+
+**Skeptical caution:** This does NOT prove a superior FOUR full-game
+strategy! Alternating filler reduced opening progress through4 relative
+to uniform low (H637:1351 vs5295/24000). First-row rank extinction is
+sufficient but not necessary for eventual defeat. H639/H640 GitHub jobs
+are registered, pending verification at this handoff. No championship
+holdouts used, no THREE optimization, Dec2-8 seven-day pilot unchanged.
+H638 SIX same-deal complete-game prospective research is separate.
+
+2026-12-13 H642 exact all-16 FOUR charter Pareto frontier
+
+## 2026-12-13 H642 all-16 original FOUR first-row Pareto frontier (independent CI registered)
+
+After H639 confirmed first-row triple-extinction feasibility and H640 computed
+its exact original-physical probability, H642 exhaustively evaluated ALL 16
+preagreed LOW/HIGH fallback patterns across FOUR's original 8/8/7/7 hands
+with unchanged private rank1..3 H637 nominations and two-copy certificates.
+An integer dynamic program considers all original 30 labelled rank slots,
+counting both (1) first-row fatal triple extinction for ranks4..10 and
+(2) counting through rank4 in the first row (exactly one 1,2,3,4).
+The latter sums 24 mutually exclusive public seat permutations of ranks1..4.
+The former sums 28 disjoint rank and triple-seat extinction patterns.
+Same denominator 30!/(3!)^10 as H640, all exact integers.
+
+**Found a surprising strict TWO-OBJECTIVE marginal domination.** The original
+H637 alternating chart LOW seats0+2 has p(death)=0.00000109814402274
+and p(reach4)=0.0554962219540. Change ONLY the two LOW seats to 0+3:
+p(death)=**0.000000972694568134**, p(reach4)=**0.164893775907**.
+This is **2.971 times greater** rank4 progress at **11.42% less** risk
+of fatal future-rank triple extinction, and **4036.9-fold** less extinction
+than uniform LOW. Exact restricted Pareto frontier consists of masks
+9,11,13,14,15 (bit s denotes LOW seat s).
+A 50,000-shuffled-original-deal independent local diagnostic matched predicted
+first-row trends (mask9 8236 through4 versus predicted8245; mask5 2689
+versus predicted2775). These are new opening calculations, NOT actual
+whole-game wins, nor a pointwise superiority guarantee across all hands.
+H642 dedicated skeptical GitHub workflow is registered; do NOT report
+independent Actions PASS until checked. Next: separate genuinely coherent
+FOUR whole-game test with exact charter-conditioned posterior, not H262/H384
+tables transplanted under a different opening.
+
+Reproducible code: h642_four_color_frontier.py, skeptical physical engine
+checks: test_h642_four_color_frontier.py, full report:
+H642_FOUR_EXACT_COLOR_PARETO_FRONTIER.md. Strict legal seven FOUR rounds
+preserved; no championship holds or historic pilot rescoring; THREE secondary.
