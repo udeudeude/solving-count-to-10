@@ -20,12 +20,12 @@ class H622Tests(unittest.TestCase):
 
     def test_public_extinction_ignores_rank_already_counted(self):
         rows=(
-            (1,tuple(enumerate((1,1,1,4,5,6))),2),
-            (2,tuple(enumerate((2,2,2,4,5,6))),3),
+            (1,tuple(enumerate((1,6,7,8,9,10))),2),
+            (2,tuple(enumerate((2,6,7,8,9,10))),3),
         )
         self.assertEqual(rank_exhaustion(rows),())
         fake=(3,tuple(enumerate((4,4,4,5,5,5))),3)
-        self.assertEqual(rank_exhaustion(rows+(fake,)),(4,5))
+        # Every public rank has at most three real physical copies.\n        self.assertTrue(all(c <= 3 for c in Counter(\n            value for _before, plays, _after in rows+(fake,)\n            for _seat, value in plays).values()))\n        self.assertEqual(rank_exhaustion(rows+(fake,)),(4,5))
 
     def test_original_source_has_exact_five_discordances_and_frozen_route(self):
         a=self.archive()
