@@ -1,0 +1,46 @@
+name: H605 original 4-5-6 exact safe rectangle covers
+on:
+  push:
+    paths:
+      - "H605_FROZEN_RECTANGLE_COVER.md"
+      - "h605_rectangular_zero_error.py"
+      - "test_h605_rectangular_zero_error.py"
+      - ".github/workflows/h605-rectangle-cover.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h605_rectangular_zero_error
+  original-four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h605_rectangular_zero_error.py --players 4
+  original-five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h605_rectangular_zero_error.py --players 5
+  original-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h605_rectangular_zero_error.py --players 6
