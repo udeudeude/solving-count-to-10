@@ -1,0 +1,176 @@
+{
+  "experiment": "H625",
+  "run_url": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49092398142",
+  "independent_9_tests_passed": true,
+  "same_H623_original_sample_not_new_win_trial": true,
+  "results": [
+    {
+      "blocks": [
+        {
+          "all_obsolete_best_case_wins": 136,
+          "all_obsolete_site_rescue_ceiling": 15,
+          "certified_target_best_case_wins": 126,
+          "certified_target_site_rescue_ceiling": 5,
+          "champion_losses": 29,
+          "champion_wins": 121,
+          "games": 150,
+          "no_eligible_site_defeats": 14,
+          "no_target_site_defeats": 24,
+          "sample_witness_eligible_loss_next": 20627000006,
+          "sample_witness_no_site_next": 20627000000,
+          "start": 20627000000
+        },
+        {
+          "all_obsolete_best_case_wins": 140,
+          "all_obsolete_site_rescue_ceiling": 22,
+          "certified_target_best_case_wins": 127,
+          "certified_target_site_rescue_ceiling": 9,
+          "champion_losses": 32,
+          "champion_wins": 118,
+          "games": 150,
+          "no_eligible_site_defeats": 10,
+          "no_target_site_defeats": 23,
+          "sample_witness_eligible_loss_next": 20627100018,
+          "sample_witness_no_site_next": 20627100010,
+          "start": 20627100000
+        }
+      ],
+      "combined": {
+        "all_obsolete_best_case_wins": 276,
+        "all_obsolete_site_rescue_ceiling": 37,
+        "certified_target_best_case_wins": 253,
+        "certified_target_site_rescue_ceiling": 14,
+        "champion_losses": 61,
+        "champion_wins": 239,
+        "games": 300,
+        "no_eligible_site_defeats": 24,
+        "no_target_site_defeats": 47,
+        "sample_witness_eligible_loss_next": 20627000006,
+        "sample_witness_no_site_next": 20627000000
+      },
+      "experiment": "H625",
+      "full_game_new_trial": false,
+      "players": 4,
+      "restriction": "First action different from incumbent MUST substitute an obsolete card at an H623-certified site",
+      "retrospective_h623_300_seeds": true,
+      "scope": "EXACT first-divergence class ceiling on previously verified H623 original development deals, not a prospective protocol",
+      "skeptical_no_site_physical_replay": {
+        "identical_full_public_trace": true,
+        "legal_rows": 7,
+        "seed": 20627000000
+      }
+    },
+    {
+      "blocks": [
+        {
+          "all_obsolete_best_case_wins": 109,
+          "all_obsolete_site_rescue_ceiling": 25,
+          "certified_target_best_case_wins": 88,
+          "certified_target_site_rescue_ceiling": 4,
+          "champion_losses": 66,
+          "champion_wins": 84,
+          "games": 150,
+          "no_eligible_site_defeats": 41,
+          "no_target_site_defeats": 62,
+          "sample_witness_eligible_loss_next": 20628000006,
+          "sample_witness_no_site_next": 20628000000,
+          "start": 20628000000
+        },
+        {
+          "all_obsolete_best_case_wins": 110,
+          "all_obsolete_site_rescue_ceiling": 28,
+          "certified_target_best_case_wins": 89,
+          "certified_target_site_rescue_ceiling": 7,
+          "champion_losses": 68,
+          "champion_wins": 82,
+          "games": 150,
+          "no_eligible_site_defeats": 40,
+          "no_target_site_defeats": 61,
+          "sample_witness_eligible_loss_next": 20628100003,
+          "sample_witness_no_site_next": 20628100002,
+          "start": 20628100000
+        }
+      ],
+      "combined": {
+        "all_obsolete_best_case_wins": 219,
+        "all_obsolete_site_rescue_ceiling": 53,
+        "certified_target_best_case_wins": 177,
+        "certified_target_site_rescue_ceiling": 11,
+        "champion_losses": 134,
+        "champion_wins": 166,
+        "games": 300,
+        "no_eligible_site_defeats": 81,
+        "no_target_site_defeats": 123,
+        "sample_witness_eligible_loss_next": 20628000006,
+        "sample_witness_no_site_next": 20628000000
+      },
+      "experiment": "H625",
+      "full_game_new_trial": false,
+      "players": 5,
+      "restriction": "First action different from incumbent MUST substitute an obsolete card at an H623-certified site",
+      "retrospective_h623_300_seeds": true,
+      "scope": "EXACT first-divergence class ceiling on previously verified H623 original development deals, not a prospective protocol",
+      "skeptical_no_site_physical_replay": {
+        "identical_full_public_trace": true,
+        "legal_rows": 6,
+        "seed": 20628000000
+      }
+    },
+    {
+      "blocks": [
+        {
+          "all_obsolete_best_case_wins": 59,
+          "all_obsolete_site_rescue_ceiling": 25,
+          "certified_target_best_case_wins": 42,
+          "certified_target_site_rescue_ceiling": 8,
+          "champion_losses": 116,
+          "champion_wins": 34,
+          "games": 150,
+          "no_eligible_site_defeats": 91,
+          "no_target_site_defeats": 108,
+          "sample_witness_eligible_loss_next": 20629000007,
+          "sample_witness_no_site_next": 20629000000,
+          "start": 20629000000
+        },
+        {
+          "all_obsolete_best_case_wins": 59,
+          "all_obsolete_site_rescue_ceiling": 27,
+          "certified_target_best_case_wins": 38,
+          "certified_target_site_rescue_ceiling": 6,
+          "champion_losses": 118,
+          "champion_wins": 32,
+          "games": 150,
+          "no_eligible_site_defeats": 91,
+          "no_target_site_defeats": 112,
+          "sample_witness_eligible_loss_next": 20629100000,
+          "sample_witness_no_site_next": 20629100001,
+          "start": 20629100000
+        }
+      ],
+      "combined": {
+        "all_obsolete_best_case_wins": 118,
+        "all_obsolete_site_rescue_ceiling": 52,
+        "certified_target_best_case_wins": 80,
+        "certified_target_site_rescue_ceiling": 14,
+        "champion_losses": 234,
+        "champion_wins": 66,
+        "games": 300,
+        "no_eligible_site_defeats": 182,
+        "no_target_site_defeats": 220,
+        "sample_witness_eligible_loss_next": 20629000007,
+        "sample_witness_no_site_next": 20629000000
+      },
+      "experiment": "H625",
+      "full_game_new_trial": false,
+      "players": 6,
+      "restriction": "First action different from incumbent MUST substitute an obsolete card at an H623-certified site",
+      "retrospective_h623_300_seeds": true,
+      "scope": "EXACT first-divergence class ceiling on previously verified H623 original development deals, not a prospective protocol",
+      "skeptical_no_site_physical_replay": {
+        "identical_full_public_trace": true,
+        "legal_rows": 5,
+        "seed": 20629000000
+      }
+    }
+  ]
+}
