@@ -4,7 +4,7 @@ from collections import Counter
 from campaign_adversarial_backbone import (
     FIVE_STRESS_WITNESS, cut_timetables, representatives,
     first_cut_counts, first_success_index, physical, stress_search,
-    admissible_independently, original_deal)
+    admissible_independently, original_deal, full_certificate_count)
 from h579_balanced_backbone import (
     construct, admissible as h579_admissible,
     possible_representatives, cuts_for, times_for_cuts, verify)
@@ -50,6 +50,14 @@ class CampaignBackboneTests(unittest.TestCase):
                 target += 1
         self.assertEqual(target, 11)
         self.assertTrue(all(not +h for h in remaining))
+
+    def test_counterexample_to_greedy_prefix_proxy_as_global_hardness(self):
+        """Three failed greedies do not mean a hard full certificate class."""
+        pure = tuple(tuple([2*p+1]*3+[2*p+2]*3) for p in range(5))
+        self.assertTrue(physical(pure))
+        self.assertEqual(full_certificate_count(pure),1)
+        self.assertEqual(full_certificate_count(FIVE_STRESS_WITNESS),4744)
+        self.assertEqual(first_cut_counts(FIVE_STRESS_WITNESS,3),[0,0,0])
 
     def test_reproduces_adversarial_original_witness(self):
         output = stress_search(5, 20579056682, 4000)
