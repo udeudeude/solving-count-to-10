@@ -1,0 +1,26 @@
+name: H639 exact FOUR impossible and possible future-rank first-row deaths
+on:
+  push:
+    paths:
+      - 'h639_four_exact_rank_death.py'
+      - 'test_h639_four_exact_rank_death.py'
+      - '.github/workflows/h639-four-exact-rank-death.yml'
+  workflow_dispatch:
+jobs:
+  exact-skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exhaust 84 physically constrained original FOUR pattern instances and replay constructed fatal witness
+        run: python -m unittest -v test_h639_four_exact_rank_death
+      - name: Emit complete exact pattern table
+        run: python h639_four_exact_rank_death.py > h639-four-exact.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h639-original-four-possible-and-impossible
+          path: h639-four-exact.jsonl
+          retention-days: 90
