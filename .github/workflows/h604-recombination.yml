@@ -1,0 +1,46 @@
+name: H604 original 4-5-6 successful row recombination
+on:
+  push:
+    paths:
+      - "H604_FROZEN_WINNING_RECOMBINATION_PARADOX.md"
+      - "h604_recombination_paradox.py"
+      - "test_h604_recombination_paradox.py"
+      - ".github/workflows/h604-recombination.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h604_recombination_paradox
+  original-four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h604_recombination_paradox.py --players 4
+  original-five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h604_recombination_paradox.py --players 5
+  original-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h604_recombination_paradox.py --players 6
