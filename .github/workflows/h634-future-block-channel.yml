@@ -1,0 +1,52 @@
+name: H634 exact pooled future-rank channel and rules audit
+on:
+  push:
+    paths:
+      - "h634_future_block_channel.py"
+      - "test_h634_future_block_channel.py"
+      - ".github/workflows/h634-future-block-channel.yml"
+  workflow_dispatch:
+jobs:
+  skeptical-original-rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: One-card standard engine, complement enumeration, sender and previous exact-value checks
+        run: python -m unittest -v test_h634_future_block_channel
+  numerical-exact-curve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reproduce 36 exact block sizes on original deck
+        run: |
+          python h634_future_block_channel.py > h634-results.jsonl
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=Path("h634-results.jsonl").read_text()
+          assert s.startswith("H634_EXACT ")
+          a=json.loads(s.split(" ",1)[1])
+          assert len(a["cases"])==4
+          for case in a["cases"]:
+              c=case["curve"]
+              assert len(c)==9
+              assert c[0]["mass"]==11875500
+              assert c[-1]["mass"]==4060
+              assert c[-1]["increment"]>50*c[0]["increment"]
+              assert all(c[i+1]["increment"]>c[i]["increment"] for i in range(8))
+              assert all(abs(q["extra_nominee_private_increment"])<1e-8 for q in c)
+          print("H634 all 4 primary configurations validated")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h634-exact-future-block-curve
+          path: h634-results.jsonl
+          retention-days: 90
