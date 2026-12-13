@@ -38,8 +38,18 @@ class CampaignBackboneTests(unittest.TestCase):
                                certified['assigned'], certified['times']))
         # An independent oracle verifies public target and all original cards,
         # using the complete six-row schedule; this is not a private strategy.
-        from omniscient_oracle import independent_replay
-        self.assertEqual(independent_replay(hands, certified['rows']), 11)
+        remaining = [Counter(h) for h in hands]
+        target = 1
+        for row in certified['rows']:
+            self.assertEqual(len(row), 5)
+            for player, rank in enumerate(row):
+                self.assertGreater(remaining[player][rank], 0)
+                remaining[player][rank] -= 1
+            freq = Counter(row)
+            while target <= 10 and freq[target] == 1:
+                target += 1
+        self.assertEqual(target, 11)
+        self.assertTrue(all(not +h for h in remaining))
 
     def test_reproduces_adversarial_original_witness(self):
         output = stress_search(5, 20579056682, 4000)
