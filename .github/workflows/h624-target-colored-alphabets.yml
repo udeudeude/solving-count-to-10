@@ -1,0 +1,47 @@
+name: H624 original target-colored obsolete alphabet research
+on:
+  push:
+    paths:
+      - 'h624_target_colored_alphabets.py'
+      - 'test_h624_target_colored_alphabets.py'
+      - 'H624_FROZEN_TARGET_COLORED_ALPHABETS.md'
+      - 'H623_CAPTURED_VERIFIED_OBSOLETE_ALPHABET.json'
+      - '.github/workflows/h624-target-colored-alphabets.yml'
+  workflow_dispatch:
+jobs:
+  skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h624_target_colored_alphabets test_h623_obsolete_alphabet_atlas test_standard_four_five_six
+  four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h624_target_colored_alphabets.py --players 4
+  five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h624_target_colored_alphabets.py --players 5
+  six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h624_target_colored_alphabets.py --players 6
