@@ -1,0 +1,407 @@
+{
+  "experiment": "H609",
+  "frozen_design_commit": "9e127689e56384c1bc88dbf560ab38327b27e4fb",
+  "source_commit": "c5f72afac941c6d85685eff67cff8b2819e8f4fb",
+  "run_id": 49061537423,
+  "seven_source_jobs_success": true,
+  "archived_all_six_60deal_original_source_outputs": true,
+  "job_names": [
+    {
+      "id": 150914046223,
+      "name": "independent-skeptics",
+      "conclusion": "success"
+    },
+    {
+      "id": 150914046358,
+      "name": "original-five-b",
+      "conclusion": "success"
+    },
+    {
+      "id": 150914046382,
+      "name": "original-six-a",
+      "conclusion": "success"
+    },
+    {
+      "id": 150914046399,
+      "name": "original-four-a",
+      "conclusion": "success"
+    },
+    {
+      "id": 150914046427,
+      "name": "original-six-b",
+      "conclusion": "success"
+    },
+    {
+      "id": 150914046465,
+      "name": "original-four-b",
+      "conclusion": "success"
+    },
+    {
+      "id": 150914046531,
+      "name": "original-five-a",
+      "conclusion": "success"
+    }
+  ],
+  "blocks": [
+    {
+      "compared": {
+        "suppress": {
+          "delta_pp": -1.6666666666666667,
+          "exact_p_two_sided": 1,
+          "regressions": 1,
+          "rescues": 0
+        },
+        "turnstile": {
+          "delta_pp": -1.6666666666666667,
+          "exact_p_two_sided": 1,
+          "regressions": 1,
+          "rescues": 0
+        }
+      },
+      "experiment": "H609",
+      "first_witnesses": {
+        "suppress_regression": 20609040033,
+        "turnstile_regression": 20609040033
+      },
+      "flags_hex": {
+        "champion": "010100010101000100000101010101010101010001010101010101010101010101010101010101010101010100000101010100010101000101010101",
+        "suppress": "010100010101000100000101010101010101010001010101010101010101010101000101010101010101010100000101010100010101000101010101",
+        "turnstile": "010100010101000100000101010101010101010001010101010101010101010101000101010101010101010100000101010100010101000101010101"
+      },
+      "games": 60,
+      "independent_physical_replay": true,
+      "interactions": {
+        "suppress_penultimate_changed": 5,
+        "suppress_transcript_changed": 5,
+        "turnstile_penultimate_changed": 5,
+        "turnstile_transcript_changed": 5
+      },
+      "interpretation": "Prospective legal original-deal development only; no championship holdouts or promotion.",
+      "players": 4,
+      "reference": "H384",
+      "source_engine": "game.deal/play",
+      "start": 20609040000,
+      "wins": {
+        "champion": 51,
+        "suppress": 50,
+        "turnstile": 50
+      },
+      "verified_job_id": 150914046399
+    },
+    {
+      "compared": {
+        "suppress": {
+          "delta_pp": 1.6666666666666667,
+          "exact_p_two_sided": 1,
+          "regressions": 1,
+          "rescues": 2
+        },
+        "turnstile": {
+          "delta_pp": 1.6666666666666667,
+          "exact_p_two_sided": 1,
+          "regressions": 1,
+          "rescues": 2
+        }
+      },
+      "experiment": "H609",
+      "first_witnesses": {
+        "suppress_regression": 20609040156,
+        "suppress_rescue": 20609040146,
+        "turnstile_regression": 20609040156,
+        "turnstile_rescue": 20609040146
+      },
+      "flags_hex": {
+        "champion": "010101010101010101000100010100010001000101000101010001000101010101010101000101000100010101010001000100010001010101010100",
+        "suppress": "010101010101010101000100010100010001000101000101010001000101010101010101000101000100010101010101000101010001010100010100",
+        "turnstile": "010101010101010101000100010100010001000101000101010001000101010101010101000101000100010101010101000101010001010100010100"
+      },
+      "games": 60,
+      "independent_physical_replay": true,
+      "interactions": {
+        "suppress_penultimate_changed": 6,
+        "suppress_transcript_changed": 6,
+        "turnstile_penultimate_changed": 6,
+        "turnstile_transcript_changed": 6
+      },
+      "interpretation": "Prospective legal original-deal development only; no championship holdouts or promotion.",
+      "players": 4,
+      "reference": "H384",
+      "source_engine": "game.deal/play",
+      "start": 20609040100,
+      "wins": {
+        "champion": 44,
+        "suppress": 45,
+        "turnstile": 45
+      },
+      "verified_job_id": 150914046465
+    },
+    {
+      "compared": {
+        "suppress": {
+          "delta_pp": -10,
+          "exact_p_two_sided": 0.03125,
+          "regressions": 6,
+          "rescues": 0
+        },
+        "turnstile": {
+          "delta_pp": -8.333333333333334,
+          "exact_p_two_sided": 0.0625,
+          "regressions": 5,
+          "rescues": 0
+        }
+      },
+      "experiment": "H609",
+      "first_witnesses": {
+        "suppress_regression": 20609050021,
+        "turnstile_regression": 20609050003
+      },
+      "flags_hex": {
+        "champion": "000000010001010100000101010001000100010100010001000001010000010101010100000000010101010001000001010101000001000100000100",
+        "suppress": "000000010001010100000101010001000100010100000001000001010000010001010000000000010101010000000001010100000001000000000100",
+        "turnstile": "000000000001010100000101010001000100010100000001000001010000010101010100000000010101010000000001010100000001000000000100"
+      },
+      "games": 60,
+      "independent_physical_replay": true,
+      "interactions": {
+        "suppress_penultimate_changed": 8,
+        "suppress_transcript_changed": 8,
+        "turnstile_penultimate_changed": 11,
+        "turnstile_transcript_changed": 11
+      },
+      "interpretation": "Prospective legal original-deal development only; no championship holdouts or promotion.",
+      "players": 5,
+      "reference": "H398",
+      "source_engine": "game.deal/play",
+      "start": 20609050000,
+      "wins": {
+        "champion": 32,
+        "suppress": 26,
+        "turnstile": 27
+      },
+      "verified_job_id": 150914046531
+    },
+    {
+      "compared": {
+        "suppress": {
+          "delta_pp": -6.666666666666667,
+          "exact_p_two_sided": 0.125,
+          "regressions": 4,
+          "rescues": 0
+        },
+        "turnstile": {
+          "delta_pp": -6.666666666666667,
+          "exact_p_two_sided": 0.125,
+          "regressions": 4,
+          "rescues": 0
+        }
+      },
+      "experiment": "H609",
+      "first_witnesses": {
+        "suppress_regression": 20609050107,
+        "turnstile_regression": 20609050108
+      },
+      "flags_hex": {
+        "champion": "000000010001000101010101000100010001010101010001010101000001000000000101010001000000000100010001010001010000000101000101",
+        "suppress": "000000010001000000010101000100010001010101010001000101000001000000000101010001000000000100010001010001010000000001000101",
+        "turnstile": "000000010001000100010101000100010001010101010001000001000001000000000101010001000000000100010001010001010000000001000101"
+      },
+      "games": 60,
+      "independent_physical_replay": true,
+      "interactions": {
+        "suppress_penultimate_changed": 7,
+        "suppress_transcript_changed": 7,
+        "turnstile_penultimate_changed": 9,
+        "turnstile_transcript_changed": 9
+      },
+      "interpretation": "Prospective legal original-deal development only; no championship holdouts or promotion.",
+      "players": 5,
+      "reference": "H398",
+      "source_engine": "game.deal/play",
+      "start": 20609050100,
+      "wins": {
+        "champion": 33,
+        "suppress": 29,
+        "turnstile": 29
+      },
+      "verified_job_id": 150914046358
+    },
+    {
+      "compared": {
+        "suppress": {
+          "delta_pp": -1.6666666666666667,
+          "exact_p_two_sided": 1,
+          "regressions": 1,
+          "rescues": 0
+        },
+        "turnstile": {
+          "delta_pp": -3.3333333333333335,
+          "exact_p_two_sided": 0.5,
+          "regressions": 2,
+          "rescues": 0
+        }
+      },
+      "experiment": "H609",
+      "first_witnesses": {
+        "suppress_regression": 20609060041,
+        "turnstile_regression": 20609060031
+      },
+      "flags_hex": {
+        "champion": "000000000000000000000100000000000001010000000001000000000000000100000000010001000001000000010000010001000000000000000100",
+        "suppress": "000000000000000000000100000000000001010000000001000000000000000100000000010001000000000000010000010001000000000000000100",
+        "turnstile": "000000000000000000000100000000000001010000000001000000000000000000000000010001000000000000010000010001000000000000000100"
+      },
+      "games": 60,
+      "independent_physical_replay": true,
+      "interactions": {
+        "suppress_penultimate_changed": 6,
+        "suppress_transcript_changed": 6,
+        "turnstile_penultimate_changed": 11,
+        "turnstile_transcript_changed": 11
+      },
+      "interpretation": "Prospective legal original-deal development only; no championship holdouts or promotion.",
+      "players": 6,
+      "reference": "H196",
+      "source_engine": "game.deal/play",
+      "start": 20609060000,
+      "wins": {
+        "champion": 12,
+        "suppress": 11,
+        "turnstile": 10
+      },
+      "verified_job_id": 150914046382
+    },
+    {
+      "compared": {
+        "suppress": {
+          "delta_pp": -1.6666666666666667,
+          "exact_p_two_sided": 1,
+          "regressions": 1,
+          "rescues": 0
+        },
+        "turnstile": {
+          "delta_pp": 0,
+          "exact_p_two_sided": 1,
+          "regressions": 1,
+          "rescues": 1
+        }
+      },
+      "experiment": "H609",
+      "first_witnesses": {
+        "suppress_regression": 20609060159,
+        "turnstile_regression": 20609060159,
+        "turnstile_rescue": 20609060124
+      },
+      "flags_hex": {
+        "champion": "000000000000000000000100000100000000000000000000000000010001000001000000000000000100000001000000000001010000000000000001",
+        "suppress": "000000000000000000000100000100000000000000000000000000010001000001000000000000000100000001000000000001010000000000000000",
+        "turnstile": "000000000000000000000100000100000000000000000000010000010001000001000000000000000100000001000000000001010000000000000000"
+      },
+      "games": 60,
+      "independent_physical_replay": true,
+      "interactions": {
+        "suppress_penultimate_changed": 5,
+        "suppress_transcript_changed": 5,
+        "turnstile_penultimate_changed": 10,
+        "turnstile_transcript_changed": 10
+      },
+      "interpretation": "Prospective legal original-deal development only; no championship holdouts or promotion.",
+      "players": 6,
+      "reference": "H196",
+      "source_engine": "game.deal/play",
+      "start": 20609060100,
+      "wins": {
+        "champion": 10,
+        "suppress": 9,
+        "turnstile": 10
+      },
+      "verified_job_id": 150914046427
+    }
+  ],
+  "aggregate": {
+    "4": {
+      "n_deals": 120,
+      "wins": {
+        "champion": 95,
+        "suppress": 95,
+        "turnstile": 95
+      },
+      "compared": {
+        "suppress": {
+          "rescues": 2,
+          "regressions": 2,
+          "delta_pp": 0,
+          "exact_p_two_sided": 1
+        },
+        "turnstile": {
+          "rescues": 2,
+          "regressions": 2,
+          "delta_pp": 0,
+          "exact_p_two_sided": 1
+        }
+      },
+      "interactions": {
+        "suppress_penultimate_changed": 11,
+        "suppress_transcript_changed": 11,
+        "turnstile_penultimate_changed": 11,
+        "turnstile_transcript_changed": 11
+      }
+    },
+    "5": {
+      "n_deals": 120,
+      "wins": {
+        "champion": 65,
+        "suppress": 55,
+        "turnstile": 56
+      },
+      "compared": {
+        "suppress": {
+          "rescues": 0,
+          "regressions": 10,
+          "delta_pp": -8.333333333333334,
+          "exact_p_two_sided": 0.001953125
+        },
+        "turnstile": {
+          "rescues": 0,
+          "regressions": 9,
+          "delta_pp": -7.5,
+          "exact_p_two_sided": 0.00390625
+        }
+      },
+      "interactions": {
+        "suppress_penultimate_changed": 15,
+        "suppress_transcript_changed": 15,
+        "turnstile_penultimate_changed": 20,
+        "turnstile_transcript_changed": 20
+      }
+    },
+    "6": {
+      "n_deals": 120,
+      "wins": {
+        "champion": 22,
+        "suppress": 20,
+        "turnstile": 20
+      },
+      "compared": {
+        "suppress": {
+          "rescues": 0,
+          "regressions": 2,
+          "delta_pp": -1.6666666666666667,
+          "exact_p_two_sided": 0.5
+        },
+        "turnstile": {
+          "rescues": 1,
+          "regressions": 3,
+          "delta_pp": -1.6666666666666667,
+          "exact_p_two_sided": 0.625
+        }
+      },
+      "interactions": {
+        "suppress_penultimate_changed": 11,
+        "suppress_transcript_changed": 11,
+        "turnstile_penultimate_changed": 21,
+        "turnstile_transcript_changed": 21
+      }
+    }
+  },
+  "scope": "360 untouched development deals, prospective legal all-variant one-card STANDARD comparison; no championship holdouts"
+}
