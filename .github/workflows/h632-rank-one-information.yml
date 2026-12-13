@@ -1,0 +1,20 @@
+name: H632 exact original SIX information-resource role comparison
+on:
+  push:
+    paths:
+      - 'h632_rank_one_information_resource.py'
+      - 'test_h632_rank_one_information_resource.py'
+      - 'H632_RANK_ONE_INFORMATION_RESOURCE_THEOREM.md'
+      - '.github/workflows/h632-rank-one-information.yml'
+  workflow_dispatch:
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h632_rank_one_information_resource
+      - run: python -u h632_rank_one_information_resource.py
