@@ -1,0 +1,33 @@
+name: H629 coherent original SIX one-nominee low-filler ablation
+on:
+  push:
+    paths:
+      - 'h629_one_nominee_low_six.py'
+      - 'test_h629_one_nominee_low_six.py'
+      - 'exact_public_team_six.py'
+      - 'H629_FROZEN_SINGLE_NOMINEE_ABLATION.md'
+      - '.github/workflows/h629-original-six-ablation.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h629_one_nominee_low_six
+  original:
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20636060000, 20636160000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h629_one_nominee_low_six.py --start ${{ matrix.start }} --games 300
