@@ -1,0 +1,20 @@
+name: H618 original exact rescue forensics FIVE SIX
+on:
+  push:
+    paths:
+      - "h618_original_rescue_forensics.py"
+      - "test_h618_original_rescue_forensics.py"
+      - "H618_FROZEN_PORTFOLIO_RESCUE_MECHANISMS.md"
+      - ".github/workflows/h618-original-rescue-forensics.yml"
+  workflow_dispatch:
+jobs:
+  original-physical-and-skeptical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h618_original_rescue_forensics
+      - run: python h618_original_rescue_forensics.py
