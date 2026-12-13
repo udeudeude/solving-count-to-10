@@ -1,0 +1,73 @@
+name: H609 prospective legal public-parity collision codebooks
+on:
+  push:
+    paths:
+      - "H609_FROZEN_PUBLIC_PARITY_TURNSTILE.md"
+      - "h609_public_parity_turnstile.py"
+      - "test_h609_public_parity_turnstile.py"
+      - ".github/workflows/h609-public-parity-turnstile.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h609_public_parity_turnstile test_game
+  original-four-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h609_public_parity_turnstile.py --players 4 --start 20609040000 --games 60
+  original-four-b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h609_public_parity_turnstile.py --players 4 --start 20609040100 --games 60
+  original-five-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h609_public_parity_turnstile.py --players 5 --start 20609050000 --games 60
+  original-five-b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h609_public_parity_turnstile.py --players 5 --start 20609050100 --games 60
+  original-six-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h609_public_parity_turnstile.py --players 6 --start 20609060000 --games 60
+  original-six-b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -u h609_public_parity_turnstile.py --players 6 --start 20609060100 --games 60
