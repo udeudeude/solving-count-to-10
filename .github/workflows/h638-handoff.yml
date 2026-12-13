@@ -1,0 +1,34 @@
+name: H637 H638 permanent research evidence and append-only canonical handoff
+on:
+  push:
+    paths:
+      - 'h638_write_handoff.py'
+      - '.github/workflows/h638-handoff.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  commit-complete-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Regenerate all exact and 72000 original physical first-row flags and append canonical evidence
+        run: python h638_write_handoff.py
+      - name: Commit reproducible original archives and research handoff once
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md RECURRING_RESEARCH.md RESEARCH_LOG.md UNORTHODOX_HYPOTHESES_LEDGER.md H637_CAPTURED_VERIFIED_EXACT.jsonl H637_CAPTURED_VERIFIED_ORIGINAL_FLAGS.jsonl
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo 'Idempotent: no new handoff changes'
+          else
+            git commit -m 'H637 H638: append verified research handoff and archive literal original physical flags'
+            git push origin HEAD:main
+          fi
