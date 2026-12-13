@@ -93,12 +93,9 @@ def build_arms(n, masks):
     }
     if n != 4:
         global_mask, sources = masks
-        policies.update(
-            source=LearnedTurnstile(n, sources),
-            global_=LearnedTurnstile(n, (global_mask,) * n),
-            obsolete=ObsoleteOnlyGlobal(n, global_mask),
-        )
-        policies["global"] = policies.pop("global_")
+        policies["source"] = LearnedTurnstile(n, sources)
+        policies["global"] = LearnedTurnstile(n, (global_mask,) * n)
+        policies["obsolete"] = ObsoleteOnlyGlobal(n, global_mask)
     assert tuple(policies.keys()) == ARMS[n]
     return policies
 
@@ -123,7 +120,11 @@ def fit_route(n, records):
         scores = {}
         for arm in ARMS[n]:
             flags = [int(x[arm]) for x in cases]
-            scores[arm] = dict(wins=sum(flags), **paired(flags, champion))
+            scores[arm] = dict(
+                wins=sum(flags),
+                rescues=sum(a and not b for a, b in zip(flags, champion)),
+                regressions=sum(b and not a for a, b in zip(flags, champion)),
+            )
         best_arm = "champion"
         best_delta = 0
         if key is not None and len(cases) >= 12:
