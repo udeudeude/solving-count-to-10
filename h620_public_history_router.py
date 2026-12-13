@@ -251,9 +251,9 @@ def eval_block(n, start, games, route, masks):
     return result
 
 
-def study(n, block=0, games=EVAL_GAMES):
+def study(n, block=2, games=EVAL_GAMES):
     seed_partition_assertions()
-    if n not in CAP or block not in (0, 1):
+    if n not in CAP or block not in (0, 1, 2):
         raise ValueError("registered original counts/blocks only")
     masks = training_masks(n)
     route, training = fit_on_prior_development(n, masks)
@@ -261,7 +261,8 @@ def study(n, block=0, games=EVAL_GAMES):
                   masks=None if masks is None else dict(
                       pooled=masks[0], source=list(masks[1])),
                   training=training,
-                  evaluation=eval_block(n, EVAL[n][block], games, route, masks),
+                  evaluation=[eval_block(n, EVAL[n][j], games, route, masks)
+                              for j in ((0, 1) if block == 2 else (block,))],
                   rule="A public route, shared by every seat and fixed before the penultimate row",
                   limits="Development comparison, not promotion; no virgin holdouts or hidden-hand access")
     print("H620_COMPLETE " + json.dumps(result, sort_keys=True), flush=True)
@@ -271,7 +272,7 @@ def study(n, block=0, games=EVAL_GAMES):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--players", type=int, choices=(4, 5, 6), required=True)
-    p.add_argument("--block", type=int, choices=(0, 1), required=True)
+    p.add_argument("--block", type=int, choices=(0, 1, 2), default=2)
     p.add_argument("--games", type=int, default=EVAL_GAMES)
     a = p.parse_args()
     study(a.players, a.block, a.games)
