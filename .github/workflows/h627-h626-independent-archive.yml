@@ -1,0 +1,28 @@
+name: H627 independent H626 original archive verification
+on:
+  push:
+    paths:
+      - 'H626_CAPTURED_VERIFIED_ORIGINAL_STANDARD.json'
+      - 'h627_h626_archive_audit.py'
+      - 'test_h627_h626_archive_audit.py'
+      - '.github/workflows/h627-h626-independent-archive.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h627_h626_archive_audit
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h627_h626_archive_audit.py
