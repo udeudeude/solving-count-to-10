@@ -30,4 +30,4 @@ jobs:
         with:
           python-version: '3.11'
       - name: Independently replay two disjoint 300-deal development cohorts
-        run: python campaign_belief_election_development.py --players \${{ matrix.players }}
+        run: python campaign_belief_election_development.py --players ${{ matrix.players }}
