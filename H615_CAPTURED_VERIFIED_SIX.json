@@ -1,0 +1,170 @@
+{
+  "source": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49071800084",
+  "job_id": 150946872964,
+  "job_conclusion": "success",
+  "study": {
+    "champion_observation_wins": [
+      42,
+      52
+    ],
+    "count": 6,
+    "development_seed_blocks": [
+      20614060000,
+      20614160000
+    ],
+    "experiment": "H615 posthoc heldout proper-score diagnostic",
+    "limits": "No legal live strategy tested in H615; actual holder pairs only offline. H614 seed results were already partially known when this proper-score diagnostic was designed. Normal intervals descriptive; no general-game probability claim.",
+    "per_block": [
+      {
+        "scores": {
+          "global": {
+            "events": 42,
+            "mean_brier": 0.9505227689410829,
+            "mean_logloss_nats": 2.862548035701856
+          },
+          "physical_exposure": {
+            "events": 42,
+            "mean_brier": 0.9299319727891161,
+            "mean_logloss_nats": 2.6815608631989156
+          },
+          "source_flat": {
+            "events": 42,
+            "mean_brier": 0.9504716982965546,
+            "mean_logloss_nats": 2.8375008531809627
+          },
+          "source_shrink20": {
+            "events": 42,
+            "mean_brier": 0.9624505301258035,
+            "mean_logloss_nats": 2.975064568681588
+          },
+          "uniform": {
+            "events": 42,
+            "mean_brier": 0.9333333333333333,
+            "mean_logloss_nats": 2.70805020110221
+          }
+        },
+        "seed_start": 20614060000,
+        "status": {
+          "early_end": 2,
+          "other_public_multiplicity": 153,
+          "private_double": 3,
+          "split": 42
+        }
+      },
+      {
+        "scores": {
+          "global": {
+            "events": 41,
+            "mean_brier": 0.9545316108728203,
+            "mean_logloss_nats": 2.896374706440163
+          },
+          "physical_exposure": {
+            "events": 41,
+            "mean_brier": 0.9300647088103541,
+            "mean_logloss_nats": 2.6825975347497373
+          },
+          "source_flat": {
+            "events": 41,
+            "mean_brier": 0.9464771809956509,
+            "mean_logloss_nats": 2.7862325530980763
+          },
+          "source_shrink20": {
+            "events": 41,
+            "mean_brier": 0.9604810250970067,
+            "mean_logloss_nats": 2.9338356729679043
+          },
+          "uniform": {
+            "events": 41,
+            "mean_brier": 0.9333333333333331,
+            "mean_logloss_nats": 2.70805020110221
+          }
+        },
+        "seed_start": 20614160000,
+        "status": {
+          "early_end": 4,
+          "other_public_multiplicity": 150,
+          "private_double": 5,
+          "split": 41
+        }
+      }
+    ],
+    "scored_models": {
+      "global": {
+        "events": 83,
+        "mean_brier": 0.9525030402567606,
+        "mean_logloss_nats": 2.879257595946076
+      },
+      "physical_exposure": {
+        "events": 83,
+        "mean_brier": 0.9299975411851484,
+        "mean_logloss_nats": 2.682072953964988
+      },
+      "source_flat": {
+        "events": 83,
+        "mean_brier": 0.9484985030033366,
+        "mean_logloss_nats": 2.812175548320742
+      },
+      "source_shrink20": {
+        "events": 83,
+        "mean_brier": 0.9614776420995307,
+        "mean_logloss_nats": 2.9546984876663958
+      },
+      "uniform": {
+        "events": 83,
+        "mean_brier": 0.9333333333333337,
+        "mean_logloss_nats": 2.7080502011022043
+      }
+    },
+    "source_vs_global": {
+      "physical_exposure": {
+        "mean_gain_nats": 0.19718464198109303,
+        "n": 83,
+        "normal_95": [
+          0.09701750092974917,
+          0.2973517830324369
+        ],
+        "se": 0.051105684209869315
+      },
+      "source_flat": {
+        "mean_gain_nats": 0.06708204762533652,
+        "n": 83,
+        "normal_95": [
+          -0.02863182325955972,
+          0.16279591851023278
+        ],
+        "se": 0.04883360759433482
+      },
+      "source_shrink20": {
+        "mean_gain_nats": -0.07544089172031601,
+        "n": 83,
+        "normal_95": [
+          -0.1439506355003086,
+          -0.006931147940323429
+        ],
+        "se": 0.03495395090815948
+      },
+      "uniform": {
+        "mean_gain_nats": 0.17120739484386882,
+        "n": 83,
+        "normal_95": [
+          0.07108700929554161,
+          0.271327780392196
+        ],
+        "se": 0.05108182936139143
+      }
+    },
+    "test_split_events_per_block": [
+      42,
+      41
+    ],
+    "train_events": 47,
+    "train_per_source": [
+      3,
+      3,
+      8,
+      5,
+      17,
+      11
+    ]
+  }
+}
