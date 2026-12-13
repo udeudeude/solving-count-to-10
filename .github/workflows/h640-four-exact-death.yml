@@ -1,0 +1,26 @@
+name: H640 exact original FOUR first-row fatal rank probability
+on:
+  push:
+    paths:
+      - 'h640_four_exact_extinction_probability.py'
+      - 'test_h640_four_exact_extinction_probability.py'
+      - '.github/workflows/h640-four-exact-death.yml'
+  workflow_dispatch:
+jobs:
+  exact-independent-normalization:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact normalized physical original 8/8/7/7 enumeration and skeptical integer checks
+        run: python -m unittest -v test_h640_four_exact_extinction_probability
+      - name: Archive full exact original probability and individual rank+seat integer counts
+        run: python h640_four_exact_extinction_probability.py > h640-exact.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h640-four-original-rank-death-exact
+          path: h640-exact.jsonl
+          retention-days: 90
