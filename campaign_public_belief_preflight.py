@@ -15,7 +15,7 @@ import json
 from collections import Counter
 from functools import lru_cache
 from itertools import combinations_with_replacement
-from math import comb
+from math import factorial, prod
 from random import Random
 
 from exact_belief import prior_play_compatible
@@ -39,17 +39,35 @@ def candidates(counts, size=3):
     )
 
 
-def exact_compatible_count(counts, options, cap=MAX_STATES):
-    """Exact weighted physical-seat allocations, or explicit cap reached.
+def exact_compatible_count(counts, options, shown=None, cap=MAX_STATES):
+    """Exact ORIGINAL-initial-deal weighting, or explicit cap reached.
 
-    Each option is a 3-card multiset. Transitions are weighted by
-    product_r binomial(remaining physical copies of r, copies selected).
-    There is no normalized/independent-seat approximation.
+    For each seat the original unordered initial hand is its two publicly
+    played ranks PLUS its hypothetical private three-card residual. Under
+    an initially uniform physical deck, its integer multiplicity is
+    initial_size! / product_r factorial(original_hand_count[r]).
+    Crucially this is NOT the ordinary remaining-deck hypergeometric weight:
+    treating the publicly selected earlier plays as random exposures would
+    be a mathematically WRONG likelihood.
     """
     counts = tuple(counts)
     options = tuple(tuple(group) for group in options)
     if sum(counts) != 3 * len(options):
         raise ValueError("three residual cards per seat required")
+    shown = tuple(Counter() for _ in options) if shown is None else tuple(
+        Counter(v) for v in shown)
+    if len(shown) != len(options):
+        raise ValueError("played-card histories must match seats")
+    weights = []
+    for seat, possibilities in enumerate(options):
+        sizes = 3 + sum(shown[seat].values())
+        item = {}
+        for tri in possibilities:
+            original = shown[seat] + Counter(tri)
+            denom = prod(factorial(k) for k in original.values())
+            assert factorial(sizes) % denom == 0
+            item[tri] = factorial(sizes) // denom
+        weights.append(item)
     calls = [0]
 
     @lru_cache(maxsize=None)
@@ -65,11 +83,9 @@ def exact_compatible_count(counts, options, cap=MAX_STATES):
             if any(remaining[v-1] < k for v, k in ranks.items()):
                 continue
             nxt = list(remaining)
-            weight = 1
             for rank, k in ranks.items():
-                weight *= comb(remaining[rank-1], k)
                 nxt[rank-1] -= k
-            total += weight * dp(seat + 1, tuple(nxt))
+            total += weights[seat][tri] * dp(seat + 1, tuple(nxt))
         return total
 
     try:
@@ -124,7 +140,10 @@ def case(seed, cap=MAX_STATES):
     assert all(actual[seat] in options[seat] for seat in range(6)), (
         "actual physical private hand excluded from exact posterior", seed
     )
-    total, states, cap_hit = exact_compatible_count(counts, options, cap)
+    shown = tuple(Counter(value for _before, moves, _after in prefix
+                          for s, value in moves if s == seat)
+                  for seat in range(6))
+    total, states, cap_hit = exact_compatible_count(counts, options, shown, cap)
     if not cap_hit:
         assert total is not None and total > 0
     return dict(seed=seed, early_winner=False,
