@@ -1,0 +1,853 @@
+{
+  "experiment": "H624",
+  "job_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49092235280",
+  "jobs": "All four dedicated original-source jobs PASSED: skeptical, FOUR, FIVE, SIX",
+  "source_result_type": "exact 256-mask local private hand support separation on previously exposed H623 original champion games; first150 train, second150 untouched-by-mask-training",
+  "not_new_strategy_or_win_rate_trial": true,
+  "results": [
+    {
+      "H623_per_game_flags_verified": true,
+      "evaluation": {
+        "holdout": {
+          "adaptive": {
+            "by_target": {
+              "3": [
+                16,
+                16
+              ],
+              "4": [
+                42,
+                35
+              ],
+              "5": [
+                60,
+                44
+              ],
+              "6": [
+                56,
+                41
+              ],
+              "7": [
+                70,
+                59
+              ],
+              "8": [
+                71,
+                52
+              ],
+              "9": [
+                77,
+                65
+              ],
+              "10": [
+                70,
+                60
+              ]
+            },
+            "covered": 372,
+            "percentage": 80.5195,
+            "sites": 462,
+            "target_holder_covered": 104,
+            "target_holder_sites": 137
+          },
+          "global": {
+            "by_target": {
+              "3": [
+                16,
+                16
+              ],
+              "4": [
+                42,
+                35
+              ],
+              "5": [
+                60,
+                44
+              ],
+              "6": [
+                56,
+                40
+              ],
+              "7": [
+                70,
+                59
+              ],
+              "8": [
+                71,
+                52
+              ],
+              "9": [
+                77,
+                67
+              ],
+              "10": [
+                70,
+                58
+              ]
+            },
+            "covered": 371,
+            "percentage": 80.303,
+            "sites": 462,
+            "target_holder_covered": 105,
+            "target_holder_sites": 137
+          },
+          "parity": {
+            "by_target": {
+              "3": [
+                16,
+                16
+              ],
+              "4": [
+                42,
+                35
+              ],
+              "5": [
+                60,
+                44
+              ],
+              "6": [
+                56,
+                34
+              ],
+              "7": [
+                70,
+                60
+              ],
+              "8": [
+                71,
+                51
+              ],
+              "9": [
+                77,
+                56
+              ],
+              "10": [
+                70,
+                57
+              ]
+            },
+            "covered": 353,
+            "percentage": 76.4069,
+            "sites": 462,
+            "target_holder_covered": 103,
+            "target_holder_sites": 137
+          }
+        },
+        "train": {
+          "adaptive": {
+            "by_target": {
+              "3": [
+                17,
+                17
+              ],
+              "4": [
+                25,
+                19
+              ],
+              "5": [
+                55,
+                47
+              ],
+              "6": [
+                67,
+                56
+              ],
+              "7": [
+                64,
+                51
+              ],
+              "8": [
+                70,
+                61
+              ],
+              "9": [
+                50,
+                45
+              ],
+              "10": [
+                70,
+                63
+              ]
+            },
+            "covered": 359,
+            "percentage": 85.8852,
+            "sites": 418,
+            "target_holder_covered": 104,
+            "target_holder_sites": 125
+          },
+          "global": {
+            "by_target": {
+              "3": [
+                17,
+                17
+              ],
+              "4": [
+                25,
+                19
+              ],
+              "5": [
+                55,
+                47
+              ],
+              "6": [
+                67,
+                42
+              ],
+              "7": [
+                64,
+                51
+              ],
+              "8": [
+                70,
+                57
+              ],
+              "9": [
+                50,
+                38
+              ],
+              "10": [
+                70,
+                60
+              ]
+            },
+            "covered": 331,
+            "percentage": 79.1866,
+            "sites": 418,
+            "target_holder_covered": 89,
+            "target_holder_sites": 125
+          },
+          "parity": {
+            "by_target": {
+              "3": [
+                17,
+                17
+              ],
+              "4": [
+                25,
+                19
+              ],
+              "5": [
+                55,
+                47
+              ],
+              "6": [
+                67,
+                45
+              ],
+              "7": [
+                64,
+                42
+              ],
+              "8": [
+                70,
+                51
+              ],
+              "9": [
+                50,
+                30
+              ],
+              "10": [
+                70,
+                53
+              ]
+            },
+            "covered": 304,
+            "percentage": 72.7273,
+            "sites": 418,
+            "target_holder_covered": 87,
+            "target_holder_sites": 125
+          }
+        }
+      },
+      "experiment": "H624",
+      "first_test_disagreement": {
+        "adaptive_available": false,
+        "adaptive_mask": 232,
+        "global_available": true,
+        "global_mask": 173,
+        "site": {
+          "baseline": 2,
+          "round": 4,
+          "seat": 0,
+          "seed": 20627100001,
+          "support": [
+            2,
+            3
+          ],
+          "target": 10,
+          "target_holder": true
+        }
+      },
+      "games_per_cohort": 150,
+      "holdout_start": 20627100000,
+      "important_limitation": "Retrospective private-support color separability only; NOT a decodable live channel, altered policy, or independent winning-strategy trial",
+      "original_physical_replay": true,
+      "players": 4,
+      "train_masks": {
+        "global": 173,
+        "parity": 85,
+        "public_target_adaptive": {
+          "3": 1,
+          "4": 1,
+          "5": 5,
+          "6": 11,
+          "7": 13,
+          "8": 29,
+          "9": 54,
+          "10": 232
+        }
+      },
+      "train_start": 20627000000
+    },
+    {
+      "H623_per_game_flags_verified": true,
+      "evaluation": {
+        "holdout": {
+          "adaptive": {
+            "by_target": {
+              "3": [
+                14,
+                14
+              ],
+              "4": [
+                52,
+                42
+              ],
+              "5": [
+                43,
+                31
+              ],
+              "6": [
+                50,
+                33
+              ],
+              "7": [
+                32,
+                19
+              ],
+              "8": [
+                34,
+                25
+              ],
+              "9": [
+                25,
+                18
+              ],
+              "10": [
+                21,
+                20
+              ]
+            },
+            "covered": 202,
+            "percentage": 74.5387,
+            "sites": 271,
+            "target_holder_covered": 35,
+            "target_holder_sites": 57
+          },
+          "global": {
+            "by_target": {
+              "3": [
+                14,
+                14
+              ],
+              "4": [
+                52,
+                42
+              ],
+              "5": [
+                43,
+                32
+              ],
+              "6": [
+                50,
+                37
+              ],
+              "7": [
+                32,
+                27
+              ],
+              "8": [
+                34,
+                20
+              ],
+              "9": [
+                25,
+                21
+              ],
+              "10": [
+                21,
+                16
+              ]
+            },
+            "covered": 209,
+            "percentage": 77.1218,
+            "sites": 271,
+            "target_holder_covered": 39,
+            "target_holder_sites": 57
+          },
+          "parity": {
+            "by_target": {
+              "3": [
+                14,
+                14
+              ],
+              "4": [
+                52,
+                42
+              ],
+              "5": [
+                43,
+                32
+              ],
+              "6": [
+                50,
+                37
+              ],
+              "7": [
+                32,
+                27
+              ],
+              "8": [
+                34,
+                18
+              ],
+              "9": [
+                25,
+                15
+              ],
+              "10": [
+                21,
+                18
+              ]
+            },
+            "covered": 203,
+            "percentage": 74.9077,
+            "sites": 271,
+            "target_holder_covered": 37,
+            "target_holder_sites": 57
+          }
+        },
+        "train": {
+          "adaptive": {
+            "by_target": {
+              "3": [
+                18,
+                18
+              ],
+              "4": [
+                24,
+                20
+              ],
+              "5": [
+                41,
+                30
+              ],
+              "6": [
+                54,
+                42
+              ],
+              "7": [
+                77,
+                58
+              ],
+              "8": [
+                31,
+                28
+              ],
+              "9": [
+                28,
+                23
+              ],
+              "10": [
+                17,
+                14
+              ]
+            },
+            "covered": 233,
+            "percentage": 80.3448,
+            "sites": 290,
+            "target_holder_covered": 58,
+            "target_holder_sites": 72
+          },
+          "global": {
+            "by_target": {
+              "3": [
+                18,
+                18
+              ],
+              "4": [
+                24,
+                20
+              ],
+              "5": [
+                41,
+                29
+              ],
+              "6": [
+                54,
+                38
+              ],
+              "7": [
+                77,
+                58
+              ],
+              "8": [
+                31,
+                23
+              ],
+              "9": [
+                28,
+                21
+              ],
+              "10": [
+                17,
+                10
+              ]
+            },
+            "covered": 217,
+            "percentage": 74.8276,
+            "sites": 290,
+            "target_holder_covered": 53,
+            "target_holder_sites": 72
+          },
+          "parity": {
+            "by_target": {
+              "3": [
+                18,
+                18
+              ],
+              "4": [
+                24,
+                20
+              ],
+              "5": [
+                41,
+                29
+              ],
+              "6": [
+                54,
+                38
+              ],
+              "7": [
+                77,
+                58
+              ],
+              "8": [
+                31,
+                20
+              ],
+              "9": [
+                28,
+                19
+              ],
+              "10": [
+                17,
+                12
+              ]
+            },
+            "covered": 214,
+            "percentage": 73.7931,
+            "sites": 290,
+            "target_holder_covered": 51,
+            "target_holder_sites": 72
+          }
+        }
+      },
+      "experiment": "H624",
+      "first_test_disagreement": {
+        "adaptive_available": true,
+        "adaptive_mask": 3,
+        "global_available": false,
+        "global_mask": 181,
+        "site": {
+          "baseline": 1,
+          "round": 4,
+          "seat": 3,
+          "seed": 20628100003,
+          "support": [
+            1,
+            3
+          ],
+          "target": 5,
+          "target_holder": false
+        }
+      },
+      "games_per_cohort": 150,
+      "holdout_start": 20628100000,
+      "important_limitation": "Retrospective private-support color separability only; NOT a decodable live channel, altered policy, or independent winning-strategy trial",
+      "original_physical_replay": true,
+      "players": 5,
+      "train_masks": {
+        "global": 181,
+        "parity": 85,
+        "public_target_adaptive": {
+          "3": 1,
+          "4": 1,
+          "5": 3,
+          "6": 7,
+          "7": 19,
+          "8": 52,
+          "9": 26,
+          "10": 15
+        }
+      },
+      "train_start": 20628000000
+    },
+    {
+      "H623_per_game_flags_verified": true,
+      "evaluation": {
+        "holdout": {
+          "adaptive": {
+            "by_target": {
+              "3": [
+                5,
+                5
+              ],
+              "4": [
+                15,
+                10
+              ],
+              "5": [
+                23,
+                16
+              ],
+              "6": [
+                32,
+                20
+              ],
+              "7": [
+                9,
+                5
+              ],
+              "8": [
+                13,
+                7
+              ],
+              "9": [
+                3,
+                2
+              ]
+            },
+            "covered": 65,
+            "percentage": 65,
+            "sites": 100,
+            "target_holder_covered": 10,
+            "target_holder_sites": 21
+          },
+          "global": {
+            "by_target": {
+              "3": [
+                5,
+                5
+              ],
+              "4": [
+                15,
+                10
+              ],
+              "5": [
+                23,
+                15
+              ],
+              "6": [
+                32,
+                19
+              ],
+              "7": [
+                9,
+                6
+              ],
+              "8": [
+                13,
+                8
+              ],
+              "9": [
+                3,
+                3
+              ]
+            },
+            "covered": 66,
+            "percentage": 66,
+            "sites": 100,
+            "target_holder_covered": 14,
+            "target_holder_sites": 21
+          },
+          "parity": {
+            "by_target": {
+              "3": [
+                5,
+                5
+              ],
+              "4": [
+                15,
+                11
+              ],
+              "5": [
+                23,
+                16
+              ],
+              "6": [
+                32,
+                23
+              ],
+              "7": [
+                9,
+                7
+              ],
+              "8": [
+                13,
+                9
+              ],
+              "9": [
+                3,
+                2
+              ]
+            },
+            "covered": 73,
+            "percentage": 73,
+            "sites": 100,
+            "target_holder_covered": 16,
+            "target_holder_sites": 21
+          }
+        },
+        "train": {
+          "adaptive": {
+            "by_target": {
+              "3": [
+                4,
+                4
+              ],
+              "4": [
+                10,
+                10
+              ],
+              "5": [
+                15,
+                15
+              ],
+              "6": [
+                37,
+                28
+              ],
+              "7": [
+                9,
+                7
+              ],
+              "8": [
+                8,
+                8
+              ]
+            },
+            "covered": 72,
+            "percentage": 86.747,
+            "sites": 83,
+            "target_holder_covered": 16,
+            "target_holder_sites": 17
+          },
+          "global": {
+            "by_target": {
+              "3": [
+                4,
+                4
+              ],
+              "4": [
+                10,
+                10
+              ],
+              "5": [
+                15,
+                13
+              ],
+              "6": [
+                37,
+                25
+              ],
+              "7": [
+                9,
+                7
+              ],
+              "8": [
+                8,
+                7
+              ]
+            },
+            "covered": 66,
+            "percentage": 79.5181,
+            "sites": 83,
+            "target_holder_covered": 11,
+            "target_holder_sites": 17
+          },
+          "parity": {
+            "by_target": {
+              "3": [
+                4,
+                4
+              ],
+              "4": [
+                10,
+                9
+              ],
+              "5": [
+                15,
+                15
+              ],
+              "6": [
+                37,
+                27
+              ],
+              "7": [
+                9,
+                5
+              ],
+              "8": [
+                8,
+                4
+              ]
+            },
+            "covered": 64,
+            "percentage": 77.1084,
+            "sites": 83,
+            "target_holder_covered": 11,
+            "target_holder_sites": 17
+          }
+        }
+      },
+      "experiment": "H624",
+      "first_test_disagreement": {
+        "adaptive_available": true,
+        "adaptive_mask": 9,
+        "global_available": false,
+        "global_mask": 19,
+        "site": {
+          "baseline": 2,
+          "round": 3,
+          "seat": 4,
+          "seed": 20629100003,
+          "support": [
+            2,
+            3
+          ],
+          "target": 6,
+          "target_holder": false
+        }
+      },
+      "games_per_cohort": 150,
+      "holdout_start": 20629100000,
+      "important_limitation": "Retrospective private-support color separability only; NOT a decodable live channel, altered policy, or independent winning-strategy trial",
+      "original_physical_replay": true,
+      "players": 6,
+      "train_masks": {
+        "global": 19,
+        "parity": 85,
+        "public_target_adaptive": {
+          "3": 1,
+          "4": 3,
+          "5": 5,
+          "6": 9,
+          "7": 12,
+          "8": 30
+        }
+      },
+      "train_start": 20629000000
+    }
+  ]
+}
