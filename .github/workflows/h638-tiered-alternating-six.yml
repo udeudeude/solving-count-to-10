@@ -1,0 +1,51 @@
+name: H638 original SIX coherent alternating filler full-game comparison
+on:
+  push:
+    paths:
+      - 'h638_tiered_alternating_six.py'
+      - 'test_h638_tiered_alternating_six.py'
+      - '.github/workflows/h638-tiered-alternating-six.yml'
+      - 'exact_public_team_six.py'
+  workflow_dispatch:
+jobs:
+  skeptical-original-posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: All 5-card initial hands and changed-opening Bayesian posterior checks
+        run: python -m unittest -v test_h638_tiered_alternating_six
+  original-complete-game:
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20644060000,20644160000]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Prospectively registered 300 original paired SIX complete games per cohort
+        run: |
+          python h638_tiered_alternating_six.py --start ${{ matrix.start }} --games 300 > h638-${{ matrix.start }}.jsonl
+          tail -n 1 h638-${{ matrix.start }}.jsonl
+          python - <<'PY'
+          import json,glob
+          line=open(glob.glob('h638-*.jsonl')[0]).read().splitlines()[-1]
+          assert line.startswith('H638_COMPLETE ')
+          a=json.loads(line[len('H638_COMPLETE '):])
+          assert a['games']==300 and a['players']==6 and a['all_original_physical_replay']
+          assert a['posterior_conditioned_on_H638_actual_public_opening']
+          assert all(len(bytes.fromhex(v))==300 for v in a['flags_hex'].values())
+          print('H638 original full-game physical outcomes archive validated')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: h638-original-six-${{ matrix.start }}
+          path: h638-*.jsonl
+          retention-days: 90

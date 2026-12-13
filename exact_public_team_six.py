@@ -33,7 +33,7 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
     history=tuple(history)
     if len(history)!=3 or cap not in (100, 2000, 10000) or passes not in (1,2,3):
         raise ValueError("six-player public third-round cut and fixed complexity")
-    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low","h210_parity_even_holder","h210_parity_odd_holder","h222_guard_obsolete","h222_guard_reroute","h230_mono_six","h230_two_six","h231_distance2","h231_distance3","h231_distance4","h247_one_shot","h248_elected_one_shot","h252_noisy_one","h265_rotate","h265_after_spender","h267_rotate_next","h268_least_exposed","h270_waiver","h270_force","h272_dual_certified","h276_shift_adjacent","h307_h295","h310_concentrated","h310_dispersed","h314_low","h314_high","h317_duplicate_cyclic","h317_low","h323_certificate","h323_mutex","h326_obsolete","h326_duplicate","h328_minimal","h331_phase","h340_public_card","h348_conserve","h348_promote2","h351_sparse2","h358_baseline_min4","h358_idle_min5","h358_idle_cycle5","h360_chain","h360_resource","h361_phase2","h361_phase23","h363_00","h363_01","h363_10","h363_11","h521_tri_heavy","h546_risk_safe","h629_single_low"):
+    if order not in ("forward","reverse","best","even_odd","outside_in","best_four") or reference_id not in ("old","signal","h116","h172_learned","h172_far","h176_high_singleton","h181_thin20_spare","h183_rotating_certificate","h186_count_rotate_certificate","h205_passive_trained","h205_passive_highest","h208_favor_high","h208_favor_low","h210_parity_even_holder","h210_parity_odd_holder","h222_guard_obsolete","h222_guard_reroute","h230_mono_six","h230_two_six","h231_distance2","h231_distance3","h231_distance4","h247_one_shot","h248_elected_one_shot","h252_noisy_one","h265_rotate","h265_after_spender","h267_rotate_next","h268_least_exposed","h270_waiver","h270_force","h272_dual_certified","h276_shift_adjacent","h307_h295","h310_concentrated","h310_dispersed","h314_low","h314_high","h317_duplicate_cyclic","h317_low","h323_certificate","h323_mutex","h326_obsolete","h326_duplicate","h328_minimal","h331_phase","h340_public_card","h348_conserve","h348_promote2","h351_sparse2","h358_baseline_min4","h358_idle_min5","h358_idle_cycle5","h360_chain","h360_resource","h361_phase2","h361_phase23","h363_00","h363_01","h363_10","h363_11","h521_tri_heavy","h546_risk_safe","h629_single_low","h638_tiered_alternating"):
         raise ValueError("preagreed ordering and opening only")
     if triple_polish and not pair_polish:
         raise ValueError("third-order polishing builds on H438 pair polishing")
@@ -62,7 +62,12 @@ def exact_public_team_plan_six(history, cap=2000, passes=2, order="forward", ref
         return ((),0,(0,0,0,0))
     pool=[v for v in range(1,11) for _ in range(remaining[v-1])]
     pairs=candidate_pairs(pool)
-    if reference_id == "h629_single_low":
+    if reference_id == "h638_tiered_alternating":
+        # H638: replay exact alternate-seat filler and 2 following rows under
+        # original physical deal. H196/H314 posterior would be invalid here.
+        from h638_tiered_alternating_six import H638Opening
+        reference=H638Opening()
+    elif reference_id == "h629_single_low":
         # H629 EXACT altered 3-row likelihood; never borrow H196/H314 posterior.
         from h629_one_nominee_low_six import H629Opening
         reference=H629Opening()
