@@ -53,6 +53,11 @@ class H621Tests(unittest.TestCase):
             self.assertEqual(result["in_sample_gain"],expected)
             self.assertGreaterEqual(result["public_bucket_oracle_wins"],
                                     result["champion_wins"])
+            self.assertEqual(result["eligible_games"], {4:36,5:76}[n])
+            self.assertEqual(result["immutable_ineligible_champion_losses"],
+                             {4:17,5:172}[n])
+            self.assertLessEqual(result["public_bucket_oracle_wins"],
+                                 result["unrealistic_all_eligible_rescued_ceiling"])
 
 
 if __name__=="__main__":
