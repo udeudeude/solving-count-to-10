@@ -1,0 +1,18 @@
+name: H616 selected original FIVE physical witness audit
+on:
+  push:
+    paths:
+      - "h616_selected_original_witnesses.py"
+      - "H616_SELECTED_FIVE_WITNESSES_PROTOCOL.md"
+      - ".github/workflows/h616-original-five-witnesses.yml"
+  workflow_dispatch:
+jobs:
+  physical-original-witnesses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h616_selected_original_witnesses.py
