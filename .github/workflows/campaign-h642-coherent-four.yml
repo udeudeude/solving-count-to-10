@@ -1,0 +1,38 @@
+name: Campaign H642 coherent original FOUR full-game killer
+on:
+  push:
+    paths:
+      - 'campaign_h642_coherent_four.py'
+      - 'test_campaign_h642_coherent_four.py'
+      - '.github/workflows/campaign-h642-coherent-four.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-legality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently test H642 physical chart, original rules and true-posterior support
+        run: python -m unittest -v test_campaign_h642_coherent_four
+  frozen-paired-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [20709040000, 20709050000]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independently replay every original seven-round paired FOUR deal
+        run: python -u campaign_h642_coherent_four.py --start ${{ matrix.start }} --games 30 | tee campaign-h642-${{ matrix.start }}.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: campaign-h642-coherent-four-original-${{ matrix.start }}
+          path: campaign-h642-${{ matrix.start }}.jsonl
+          retention-days: 90
