@@ -1,0 +1,19 @@
+# H609 frozen legal public-parity collision codebook study
+
+**Frozen December 12, 2026 before observing any H609 original-game results.** This is a prospective private-hand and public-history experiment exclusively for one-card FOUR/FIVE/SIX STANDARD. Three-player two-card is out of scope.
+
+## Hypothesis
+H607 showed that withholding a publicly certified **unique** remaining current target damages victories, particularly in FIVE (37/120 versus 55/120). The opposite public state, exactly **one** card of the current target already played and therefore TWO physical copies unplayed, has a different failure mechanism: simultaneous collisions. Rather than individual conservation, test a preagreed **public parity turnstile** that allocates the permission to submit a target by (seat + target + number of prior rounds) modulo 2. This is multi-seat correlated *deterministic* play, not a shared random coin; the parity is common public knowledge. A player can never infer whether another seat actually holds the target, so over-suppression is a serious predeclared risk.
+
+Two novel candidate protocols at the PENULTIMATE round only, alongside unchanged qualified baseline:
+- **suppress**: for a seat with exactly one copy of current target, if one target copy is publicly spent, veto its baseline target proposal when parity is unauthorized; substitute highest obsolete rank if present, otherwise highest non-target card. Authorized seats retain baseline choice.
+- **turnstile**: same unauthorized veto, plus force an authorized target holder to submit it, even if its baseline policy chose another card.
+- Both leave private duplicate holders and non-holder seats untouched. For FOUR the two long-hand seats retain their champion H384 opening, and all forced/saturated short-hand actions remain intact; its last-round Bayesian policy is fully reconstructed with the modified opening law. For FIVE and SIX the change is penultimate, with each player's last card compulsory, so no later posterior assumptions are reused.
+- Only own hand, seat, public history and target are passed to playing policies. Attribution is public. No opponent residual cards, communication or hints after dealing.
+
+## Design and statistical rule
+Use two preregistered disjoint 60-deal ORIGINAL development blocks PER count: FOUR start seeds 20609040000 and 20609040100; FIVE 20609050000 and 20609050100; SIX 20609060000 and 20609060100. Same physical deals and random-policy seeds for every arm. Evaluate each count separately: champion, suppress, turnstile. Record **all 120 binary flags** per arm per count, whole-game independent physical replay, public attributed rows, 4/5/6 exact 7/6/5 round caps, FOUR two unplayed cards, forced distinct choices and exact paired two-sided discordant test. Archive every original source output, block effect and explicit rescue/regression seeds. Predeclare a candidate for later untouched holdout *only if* it shows consistent improvement in both development blocks and passes independent skepticism; no re-selection from these blocks for significance claims.
+
+A discovery of a collision suppression rescue with net losses is not a new champion. A negative or null finding is a valid falsification. Do not reinterpret H607's same-seed retrospective forensic cohort as independent data, do not silently consume virgin championship holdouts, and do not revise the historical December 2-8 pilot.
+
+**Anticipated failure mechanisms to measure:** under-allocation when both target owners have unauthorized parity; discarding needed higher ranks in place of target; conflicting compulsory fillers; or parity seat selection orthogonal to ownership. This is intentionally a risky cross-disciplinary hypothesis analogous to scheduled multiple-access collision avoidance with missing acknowledgements.
