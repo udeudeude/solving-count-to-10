@@ -1,0 +1,3551 @@
+{
+  "experiment": "H608",
+  "original_source_run_id": 49061444685,
+  "source_sha": "1e528741e61a128199ae0526ec478783fb9a331a",
+  "qualified_jobs": [
+    {
+      "id": 150913740526,
+      "name": "original-four",
+      "conclusion": "success"
+    },
+    {
+      "id": 150913740770,
+      "name": "independent-skeptics",
+      "conclusion": "success"
+    },
+    {
+      "id": 150913740777,
+      "name": "original-five",
+      "conclusion": "success"
+    },
+    {
+      "id": 150913740799,
+      "name": "original-six",
+      "conclusion": "success"
+    }
+  ],
+  "source_study": "H607 archived previously frozen 360 paired original deals",
+  "count": 3,
+  "variants": [
+    {
+      "category_outcome": {
+        "reserve": {
+          "both_lose": 4,
+          "both_win": 8,
+          "future_both_lose": 2,
+          "future_both_win": 2,
+          "future_regression": 2,
+          "interventions": 15,
+          "obsolete_both_lose": 2,
+          "obsolete_both_win": 6,
+          "obsolete_regression": 1,
+          "regression": 3
+        },
+        "spend": {}
+      },
+      "experiment": "H608",
+      "immutable_source_run": 49055803267,
+      "interventions": 15,
+      "original_complete_games_checked": 360,
+      "players": 4,
+      "records": [
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            7,
+            1,
+            10,
+            10
+          ],
+          "candidate_terminal": [
+            7,
+            8,
+            10,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 4,
+          "prior_target_after_reference_row": 8,
+          "public_target": 6,
+          "reference_penultimate": [
+            7,
+            1,
+            10,
+            6
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            10,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607040002
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            3,
+            2,
+            8
+          ],
+          "candidate_terminal": [
+            5,
+            4,
+            7,
+            9
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 2,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "obsolete",
+          "outcome": "regression",
+          "players": 4,
+          "prior_target_after_reference_row": 9,
+          "public_target": 7,
+          "reference_penultimate": [
+            10,
+            3,
+            7,
+            8
+          ],
+          "reference_terminal": [
+            5,
+            10,
+            2,
+            9
+          ],
+          "reference_win": true,
+          "seed": 20607040012
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            6,
+            7,
+            3,
+            10
+          ],
+          "candidate_terminal": [
+            4,
+            9,
+            8,
+            10
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 3,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 8,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 9,
+          "public_target": 8,
+          "reference_penultimate": [
+            6,
+            7,
+            8,
+            10
+          ],
+          "reference_terminal": [
+            4,
+            9,
+            3,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607040021
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            6,
+            8,
+            1,
+            2
+          ],
+          "candidate_terminal": [
+            10,
+            3,
+            7,
+            4
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 2,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "obsolete",
+          "outcome": "both_lose",
+          "players": 4,
+          "prior_target_after_reference_row": 5,
+          "public_target": 4,
+          "reference_penultimate": [
+            6,
+            8,
+            1,
+            4
+          ],
+          "reference_terminal": [
+            10,
+            3,
+            7,
+            2
+          ],
+          "reference_win": false,
+          "seed": 20607040025
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            5,
+            8,
+            7,
+            3
+          ],
+          "candidate_terminal": [
+            5,
+            8,
+            2,
+            10
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 3,
+          "new_target_after_modified_row": 10,
+          "old_actor_rank": 10,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 11,
+          "public_target": 10,
+          "reference_penultimate": [
+            5,
+            8,
+            7,
+            10
+          ],
+          "reference_terminal": [],
+          "reference_win": true,
+          "seed": 20607040034
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            6,
+            7,
+            5,
+            2
+          ],
+          "candidate_terminal": [
+            3,
+            5,
+            9,
+            10
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 2,
+          "new_target_after_modified_row": 10,
+          "old_actor_rank": 10,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 11,
+          "public_target": 10,
+          "reference_penultimate": [
+            6,
+            7,
+            5,
+            10
+          ],
+          "reference_terminal": [],
+          "reference_win": true,
+          "seed": 20607040045
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            6,
+            4,
+            8,
+            8
+          ],
+          "candidate_terminal": [
+            9,
+            7,
+            10,
+            5
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 4,
+          "prior_target_after_reference_row": 7,
+          "public_target": 5,
+          "reference_penultimate": [
+            6,
+            4,
+            8,
+            5
+          ],
+          "reference_terminal": [
+            9,
+            7,
+            10,
+            8
+          ],
+          "reference_win": true,
+          "seed": 20607040057
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            5,
+            2,
+            1
+          ],
+          "candidate_terminal": [
+            3,
+            6,
+            9,
+            10
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 2,
+          "new_target_after_modified_row": 9,
+          "old_actor_rank": 9,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 11,
+          "public_target": 9,
+          "reference_penultimate": [
+            10,
+            5,
+            9,
+            1
+          ],
+          "reference_terminal": [],
+          "reference_win": true,
+          "seed": 20607040058
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            10,
+            3,
+            8,
+            9
+          ],
+          "candidate_terminal": [
+            10,
+            8,
+            5,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 4,
+          "prior_target_after_reference_row": 9,
+          "public_target": 7,
+          "reference_penultimate": [
+            10,
+            3,
+            8,
+            7
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            5,
+            9
+          ],
+          "reference_win": true,
+          "seed": 20607040121
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            4,
+            3,
+            10,
+            9
+          ],
+          "candidate_terminal": [
+            9,
+            8,
+            10,
+            7
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "future",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 8,
+          "public_target": 7,
+          "reference_penultimate": [
+            4,
+            3,
+            10,
+            7
+          ],
+          "reference_terminal": [
+            1,
+            8,
+            10,
+            9
+          ],
+          "reference_win": true,
+          "seed": 20607040122
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            4,
+            9,
+            5
+          ],
+          "candidate_terminal": [
+            10,
+            9,
+            8,
+            2
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 8,
+          "other_rank_category": "future",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 9,
+          "public_target": 8,
+          "reference_penultimate": [
+            10,
+            4,
+            8,
+            5
+          ],
+          "reference_terminal": [
+            10,
+            5,
+            9,
+            2
+          ],
+          "reference_win": true,
+          "seed": 20607040131
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            10,
+            5,
+            8,
+            10
+          ],
+          "candidate_terminal": [
+            8,
+            9,
+            1,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 4,
+          "prior_target_after_reference_row": 7,
+          "public_target": 6,
+          "reference_penultimate": [
+            10,
+            5,
+            8,
+            6
+          ],
+          "reference_terminal": [
+            8,
+            9,
+            1,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607040134
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            8,
+            1,
+            3
+          ],
+          "candidate_terminal": [
+            10,
+            9,
+            7,
+            8
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 1,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 9,
+          "public_target": 7,
+          "reference_penultimate": [
+            10,
+            8,
+            7,
+            3
+          ],
+          "reference_terminal": [
+            10,
+            9,
+            1,
+            8
+          ],
+          "reference_win": true,
+          "seed": 20607040142
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            5,
+            8,
+            2,
+            3
+          ],
+          "candidate_terminal": [
+            5,
+            9,
+            10,
+            6
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 2,
+          "new_target_after_modified_row": 10,
+          "old_actor_rank": 10,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 4,
+          "prior_target_after_reference_row": 11,
+          "public_target": 10,
+          "reference_penultimate": [
+            5,
+            8,
+            10,
+            3
+          ],
+          "reference_terminal": [],
+          "reference_win": true,
+          "seed": 20607040147
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            10,
+            2,
+            1,
+            7
+          ],
+          "candidate_terminal": [
+            6,
+            3,
+            7,
+            8
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 8,
+          "other_rank_category": "obsolete",
+          "outcome": "both_lose",
+          "players": 4,
+          "prior_target_after_reference_row": 9,
+          "public_target": 8,
+          "reference_penultimate": [
+            10,
+            2,
+            1,
+            8
+          ],
+          "reference_terminal": [
+            6,
+            3,
+            7,
+            7
+          ],
+          "reference_win": false,
+          "seed": 20607040154
+        }
+      ],
+      "scope": "secondary analysis of H607 original 120/count, no new deals"
+    },
+    {
+      "category_outcome": {
+        "reserve": {
+          "both_lose": 19,
+          "future_both_lose": 19,
+          "future_regression": 17,
+          "future_rescue": 1,
+          "interventions": 39,
+          "obsolete_regression": 2,
+          "regression": 19,
+          "rescue": 1
+        },
+        "spend": {
+          "both_lose": 1,
+          "both_win": 5,
+          "future_regression": 2,
+          "interventions": 8,
+          "obsolete_both_lose": 1,
+          "obsolete_both_win": 5,
+          "regression": 2
+        }
+      },
+      "experiment": "H608",
+      "immutable_source_run": 49055803267,
+      "interventions": 47,
+      "original_complete_games_checked": 360,
+      "players": 5,
+      "records": [
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            7,
+            8,
+            10,
+            10,
+            1
+          ],
+          "candidate_terminal": [
+            5,
+            9,
+            6,
+            8,
+            9
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            5,
+            8,
+            10,
+            10,
+            1
+          ],
+          "reference_terminal": [
+            7,
+            9,
+            6,
+            8,
+            9
+          ],
+          "reference_win": false,
+          "seed": 20607050000
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            7,
+            8,
+            3,
+            9,
+            6
+          ],
+          "candidate_terminal": [
+            8,
+            2,
+            5,
+            10,
+            1
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 3,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "obsolete",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 10,
+          "public_target": 5,
+          "reference_penultimate": [
+            7,
+            8,
+            5,
+            9,
+            6
+          ],
+          "reference_terminal": [
+            8,
+            2,
+            3,
+            10,
+            1
+          ],
+          "reference_win": true,
+          "seed": 20607050005
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            9,
+            8,
+            3,
+            7,
+            6
+          ],
+          "candidate_terminal": [
+            10,
+            8,
+            4,
+            5,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 5,
+          "reference_penultimate": [
+            9,
+            8,
+            3,
+            5,
+            6
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            4,
+            7,
+            6
+          ],
+          "reference_win": false,
+          "seed": 20607050007
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            9,
+            3,
+            1,
+            2,
+            6
+          ],
+          "candidate_terminal": [
+            4,
+            10,
+            7,
+            8,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "spend",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 10,
+          "old_actor_rank": 4,
+          "other_rank_category": "obsolete",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 9,
+          "public_target": 9,
+          "reference_penultimate": [
+            4,
+            3,
+            1,
+            2,
+            6
+          ],
+          "reference_terminal": [
+            9,
+            10,
+            7,
+            8,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050008
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            7,
+            9,
+            10,
+            1,
+            6
+          ],
+          "candidate_terminal": [],
+          "candidate_win": true,
+          "mode": "spend",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 11,
+          "old_actor_rank": 8,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 5,
+          "prior_target_after_reference_row": 9,
+          "public_target": 9,
+          "reference_penultimate": [
+            7,
+            8,
+            10,
+            1,
+            6
+          ],
+          "reference_terminal": [
+            1,
+            9,
+            5,
+            2,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607050009
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            8,
+            3,
+            7,
+            1,
+            9
+          ],
+          "candidate_terminal": [
+            7,
+            10,
+            9,
+            5,
+            6
+          ],
+          "candidate_win": true,
+          "mode": "spend",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 10,
+          "old_actor_rank": 7,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 5,
+          "prior_target_after_reference_row": 8,
+          "public_target": 8,
+          "reference_penultimate": [
+            7,
+            3,
+            7,
+            1,
+            9
+          ],
+          "reference_terminal": [
+            8,
+            10,
+            9,
+            5,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607050013
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            10,
+            3,
+            8,
+            10,
+            6
+          ],
+          "candidate_terminal": [
+            8,
+            6,
+            9,
+            7,
+            10
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "future",
+          "outcome": "rescue",
+          "players": 5,
+          "prior_target_after_reference_row": 9,
+          "public_target": 7,
+          "reference_penultimate": [
+            10,
+            3,
+            8,
+            7,
+            6
+          ],
+          "reference_terminal": [
+            8,
+            6,
+            9,
+            10,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050014
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            4,
+            9,
+            2,
+            6,
+            10
+          ],
+          "candidate_terminal": [
+            9,
+            7,
+            10,
+            5,
+            8
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 6,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            4,
+            9,
+            2,
+            5,
+            10
+          ],
+          "reference_terminal": [
+            9,
+            7,
+            10,
+            6,
+            8
+          ],
+          "reference_win": true,
+          "seed": 20607050016
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            6,
+            4,
+            5,
+            10,
+            7
+          ],
+          "candidate_terminal": [
+            3,
+            8,
+            9,
+            10,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 6,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 3,
+          "reference_penultimate": [
+            3,
+            4,
+            5,
+            10,
+            7
+          ],
+          "reference_terminal": [
+            6,
+            8,
+            9,
+            10,
+            7
+          ],
+          "reference_win": true,
+          "seed": 20607050021
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            8,
+            7,
+            5,
+            6
+          ],
+          "candidate_terminal": [
+            4,
+            9,
+            10,
+            8,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "spend",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 9,
+          "old_actor_rank": 10,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 7,
+          "reference_penultimate": [
+            10,
+            8,
+            10,
+            5,
+            6
+          ],
+          "reference_terminal": [
+            4,
+            9,
+            7,
+            8,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607050023
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            7,
+            3,
+            5,
+            8,
+            7
+          ],
+          "candidate_terminal": [
+            4,
+            10,
+            6,
+            10,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 4,
+          "reference_penultimate": [
+            4,
+            3,
+            5,
+            8,
+            7
+          ],
+          "reference_terminal": [
+            7,
+            10,
+            6,
+            10,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050027
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            10,
+            10,
+            5,
+            8,
+            7
+          ],
+          "candidate_terminal": [
+            10,
+            7,
+            9,
+            4,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 4,
+          "reference_penultimate": [
+            10,
+            10,
+            5,
+            4,
+            7
+          ],
+          "reference_terminal": [
+            10,
+            7,
+            9,
+            8,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607050029
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            4,
+            10,
+            1,
+            3,
+            3
+          ],
+          "candidate_terminal": [
+            6,
+            9,
+            6,
+            8,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 9,
+          "old_actor_rank": 9,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 10,
+          "public_target": 9,
+          "reference_penultimate": [
+            4,
+            9,
+            1,
+            3,
+            3
+          ],
+          "reference_terminal": [
+            6,
+            10,
+            6,
+            8,
+            7
+          ],
+          "reference_win": true,
+          "seed": 20607050030
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            7,
+            1,
+            4,
+            10,
+            1
+          ],
+          "candidate_terminal": [],
+          "candidate_win": true,
+          "mode": "spend",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 11,
+          "old_actor_rank": 6,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 5,
+          "prior_target_after_reference_row": 10,
+          "public_target": 10,
+          "reference_penultimate": [
+            7,
+            1,
+            4,
+            6,
+            1
+          ],
+          "reference_terminal": [
+            9,
+            3,
+            8,
+            10,
+            7
+          ],
+          "reference_win": true,
+          "seed": 20607050032
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            8,
+            6,
+            5,
+            9,
+            8
+          ],
+          "candidate_terminal": [
+            4,
+            9,
+            9,
+            10,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 4,
+          "reference_penultimate": [
+            4,
+            6,
+            5,
+            9,
+            8
+          ],
+          "reference_terminal": [
+            8,
+            9,
+            9,
+            10,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050033
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            7,
+            9,
+            9,
+            1,
+            10
+          ],
+          "candidate_terminal": [
+            5,
+            8,
+            6,
+            10,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            5,
+            9,
+            9,
+            1,
+            10
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            6,
+            10,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050034
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            8,
+            9,
+            2,
+            5
+          ],
+          "candidate_terminal": [],
+          "candidate_win": true,
+          "mode": "spend",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 11,
+          "old_actor_rank": 7,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 5,
+          "prior_target_after_reference_row": 9,
+          "public_target": 9,
+          "reference_penultimate": [
+            10,
+            8,
+            7,
+            2,
+            5
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            9,
+            6,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607050035
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            9,
+            8,
+            8,
+            9,
+            6
+          ],
+          "candidate_terminal": [
+            10,
+            5,
+            7,
+            10,
+            2
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 5,
+          "reference_penultimate": [
+            9,
+            5,
+            8,
+            9,
+            6
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            7,
+            10,
+            2
+          ],
+          "reference_win": false,
+          "seed": 20607050036
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            6,
+            8,
+            10,
+            4,
+            10
+          ],
+          "candidate_terminal": [
+            7,
+            8,
+            5,
+            9,
+            2
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 5,
+          "reference_penultimate": [
+            6,
+            8,
+            5,
+            4,
+            10
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            10,
+            9,
+            2
+          ],
+          "reference_win": true,
+          "seed": 20607050039
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            10,
+            8,
+            9,
+            10,
+            2
+          ],
+          "candidate_terminal": [
+            10,
+            7,
+            4,
+            9,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 8,
+          "public_target": 7,
+          "reference_penultimate": [
+            10,
+            7,
+            9,
+            10,
+            2
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            4,
+            9,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607050040
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            10,
+            8,
+            8,
+            2,
+            9
+          ],
+          "candidate_terminal": [
+            10,
+            9,
+            8,
+            5,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 6,
+          "reference_penultimate": [
+            10,
+            8,
+            8,
+            2,
+            6
+          ],
+          "reference_terminal": [
+            10,
+            9,
+            8,
+            5,
+            9
+          ],
+          "reference_win": false,
+          "seed": 20607050041
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            7,
+            5,
+            9,
+            9,
+            1
+          ],
+          "candidate_terminal": [
+            7,
+            10,
+            6,
+            10,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 8,
+          "public_target": 6,
+          "reference_penultimate": [
+            7,
+            5,
+            6,
+            9,
+            1
+          ],
+          "reference_terminal": [
+            7,
+            10,
+            9,
+            10,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050042
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            6,
+            10,
+            2,
+            9,
+            6
+          ],
+          "candidate_terminal": [
+            8,
+            4,
+            8,
+            10,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 5,
+          "public_target": 4,
+          "reference_penultimate": [
+            6,
+            4,
+            2,
+            9,
+            6
+          ],
+          "reference_terminal": [
+            8,
+            10,
+            8,
+            10,
+            7
+          ],
+          "reference_win": false,
+          "seed": 20607050045
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            4,
+            10,
+            10,
+            10,
+            6
+          ],
+          "candidate_terminal": [
+            9,
+            8,
+            5,
+            9,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 5,
+          "reference_penultimate": [
+            4,
+            10,
+            5,
+            10,
+            6
+          ],
+          "reference_terminal": [
+            9,
+            8,
+            10,
+            9,
+            7
+          ],
+          "reference_win": false,
+          "seed": 20607050046
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            4,
+            8,
+            7,
+            7,
+            5
+          ],
+          "candidate_terminal": [
+            8,
+            9,
+            3,
+            6,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 3,
+          "reference_penultimate": [
+            4,
+            8,
+            3,
+            7,
+            5
+          ],
+          "reference_terminal": [
+            8,
+            9,
+            7,
+            6,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607050050
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            2,
+            4,
+            4,
+            10,
+            10
+          ],
+          "candidate_terminal": [
+            7,
+            8,
+            9,
+            5,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            2,
+            4,
+            4,
+            5,
+            10
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            9,
+            10,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607050051
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            7,
+            3,
+            10,
+            5,
+            1
+          ],
+          "candidate_terminal": [
+            8,
+            3,
+            10,
+            9,
+            8
+          ],
+          "candidate_win": false,
+          "mode": "spend",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 8,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 7,
+          "reference_penultimate": [
+            8,
+            3,
+            10,
+            5,
+            1
+          ],
+          "reference_terminal": [
+            7,
+            3,
+            10,
+            9,
+            8
+          ],
+          "reference_win": true,
+          "seed": 20607050054
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            2,
+            8,
+            2,
+            9,
+            9
+          ],
+          "candidate_terminal": [
+            3,
+            6,
+            8,
+            10,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 10,
+          "public_target": 7,
+          "reference_penultimate": [
+            2,
+            8,
+            2,
+            9,
+            7
+          ],
+          "reference_terminal": [
+            3,
+            6,
+            8,
+            10,
+            9
+          ],
+          "reference_win": true,
+          "seed": 20607050100
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            10,
+            8,
+            9,
+            10,
+            10
+          ],
+          "candidate_terminal": [
+            8,
+            6,
+            9,
+            5,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            10,
+            8,
+            9,
+            5,
+            10
+          ],
+          "reference_terminal": [
+            8,
+            6,
+            9,
+            10,
+            7
+          ],
+          "reference_win": true,
+          "seed": 20607050101
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            7,
+            2,
+            10,
+            5,
+            8
+          ],
+          "candidate_terminal": [
+            7,
+            5,
+            10,
+            7,
+            4
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 4,
+          "reference_penultimate": [
+            7,
+            2,
+            10,
+            5,
+            4
+          ],
+          "reference_terminal": [
+            7,
+            5,
+            10,
+            7,
+            8
+          ],
+          "reference_win": false,
+          "seed": 20607050102
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            7,
+            4,
+            10,
+            10,
+            2
+          ],
+          "candidate_terminal": [
+            8,
+            9,
+            6,
+            3,
+            3
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 8,
+          "public_target": 6,
+          "reference_penultimate": [
+            7,
+            4,
+            6,
+            10,
+            2
+          ],
+          "reference_terminal": [
+            8,
+            9,
+            10,
+            3,
+            3
+          ],
+          "reference_win": true,
+          "seed": 20607050104
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            2,
+            8,
+            7,
+            8,
+            7
+          ],
+          "candidate_terminal": [
+            9,
+            6,
+            9,
+            5,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            2,
+            8,
+            7,
+            5,
+            7
+          ],
+          "reference_terminal": [
+            9,
+            6,
+            9,
+            8,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050106
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            2,
+            3,
+            5,
+            10,
+            6
+          ],
+          "candidate_terminal": [
+            7,
+            8,
+            8,
+            9,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 9,
+          "old_actor_rank": 9,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 10,
+          "public_target": 9,
+          "reference_penultimate": [
+            2,
+            3,
+            5,
+            9,
+            6
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            8,
+            10,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607050112
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            10,
+            7,
+            1,
+            9,
+            2
+          ],
+          "candidate_terminal": [
+            10,
+            4,
+            9,
+            8,
+            6
+          ],
+          "candidate_win": true,
+          "mode": "spend",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 4,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 7,
+          "reference_penultimate": [
+            10,
+            4,
+            1,
+            9,
+            2
+          ],
+          "reference_terminal": [
+            10,
+            7,
+            9,
+            8,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607050113
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            7,
+            6,
+            5,
+            1,
+            10
+          ],
+          "candidate_terminal": [
+            7,
+            10,
+            8,
+            9,
+            3
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 4,
+          "public_target": 3,
+          "reference_penultimate": [
+            7,
+            6,
+            5,
+            1,
+            3
+          ],
+          "reference_terminal": [
+            7,
+            10,
+            8,
+            9,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050118
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            7,
+            8,
+            9,
+            9,
+            10
+          ],
+          "candidate_terminal": [
+            9,
+            4,
+            5,
+            5,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 9,
+          "public_target": 6,
+          "reference_penultimate": [
+            7,
+            8,
+            9,
+            9,
+            6
+          ],
+          "reference_terminal": [
+            9,
+            4,
+            5,
+            5,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607050124
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            7,
+            10,
+            5,
+            8,
+            2
+          ],
+          "candidate_terminal": [
+            9,
+            10,
+            4,
+            10,
+            1
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 9,
+          "old_actor_rank": 9,
+          "other_rank_category": "obsolete",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 11,
+          "public_target": 9,
+          "reference_penultimate": [
+            9,
+            10,
+            5,
+            8,
+            2
+          ],
+          "reference_terminal": [],
+          "reference_win": true,
+          "seed": 20607050125
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            9,
+            3,
+            9,
+            5,
+            1
+          ],
+          "candidate_terminal": [
+            8,
+            6,
+            10,
+            7,
+            4
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 8,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 10,
+          "public_target": 8,
+          "reference_penultimate": [
+            8,
+            3,
+            9,
+            5,
+            1
+          ],
+          "reference_terminal": [
+            9,
+            6,
+            10,
+            7,
+            4
+          ],
+          "reference_win": true,
+          "seed": 20607050126
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            9,
+            8,
+            6,
+            9,
+            7
+          ],
+          "candidate_terminal": [
+            9,
+            10,
+            1,
+            5,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 10,
+          "public_target": 5,
+          "reference_penultimate": [
+            9,
+            8,
+            6,
+            5,
+            7
+          ],
+          "reference_terminal": [
+            9,
+            10,
+            1,
+            9,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607050127
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            2,
+            9,
+            1,
+            5,
+            8
+          ],
+          "candidate_terminal": [
+            9,
+            6,
+            7,
+            7,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 7,
+          "public_target": 6,
+          "reference_penultimate": [
+            2,
+            6,
+            1,
+            5,
+            8
+          ],
+          "reference_terminal": [
+            9,
+            9,
+            7,
+            7,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050133
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            7,
+            6,
+            3,
+            8,
+            3
+          ],
+          "candidate_terminal": [
+            7,
+            9,
+            4,
+            5,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 8,
+          "public_target": 5,
+          "reference_penultimate": [
+            7,
+            6,
+            3,
+            5,
+            3
+          ],
+          "reference_terminal": [
+            7,
+            9,
+            4,
+            8,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607050136
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            9,
+            4,
+            9,
+            6,
+            10
+          ],
+          "candidate_terminal": [
+            7,
+            8,
+            4,
+            5,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 6,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            9,
+            4,
+            9,
+            5,
+            10
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            4,
+            6,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050138
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            9,
+            3,
+            8,
+            10,
+            4
+          ],
+          "candidate_terminal": [
+            7,
+            6,
+            8,
+            10,
+            5
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 7,
+          "old_actor_rank": 7,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 5,
+          "prior_target_after_reference_row": 9,
+          "public_target": 7,
+          "reference_penultimate": [
+            7,
+            3,
+            8,
+            10,
+            4
+          ],
+          "reference_terminal": [
+            9,
+            6,
+            8,
+            10,
+            5
+          ],
+          "reference_win": true,
+          "seed": 20607050139
+        },
+        {
+          "acting_seat": 0,
+          "candidate_penultimate": [
+            8,
+            7,
+            6,
+            1,
+            5
+          ],
+          "candidate_terminal": [
+            3,
+            10,
+            9,
+            9,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 4,
+          "public_target": 3,
+          "reference_penultimate": [
+            3,
+            7,
+            6,
+            1,
+            5
+          ],
+          "reference_terminal": [
+            8,
+            10,
+            9,
+            9,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607050146
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            2,
+            8,
+            10,
+            7,
+            10
+          ],
+          "candidate_terminal": [
+            6,
+            8,
+            7,
+            5,
+            9
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            2,
+            8,
+            10,
+            5,
+            10
+          ],
+          "reference_terminal": [
+            6,
+            8,
+            7,
+            7,
+            9
+          ],
+          "reference_win": false,
+          "seed": 20607050147
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            8,
+            6,
+            10,
+            7
+          ],
+          "candidate_terminal": [
+            9,
+            8,
+            5,
+            7,
+            1
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 6,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            10,
+            8,
+            5,
+            10,
+            7
+          ],
+          "reference_terminal": [
+            9,
+            8,
+            6,
+            7,
+            1
+          ],
+          "reference_win": false,
+          "seed": 20607050149
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            7,
+            8,
+            5,
+            1,
+            3
+          ],
+          "candidate_terminal": [
+            10,
+            4,
+            6,
+            10,
+            7
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 5,
+          "prior_target_after_reference_row": 6,
+          "public_target": 4,
+          "reference_penultimate": [
+            7,
+            4,
+            5,
+            1,
+            3
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            6,
+            10,
+            7
+          ],
+          "reference_win": false,
+          "seed": 20607050158
+        }
+      ],
+      "scope": "secondary analysis of H607 original 120/count, no new deals"
+    },
+    {
+      "category_outcome": {
+        "reserve": {
+          "both_lose": 15,
+          "both_win": 1,
+          "future_both_lose": 14,
+          "future_regression": 3,
+          "interventions": 19,
+          "obsolete_both_lose": 1,
+          "obsolete_both_win": 1,
+          "regression": 3
+        },
+        "spend": {}
+      },
+      "experiment": "H608",
+      "immutable_source_run": 49055803267,
+      "interventions": 19,
+      "original_complete_games_checked": 360,
+      "players": 6,
+      "records": [
+        {
+          "acting_seat": 5,
+          "candidate_penultimate": [
+            8,
+            9,
+            10,
+            7,
+            8,
+            7
+          ],
+          "candidate_terminal": [
+            9,
+            10,
+            6,
+            5,
+            1,
+            2
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 2,
+          "old_actor_rank": 2,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 3,
+          "public_target": 2,
+          "reference_penultimate": [
+            8,
+            9,
+            10,
+            7,
+            8,
+            2
+          ],
+          "reference_terminal": [
+            9,
+            10,
+            6,
+            5,
+            1,
+            7
+          ],
+          "reference_win": false,
+          "seed": 20607060006
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            7,
+            10,
+            8,
+            3,
+            8,
+            9
+          ],
+          "candidate_terminal": [
+            9,
+            10,
+            6,
+            5,
+            7,
+            2
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 6,
+          "prior_target_after_reference_row": 11,
+          "public_target": 6,
+          "reference_penultimate": [
+            7,
+            10,
+            6,
+            3,
+            8,
+            9
+          ],
+          "reference_terminal": [],
+          "reference_win": true,
+          "seed": 20607060012
+        },
+        {
+          "acting_seat": 5,
+          "candidate_penultimate": [
+            8,
+            5,
+            10,
+            7,
+            8,
+            6
+          ],
+          "candidate_terminal": [
+            9,
+            1,
+            9,
+            7,
+            10,
+            3
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 6,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 4,
+          "public_target": 3,
+          "reference_penultimate": [
+            8,
+            5,
+            10,
+            7,
+            8,
+            3
+          ],
+          "reference_terminal": [
+            9,
+            1,
+            9,
+            7,
+            10,
+            6
+          ],
+          "reference_win": false,
+          "seed": 20607060020
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            8,
+            6,
+            10,
+            6,
+            8,
+            9
+          ],
+          "candidate_terminal": [
+            9,
+            7,
+            7,
+            7,
+            3,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 4,
+          "public_target": 3,
+          "reference_penultimate": [
+            8,
+            6,
+            10,
+            6,
+            3,
+            9
+          ],
+          "reference_terminal": [
+            9,
+            7,
+            7,
+            7,
+            8,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607060023
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            10,
+            9,
+            9,
+            6,
+            10,
+            1
+          ],
+          "candidate_terminal": [
+            4,
+            9,
+            8,
+            7,
+            6,
+            2
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 8,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 10,
+          "public_target": 8,
+          "reference_penultimate": [
+            10,
+            9,
+            8,
+            6,
+            10,
+            1
+          ],
+          "reference_terminal": [
+            4,
+            9,
+            9,
+            7,
+            6,
+            2
+          ],
+          "reference_win": false,
+          "seed": 20607060038
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            9,
+            5,
+            10,
+            2,
+            8,
+            9
+          ],
+          "candidate_terminal": [
+            10,
+            9,
+            6,
+            1,
+            7,
+            8
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 2,
+          "new_target_after_modified_row": 1,
+          "old_actor_rank": 1,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 2,
+          "public_target": 1,
+          "reference_penultimate": [
+            9,
+            5,
+            10,
+            1,
+            8,
+            9
+          ],
+          "reference_terminal": [
+            10,
+            9,
+            6,
+            2,
+            7,
+            8
+          ],
+          "reference_win": false,
+          "seed": 20607060042
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            9,
+            8,
+            5,
+            5,
+            3,
+            6
+          ],
+          "candidate_terminal": [
+            9,
+            8,
+            4,
+            7,
+            6,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 5,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 6,
+          "prior_target_after_reference_row": 7,
+          "public_target": 4,
+          "reference_penultimate": [
+            9,
+            8,
+            4,
+            5,
+            3,
+            6
+          ],
+          "reference_terminal": [
+            9,
+            8,
+            5,
+            7,
+            6,
+            10
+          ],
+          "reference_win": true,
+          "seed": 20607060050
+        },
+        {
+          "acting_seat": 5,
+          "candidate_penultimate": [
+            9,
+            8,
+            10,
+            6,
+            7,
+            9
+          ],
+          "candidate_terminal": [
+            10,
+            10,
+            8,
+            7,
+            9,
+            2
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 2,
+          "old_actor_rank": 2,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 3,
+          "public_target": 2,
+          "reference_penultimate": [
+            9,
+            8,
+            10,
+            6,
+            7,
+            2
+          ],
+          "reference_terminal": [
+            10,
+            10,
+            8,
+            7,
+            9,
+            9
+          ],
+          "reference_win": false,
+          "seed": 20607060057
+        },
+        {
+          "acting_seat": 1,
+          "candidate_penultimate": [
+            9,
+            10,
+            6,
+            3,
+            7,
+            9
+          ],
+          "candidate_terminal": [
+            10,
+            5,
+            8,
+            2,
+            6,
+            9
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 8,
+          "public_target": 5,
+          "reference_penultimate": [
+            9,
+            5,
+            6,
+            3,
+            7,
+            9
+          ],
+          "reference_terminal": [
+            10,
+            10,
+            8,
+            2,
+            6,
+            9
+          ],
+          "reference_win": false,
+          "seed": 20607060104
+        },
+        {
+          "acting_seat": 2,
+          "candidate_penultimate": [
+            9,
+            8,
+            10,
+            7,
+            3,
+            9
+          ],
+          "candidate_terminal": [
+            10,
+            8,
+            5,
+            8,
+            4,
+            2
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 6,
+          "public_target": 5,
+          "reference_penultimate": [
+            9,
+            8,
+            5,
+            7,
+            3,
+            9
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            10,
+            8,
+            4,
+            2
+          ],
+          "reference_win": false,
+          "seed": 20607060109
+        },
+        {
+          "acting_seat": 3,
+          "candidate_penultimate": [
+            8,
+            9,
+            8,
+            10,
+            7,
+            6
+          ],
+          "candidate_terminal": [
+            10,
+            9,
+            2,
+            5,
+            7,
+            3
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 5,
+          "old_actor_rank": 5,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 8,
+          "public_target": 5,
+          "reference_penultimate": [
+            8,
+            9,
+            8,
+            5,
+            7,
+            6
+          ],
+          "reference_terminal": [
+            10,
+            9,
+            2,
+            10,
+            7,
+            3
+          ],
+          "reference_win": false,
+          "seed": 20607060119
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            7,
+            4,
+            5,
+            2,
+            7,
+            2
+          ],
+          "candidate_terminal": [
+            7,
+            8,
+            9,
+            9,
+            6,
+            8
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 6,
+          "old_actor_rank": 6,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 8,
+          "public_target": 6,
+          "reference_penultimate": [
+            7,
+            4,
+            5,
+            2,
+            6,
+            2
+          ],
+          "reference_terminal": [
+            7,
+            8,
+            9,
+            9,
+            7,
+            8
+          ],
+          "reference_win": false,
+          "seed": 20607060127
+        },
+        {
+          "acting_seat": 5,
+          "candidate_penultimate": [
+            7,
+            8,
+            9,
+            10,
+            10,
+            7
+          ],
+          "candidate_terminal": [
+            9,
+            8,
+            6,
+            5,
+            3,
+            4
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 5,
+          "public_target": 4,
+          "reference_penultimate": [
+            7,
+            8,
+            9,
+            10,
+            10,
+            4
+          ],
+          "reference_terminal": [
+            9,
+            8,
+            6,
+            5,
+            3,
+            7
+          ],
+          "reference_win": false,
+          "seed": 20607060129
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            7,
+            5,
+            10,
+            7,
+            10,
+            9
+          ],
+          "candidate_terminal": [
+            10,
+            8,
+            9,
+            7,
+            3,
+            6
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 10,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 4,
+          "public_target": 3,
+          "reference_penultimate": [
+            7,
+            5,
+            10,
+            7,
+            3,
+            9
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            9,
+            7,
+            10,
+            6
+          ],
+          "reference_win": false,
+          "seed": 20607060131
+        },
+        {
+          "acting_seat": 5,
+          "candidate_penultimate": [
+            6,
+            10,
+            5,
+            6,
+            4,
+            6
+          ],
+          "candidate_terminal": [
+            10,
+            8,
+            1,
+            9,
+            7,
+            3
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 6,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "regression",
+          "players": 6,
+          "prior_target_after_reference_row": 6,
+          "public_target": 3,
+          "reference_penultimate": [
+            6,
+            10,
+            5,
+            6,
+            4,
+            3
+          ],
+          "reference_terminal": [
+            10,
+            8,
+            1,
+            9,
+            7,
+            6
+          ],
+          "reference_win": true,
+          "seed": 20607060132
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            9,
+            10,
+            4,
+            4,
+            7,
+            5
+          ],
+          "candidate_terminal": [
+            10,
+            9,
+            1,
+            5,
+            8,
+            6
+          ],
+          "candidate_win": true,
+          "mode": "reserve",
+          "new_actor_rank": 7,
+          "new_target_after_modified_row": 8,
+          "old_actor_rank": 8,
+          "other_rank_category": "obsolete",
+          "outcome": "both_win",
+          "players": 6,
+          "prior_target_after_reference_row": 11,
+          "public_target": 8,
+          "reference_penultimate": [
+            9,
+            10,
+            4,
+            4,
+            8,
+            5
+          ],
+          "reference_terminal": [],
+          "reference_win": true,
+          "seed": 20607060133
+        },
+        {
+          "acting_seat": 5,
+          "candidate_penultimate": [
+            4,
+            8,
+            4,
+            6,
+            8,
+            9
+          ],
+          "candidate_terminal": [
+            7,
+            10,
+            8,
+            6,
+            1,
+            3
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 9,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 4,
+          "public_target": 3,
+          "reference_penultimate": [
+            4,
+            8,
+            4,
+            6,
+            8,
+            3
+          ],
+          "reference_terminal": [
+            7,
+            10,
+            8,
+            6,
+            1,
+            9
+          ],
+          "reference_win": false,
+          "seed": 20607060135
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            10,
+            9,
+            7,
+            7,
+            3,
+            6
+          ],
+          "candidate_terminal": [
+            10,
+            10,
+            8,
+            7,
+            4,
+            9
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 3,
+          "new_target_after_modified_row": 4,
+          "old_actor_rank": 4,
+          "other_rank_category": "obsolete",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 5,
+          "public_target": 4,
+          "reference_penultimate": [
+            10,
+            9,
+            7,
+            7,
+            4,
+            6
+          ],
+          "reference_terminal": [
+            10,
+            10,
+            8,
+            7,
+            3,
+            9
+          ],
+          "reference_win": false,
+          "seed": 20607060149
+        },
+        {
+          "acting_seat": 4,
+          "candidate_penultimate": [
+            6,
+            1,
+            10,
+            5,
+            8,
+            9
+          ],
+          "candidate_terminal": [
+            8,
+            9,
+            1,
+            7,
+            3,
+            10
+          ],
+          "candidate_win": false,
+          "mode": "reserve",
+          "new_actor_rank": 8,
+          "new_target_after_modified_row": 3,
+          "old_actor_rank": 3,
+          "other_rank_category": "future",
+          "outcome": "both_lose",
+          "players": 6,
+          "prior_target_after_reference_row": 4,
+          "public_target": 3,
+          "reference_penultimate": [
+            6,
+            1,
+            10,
+            5,
+            3,
+            9
+          ],
+          "reference_terminal": [
+            8,
+            9,
+            1,
+            7,
+            8,
+            10
+          ],
+          "reference_win": false,
+          "seed": 20607060155
+        }
+      ],
+      "scope": "secondary analysis of H607 original 120/count, no new deals"
+    }
+  ]
+}
