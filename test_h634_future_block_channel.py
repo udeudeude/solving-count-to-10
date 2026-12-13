@@ -1,6 +1,6 @@
 """Skeptical physical-card, complement and engine checks for H634."""
 import unittest
-from math import comb,prod
+from math import comb,prod,log2
 from collections import Counter
 from random import Random
 from h634_future_block_channel import (
@@ -64,6 +64,33 @@ class H634Tests(unittest.TestCase):
             self.assertGreater(rows[-1]["increment"],50*rows[0]["increment"])
             self.assertTrue(all(abs(r["extra_nominee_private_increment"])<1e-8
                                 for r in rows))
+
+    def test_independent_direct_kullback_leibler_six_near_future(self):
+        # Skeptical independent formula: sum p(y,B,own) log2
+        # [p(y,B|own)/(p(y|own)*p(B|own))], NOT the main module's
+        # four-entropy identity. Six-player ranks2..5 pooled, receiver2.
+        sizes=SIZES[6]; k=4; receiver=2
+        for nominees in ((0,),(0,3)):
+            joint=Counter(); ly=Counter(); lb=Counter(); lm=Counter()
+            mass=0
+            for a in compositions(3,sizes):
+                rem=tuple(h-x for h,x in zip(sizes,a))
+                w_a=prod(comb(h,x) for h,x in zip(sizes,a))
+                y=claimant(a,nominees)
+                for b in compositions(3*k,rem):
+                    w=w_a*prod(comb(r,x) for r,x in zip(rem,b))
+                    own=(a[receiver],b[receiver])
+                    joint[own,y,b]+=w
+                    ly[own,y]+=w
+                    lb[own,b]+=w
+                    lm[own]+=w
+                    mass+=w
+            assert mass==comb(30,3)*comb(27,12)
+            direct=sum((w/mass)*log2(
+                (w*lm[own])/(ly[own,y]*lb[own,b]))
+                for (own,y,b),w in joint.items())
+            entropy_formula=measure(sizes,k,nominees)["bits_per_receiver"][receiver]
+            self.assertAlmostEqual(direct,entropy_formula,places=9)
 
     def test_complement_count_dual_physical_enumerator(self):
         # Choose 3 EXCLUDED rank cards, rather than the 24 future cards.
