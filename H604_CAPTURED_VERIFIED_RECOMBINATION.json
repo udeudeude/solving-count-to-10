@@ -1,0 +1,3459 @@
+{
+  "experiment": "H604",
+  "captured_at": "2026-12-13",
+  "verified_actions_run": 49045318121,
+  "source_head": "cd6edabbbed54945d8a5c8f7728fe00b2a563f7e",
+  "jobs": {
+    "4": 150861181154,
+    "5": 150861181079,
+    "6": 150861181165
+  },
+  "scope": "57 selected H597/H598 retrospective first-fatal champion losses; not prospective representative deals, and not playable private information",
+  "variants": {
+    "4": {
+      "all_modal_fail_cases": 0,
+      "all_modal_fail_examples": [],
+      "any_modal_fail_cases": 4,
+      "case_count": 12,
+      "cases": [
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 36,
+          "globally_rectangular": false,
+          "independent_draw_count": 38416,
+          "minimum_repair_distance": 1,
+          "modal_losses": 4,
+          "modal_rows": 8,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5408163265306123,
+          "recombined_win_denominator": 98,
+          "recombined_win_numerator": 45,
+          "recombined_win_probability": 0.45918367346938777,
+          "seed": 20589340032,
+          "unique_mode": false,
+          "winners": 14,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 8,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              9
+            ],
+            [
+              7
+            ],
+            [
+              6
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 4,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589340035,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 36,
+          "globally_rectangular": false,
+          "independent_draw_count": 6561,
+          "minimum_repair_distance": 1,
+          "modal_losses": 1,
+          "modal_rows": 6,
+          "modal_wins": 5,
+          "modes": [
+            [
+              6,
+              7
+            ],
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              10
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.6762688614540466,
+          "recombined_win_denominator": 729,
+          "recombined_win_numerator": 236,
+          "recombined_win_probability": 0.32373113854595337,
+          "seed": 20589340060,
+          "unique_mode": false,
+          "winners": 9,
+          "winning_components": 3,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 24,
+          "full_support_rows": 24,
+          "globally_rectangular": false,
+          "independent_draw_count": 6561,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 3,
+          "modal_wins": 3,
+          "modes": [
+            [
+              4,
+              6,
+              8
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ],
+            [
+              1
+            ]
+          ],
+          "players": 4,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.49794238683127573,
+          "recombined_win_denominator": 243,
+          "recombined_win_numerator": 122,
+          "recombined_win_probability": 0.5020576131687243,
+          "seed": 20589340069,
+          "unique_mode": false,
+          "winners": 9,
+          "winning_components": 3,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 81,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              7
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.48148148148148145,
+          "recombined_win_denominator": 27,
+          "recombined_win_numerator": 14,
+          "recombined_win_probability": 0.5185185185185185,
+          "seed": 20589340073,
+          "unique_mode": true,
+          "winners": 3,
+          "winning_components": 2,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 36,
+          "globally_rectangular": false,
+          "independent_draw_count": 83521,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              8
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5174267549478574,
+          "recombined_win_denominator": 83521,
+          "recombined_win_numerator": 40305,
+          "recombined_win_probability": 0.48257324505214255,
+          "seed": 20589340075,
+          "unique_mode": false,
+          "winners": 17,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 16,
+          "globally_rectangular": false,
+          "independent_draw_count": 10000,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              8
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.304,
+          "recombined_win_denominator": 125,
+          "recombined_win_numerator": 87,
+          "recombined_win_probability": 0.696,
+          "seed": 20589340078,
+          "unique_mode": false,
+          "winners": 10,
+          "winning_components": 1,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 12,
+          "globally_rectangular": false,
+          "independent_draw_count": 1296,
+          "minimum_repair_distance": 1,
+          "modal_losses": 6,
+          "modal_rows": 12,
+          "modal_wins": 6,
+          "modes": [
+            [
+              8
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589340101,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 1296,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              7
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              2
+            ],
+            [
+              6
+            ]
+          ],
+          "players": 4,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.1111111111111111,
+          "recombined_win_denominator": 9,
+          "recombined_win_numerator": 8,
+          "recombined_win_probability": 0.8888888888888888,
+          "seed": 20589340102,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 1,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 24,
+          "full_support_rows": 24,
+          "globally_rectangular": false,
+          "independent_draw_count": 10000,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              6,
+              10
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              9
+            ],
+            [
+              5
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.512,
+          "recombined_win_denominator": 125,
+          "recombined_win_numerator": 61,
+          "recombined_win_probability": 0.488,
+          "seed": 20589340104,
+          "unique_mode": false,
+          "winners": 10,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 12,
+          "full_support_rows": 2,
+          "globally_rectangular": true,
+          "independent_draw_count": 16,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              8,
+              10
+            ],
+            [
+              7
+            ],
+            [
+              6
+            ],
+            [
+              5
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589340110,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 1,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 16,
+          "globally_rectangular": false,
+          "independent_draw_count": 1296,
+          "minimum_repair_distance": 1,
+          "modal_losses": 2,
+          "modal_rows": 4,
+          "modal_wins": 2,
+          "modes": [
+            [
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5555555555555556,
+          "recombined_win_denominator": 9,
+          "recombined_win_numerator": 4,
+          "recombined_win_probability": 0.4444444444444444,
+          "seed": 20589340112,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 2,
+          "winning_isolates": 0
+        }
+      ],
+      "nonrectangular_cases": 10,
+      "original_legal_rows": 296,
+      "original_winning_rows": 93,
+      "players": 4,
+      "strict_modal_fail_cases": 0,
+      "winning_row_weighted_recombined_win_rate": 0.5318276442521023,
+      "worst_recombination_cases": [
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 36,
+          "globally_rectangular": false,
+          "independent_draw_count": 6561,
+          "minimum_repair_distance": 1,
+          "modal_losses": 1,
+          "modal_rows": 6,
+          "modal_wins": 5,
+          "modes": [
+            [
+              6,
+              7
+            ],
+            [
+              3,
+              5,
+              7
+            ],
+            [
+              10
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.6762688614540466,
+          "recombined_win_denominator": 729,
+          "recombined_win_numerator": 236,
+          "recombined_win_probability": 0.32373113854595337,
+          "seed": 20589340060,
+          "unique_mode": false,
+          "winners": 9,
+          "winning_components": 3,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 16,
+          "globally_rectangular": false,
+          "independent_draw_count": 1296,
+          "minimum_repair_distance": 1,
+          "modal_losses": 2,
+          "modal_rows": 4,
+          "modal_wins": 2,
+          "modes": [
+            [
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5555555555555556,
+          "recombined_win_denominator": 9,
+          "recombined_win_numerator": 4,
+          "recombined_win_probability": 0.4444444444444444,
+          "seed": 20589340112,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 36,
+          "globally_rectangular": false,
+          "independent_draw_count": 38416,
+          "minimum_repair_distance": 1,
+          "modal_losses": 4,
+          "modal_rows": 8,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5408163265306123,
+          "recombined_win_denominator": 98,
+          "recombined_win_numerator": 45,
+          "recombined_win_probability": 0.45918367346938777,
+          "seed": 20589340032,
+          "unique_mode": false,
+          "winners": 14,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 36,
+          "globally_rectangular": false,
+          "independent_draw_count": 83521,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              8
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5174267549478574,
+          "recombined_win_denominator": 83521,
+          "recombined_win_numerator": 40305,
+          "recombined_win_probability": 0.48257324505214255,
+          "seed": 20589340075,
+          "unique_mode": false,
+          "winners": 17,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 24,
+          "full_support_rows": 24,
+          "globally_rectangular": false,
+          "independent_draw_count": 10000,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              6,
+              10
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              9
+            ],
+            [
+              5
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.512,
+          "recombined_win_denominator": 125,
+          "recombined_win_numerator": 61,
+          "recombined_win_probability": 0.488,
+          "seed": 20589340104,
+          "unique_mode": false,
+          "winners": 10,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 36,
+          "full_support_rows": 12,
+          "globally_rectangular": false,
+          "independent_draw_count": 1296,
+          "minimum_repair_distance": 1,
+          "modal_losses": 6,
+          "modal_rows": 12,
+          "modal_wins": 6,
+          "modes": [
+            [
+              8
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "players": 4,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589340101,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 24,
+          "full_support_rows": 24,
+          "globally_rectangular": false,
+          "independent_draw_count": 6561,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 3,
+          "modal_wins": 3,
+          "modes": [
+            [
+              4,
+              6,
+              8
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ],
+            [
+              1
+            ]
+          ],
+          "players": 4,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.49794238683127573,
+          "recombined_win_denominator": 243,
+          "recombined_win_numerator": 122,
+          "recombined_win_probability": 0.5020576131687243,
+          "seed": 20589340069,
+          "unique_mode": false,
+          "winners": 9,
+          "winning_components": 3,
+          "winning_isolates": 1
+        }
+      ]
+    },
+    "5": {
+      "all_modal_fail_cases": 0,
+      "all_modal_fail_examples": [],
+      "any_modal_fail_cases": 5,
+      "case_count": 15,
+      "cases": [
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 7776,
+          "minimum_repair_distance": 2,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              8
+            ],
+            [
+              9
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.6790123456790124,
+          "recombined_win_denominator": 81,
+          "recombined_win_numerator": 26,
+          "recombined_win_probability": 0.32098765432098764,
+          "seed": 20589350000,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 32768,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              10
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              7
+            ]
+          ],
+          "players": 5,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.484375,
+          "recombined_win_denominator": 64,
+          "recombined_win_numerator": 33,
+          "recombined_win_probability": 0.515625,
+          "seed": 20589350003,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 2,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              6
+            ],
+            [
+              8
+            ],
+            [
+              5
+            ],
+            [
+              10
+            ],
+            [
+              7
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350008,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              10
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350009,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 4,
+          "globally_rectangular": true,
+          "independent_draw_count": 1024,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              4,
+              6
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350023,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 1,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 32,
+          "minimum_repair_distance": 1,
+          "modal_losses": 6,
+          "modal_rows": 8,
+          "modal_wins": 2,
+          "modes": [
+            [
+              2,
+              7
+            ],
+            [
+              5
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "players": 5,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589350024,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 2,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 1024,
+          "minimum_repair_distance": 1,
+          "modal_losses": 4,
+          "modal_rows": 8,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8
+            ],
+            [
+              7
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "players": 5,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589350025,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 248832,
+          "minimum_repair_distance": 1,
+          "modal_losses": 20,
+          "modal_rows": 32,
+          "modal_wins": 12,
+          "modes": [
+            [
+              7,
+              9
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.625,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 3,
+          "recombined_win_probability": 0.375,
+          "seed": 20589350026,
+          "unique_mode": false,
+          "winners": 12,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 32768,
+          "minimum_repair_distance": 1,
+          "modal_losses": 24,
+          "modal_rows": 32,
+          "modal_wins": 8,
+          "modes": [
+            [
+              8,
+              9
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589350051,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 4,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              10
+            ],
+            [
+              4
+            ],
+            [
+              8
+            ],
+            [
+              5
+            ],
+            [
+              2
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350057,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              3
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350059,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 1048576,
+          "minimum_repair_distance": 1,
+          "modal_losses": 16,
+          "modal_rows": 32,
+          "modal_wins": 16,
+          "modes": [
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589350066,
+          "unique_mode": false,
+          "winners": 16,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              6
+            ],
+            [
+              5
+            ],
+            [
+              4
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ]
+          ],
+          "players": 5,
+          "rank_silent": true,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350077,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              5
+            ],
+            [
+              7
+            ],
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [
+              1
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350078,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              6
+            ],
+            [
+              8
+            ],
+            [
+              5
+            ],
+            [
+              7
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589350082,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        }
+      ],
+      "nonrectangular_cases": 7,
+      "original_legal_rows": 400,
+      "original_winning_rows": 67,
+      "players": 5,
+      "strict_modal_fail_cases": 0,
+      "winning_row_weighted_recombined_win_rate": 0.5082227750138197,
+      "worst_recombination_cases": [
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 32,
+          "minimum_repair_distance": 1,
+          "modal_losses": 6,
+          "modal_rows": 8,
+          "modal_wins": 2,
+          "modes": [
+            [
+              2,
+              7
+            ],
+            [
+              5
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "players": 5,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589350024,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 2,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 32768,
+          "minimum_repair_distance": 1,
+          "modal_losses": 24,
+          "modal_rows": 32,
+          "modal_wins": 8,
+          "modes": [
+            [
+              8,
+              9
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589350051,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 4,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 7776,
+          "minimum_repair_distance": 2,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              8
+            ],
+            [
+              9
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.6790123456790124,
+          "recombined_win_denominator": 81,
+          "recombined_win_numerator": 26,
+          "recombined_win_probability": 0.32098765432098764,
+          "seed": 20589350000,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 248832,
+          "minimum_repair_distance": 1,
+          "modal_losses": 20,
+          "modal_rows": 32,
+          "modal_wins": 12,
+          "modes": [
+            [
+              7,
+              9
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.625,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 3,
+          "recombined_win_probability": 0.375,
+          "seed": 20589350026,
+          "unique_mode": false,
+          "winners": 12,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 1024,
+          "minimum_repair_distance": 1,
+          "modal_losses": 4,
+          "modal_rows": 8,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8
+            ],
+            [
+              7
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "players": 5,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589350025,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 1048576,
+          "minimum_repair_distance": 1,
+          "modal_losses": 16,
+          "modal_rows": 32,
+          "modal_wins": 16,
+          "modes": [
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "players": 5,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589350066,
+          "unique_mode": false,
+          "winners": 16,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 32768,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              10
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              7
+            ]
+          ],
+          "players": 5,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.484375,
+          "recombined_win_denominator": 64,
+          "recombined_win_numerator": 33,
+          "recombined_win_probability": 0.515625,
+          "seed": 20589350003,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 2,
+          "winning_isolates": 0
+        }
+      ]
+    },
+    "6": {
+      "all_modal_fail_cases": 2,
+      "all_modal_fail_examples": [
+        {
+          "all_modal_combinations_fail": true,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 117649,
+          "minimum_repair_distance": 2,
+          "modal_losses": 1,
+          "modal_rows": 1,
+          "modal_wins": 0,
+          "modes": [
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              5
+            ],
+            [
+              10
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.7432022371630868,
+          "recombined_win_denominator": 16807,
+          "recombined_win_numerator": 4316,
+          "recombined_win_probability": 0.2567977628369132,
+          "seed": 20589360036,
+          "unique_mode": true,
+          "winners": 7,
+          "winning_components": 4,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": true,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 117649,
+          "minimum_repair_distance": 1,
+          "modal_losses": 1,
+          "modal_rows": 1,
+          "modal_wins": 0,
+          "modes": [
+            [
+              3
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              7
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.72797048848694,
+          "recombined_win_denominator": 16807,
+          "recombined_win_numerator": 4572,
+          "recombined_win_probability": 0.27202951151306004,
+          "seed": 20589360095,
+          "unique_mode": true,
+          "winners": 7,
+          "winning_components": 2,
+          "winning_isolates": 0
+        }
+      ],
+      "any_modal_fail_cases": 23,
+      "case_count": 30,
+      "cases": [
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 28,
+          "modal_rows": 32,
+          "modal_wins": 4,
+          "modes": [
+            [
+              7
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360007,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 28,
+          "modal_rows": 32,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8,
+              9
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              6
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360008,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 4,
+          "winning_isolates": 4
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 16777216,
+          "minimum_repair_distance": 1,
+          "modal_losses": 16,
+          "modal_rows": 32,
+          "modal_wins": 16,
+          "modes": [
+            [
+              4
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589360012,
+          "unique_mode": false,
+          "winners": 16,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 16777216,
+          "minimum_repair_distance": 1,
+          "modal_losses": 48,
+          "modal_rows": 64,
+          "modal_wins": 16,
+          "modes": [
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360013,
+          "unique_mode": false,
+          "winners": 16,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 1,
+          "globally_rectangular": true,
+          "independent_draw_count": 1,
+          "minimum_repair_distance": 3,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589360029,
+          "unique_mode": true,
+          "winners": 1,
+          "winning_components": 1,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 531441,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              7
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.7533912513336382,
+          "recombined_win_denominator": 6561,
+          "recombined_win_numerator": 1618,
+          "recombined_win_probability": 0.24660874866636184,
+          "seed": 20589360034,
+          "unique_mode": true,
+          "winners": 9,
+          "winning_components": 5,
+          "winning_isolates": 4
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 262144,
+          "minimum_repair_distance": 1,
+          "modal_losses": 1,
+          "modal_rows": 4,
+          "modal_wins": 3,
+          "modes": [
+            [
+              9
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              8
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              7
+            ],
+            [
+              6
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.7158203125,
+          "recombined_win_denominator": 1024,
+          "recombined_win_numerator": 291,
+          "recombined_win_probability": 0.2841796875,
+          "seed": 20589360035,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 4,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": true,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 117649,
+          "minimum_repair_distance": 2,
+          "modal_losses": 1,
+          "modal_rows": 1,
+          "modal_wins": 0,
+          "modes": [
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              5
+            ],
+            [
+              10
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.7432022371630868,
+          "recombined_win_denominator": 16807,
+          "recombined_win_numerator": 4316,
+          "recombined_win_probability": 0.2567977628369132,
+          "seed": 20589360036,
+          "unique_mode": true,
+          "winners": 7,
+          "winning_components": 4,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 8,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 4,
+          "modal_rows": 8,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              6
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589360040,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 16,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 12,
+          "modal_rows": 16,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8,
+              10
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360043,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 28,
+          "modal_rows": 32,
+          "modal_wins": 4,
+          "modes": [
+            [
+              6,
+              10
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              4
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360045,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 4,
+          "winning_isolates": 4
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 2,
+          "globally_rectangular": true,
+          "independent_draw_count": 64,
+          "minimum_repair_distance": 2,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589360051,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 1,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 2985984,
+          "minimum_repair_distance": 1,
+          "modal_losses": 4,
+          "modal_rows": 8,
+          "modal_wins": 4,
+          "modes": [
+            [
+              9
+            ],
+            [
+              3
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              7
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.7407407407407407,
+          "recombined_win_denominator": 27,
+          "recombined_win_numerator": 7,
+          "recombined_win_probability": 0.25925925925925924,
+          "seed": 20589360054,
+          "unique_mode": false,
+          "winners": 12,
+          "winning_components": 4,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 262144,
+          "minimum_repair_distance": 1,
+          "modal_losses": 24,
+          "modal_rows": 32,
+          "modal_wins": 8,
+          "modes": [
+            [
+              9,
+              10
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360056,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 16,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 12,
+          "modal_rows": 16,
+          "modal_wins": 4,
+          "modes": [
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360063,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 2985984,
+          "minimum_repair_distance": 1,
+          "modal_losses": 20,
+          "modal_rows": 32,
+          "modal_wins": 12,
+          "modes": [
+            [
+              1,
+              8
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              10
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.625,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 3,
+          "recombined_win_probability": 0.375,
+          "seed": 20589360067,
+          "unique_mode": false,
+          "winners": 12,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 8,
+          "globally_rectangular": false,
+          "independent_draw_count": 64,
+          "minimum_repair_distance": 1,
+          "modal_losses": 6,
+          "modal_rows": 8,
+          "modal_wins": 2,
+          "modes": [
+            [
+              6
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              8
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360071,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 2,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 262144,
+          "minimum_repair_distance": 1,
+          "modal_losses": 24,
+          "modal_rows": 32,
+          "modal_wins": 8,
+          "modes": [
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              4
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360072,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 4,
+          "globally_rectangular": true,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 2,
+          "modal_losses": 0,
+          "modal_rows": 4,
+          "modal_wins": 4,
+          "modes": [
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              8
+            ],
+            [
+              6
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0,
+          "recombined_win_denominator": 1,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 1,
+          "seed": 20589360073,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 1,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 46656,
+          "minimum_repair_distance": 1,
+          "modal_losses": 6,
+          "modal_rows": 8,
+          "modal_wins": 2,
+          "modes": [
+            [
+              7,
+              8
+            ],
+            [
+              4
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              9
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              5
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.7777777777777778,
+          "recombined_win_denominator": 9,
+          "recombined_win_numerator": 2,
+          "recombined_win_probability": 0.2222222222222222,
+          "seed": 20589360085,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 16,
+          "globally_rectangular": false,
+          "independent_draw_count": 64,
+          "minimum_repair_distance": 1,
+          "modal_losses": 14,
+          "modal_rows": 16,
+          "modal_wins": 2,
+          "modes": [
+            [
+              7,
+              9
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              6
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360092,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 2,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 60,
+          "modal_rows": 64,
+          "modal_wins": 4,
+          "modes": [
+            [
+              7,
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.9375,
+          "recombined_win_denominator": 16,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.0625,
+          "seed": 20589360093,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": true,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 117649,
+          "minimum_repair_distance": 1,
+          "modal_losses": 1,
+          "modal_rows": 1,
+          "modal_wins": 0,
+          "modes": [
+            [
+              3
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              7
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.72797048848694,
+          "recombined_win_denominator": 16807,
+          "recombined_win_numerator": 4572,
+          "recombined_win_probability": 0.27202951151306004,
+          "seed": 20589360095,
+          "unique_mode": true,
+          "winners": 7,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 729,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              3
+            ],
+            [
+              8
+            ],
+            [
+              5
+            ],
+            [
+              7
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.7942386831275721,
+          "recombined_win_denominator": 243,
+          "recombined_win_numerator": 50,
+          "recombined_win_probability": 0.205761316872428,
+          "seed": 20589360099,
+          "unique_mode": true,
+          "winners": 3,
+          "winning_components": 2,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 46656,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              6
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              7
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.8189300411522634,
+          "recombined_win_denominator": 243,
+          "recombined_win_numerator": 44,
+          "recombined_win_probability": 0.18106995884773663,
+          "seed": 20589360102,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 3,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 262144,
+          "minimum_repair_distance": 1,
+          "modal_losses": 24,
+          "modal_rows": 32,
+          "modal_wins": 8,
+          "modes": [
+            [
+              6,
+              7
+            ],
+            [
+              10
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360108,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 4,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 729,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 1,
+          "modal_wins": 1,
+          "modes": [
+            [
+              10
+            ],
+            [
+              4
+            ],
+            [
+              7
+            ],
+            [
+              2
+            ],
+            [
+              8
+            ],
+            [
+              6
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.7942386831275721,
+          "recombined_win_denominator": 243,
+          "recombined_win_numerator": 50,
+          "recombined_win_probability": 0.205761316872428,
+          "seed": 20589360114,
+          "unique_mode": true,
+          "winners": 3,
+          "winning_components": 2,
+          "winning_isolates": 1
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 262144,
+          "minimum_repair_distance": 1,
+          "modal_losses": 24,
+          "modal_rows": 32,
+          "modal_wins": 8,
+          "modes": [
+            [
+              10
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.75,
+          "recombined_win_denominator": 4,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.25,
+          "seed": 20589360115,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 4,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 262144,
+          "minimum_repair_distance": 2,
+          "modal_losses": 56,
+          "modal_rows": 64,
+          "modal_wins": 8,
+          "modes": [
+            [
+              4,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360116,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 4,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 4,
+          "globally_rectangular": false,
+          "independent_draw_count": 64,
+          "minimum_repair_distance": 2,
+          "modal_losses": 2,
+          "modal_rows": 4,
+          "modal_wins": 2,
+          "modes": [
+            [
+              4
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.5,
+          "recombined_win_denominator": 2,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.5,
+          "seed": 20589360119,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 2,
+          "winning_isolates": 2
+        }
+      ],
+      "nonrectangular_cases": 27,
+      "original_legal_rows": 1144,
+      "original_winning_rows": 186,
+      "players": 6,
+      "strict_modal_fail_cases": 2,
+      "winning_row_weighted_recombined_win_rate": 0.29548461966243283,
+      "worst_recombination_cases": [
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 60,
+          "modal_rows": 64,
+          "modal_wins": 4,
+          "modes": [
+            [
+              7,
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.9375,
+          "recombined_win_denominator": 16,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.0625,
+          "seed": 20589360093,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 28,
+          "modal_rows": 32,
+          "modal_wins": 4,
+          "modes": [
+            [
+              7
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": true,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360007,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 2,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 28,
+          "modal_rows": 32,
+          "modal_wins": 4,
+          "modes": [
+            [
+              8,
+              9
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              6
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360008,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 4,
+          "winning_isolates": 4
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 32,
+          "full_support_rows": 32,
+          "globally_rectangular": false,
+          "independent_draw_count": 4096,
+          "minimum_repair_distance": 1,
+          "modal_losses": 28,
+          "modal_rows": 32,
+          "modal_wins": 4,
+          "modes": [
+            [
+              6,
+              10
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              4
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360045,
+          "unique_mode": false,
+          "winners": 4,
+          "winning_components": 4,
+          "winning_isolates": 4
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 16,
+          "full_support_rows": 16,
+          "globally_rectangular": false,
+          "independent_draw_count": 64,
+          "minimum_repair_distance": 1,
+          "modal_losses": 14,
+          "modal_rows": 16,
+          "modal_wins": 2,
+          "modes": [
+            [
+              7,
+              9
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              6
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360092,
+          "unique_mode": false,
+          "winners": 2,
+          "winning_components": 2,
+          "winning_isolates": 2
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 262144,
+          "minimum_repair_distance": 2,
+          "modal_losses": 56,
+          "modal_rows": 64,
+          "modal_wins": 8,
+          "modes": [
+            [
+              4,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.875,
+          "recombined_win_denominator": 8,
+          "recombined_win_numerator": 1,
+          "recombined_win_probability": 0.125,
+          "seed": 20589360116,
+          "unique_mode": false,
+          "winners": 8,
+          "winning_components": 4,
+          "winning_isolates": 0
+        },
+        {
+          "all_modal_combinations_fail": false,
+          "available_rows": 64,
+          "full_support_rows": 64,
+          "globally_rectangular": false,
+          "independent_draw_count": 46656,
+          "minimum_repair_distance": 1,
+          "modal_losses": 0,
+          "modal_rows": 2,
+          "modal_wins": 2,
+          "modes": [
+            [
+              6
+            ],
+            [
+              10
+            ],
+            [
+              8
+            ],
+            [
+              7
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1
+            ]
+          ],
+          "players": 6,
+          "rank_silent": false,
+          "recombined_loss_probability": 0.8189300411522634,
+          "recombined_win_denominator": 243,
+          "recombined_win_numerator": 44,
+          "recombined_win_probability": 0.18106995884773663,
+          "seed": 20589360102,
+          "unique_mode": false,
+          "winners": 6,
+          "winning_components": 3,
+          "winning_isolates": 0
+        }
+      ]
+    }
+  }
+}
