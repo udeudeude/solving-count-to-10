@@ -45,9 +45,9 @@ The FOUR short extra nominee again conveys more information than a long extra no
 ## Independent skepticism and interpretation
 
 1. The independent original physical game engine's unequal FOUR, FIVE and SIX hand sizes, one-card attributable simultaneous rounds, and exact round horizons (7,6,5) are checked in the new test module against physical replay.
-2. Exact physical mass is checked for all 36 count/nomination combinations of the nine block sizes (four charter scenarios, with two arms each). The k=1 figures exactly reproduce H633 to ten decimal places. The k=9 endpoint independently agrees with H632/H633 rank-one information to floating-point rounding.
+2. Exact physical mass is checked for all 72 exact enumerations (four player-count/nomination scenarios, nine block sizes, two nominee charters). The k=1 figures exactly reproduce H633 to ten decimal places. The k=9 endpoint independently agrees with H632/H633 rank-one information to floating-point rounding.
 3. A separate **complement enumeration** for SIX k=8 chooses the three *excluded* future cards instead of the 24 included ones and verifies the identical original-card mass and profile count. This is a count-level check, not an independently reimplemented entropy solver.
-4. A local run of the module and its **five original skeptical tests** passed before committing source. The dedicated remote workflow must be checked before claiming independent GitHub verification.
+4. A local run of the module and its **five original skeptical tests** passed before committing source. **Both dedicated original-rule and exact numerical jobs PASSED** in [GitHub source verification](https://github.com/udeudeude/solving-count-to-10/actions/runs/49114603930).
 
 **Interpretive correction to H633:** The tiny information about one rank does **not** imply that the rank-one claimant signal carries negligible information about all the jointly constrained future cards. The full-pool information is large by the conservation identity. Equally, this does not imply actionable signal about which particular rank should be played next. Future-rank *stock remaining after the actual opening* and the entire attributable first-row fillers have not been modeled.
 
