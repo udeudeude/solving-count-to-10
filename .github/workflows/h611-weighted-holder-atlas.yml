@@ -1,0 +1,46 @@
+name: H611 public source cut full original game audit
+on:
+  push:
+    paths:
+      - "h611_weighted_holder_atlas.py"
+      - "test_h611_weighted_holder_atlas.py"
+      - "H611_FROZEN_WEIGHTED_HOLDER_ATLAS.md"
+      - ".github/workflows/h611-weighted-holder-atlas.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h611_weighted_holder_atlas
+  original-four:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h611_weighted_holder_atlas.py --players 4 --games 200
+  original-five:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h611_weighted_holder_atlas.py --players 5 --games 200
+  original-six:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h611_weighted_holder_atlas.py --players 6 --games 200
