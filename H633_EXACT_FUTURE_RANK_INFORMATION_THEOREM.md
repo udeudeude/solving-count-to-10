@@ -23,6 +23,10 @@ One-nominee reference mean rank-two information: FOUR **0.012806**, FIVE **0.017
 
 **Even stranger: condition on a first row in which rank 1 actually has exactly one claimant.** Rank-two owner information averaged over seats then changes FIVE **0.017803 → 0.017026** and SIX **0.024565 → 0.021810** bits. The two-nominee charter is *less informative about rank 2 on the successful-rank-one subset*. This is an exact conditional-population comparison, **not** a same-deal causal effect: the charters succeed on different sets of initial deals, as H630 proved.
 
+## Permutation symmetry: this extends to every single future rank
+
+Before any other cards are observed, the original shuffled triple-rank deck is invariant to permutations among labels **2 through 10**. The Y claimant set is a function of rank-one ownership alone. Therefore replacing rank 2 everywhere in the joint ownership calculation by **any fixed other rank 3, 4, ..., 10** produces exactly the same initial-owner mutual information, conditional on the receiving player's counts of rank1 and that future rank. The tiny extra information is **not peculiar to rank2**. This symmetry says nothing about information in the **joint nine-rank ownership vector**, because correlations among the remaining ranks need not be additive. Nor is information about rank1 worthless: even after the count passes 1, surviving ones can be useful obsolete filler cards in later simultaneous rounds. Both qualifications matter for actionable policy design.
+
 ## Two exact structural consequences
 
 1. **Sender/receiver asymmetry.** The *newly nominated* seat gains exactly **zero** bits of information about opponents' rank-one or rank-two initial allocations from its new permission, conditional on its own private hand. The only changed claimant symbol is its *own* deterministic action, which it already knows. Any informational benefit goes to other players. All four independent numerical cases reproduce the equality seat by seat. This extends H632's prior SIX observation, not a novel claim that sending a bit always helps the sender.
