@@ -1,0 +1,46 @@
+name: H615 original STANDARD holder information proper-score audit
+on:
+  push:
+    paths:
+      - "h615_holder_information_proper_score.py"
+      - "test_h615_holder_information_proper_score.py"
+      - "H615_FROZEN_HOLDER_INFORMATION_SCORE.md"
+      - ".github/workflows/h615-holder-information-score.yml"
+  workflow_dispatch:
+jobs:
+  independent-proper-scoring-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h615_holder_information_proper_score test_standard_four_five_six
+  original-four-information:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h615_holder_information_proper_score.py --players 4
+  original-five-information:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h615_holder_information_proper_score.py --players 5
+  original-six-information:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h615_holder_information_proper_score.py --players 6
