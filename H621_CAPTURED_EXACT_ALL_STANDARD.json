@@ -1,0 +1,192 @@
+{
+  "experiment": "H621",
+  "method": "Independent pure-JavaScript exhaustive public-key routing table enumeration using literal GitHub H620 passed-run training source archives",
+  "date": "2026-12-13",
+  "scope": "Historical finite-sample restricted public key and previously tested complete arms, not general game bound; no hidden-hand use in legal H620",
+  "source_run": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49081933583",
+  "variants": [
+    {
+      "players": 4,
+      "source_archive": "H620_CAPTURED_ORIGINAL_FOUR.json",
+      "training_deals": 120,
+      "champion_training_wins": 95,
+      "eligible_training_deals": 36,
+      "ineligible_champion_training_losses": 17,
+      "eligible_champion_training_losses": 8,
+      "complete_arm_menu": [
+        "champion",
+        "suppress",
+        "turnstile"
+      ],
+      "exhaustively_enumerated_distinct_populated_key_maps": 81,
+      "exact_public_key_best_historical_wins": 95,
+      "maximum_training_win_delta": 0,
+      "best_public_action_table": {
+        "band1_source0": "champion",
+        "band1_source1": "champion",
+        "band2_source0": "champion",
+        "band2_source1": "champion"
+      },
+      "prospective_development_evaluation": [
+        {
+          "start": 20620040000,
+          "games": 150,
+          "champion": 117,
+          "router": 117,
+          "paired": {
+            "delta_pp": 0,
+            "exact_p_two_sided": 1,
+            "regressions": 0,
+            "rescues": 0
+          },
+          "selections": {
+            "champion": 150
+          },
+          "changed_transcripts": 0
+        },
+        {
+          "start": 20620140000,
+          "games": 150,
+          "champion": 114,
+          "router": 114,
+          "paired": {
+            "delta_pp": 0,
+            "exact_p_two_sided": 1,
+            "regressions": 0,
+            "rescues": 0
+          },
+          "selections": {
+            "champion": 150
+          },
+          "changed_transcripts": 0
+        }
+      ]
+    },
+    {
+      "players": 5,
+      "source_archive": "H620_CAPTURED_ORIGINAL_FIVE.json",
+      "training_deals": 400,
+      "champion_training_wins": 199,
+      "eligible_training_deals": 76,
+      "ineligible_champion_training_losses": 172,
+      "eligible_champion_training_losses": 29,
+      "complete_arm_menu": [
+        "champion",
+        "global",
+        "obsolete",
+        "source",
+        "suppress",
+        "turnstile"
+      ],
+      "exhaustively_enumerated_distinct_populated_key_maps": 46656,
+      "exact_public_key_best_historical_wins": 200,
+      "maximum_training_win_delta": 1,
+      "best_public_action_table": {
+        "band0_source0": "champion",
+        "band0_source1": "champion",
+        "band1_source0": "champion",
+        "band1_source1": "source",
+        "band2_source0": "champion",
+        "band2_source1": "champion"
+      },
+      "prospective_development_evaluation": [
+        {
+          "start": 20620050000,
+          "games": 150,
+          "champion": 85,
+          "router": 85,
+          "paired": {
+            "delta_pp": 0,
+            "exact_p_two_sided": 1,
+            "regressions": 0,
+            "rescues": 0
+          },
+          "selections": {
+            "champion": 150
+          },
+          "changed_transcripts": 0
+        },
+        {
+          "start": 20620150000,
+          "games": 150,
+          "champion": 91,
+          "router": 91,
+          "paired": {
+            "delta_pp": 0,
+            "exact_p_two_sided": 1,
+            "regressions": 0,
+            "rescues": 0
+          },
+          "selections": {
+            "champion": 150
+          },
+          "changed_transcripts": 0
+        }
+      ]
+    },
+    {
+      "players": 6,
+      "source_archive": "H620_CAPTURED_ORIGINAL_SIX.json",
+      "training_deals": 400,
+      "champion_training_wins": 94,
+      "eligible_training_deals": 91,
+      "ineligible_champion_training_losses": 244,
+      "eligible_champion_training_losses": 62,
+      "complete_arm_menu": [
+        "champion",
+        "global",
+        "obsolete",
+        "source",
+        "suppress",
+        "turnstile"
+      ],
+      "exhaustively_enumerated_distinct_populated_key_maps": 46656,
+      "exact_public_key_best_historical_wins": 96,
+      "maximum_training_win_delta": 2,
+      "best_public_action_table": {
+        "band0_source0": "champion",
+        "band0_source1": "champion",
+        "band1_source0": "champion",
+        "band1_source1": "source",
+        "band2_source0": "champion",
+        "band2_source1": "champion"
+      },
+      "prospective_development_evaluation": [
+        {
+          "start": 20620060000,
+          "games": 150,
+          "champion": 38,
+          "router": 36,
+          "paired": {
+            "delta_pp": -1.3333333333333333,
+            "exact_p_two_sided": 0.625,
+            "regressions": 3,
+            "rescues": 1
+          },
+          "selections": {
+            "champion": 139,
+            "source": 11
+          },
+          "changed_transcripts": 8
+        },
+        {
+          "start": 20620160000,
+          "games": 150,
+          "champion": 28,
+          "router": 27,
+          "paired": {
+            "delta_pp": -0.6666666666666666,
+            "exact_p_two_sided": 1,
+            "regressions": 1,
+            "rescues": 0
+          },
+          "selections": {
+            "champion": 144,
+            "source": 6
+          },
+          "changed_transcripts": 5
+        }
+      ]
+    }
+  ]
+}
