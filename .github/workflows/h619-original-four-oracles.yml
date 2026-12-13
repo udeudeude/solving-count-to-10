@@ -1,0 +1,21 @@
+name: H619 original FOUR seven-round omniscient oracle audit
+on:
+  push:
+    paths:
+      - "global_oracle.py"
+      - "omniscient_oracle.py"
+      - "combinatorial_oracle.py"
+      - "test_h619_four_ghost_oracles.py"
+      - ".github/workflows/h619-original-four-oracles.yml"
+  workflow_dispatch:
+jobs:
+  physical-and-three-oracles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy scipy
+      - run: python -m unittest -v test_h619_four_ghost_oracles test_global_oracle test_combinatorial_oracle
