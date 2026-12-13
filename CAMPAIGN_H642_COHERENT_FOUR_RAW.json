@@ -1,0 +1,82 @@
+{
+  "campaign": "H642 coherent changed-policy FOUR",
+  "date": "2026-12-13",
+  "frozen_protocol": "CAMPAIGN_H642_COHERENT_FOUR_FROZEN.md",
+  "source_commit": "9ce3efb2258bb4d4c9f6172bc07b545549adc195",
+  "source_workflow": "https://github.com/udeudeude/solving-count-to-10/actions/runs/49148797819",
+  "cohorts": [
+    {
+      "all_original_30_card_seven_round_games_replayed": true,
+      "championship_holdouts_used": false,
+      "diagnostics": {
+        "coherent_last_row": 16,
+        "first_row_changed": 30,
+        "posterior_worlds": 85
+      },
+      "experiment": "campaign_H642_coherent_FOUR",
+      "first_witnesses": {
+        "first_different_opening": 20709040000,
+        "first_regression": 20709040002,
+        "first_rescue": 20709040003
+      },
+      "flags_hex": {
+        "H384": "010101000101010000010101010101010001000100010101010100010100",
+        "H642_coherent": "010100010100010100010101010101010101010101000000010101010101"
+      },
+      "games": 30,
+      "new_opening_original_likelihood_reconstructed": true,
+      "paired": {
+        "delta_percentage_points": 6.666666666666667,
+        "exact_p": 0.7744140625,
+        "regressions": 5,
+        "rescues": 7
+      },
+      "start": 20709040000,
+      "wins": {
+        "H384": 22,
+        "H642_coherent": 24
+      }
+    },
+    {
+      "all_original_30_card_seven_round_games_replayed": true,
+      "championship_holdouts_used": false,
+      "diagnostics": {
+        "coherent_last_row": 21,
+        "first_row_changed": 30,
+        "posterior_worlds": 64
+      },
+      "experiment": "campaign_H642_coherent_FOUR",
+      "first_witnesses": {
+        "first_different_opening": 20709050000,
+        "first_regression": 20709050002,
+        "first_rescue": 20709050013
+      },
+      "flags_hex": {
+        "H384": "010101010001010101010001010001010001010001010101010101000101",
+        "H642_coherent": "010100000001000001000001010100000001000101010001010001000101"
+      },
+      "games": 30,
+      "new_opening_original_likelihood_reconstructed": true,
+      "paired": {
+        "delta_percentage_points": -26.666666666666668,
+        "exact_p": 0.03857421875,
+        "regressions": 10,
+        "rescues": 2
+      },
+      "start": 20709050000,
+      "wins": {
+        "H384": 24,
+        "H642_coherent": 16
+      }
+    }
+  ],
+  "independent_summary": {
+    "games": 60,
+    "champion_H384": 46,
+    "H642_challenger": 40,
+    "rescues": 9,
+    "regressions": 15,
+    "paired_p": 0.30745625495910645
+  },
+  "qualification_holds_used": false
+}
