@@ -106,6 +106,15 @@ def first_cut_counts(hands, k=3):
     return counts + [126]*(k-len(counts))
 
 
+
+def full_certificate_count(hands):
+    """Count ALL balanced-representative/cut certificates, not a biased prefix."""
+    return sum(admissible_independently(hands, owner, tt)
+               for owner in representatives(hands, 1000000)
+               for tt in cut_timetables(len(hands)))
+
+
+
 def first_success_index(hands, cap=200):
     for i, owner in enumerate(representatives(hands, cap), 1):
         if any(admissible_independently(hands, owner, tt)
