@@ -1,0 +1,21 @@
+name: Campaign adversarial mandatory-filler certificate stress
+on:
+  push:
+    paths:
+      - 'campaign_adversarial_backbone.py'
+      - 'test_campaign_adversarial_backbone.py'
+      - '.github/workflows/campaign-adversarial-backbone.yml'
+  workflow_dispatch:
+jobs:
+  original-physical-witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify independent own-deck search and H579 certificate agreement
+        run: python -m unittest -v test_campaign_adversarial_backbone
+      - name: Reproduce deterministic gradient search from preregistered seed
+        run: python campaign_adversarial_backbone.py --players 5 --seed 20579056682 --steps 4000
