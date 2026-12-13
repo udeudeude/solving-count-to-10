@@ -1,0 +1,180 @@
+{
+  "experiment": "H611 original SIX independently verified source archive",
+  "run_id": 49066392918,
+  "job_id": 150929609296,
+  "source_commit": "a5cb15322e72077abd2023e4318803ca2bce8f6b",
+  "status": "H611 workflow 4/4 passed on 2026-12-13",
+  "independently_checked": [
+    "all 200 flags per policy",
+    "flag sum equals published wins",
+    "pairwise exact rescue/regression counts"
+  ],
+  "source_output": {
+    "champion_wins": {
+      "test": 51,
+      "train": 41
+    },
+    "disclaimer": "One-shot prediction != full-game success; training offline private cards never available in live policy; all original games development only",
+    "experiment": "H611",
+    "games_per_block": 200,
+    "global_mask": 21,
+    "heldout_split_prediction": {
+      "eligible_split": 47,
+      "global": 29,
+      "parity": 29,
+      "source": 28
+    },
+    "original_full_game_test": {
+      "changed_transcripts": {
+        "learned": 31,
+        "parity": 38
+      },
+      "comparison": {
+        "learned": {
+          "delta_pp": -1.5,
+          "exact_p": 0.5078125,
+          "regressions": 6,
+          "rescues": 3
+        },
+        "parity": {
+          "delta_pp": -4,
+          "exact_p": 0.09625244140625,
+          "regressions": 13,
+          "rescues": 5
+        }
+      },
+      "flags_hex": {
+        "champion": "0000000001000000000001000000000000010000000000000000000100000001000000000101010001010000000100000000000000000000000000000000000100000000000000000001010000000101000001000000000000000000000000010001010100010000000000000000000101010000000100000000000000000101010000000100010000000000010000010100010100000100000001000100000100000100000000000001000100000000000101000001000000010001000000000000000101000001",
+        "learned": "0000000001000000000001000000000000010000000000000000000100000001000000000101000001010000000000000000000000000000000000000100000100000000000000000001010000000101000001000000000000000000000000010001010000010000010000000000000001010000000100000000000000000101010000000000010000000000010000010100010100000100000001000100000100000100000100000000000100000000000101000001000000010001000000000000000101000001",
+        "parity": "0000000001000000000000000000000000010000010000000000000100000001000000000101000001000000000100000000000000000000000000000000000100000000010000000001010000000100000001000000000000000000000100010001010000010000010000000000000001010000000100000000000000000101010000000000010000000000000000010100010100000000000000000100000100000100010000000000000000000000000101000001000000000001000000000000000101000001"
+      },
+      "independent_replay_all": true,
+      "wins": {
+        "champion": 51,
+        "learned": 48,
+        "parity": 43
+      }
+    },
+    "physical_uniform_exposure": [
+      {
+        "denominator": 406,
+        "mask": 7,
+        "one_shot_success": 266,
+        "private_double_success": 56,
+        "slots": [
+          4,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "spent_seat": 0,
+        "split_success": 210
+      },
+      {
+        "denominator": 406,
+        "mask": 7,
+        "one_shot_success": 266,
+        "private_double_success": 56,
+        "slots": [
+          5,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "spent_seat": 1,
+        "split_success": 210
+      },
+      {
+        "denominator": 406,
+        "mask": 7,
+        "one_shot_success": 266,
+        "private_double_success": 56,
+        "slots": [
+          5,
+          5,
+          4,
+          5,
+          5,
+          5
+        ],
+        "spent_seat": 2,
+        "split_success": 210
+      },
+      {
+        "denominator": 406,
+        "mask": 7,
+        "one_shot_success": 266,
+        "private_double_success": 56,
+        "slots": [
+          5,
+          5,
+          5,
+          4,
+          5,
+          5
+        ],
+        "spent_seat": 3,
+        "split_success": 210
+      },
+      {
+        "denominator": 406,
+        "mask": 7,
+        "one_shot_success": 266,
+        "private_double_success": 56,
+        "slots": [
+          5,
+          5,
+          5,
+          5,
+          4,
+          5
+        ],
+        "spent_seat": 4,
+        "split_success": 210
+      },
+      {
+        "denominator": 406,
+        "mask": 7,
+        "one_shot_success": 266,
+        "private_double_success": 56,
+        "slots": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          4
+        ],
+        "spent_seat": 5,
+        "split_success": 210
+      }
+    ],
+    "players": 6,
+    "source_masks": [
+      7,
+      13,
+      7,
+      21,
+      21,
+      11
+    ],
+    "test_start": 20611160400,
+    "test_status": {
+      "early_end": 1,
+      "other_public_multiplicity": 149,
+      "private_double": 3,
+      "split": 47
+    },
+    "train_start": 20611160000,
+    "train_status": {
+      "early_end": 2,
+      "other_public_multiplicity": 149,
+      "private_double": 2,
+      "split": 47
+    }
+  }
+}
