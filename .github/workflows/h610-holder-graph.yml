@@ -1,0 +1,43 @@
+name: H610 exact public holder-graph obstruction
+on:
+  push:
+    paths:
+      - "H610_PUBLIC_HOLDER_GRAPH_NO_GO_THEOREM.md"
+      - "h610_holder_graph_access.py"
+      - "test_h610_holder_graph_access.py"
+      - ".github/workflows/h610-holder-graph.yml"
+  workflow_dispatch:
+jobs:
+  independent-skeptics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v test_h610_holder_graph_access
+  original-four:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h610_holder_graph_access.py --players 4
+  original-five:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h610_holder_graph_access.py --players 5
+  original-six:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python h610_holder_graph_access.py --players 6
