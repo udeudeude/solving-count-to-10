@@ -21,7 +21,7 @@ class Tests(unittest.TestCase):
     def test_small_registered_physical_dry_run(self):
         result = audit(games=2)
         self.assertEqual(result["games"], 2)
-        self.assertEqual(sum(result["summary"]["states_" + k]
+        self.assertEqual(sum(result["summary"].get("states_" + k, 0)
                              for k in ("split", "private_double",
                                        "early_end", "other_public_multiplicity")), 2)
         self.assertTrue(result["all_games_original_physical_independent_replay"])
