@@ -1,0 +1,73 @@
+name: H626 early certified doomed-card original standard
+on:
+  push:
+    paths:
+      - 'h626_early_doom_veto.py'
+      - 'test_h626_early_doom_veto.py'
+      - 'H626_FROZEN_EARLY_CERTIFIED_DOOM.md'
+      - '.github/workflows/h626-early-certified-doom.yml'
+  workflow_dispatch:
+jobs:
+  skeptic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_h626_early_doom_veto test_standard_four_five_six
+  four-0:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h626_early_doom_veto.py --players 4 --block 0
+  four-1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h626_early_doom_veto.py --players 4 --block 1
+  five-0:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h626_early_doom_veto.py --players 5 --block 0
+  five-1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h626_early_doom_veto.py --players 5 --block 1
+  six-0:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h626_early_doom_veto.py --players 6 --block 0
+  six-1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u h626_early_doom_veto.py --players 6 --block 1
