@@ -1865,3 +1865,19 @@ dominance. Five marginally nondominated masks: 9,11,13,14,15.
 The proposed next falsifier uses new original paired complete-game
 FOUR deals, fully reconditioned original 30-card fourth/final row beliefs.
 Source: H642_FOUR_EXACT_COLOR_PARETO_FRONTIER.md.
+
+
+
+### 2026-12-13 H637/H638: seat coloring as an error-dispersing resource code
+
+Hypothesis: borrow frequency-reuse coloring from communication networks.
+Predeal even seats spend low filler, odd seats high filler, rather than every
+player spending from the same side. Exact local ownership-information ranks
+LOW > MIXED > HIGH on all FOUR/FIVE/SIX, yet SIX first-row rank4 progress is
+MIXED 2898 > LOW 2513 > HIGH 5, while fatal future-rank extinction falls
+from LOW 3893 or HIGH 3751 to MIXED 406 out of 24,000 same-deal originals.
+FOUR is an immediate counterexample to indiscriminate generalization:
+through4 collapses LOW 5295 -> MIXED 1351, even though future extinction
+falls 92 -> 0. **Status:** empirically promising SIX first-row mechanism,
+not actual whole-game victory. Full correct-posterior H638 test preregistered
+on fresh seeds, pending verified outcomes. Source: H637_TIERED_FILLER_INFORMATION_AND_COLLISION_ATLAS.md.
