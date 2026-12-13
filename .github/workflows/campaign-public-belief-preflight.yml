@@ -1,0 +1,36 @@
+name: Campaign exact original two-row SIX public-belief preflight
+on:
+  push:
+    paths:
+      - 'campaign_public_belief_preflight.py'
+      - 'test_campaign_public_belief_preflight.py'
+      - '.github/workflows/campaign-public-belief-preflight.yml'
+  workflow_dispatch:
+jobs:
+  skeptical-original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check original-deal multiplicity and live-history true support
+        run: python -m unittest -v test_campaign_public_belief_preflight
+  six-preregistered-original-prefixes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Bound true-original-policy likelihood complexity after two rows
+        run: |
+          python -u campaign_public_belief_preflight.py --all > campaign-public-belief-preflight.jsonl
+          cat campaign-public-belief-preflight.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: campaign-six-public-belief-preflight-original
+          path: campaign-public-belief-preflight.jsonl
+          retention-days: 90
