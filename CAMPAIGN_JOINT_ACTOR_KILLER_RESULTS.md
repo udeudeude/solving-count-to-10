@@ -1,6 +1,6 @@
 # First decisive outcome: a shallow jointly trained policy is nowhere near the STANDARD champions
 
-**December 13, 2026. Fresh development cohorts, full legal original physical games, not a champion qualification.** [Training/physical replay source](campaign_joint_actor_killer.py) · [independent original card/hidden-hand skeptical tests](test_campaign_joint_actor_killer.py) · [all 1,800 permanent original outcome flags](CAMPAIGN_JOINT_ACTOR_CAPTURED_ORIGINAL.json) · [all four GitHub jobs successful](https://github.com/udeudeude/solving-count-to-10/actions/runs/49129858833).
+**December 13, 2026. Fresh development cohorts, full legal original physical games, not a champion qualification.** [Training/physical replay source](campaign_joint_actor_killer.py) · [independent original card/hidden-hand skeptical tests](test_campaign_joint_actor_killer.py) · [all 1,800 paired original deals (3,600 win/loss flags)](CAMPAIGN_JOINT_ACTOR_CAPTURED_ORIGINAL.json) · [all four GitHub jobs successful](https://github.com/udeudeude/solving-count-to-10/actions/runs/49129858833).
 
 ## Predeclared experiment
 
